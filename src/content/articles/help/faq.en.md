@@ -1,0 +1,57 @@
+---
+title: 'Frequently asked questions'
+description: 'Answers to the questions players ask most.'
+order: 1
+verified: '0.89.0'
+sourceOnly: true
+related: ['page/help/known-issues', 'page/help/report', 'page/start/install']
+synonyms: ['вопросы', 'проблемы', 'questions', 'problems']
+---
+
+## The game does not start with the mod
+
+Check three things: Minecraft 1.21.1, NeoForge 21.1.267 or newer, and only one mod file in the `mods` folder. If it still fails, [report a bug](report) and attach the log.
+
+## Do I need GeckoLib and Player Animation Library?
+
+No, they are already inside the mod file.
+
+## Does it work on Fabric, Forge or Bedrock?
+
+No. You need NeoForge for Minecraft Java Edition 1.21.1.
+
+## Why do my skills not work?
+
+Turn on combat mode with <kbd>R</kbd>. Skills do not work outside it. Also check that the skill is in a quick slot and that you have enough mana.
+
+## Why do I see a question mark instead of the gate rank?
+
+You need a [Gate Gauge](../items/gate-gauge) in a device slot.
+
+## I missed the daily quest and ended up in a desert
+
+That is the Penalty Zone. Survive until the timer ends and you will be sent back. Leaving the game does not help.
+
+## Can I reset my stats?
+
+Yes, with the [Stone of Redistribution](../items/redistribution-stone).
+
+## How do I skip the prologue?
+
+Press Skip the prologue in the quest book (<kbd>O</kbd>) or type `/slrpg campaign skip`. You can play the prologue later.
+
+## Can I go back to an older version of the mod?
+
+Better not. After you open a world in the new version, the old one may fail to load your progress. Copy your world before updating.
+
+## Do shader packs work?
+
+Photon and Complementary were checked. Others may work, but the developer has not tested them.
+
+## Where can I find a hunter city?
+
+Cities appear in unexplored land. With cheats or operator rights, use `/locate structure slrpg:hunter_city`.
+
+## Is the mod officially connected to Solo Leveling?
+
+No. It is an unofficial fan-made mod.

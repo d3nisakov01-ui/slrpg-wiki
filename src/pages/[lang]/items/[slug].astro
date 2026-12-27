@@ -1,0 +1,46 @@
+---
+import Badges from '~/components/Badges.astro';
+import Note from '~/components/Note.astro';
+import Ref from '~/components/Ref.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { classById, gates, itemById, items, RANK_ORDER, type Item, type Source } from '~/lib/data';
+import { itemDescription, resolve } from '~/lib/entity';
+import { CATEGORY, LANGS, num, percent, pick, range, RANK, RARITY, SLOT, type Lang } from '~/lib/i18n';
+import { SOURCE_NOTE } from '~/lib/source-notes';
+import { asset, url } from '~/lib/site';
+export const getStaticPaths = () => LANGS.flatMap((lang) => items.map((i) => ({ params: { lang, slug: i.slug }, props: { i } })));
+const lang = Astro.params.lang as Lang; const t = pick(lang); const { i } = Astro.props as { i: Item };
+const TYPE: Record<string, string> = { monster: t('Монстр', 'Monster'), gate: t('Врата', 'Gate'), chest: t('Сундук', 'Chest'), box: t('Бокс', 'Box'), shop: t('Магазин', 'Shop'), quest: t('Задание', 'Quest'), block: t('Блок', 'Block') };
+const ORDER = ['monster', 'gate', 'block', 'shop', 'box', 'chest', 'quest'];
+const chest = (s: Source) => { const [kind, rest = ''] = s.ref.split('/'); if (kind === 'landmark') return `landmark/${rest.replace(/_(cache|common|rare|theme)$/, '')}`; const g = kind === 'grand' && gates.find((x) => x.names.en === s.name.en); return g ? `gate/${g.id}` : ''; };
+const link = (s: Source) => (s.type === 'monster' ? `monster/${s.ref}` : s.type === 'gate' ? `gate/${s.ref}` : s.type === 'box' || s.type === 'block' ? `item/${s.ref}` : s.type === 'quest' ? `chapter/${s.ref.split('/')[0]}` : s.type === 'chest' ? chest(s) : '');
+// Одинаковые сундуки (разные комнаты одного места) показываются одной строкой.
+const seen = new Set<string>();
+const sources = [...i.sources].sort((a, b) => ORDER.indexOf(a.type) - ORDER.indexOf(b.type) || (b.chance ?? 0) - (a.chance ?? 0)).filter((s) => { const k = `${s.type}|${s.name.en}|${s.type === 'chest' ? '' : s.ref + s.min + s.max}`; return seen.has(k) ? false : !!seen.add(k); });
+const main = sources.slice(0, 12), rest = sources.slice(12);
+const RECIPE: Record<string, string> = { shaped: t('Верстак', 'Crafting table'), shapeless: t('Верстак, порядок не важен', 'Crafting table, any order'), smelting: t('Печь', 'Furnace'), blasting: t('Плавильная печь', 'Blast furnace') };
+const cells = (r: Item['recipes'][number]) => { if (r.pattern) return Array.from({ length: 9 }, (_, n) => { const ch = r.pattern![Math.floor(n / 3)]?.[n % 3]; return r.ingredients.find((g) => g.key === ch) ?? null; }); const flat = r.ingredients.flatMap((g) => Array(g.count).fill(g)); return flat.length <= 9 && !['smelting', 'blasting'].includes(r.type) ? Array.from({ length: 9 }, (_, n) => flat[n] ?? null) : null; };
+const family = items.filter((x) => x !== i && x.category === i.category && (i.setName ? x.setName?.en === i.setName.en && x.rank === i.rank : x.names.en.replace(/\s*\([A-Z]\)$/, '') === i.names.en.replace(/\s*\([A-Z]\)$/, ''))).sort((a, b) => RANK_ORDER.indexOf(a.rank ?? '') - RANK_ORDER.indexOf(b.rank ?? '')).slice(0, 8);
+const how = i.sourceNotes.map((n) => SOURCE_NOTE[n]![lang]);
+const usedIn = i.usedIn.map((u) => itemById(u)).filter((x) => x !== undefined);
+const uses = [i.classId && t(`Оружие класса «${classById(i.classId)!.names.ru}»: в его руках +15 % к силе оружия.`, `Weapon of the ${classById(i.classId)!.names.en} class: +15% weapon power in its hands.`), i.equipSlot && t(`Надевается в ячейку «${SLOT[i.equipSlot]!.ru}».`, `Worn in the “${SLOT[i.equipSlot]!.en}” slot.`), i.trophyValue && t(`Трофей: ценность ${num(lang, i.trophyValue)}. Хранится в «Сумке охотника».`, `Trophy worth ${num(lang, i.trophyValue)}. Kept in the Hunter's Bag.`), i.sell && t(`Скупщик Торговой гильдии платит ${num(lang, i.sell)} золота за штуку до скидок и бонусов славы.`, `The Trade Guild buyer pays ${num(lang, i.sell)} gold each before fame bonuses.`)].filter((x): x is string => !!x);
+const toc = [...(i.modifiers.length + i.tooltip.length ? [{ id: 'stats', label: t('Свойства', 'Properties') }] : []), { id: 'get', label: t('Как получить', 'How to get') }, ...(i.recipes.length ? [{ id: 'craft', label: t('Рецепты', 'Recipes') }] : []), { id: 'use', label: t('Применение', 'Uses') }];
+---
+<Wiki lang={lang} path={`items/${i.slug}`} title={i.names[lang]} description={itemDescription(lang, i)} group="items" crumbs={[{ path: 'items', label: t('Каталог предметов', 'Item catalogue') }]} toc={toc} image={i.icon ?? undefined} category={CATEGORY[i.category]![lang]} keywords={`${i.names.ru}, ${i.names.en}, ${i.id}, slrpg:${i.id}`} related={family.map((x) => ({ path: `items/${x.slug}`, label: x.names[lang] }))}>
+  <header slot="title" class="entity-head">{i.icon && <span class="pic"><img class="pix" src={asset(i.icon)} alt="" width="72" height="72" /></span>}<div><h1>{i.names[lang]}</h1><Badges lang={lang} rank={i.rank} rarity={{ id: i.rarity, label: RARITY[i.rarity]?.[lang] ?? i.rarity }} list={[CATEGORY[i.category]![lang], i.classId && classById(i.classId)!.names[lang], i.setName?.[lang]]} /></div></header>
+  {i.desc && <p class="lead">{i.desc[lang]}</p>}
+  {(i.modifiers.length > 0 || i.tooltip.length > 0) && <><h2 id="stats">{t('Свойства', 'Properties')}</h2>{i.modifiers.length > 0 && <dl class="facts">{i.modifiers.map((m) => <div><dt>{m.name[lang]}</dt><dd>{m.value}</dd></div>)}</dl>}{i.tooltip.length > 0 && <ul>{i.tooltip.map((x) => <li>{x[lang]}</li>)}</ul>}</>}
+  <dl class="facts"><div><dt>{t('В стопке', 'Stack size')}</dt><dd>{i.maxStack}</dd></div>{i.durability && <div><dt>{t('Прочность', 'Durability')}</dt><dd>{num(lang, i.durability)}</dd></div>}<div><dt>ID</dt><dd><code>slrpg:{i.id}</code></dd></div></dl>
+  <Note lang={lang} kind="item" id={i.id} heading={t('Советы', 'Tips')} anchor="tips" />
+  <h2 id="get">{t('Как получить', 'How to get')}</h2>
+  {how.map((h) => <p>{h}</p>)}
+  {i.recipes.length > 0 && <p><a href="#craft">{t('Можно создать: рецепты ниже.', 'Can be crafted: see the recipes below.')}</a></p>}
+  {sources.length > 0 && [main, rest].filter((x) => x.length).map((list, k) => { const table = <div class="table"><table><thead><tr><th>{t('Источник', 'Source')}</th><th class="n">{t('Сколько', 'Amount')}</th><th class="n">{t('Шанс или цена', 'Chance or price')}</th></tr></thead><tbody>{list.map((s) => <tr><td><Ref lang={lang} id={resolve(link(s)) ? link(s) : null} label={s.name[lang]} /><small>{TYPE[s.type]}{(s.rank ?? s.minRank) && `, ${t('ранг', 'rank')} ${RANK[(s.rank ?? s.minRank)!]}`}</small></td><td class="n">{range(lang, s)}</td><td class="n">{s.price ? `${num(lang, s.price)} ${t('золота', 'gold')}` : s.type === 'quest' ? t('награда', 'reward') : s.chance === null ? '—' : percent(lang, s.chance)}</td></tr>)}</tbody></table></div>; return k === 0 ? table : <details class="spoiler"><summary>{t(`Ещё источники: ${rest.length}`, `More sources: ${rest.length}`)}</summary><div>{table}</div></details>; })}
+  {sources.some((s) => s.type === 'chest' && s.chance === null) && <p>{t('Прочерк: точный шанс зависит от набора сундука, мод его числом не задаёт.', 'A dash means the exact chance depends on the chest pool; the mod does not give a single number.')}</p>}
+  {i.recipes.length > 0 && <><h2 id="craft">{t('Рецепты', 'Recipes')}</h2>{i.recipes.map((r) => { const grid = cells(r); return <div class="craft">{grid && <div class="craft-grid" aria-hidden="true">{grid.map((c) => <span class="cell">{c && (itemById(c.item)?.icon ? <img class="pix" src={asset(itemById(c.item)!.icon!)} alt="" width="42" height="42" loading="lazy" /> : c.name[lang])}</span>)}</div>}<div><strong>{RECIPE[r.type] ?? r.type}</strong><ul>{r.ingredients.map((g) => <li>{g.count > 1 && `${g.count} × `}<Ref lang={lang} id={g.item && `item/${g.item}`} label={g.name[lang]} />{g.rank && ` (${t('ранг', 'rank')} ${RANK[g.rank]})`}</li>)}</ul><p>{t('Получится', 'Result')}: {r.count} × {i.names[lang]}{r.resultRank && ` (${t('ранг', 'rank')} ${RANK[r.resultRank]})`}</p></div></div>; })}</>}
+  <h2 id="use">{t('Применение', 'Uses')}</h2>
+  {uses.length > 0 && <ul>{uses.map((u) => <li>{u}</li>)}</ul>}
+  {usedIn.length > 0 && <><p>{t('Нужен в рецептах:', 'Used to craft:')}</p><ul class="grid">{usedIn.slice(0, 24).map((x) => <li><Ref lang={lang} id={`item/${x.id}`} /></li>)}</ul>{usedIn.length > 24 && <details class="spoiler"><summary>{t(`Ещё рецепты: ${usedIn.length - 24}`, `More recipes: ${usedIn.length - 24}`)}</summary><div><ul class="grid">{usedIn.slice(24).map((x) => <li><Ref lang={lang} id={`item/${x.id}`} /></li>)}</ul></div></details>}</>}
+  {uses.length + usedIn.length === 0 && <p>{i.desc?.[lang] ?? i.tooltip[0]?.[lang] ?? t('Отдельного применения в рецептах нет.', 'Not used in any recipe.')}</p>}
+  <p><a href={`${url(lang, 'items')}?category=${i.category}`}>{t('Другие предметы категории', 'More items in this category')}: {CATEGORY[i.category]![lang]}</a></p>
+</Wiki>

@@ -1,0 +1,16 @@
+---
+import Filters from '~/components/Filters.astro';
+import Tile from '~/components/Tile.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { byName, classes, professions, skills } from '~/lib/data';
+import { skillMeta } from '~/lib/entity';
+import { langPaths, pick, SKILL_TYPE, type Lang } from '~/lib/i18n';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+const owners = [...classes.map((c) => ({ value: c.id, label: c.names[lang] })), ...professions.map((p) => ({ value: p.id, label: p.names[lang] })), { value: 'system', label: t('Система', 'System') }];
+const bands = [[0, 19], [20, 39], [40, 59], [60, 79], [80, 100]].map(([a, b]) => ({ value: String(a), label: a === 0 ? t('до 19', 'up to 19') : `${a}–${b}` }));
+---
+<Wiki lang={lang} path="skills" title={t('Каталог навыков', 'Skill catalogue')} description={t('Все навыки классов, профессий и Системы с фильтрами по классу, виду и уровню.', 'All class, profession and System skills with filters by class, type and level.')} group="combat" wide>
+  <Filters lang={lang} target="skills" selects={[{ key: 'owner', label: t('Класс', 'Class'), options: owners }, { key: 'type', label: t('Вид', 'Type'), options: Object.entries(SKILL_TYPE).map(([value, l]) => ({ value, label: l[lang] })) }, { key: 'band', label: t('Уровень открытия', 'Unlock level'), options: bands }]} sorts={[{ value: 'name', label: t('По названию', 'Name') }, { value: 'level', label: t('По уровню', 'Level') }]} />
+  <ul class="grid" id="skills">{byName(lang, skills).map((s) => <Tile lang={lang} path={`skills/${s.slug}`} label={s.names[lang]} meta={skillMeta(lang, s)} icon={s.icon} data={{ name: `${s.names.ru} ${s.names.en}`.toLowerCase(), owner: s.ownerId ?? 'system', type: s.type, level: s.unlockLevel, band: Math.min(80, Math.floor(s.unlockLevel / 20) * 20) }} />)}</ul>
+</Wiki>

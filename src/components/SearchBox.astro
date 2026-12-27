@@ -1,0 +1,18 @@
+---
+import type { Lang } from '~/lib/i18n';
+import { pick } from '~/lib/i18n';
+import { asset, url } from '~/lib/site';
+import Glyph from './Glyph.astro';
+interface Props { lang: Lang; id: string; compact?: boolean; initial?: string }
+const { lang, id, compact } = Astro.props; const t = pick(lang);
+const full = t('Найти предмет, навык или босса', 'Search for an item, skill or boss');
+---
+<div class:list={['search', { compact }]} data-search data-lang={lang} data-index={asset(`search-${lang}.json`)} data-pagefind={asset('pagefind/pagefind.js')} data-short={t('Поиск по вики', 'Search the wiki')} data-full={full}
+  data-t-empty={t('Ничего не найдено. Проверьте написание или попробуйте короче.', 'Nothing found. Check the spelling or try a shorter query.')} data-t-loading={t('Ищу…', 'Searching…')} data-t-count={t('Найдено: ', 'Results: ')} data-t-text={t('В тексте страниц', 'In page text')} data-t-all={t('Все разделы вики', 'All wiki sections')} data-all={url(lang, 'wiki')}>
+  <form role="search" action={url(lang, 'search')} method="get">
+    <Glyph name="search" />
+    <input type="search" name="q" id={id} placeholder={full} aria-label={full} autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls={`${id}-list`} aria-autocomplete="list" />
+    <kbd aria-hidden="true">/</kbd>
+  </form>
+  <div class="search-panel" hidden><ul id={`${id}-list`} role="listbox" aria-label={t('Результаты поиска', 'Search results')}></ul><p class="search-note" role="status" aria-live="polite"></p></div>
+</div>

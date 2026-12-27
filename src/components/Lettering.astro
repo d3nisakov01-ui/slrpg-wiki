@@ -1,0 +1,14 @@
+---
+/** Собственный угловатый шрифт логотипа: буквы заданы многоугольниками. */
+interface Props { text: string; class?: string; skew?: number; stretch?: boolean }
+const { text, skew = 12, class: cls, stretch } = Astro.props;
+const G: Record<string, [number, string]> = {
+  S: [82, 'M13 0H82V25H29V37H68L82 50V87L69 100H0V75H53V63H14L0 50V13Z'], O: [82, 'M13 0H69L82 13V87L69 100H13L0 87V13ZM29 25V75H53V25Z'], L: [70, 'M0 0H29V75H70V100H0Z'],
+  E: [74, 'M0 0H74V24H29V38H67V61H29V76H74V100H0Z'], V: [88, 'M0 0H30L44 63L58 0H88L63 100H25Z'], I: [29, 'M0 0H29V100H0Z'], N: [84, 'M0 0H27L55 52V0H84V100H57L29 48V100H0Z'],
+  G: [82, 'M13 0H80V25H29V75H53V63H41V42H82V87L69 100H13L0 87V13Z'], R: [84, 'M0 0H70L83 13V51L72 62L84 100H54L44 65H29V100H0ZM29 24V42H54V24Z'], P: [82, 'M0 0H69L82 13V53L69 66H29V100H0ZM29 24V43H53V24Z'], ' ': [26, ''],
+};
+let x = 0;
+const parts = [...text].map((c) => { const [w, d] = G[c]!; const p = { d, x }; x += w + 9; return p; });
+const shift = Math.tan((skew * Math.PI) / 180) * 100;
+---
+<svg class={cls} viewBox={`0 0 ${(x - 9 + shift).toFixed(1)} 100`} preserveAspectRatio={stretch ? "none" : undefined} fill="currentColor" aria-hidden="true" focusable="false"><g transform={`translate(${shift.toFixed(2)} 0) skewX(${-skew})`}>{parts.map((p) => p.d && <path transform={`translate(${p.x} 0)`} fill-rule="evenodd" d={p.d} />)}</g></svg>

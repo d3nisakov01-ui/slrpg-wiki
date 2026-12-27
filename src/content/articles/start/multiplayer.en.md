@@ -1,0 +1,36 @@
+---
+title: 'Single player, LAN and server'
+description: 'How to play alone, with friends on a local network and on a dedicated server.'
+order: 3
+verified: '0.89.0'
+sourceOnly: true
+related: ['page/start/install', 'page/help/server-settings', 'page/help/faq']
+synonyms: ['сервер', 'lan', 'сетевая игра', 'server', 'multiplayer']
+---
+
+## Single player
+
+There is nothing to set up. Create a world and play. Regular gates, the Tower and the campaign can all be done alone.
+
+## Local network
+
+1. Install the same mod version for every player.
+2. Open the world and press Open to LAN in the pause menu.
+3. The others will find the world in their multiplayer list.
+
+## Dedicated server
+
+1. Install NeoForge for Minecraft 1.21.1 on the server.
+2. Put the mod file into the server's `mods` folder. Every player needs the same file of the same version.
+3. Accept the Minecraft licence agreement in `eula.txt` and start the server.
+4. Change the [server settings](../help/server-settings) if you need to.
+
+The mod adds models and screens, so players without it cannot join.
+
+## How rewards are shared
+
+Everyone inside the same gate shares XP and gold for kills equally. Loot is shared by contribution: damage dealt, damage taken, healing and support. Healing and shields treat members of your guild as allies, so join one before you go.
+
+## Not tested yet
+
+The developer has not tested groups of four or more players yet. If something goes wrong, [report it](../help/report).

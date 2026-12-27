@@ -1,0 +1,16 @@
+---
+import type { Lang } from '~/lib/i18n';
+import { pick } from '~/lib/i18n';
+import { meta } from '~/lib/data';
+import { links, url } from '~/lib/site';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const t = pick(lang);
+---
+<footer class="foot">
+  <ul>
+    <li><a href={url(lang, 'wiki')}>{t('Все разделы', 'All sections')}</a></li><li><a href={url(lang, 'updates')}>{t('Обновления', 'Updates')}</a></li><li><a href={url(lang, 'help')}>{t('Помощь', 'Help')}</a></li><li><a href={url(lang, 'help/privacy')}>{t('Данные и материалы', 'Privacy and assets')}</a></li>
+    <li><a href={links.curseForge} rel="noopener">CurseForge</a></li>{links.discord && <li><a href={links.discord} rel="noopener">Discord</a></li>}{links.telegram && <li><a href={links.telegram} rel="noopener">Telegram</a></li>}{links.youtube && <li><a href={links.youtube} rel="noopener">YouTube</a></li>}
+  </ul>
+  <p>{t(`Данные вики сняты с версии мода ${meta.version} для Minecraft ${meta.minecraft} (${meta.loader}).`, `Wiki data was taken from mod version ${meta.version} for Minecraft ${meta.minecraft} (${meta.loader}).`)}</p>
+  <p>{t('Неофициальный фанатский мод и вики. Не связаны с Mojang, Microsoft и правообладателями Solo Leveling. Не являются официальным продуктом Minecraft.', 'Unofficial fan-made mod and wiki. Not affiliated with Mojang, Microsoft or the rights holders of Solo Leveling. Not an official Minecraft product.')}</p>
+</footer>

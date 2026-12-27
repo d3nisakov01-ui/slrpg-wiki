@@ -1,0 +1,1 @@
+Most monsters here attack up close with a wide swing or a leap. The White Ant lobs its shot: watch for a round mark under your feet. Restore your health before the boss; the gate gives you 30 minutes.

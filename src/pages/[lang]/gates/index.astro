@@ -1,0 +1,15 @@
+---
+import Filters from '~/components/Filters.astro';
+import Tile from '~/components/Tile.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { gates, monsterById, RANK_ORDER } from '~/lib/data';
+import { gateMeta } from '~/lib/entity';
+import { GATE_TYPE, langPaths, pick, RANK, type Lang } from '~/lib/i18n';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+const rows = [...gates].sort((a, b) => RANK_ORDER.indexOf(a.rank) - RANK_ORDER.indexOf(b.rank) || a.levels.min - b.levels.min || a.names[lang].localeCompare(b.names[lang], lang));
+---
+<Wiki lang={lang} path="gates" title={t('Врата и подземелья', 'Gates and dungeons')} description={t('Все врата мода: ранг, уровни, босс, монстры и награды.', 'Every gate in the mod: rank, levels, boss, monsters and rewards.')} group="gates" wide keywords="врата, подземелья, порталы, разломы, gates, dungeons, portals, rifts" related={[{ path: 'guide/gates', label: t('Как устроены врата', 'How gates work') }, { path: 'gates/first-gate', label: t('Первые врата', 'Your first gate') }, { path: 'bosses', label: t('Боссы', 'Bosses') }]}>
+  <Filters lang={lang} target="gates" selects={[{ key: 'rank', label: t('Ранг', 'Rank'), options: RANK_ORDER.map((r) => ({ value: r, label: RANK[r]! })) }, { key: 'type', label: t('Вид', 'Type'), options: Object.entries(GATE_TYPE).map(([value, l]) => ({ value, label: l[lang] })) }]} />
+  <ul class="grid" id="gates">{rows.map((g) => <Tile lang={lang} path={`gates/${g.slug}`} label={g.names[lang]} meta={`${gateMeta(lang, g)}. ${t('Босс', 'Boss')}: ${g.boss.name[lang]}`} icon={monsterById(g.boss.monster)?.icon} data={{ name: `${g.names.ru} ${g.names.en} ${g.boss.name.ru} ${g.boss.name.en}`.toLowerCase(), rank: g.rank, type: g.type }} />)}</ul>
+</Wiki>

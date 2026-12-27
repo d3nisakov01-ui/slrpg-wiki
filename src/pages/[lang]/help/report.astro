@@ -1,0 +1,6 @@
+---
+import Report from '~/components/Report.astro';
+import { langPaths, type Lang } from '~/lib/i18n';
+export const getStaticPaths = langPaths;
+---
+<Report lang={Astro.params.lang as Lang} kind="bug" />

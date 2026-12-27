@@ -1,0 +1,6 @@
+---
+import Bestiary from '~/components/Bestiary.astro';
+import { langPaths, type Lang } from '~/lib/i18n';
+export const getStaticPaths = langPaths;
+---
+<Bestiary lang={Astro.params.lang as Lang} bosses={true} />

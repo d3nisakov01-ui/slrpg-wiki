@@ -1,0 +1,14 @@
+---
+import Wiki from '~/layouts/Wiki.astro';
+import { chapters } from '~/lib/data';
+import { CHAPTER_CATEGORY, langPaths, pick, type Lang } from '~/lib/i18n';
+import { url } from '~/lib/site';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+const groups = Object.entries(CHAPTER_CATEGORY).map(([id, l]) => ({ id, label: l[lang], rows: chapters.filter((c) => c.category === id).sort((a, b) => a.order - b.order) })).filter((g) => g.rows.length);
+const total = chapters.reduce((n, c) => n + c.quests.length, 0);
+---
+<Wiki lang={lang} path="quests" title={t('Задания', 'Quests')} description={t('Главы книги заданий: сюжет, ремесло, охота, исследование и повторяемые задания.', 'Quest book chapters: story, crafts, hunting, exploration and repeatable quests.')} group="progress" toc={groups.map((g) => ({ id: g.id, label: g.label }))} related={[{ path: 'guide/quest-book', label: t('Книга заданий', 'Quest Book') }, { path: 'guide/daily', label: t('Ежедневное задание', 'Daily quest') }]}>
+  <p class="lead">{t(`${chapters.length} глав и ${total} заданий. Книга открывается клавишей O.`, `${chapters.length} chapters and ${total} quests. Press O to open the book.`)}</p>
+  {groups.map((g) => { const table = <ul class="grid">{g.rows.map((c) => <li><a class="tile" href={url(lang, `quests/${c.slug}`)}><span><b>{c.names[lang]}</b><small>{t(`Заданий: ${c.quests.length}`, `Quests: ${c.quests.length}`)}</small></span></a></li>)}</ul>; return <section><h2 id={g.id}>{g.label}</h2>{g.id === 'story' ? <details class="spoiler"><summary>{t('Показать названия сюжетных глав (раскрывают события)', 'Show story chapter names (they reveal events)')}</summary><div>{table}</div></details> : table}</section>; })}
+</Wiki>

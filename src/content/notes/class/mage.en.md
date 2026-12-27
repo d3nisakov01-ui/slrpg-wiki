@@ -1,0 +1,20 @@
+---
+summary: "Fire, ice and lightning spells from afar. Strong against groups but depends on mana."
+---
+
+**Role.** Ranged damage and control.
+
+**Strengths**
+
+- Attacks from afar from level 1.
+- Area skills: Fireball, Chain Lightning, Ice Burst.
+- Ice slows enemies.
+- A barrier from level 15.
+
+**Weaknesses**
+
+- Almost helpless without mana.
+- The dash comes only at level 25.
+- Walls stop projectiles.
+
+**How to start.** Put points into intelligence. Slow the enemy with Ice Spear and keep your distance.

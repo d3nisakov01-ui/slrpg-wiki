@@ -1,0 +1,113 @@
+[
+ {
+  "kind": "profession",
+  "id": "alchemist",
+  "slug": "alchemist",
+  "names": {
+   "ru": "Алхимик",
+   "en": "Alchemist"
+  },
+  "icon": null,
+  "desc": {
+   "ru": "Зелья восстанавливают на 50% больше и в 25% случаев не тратятся. Навыки: Варка (10), Ядовитая колба (20).",
+   "en": "Potions restore 50% more and are not used up 25% of the time. Skills: Brew (10), Toxic Flask (20)."
+  },
+  "color": "#81C784",
+  "minGrade": "d",
+  "skills": [
+   "brew",
+   "toxic_flask",
+   "elixir_of_might",
+   "volatile_flask",
+   "plague_cloud"
+  ]
+ },
+ {
+  "kind": "profession",
+  "id": "merchant",
+  "slug": "merchant",
+  "names": {
+   "ru": "Торговец",
+   "en": "Merchant"
+  },
+  "icon": null,
+  "desc": {
+   "ru": "Цены в магазине и Торговой гильдии лучше на 15%, золота с монстров на 25% больше. Навыки: Золотая лихорадка (10), Монетный шквал (20).",
+   "en": "15% better prices at the shop and the Trade Guild, 25% more gold from monsters. Skills: Gold Rush (10), Coin Barrage (20)."
+  },
+  "color": "#FFD54F",
+  "minGrade": "d",
+  "skills": [
+   "gold_rush",
+   "coin_barrage",
+   "bribe",
+   "golden_aegis",
+   "golden_rain"
+  ]
+ },
+ {
+  "kind": "profession",
+  "id": "scholar",
+  "slug": "scholar",
+  "names": {
+   "ru": "Учёный",
+   "en": "Scholar"
+  },
+  "icon": null,
+  "desc": {
+   "ru": "На 20% больше опыта охотника. Навыки: Изучение (10), Анализ (15).",
+   "en": "20% more hunter experience. Skills: Study (10), Analyze (15)."
+  },
+  "color": "#64B5F6",
+  "minGrade": "b",
+  "skills": [
+   "study",
+   "analyze",
+   "exploit_weakness",
+   "mind_blast",
+   "arcane_nova"
+  ]
+ },
+ {
+  "kind": "profession",
+  "id": "gate_seeker",
+  "slug": "gate-seeker",
+  "names": {
+   "ru": "Искатель врат",
+   "en": "Gate Seeker"
+  },
+  "icon": null,
+  "desc": {
+   "ru": "Чувствует врата как Локатор и Измеритель; врата появляются рядом вдвое чаще. Навыки: Чутьё врат (10), Следопыт (15).",
+   "en": "Senses gates like a Gate Locator and Gauge; gates appear near you twice as often. Skills: Gate Sense (10), Pathfinder (15)."
+  },
+  "color": "#BA68C8",
+  "minGrade": "b",
+  "skills": [
+   "gate_sense",
+   "pathfinder",
+   "grapple",
+   "hunters_trap",
+   "arrow_rain"
+  ]
+ },
+ {
+  "kind": "profession",
+  "id": "necromancer",
+  "slug": "necromancer",
+  "names": {
+   "ru": "Некромант",
+   "en": "Necromancer"
+  },
+  "icon": null,
+  "desc": {
+   "ru": "+30 маны, +10% силы навыков. Извлекает тени из павших монстров и командует армией теней.",
+   "en": "+30 mana, +10% skill power. Extracts shadows from fallen monsters and commands the shadow army."
+  },
+  "color": "#7E57C2",
+  "minGrade": "s",
+  "skills": [
+   "shadow_exchange"
+  ]
+ }
+]

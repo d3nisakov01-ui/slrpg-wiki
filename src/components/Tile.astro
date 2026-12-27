@@ -1,0 +1,8 @@
+---
+import type { Lang } from '~/lib/i18n';
+import { asset, url } from '~/lib/site';
+interface Props { lang: Lang; path: string; label: string; meta?: string; icon?: string | null; size?: number; data?: Record<string, string | number | undefined> }
+const { lang, path, label, meta, icon, size = 48, data = {} } = Astro.props;
+const attrs = Object.fromEntries(Object.entries(data).filter(([, v]) => v !== undefined && v !== '').map(([k, v]) => [`data-${k}`, String(v)]));
+---
+<li {...attrs}><a class="tile" href={url(lang, path)}>{icon && <img src={asset(icon)} alt="" width={size} height={size} loading="lazy" decoding="async" class:list={{ pix: !icon.includes('/monster/') }} />}<span><b>{label}</b>{meta && <small>{meta}</small>}</span></a></li>

@@ -1,0 +1,15 @@
+---
+import Ref from '~/components/Ref.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { items, landmarks, monsterById, type Landmark } from '~/lib/data';
+import { LANGS, pick, type Lang } from '~/lib/i18n';
+export const getStaticPaths = () => LANGS.flatMap((lang) => landmarks.map((l) => ({ params: { lang, slug: l.slug }, props: { l } })));
+const lang = Astro.params.lang as Lang; const t = pick(lang); const { l } = Astro.props as { l: Landmark };
+const loot = items.filter((i) => i.sources.some((s) => s.type === 'chest' && s.ref.startsWith(`landmark/${l.id}_`)));
+---
+<Wiki lang={lang} path={`landmarks/${l.slug}`} title={l.names[lang]} description={t(`Достопримечательность мира, опасность ${l.danger}. Стражи: ${l.guards.map((g) => monsterById(g)?.names.ru).join(', ')}.`, `World landmark, danger ${l.danger}. Guards: ${l.guards.map((g) => monsterById(g)?.names.en).join(', ')}.`)} group="progress" crumbs={[{ path: 'landmarks', label: t('Достопримечательности', 'Landmarks') }]} category={t('Место', 'Place')} keywords={`${l.names.ru}, ${l.names.en}, ${l.id}`} related={landmarks.filter((x) => x !== l).slice(0, 5).map((x) => ({ path: `landmarks/${x.slug}`, label: x.names[lang] }))}>
+  <dl class="facts"><div><dt>{t('Опасность', 'Danger')}</dt><dd>{l.danger}</dd></div><div><dt>{t('Вариантов постройки', 'Building variants')}</dt><dd>{l.variants}</dd></div></dl>
+  <h2>{t('Кто охраняет', 'Guards')}</h2><ul class="grid">{l.guards.map((g) => <li><Ref lang={lang} id={`monster/${g}`} /></li>)}</ul>
+  {l.elite && <p>{t('Элитный страж', 'Elite guard')}: <Ref lang={lang} id={`monster/${l.elite}`} /></p>}{l.boss && <p>{t('Босс', 'Boss')}: <Ref lang={lang} id={`monster/${l.boss}`} /></p>}
+  {loot.length > 0 && <><h2>{t('Что бывает в сундуках', 'What chests can hold')}</h2><ul class="grid">{loot.map((i) => <li><Ref lang={lang} id={`item/${i.id}`} /></li>)}</ul></>}
+</Wiki>

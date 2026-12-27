@@ -1,0 +1,674 @@
+[
+ {
+  "id": "goblin_slayer",
+  "names": {
+   "ru": "Убийца гоблинов",
+   "en": "Goblin Slayer"
+  },
+  "desc": {
+   "ru": "Убил 500 гоблинов.",
+   "en": "Slew 500 goblins."
+  },
+  "bonus": {
+   "ru": "+1 Урон при атаке",
+   "en": "+1 Attack Damage"
+  },
+  "color": "#8bc34a"
+ },
+ {
+  "id": "undead_bane",
+  "names": {
+   "ru": "Гроза нежити",
+   "en": "Bane of the Undead"
+  },
+  "desc": {
+   "ru": "Упокоил 500 мертвецов.",
+   "en": "Laid 500 undead to rest."
+  },
+  "bonus": {
+   "ru": "+2 Броня",
+   "en": "+2 Armor"
+  },
+  "color": "#b39ddb"
+ },
+ {
+  "id": "monster_hunter",
+  "names": {
+   "ru": "Охотник на монстров",
+   "en": "Monster Hunter"
+  },
+  "desc": {
+   "ru": "Убил 2000 монстров Системы.",
+   "en": "Slew 2000 System monsters."
+  },
+  "bonus": {
+   "ru": "+10% Урон крита",
+   "en": "+10% Critical Damage"
+  },
+  "color": "#ff8a65"
+ },
+ {
+  "id": "boss_slayer",
+  "names": {
+   "ru": "Убийца боссов",
+   "en": "Boss Slayer"
+  },
+  "desc": {
+   "ru": "Победил 10 боссов врат.",
+   "en": "Defeated 10 gate bosses."
+  },
+  "bonus": {
+   "ru": "+5% Урон при атаке",
+   "en": "+5% Attack Damage"
+  },
+  "color": "#ff5252"
+ },
+ {
+  "id": "gate_conqueror",
+  "names": {
+   "ru": "Покоритель врат",
+   "en": "Gate Conqueror"
+  },
+  "desc": {
+   "ru": "Закрыл 25 врат.",
+   "en": "Cleared 25 gates."
+  },
+  "bonus": {
+   "ru": "+30 Макс. мана",
+   "en": "+30 Max Mana"
+  },
+  "color": "#4fc3f7"
+ },
+ {
+  "id": "red_gate_survivor",
+  "names": {
+   "ru": "Выживший в красных вратах",
+   "en": "Red Gate Survivor"
+  },
+  "desc": {
+   "ru": "Вышел живым из красных врат.",
+   "en": "Came out of a red gate alive."
+  },
+  "bonus": {
+   "ru": "+4 Максимальное здоровье",
+   "en": "+4 Max Health"
+  },
+  "color": "#e53935"
+ },
+ {
+  "id": "unyielding",
+  "names": {
+   "ru": "Несгибаемый",
+   "en": "The Unyielding"
+  },
+  "desc": {
+   "ru": "30 дней подряд не пропускал ежедневное задание.",
+   "en": "Did not miss a daily quest for 30 days in a row."
+  },
+  "bonus": {
+   "ru": "+5% Скорость",
+   "en": "+5% Speed"
+  },
+  "color": "#ffd54f"
+ },
+ {
+  "id": "shadow_sovereign",
+  "names": {
+   "ru": "Повелитель теней",
+   "en": "Shadow Sovereign"
+  },
+  "desc": {
+   "ru": "Извлёк 50 теней.",
+   "en": "Extracted 50 shadows."
+  },
+  "bonus": {
+   "ru": "+10% Сила навыков",
+   "en": "+10% Skill Power"
+  },
+  "color": "#7e57c2"
+ },
+ {
+  "id": "tower_climber",
+  "names": {
+   "ru": "Покоритель башни",
+   "en": "Tower Climber"
+  },
+  "desc": {
+   "ru": "Дошёл до 30 этажа Башни.",
+   "en": "Reached floor 30 of the Tower."
+  },
+  "bonus": {
+   "ru": "+2 Твёрдость брони",
+   "en": "+2 Armor Toughness"
+  },
+  "color": "#90a4ae"
+ },
+ {
+  "id": "wealthy",
+  "names": {
+   "ru": "Богач",
+   "en": "The Wealthy"
+  },
+  "desc": {
+   "ru": "Заработал 100 000 золота.",
+   "en": "Earned 100 000 gold in total."
+  },
+  "bonus": {
+   "ru": "+0.5 Восстановление маны",
+   "en": "+0.5 Mana Regeneration"
+  },
+  "color": "#ffc107"
+ },
+ {
+  "id": "raid_hero",
+  "names": {
+   "ru": "Герой рейда",
+   "en": "Raid Hero"
+  },
+  "desc": {
+   "ru": "Участвовал в закрытии рейдовых врат.",
+   "en": "Took part in clearing a raid gate."
+  },
+  "bonus": {
+   "ru": "+6 Максимальное здоровье",
+   "en": "+6 Max Health"
+  },
+  "color": "#ffb300"
+ },
+ {
+  "id": "twice_awakened",
+  "names": {
+   "ru": "Дважды пробуждённый",
+   "en": "Twice Awakened"
+  },
+  "desc": {
+   "ru": "Пробудился во второй раз.",
+   "en": "Awakened a second time."
+  },
+  "bonus": {
+   "ru": "+15% Сила навыков",
+   "en": "+15% Skill Power"
+  },
+  "color": "#00e5ff"
+ },
+ {
+  "id": "untouchable",
+  "names": {
+   "ru": "Неприкасаемый",
+   "en": "The Untouchable"
+  },
+  "desc": {
+   "ru": "Одолел босса и не получил ни одного удара.",
+   "en": "Brought a boss down without being hit once."
+  },
+  "bonus": {
+   "ru": "+6% Скорость",
+   "en": "+6% Speed"
+  },
+  "color": "#b2ebf2"
+ },
+ {
+  "id": "phantom",
+  "names": {
+   "ru": "Фантом",
+   "en": "Phantom"
+  },
+  "desc": {
+   "ru": "Десять боссов так и не дотронулись до этого охотника.",
+   "en": "Ten bosses never touched this hunter."
+  },
+  "bonus": {
+   "ru": "+4% Шанс крита",
+   "en": "+4% Critical Chance"
+  },
+  "color": "#80deea"
+ },
+ {
+  "id": "wind_dancer",
+  "names": {
+   "ru": "Танцующий с ветром",
+   "en": "Dancer of the Wind"
+  },
+  "desc": {
+   "ru": "100 раз уклонился в самый последний миг.",
+   "en": "Dodged at the very last moment 100 times."
+  },
+  "bonus": {
+   "ru": "+5 Безопасная высота падения",
+   "en": "+5 Safe Fall Distance"
+  },
+  "color": "#a5d6a7"
+ },
+ {
+  "id": "moment_thief",
+  "names": {
+   "ru": "Похититель мгновений",
+   "en": "Thief of Moments"
+  },
+  "desc": {
+   "ru": "Украл у чужих ударов 1000 мгновений.",
+   "en": "Stole 1000 moments from other people's blows."
+  },
+  "bonus": {
+   "ru": "+5% Скорость атаки",
+   "en": "+5% Attack Speed"
+  },
+  "color": "#69f0ae"
+ },
+ {
+  "id": "iron_wall",
+  "names": {
+   "ru": "Железная стена",
+   "en": "Iron Wall"
+  },
+  "desc": {
+   "ru": "Парировал 50 ударов.",
+   "en": "Parried 50 blows."
+  },
+  "bonus": {
+   "ru": "+20% Сопротивление к отбрасыванию",
+   "en": "+20% Knockback Resistance"
+  },
+  "color": "#b0bec5"
+ },
+ {
+  "id": "blade_breaker",
+  "names": {
+   "ru": "Ломающий клинки",
+   "en": "Breaker of Blades"
+  },
+  "desc": {
+   "ru": "500 ударов разбились о защиту этого охотника.",
+   "en": "500 blows ended on this hunter's guard."
+  },
+  "bonus": {
+   "ru": "+4 Твёрдость брони",
+   "en": "+4 Armor Toughness"
+  },
+  "color": "#78909c"
+ },
+ {
+  "id": "last_breath",
+  "names": {
+   "ru": "На последнем вздохе",
+   "en": "On the Last Breath"
+  },
+  "desc": {
+   "ru": "Победил босса, когда здоровья оставалось не больше десятой части.",
+   "en": "Defeated a boss with a tenth of health left."
+  },
+  "bonus": {
+   "ru": "+0.5 Восстановление здоровья",
+   "en": "+0.5 Health Regeneration"
+  },
+  "color": "#ef9a9a"
+ },
+ {
+  "id": "death_refuser",
+  "names": {
+   "ru": "Отвергнутый смертью",
+   "en": "Refused by Death"
+  },
+  "desc": {
+   "ru": "Погиб 50 раз и каждый раз возвращался.",
+   "en": "Died 50 times and came back every time."
+  },
+  "bonus": {
+   "ru": "+6 Максимальное здоровье",
+   "en": "+6 Max Health"
+  },
+  "color": "#8d6e63"
+ },
+ {
+  "id": "above_his_head",
+  "names": {
+   "ru": "Выше предела",
+   "en": "Above the Limit"
+  },
+  "desc": {
+   "ru": "Убил 50 монстров, которые сильнее хотя бы на 10 уровней.",
+   "en": "Slew 50 monsters at least 10 levels stronger."
+  },
+  "bonus": {
+   "ru": "+3% Урон при атаке",
+   "en": "+3% Attack Damage"
+  },
+  "color": "#ffab91"
+ },
+ {
+  "id": "fate_challenger",
+  "names": {
+   "ru": "Бросивший вызов судьбе",
+   "en": "Challenger of Fate"
+  },
+  "desc": {
+   "ru": "Одолел босса, который сильнее хотя бы на 10 уровней.",
+   "en": "Defeated a boss at least 10 levels stronger."
+  },
+  "bonus": {
+   "ru": "+15% Урон крита",
+   "en": "+15% Critical Damage"
+  },
+  "color": "#ff7043"
+ },
+ {
+  "id": "blade_storm",
+  "names": {
+   "ru": "Буря клинков",
+   "en": "Storm of Blades"
+  },
+  "desc": {
+   "ru": "Сразил 8 монстров за одну секунду.",
+   "en": "Felled 8 monsters within one second."
+  },
+  "bonus": {
+   "ru": "+3% Скорость атаки",
+   "en": "+3% Attack Speed"
+  },
+  "color": "#4dd0e1"
+ },
+ {
+  "id": "night_watch",
+  "names": {
+   "ru": "Ночной дозор",
+   "en": "Night Watch"
+  },
+  "desc": {
+   "ru": "Убил 300 монстров Системы под звёздами.",
+   "en": "Slew 300 System monsters under the stars."
+  },
+  "bonus": {
+   "ru": "+0.3 Скорость подкрадывания",
+   "en": "+0.3 Sneaking Speed"
+  },
+  "color": "#7986cb"
+ },
+ {
+  "id": "lone_wolf",
+  "names": {
+   "ru": "Одинокий волк",
+   "en": "Lone Wolf"
+  },
+  "desc": {
+   "ru": "Закрыл 20 врат в одиночку.",
+   "en": "Closed 20 gates alone."
+  },
+  "bonus": {
+   "ru": "+1.5 Урон при атаке",
+   "en": "+1.5 Attack Damage"
+  },
+  "color": "#9e9e9e"
+ },
+ {
+  "id": "faster_than_lightning",
+  "names": {
+   "ru": "Быстрее молнии",
+   "en": "Faster than Lightning"
+  },
+  "desc": {
+   "ru": "Закрыл 10 врат, потратив на каждые меньше шести минут.",
+   "en": "Closed 10 gates in under six minutes each."
+  },
+  "bonus": {
+   "ru": "+0.5 Высота шага",
+   "en": "+0.5 Step Height"
+  },
+  "color": "#fff176"
+ },
+ {
+  "id": "world_closer",
+  "names": {
+   "ru": "Закрывающий миры",
+   "en": "Closer of Worlds"
+  },
+  "desc": {
+   "ru": "Закрыл 100 врат.",
+   "en": "Closed 100 gates."
+  },
+  "bonus": {
+   "ru": "+60 Макс. мана",
+   "en": "+60 Max Mana"
+  },
+  "color": "#29b6f6"
+ },
+ {
+  "id": "executioner",
+  "names": {
+   "ru": "Палач королей",
+   "en": "Executioner of Kings"
+  },
+  "desc": {
+   "ru": "Победил 100 боссов.",
+   "en": "Defeated 100 bosses."
+  },
+  "bonus": {
+   "ru": "+7% Урон при атаке",
+   "en": "+7% Attack Damage"
+  },
+  "color": "#d50000"
+ },
+ {
+  "id": "reaper",
+  "names": {
+   "ru": "Жнец",
+   "en": "The Reaper"
+  },
+  "desc": {
+   "ru": "Убил 10 000 монстров Системы.",
+   "en": "Slew 10 000 System monsters."
+  },
+  "bonus": {
+   "ru": "+20% Урон крита",
+   "en": "+20% Critical Damage"
+  },
+  "color": "#9575cd"
+ },
+ {
+  "id": "crimson_wanderer",
+  "names": {
+   "ru": "Алый странник",
+   "en": "Crimson Wanderer"
+  },
+  "desc": {
+   "ru": "Вернулся из 10 красных врат.",
+   "en": "Came back from 10 red gates."
+  },
+  "bonus": {
+   "ru": "+8 Максимальное здоровье",
+   "en": "+8 Max Health"
+  },
+  "color": "#c62828"
+ },
+ {
+  "id": "heart_of_the_raid",
+  "names": {
+   "ru": "Сердце рейда",
+   "en": "Heart of the Raid"
+  },
+  "desc": {
+   "ru": "Участвовал в закрытии 10 рейдовых врат.",
+   "en": "Took part in clearing 10 raid gates."
+  },
+  "bonus": {
+   "ru": "+4 Броня",
+   "en": "+4 Armor"
+  },
+  "color": "#ff8f00"
+ },
+ {
+  "id": "above_the_clouds",
+  "names": {
+   "ru": "Выше облаков",
+   "en": "Above the Clouds"
+  },
+  "desc": {
+   "ru": "Дошёл до 60 этажа Башни.",
+   "en": "Reached floor 60 of the Tower."
+  },
+  "bonus": {
+   "ru": "+5% Броня",
+   "en": "+5% Armor"
+  },
+  "color": "#cfd8dc"
+ },
+ {
+  "id": "from_the_summit",
+  "names": {
+   "ru": "Смотрящий с вершины",
+   "en": "Watcher from the Summit"
+  },
+  "desc": {
+   "ru": "Дошёл до 100 этажа Башни.",
+   "en": "Reached floor 100 of the Tower."
+  },
+  "bonus": {
+   "ru": "+15% Сила навыков",
+   "en": "+15% Skill Power"
+  },
+  "color": "#ffffff"
+ },
+ {
+  "id": "iron_will",
+  "names": {
+   "ru": "Железная воля",
+   "en": "Iron Will"
+  },
+  "desc": {
+   "ru": "Выполнил ежедневное задание 7 дней подряд.",
+   "en": "Did the daily quest 7 days in a row."
+  },
+  "bonus": {
+   "ru": "+0.25 Восстановление здоровья",
+   "en": "+0.25 Health Regeneration"
+  },
+  "color": "#ffcc80"
+ },
+ {
+  "id": "hundred_dawns",
+  "names": {
+   "ru": "Сто рассветов",
+   "en": "A Hundred Dawns"
+  },
+  "desc": {
+   "ru": "100 дней подряд не пропускал ежедневное задание.",
+   "en": "Did not miss a daily quest for 100 days in a row."
+  },
+  "bonus": {
+   "ru": "+10 Максимальное здоровье",
+   "en": "+10 Max Health"
+  },
+  "color": "#ffe082"
+ },
+ {
+  "id": "army_of_one",
+  "names": {
+   "ru": "Армия из одного",
+   "en": "Army of One"
+  },
+  "desc": {
+   "ru": "Извлёк 200 теней.",
+   "en": "Extracted 200 shadows."
+  },
+  "bonus": {
+   "ru": "+80 Макс. мана",
+   "en": "+80 Max Mana"
+  },
+  "color": "#5e35b1"
+ },
+ {
+  "id": "golden_king",
+  "names": {
+   "ru": "Золотой король",
+   "en": "Golden King"
+  },
+  "desc": {
+   "ru": "Заработал 1 000 000 золота.",
+   "en": "Earned 1 000 000 gold in total."
+  },
+  "bonus": {
+   "ru": "+1 Везение",
+   "en": "+1 Luck"
+  },
+  "color": "#ffd700"
+ },
+ {
+  "id": "master_hand",
+  "names": {
+   "ru": "Рука мастера",
+   "en": "Hand of the Master"
+  },
+  "desc": {
+   "ru": "Улучшил предмет до +10.",
+   "en": "Enhanced an item to +10."
+  },
+  "bonus": {
+   "ru": "+15% Скорость разрушения блоков",
+   "en": "+15% Block Break Speed"
+  },
+  "color": "#bcaaa4"
+ },
+ {
+  "id": "legend_hunter",
+  "names": {
+   "ru": "Встретивший легенду",
+   "en": "Who Met a Legend"
+  },
+  "desc": {
+   "ru": "Убил легендарного или мифического монстра.",
+   "en": "Slew a legendary or mythic monster."
+  },
+  "bonus": {
+   "ru": "+8% Сила навыков",
+   "en": "+8% Skill Power"
+  },
+  "color": "#ff6d00"
+ },
+ {
+  "id": "thousand_spells",
+  "names": {
+   "ru": "Две тысячи искр",
+   "en": "Two Thousand Sparks"
+  },
+  "desc": {
+   "ru": "Применил навыки 2000 раз.",
+   "en": "Used skills 2000 times."
+  },
+  "bonus": {
+   "ru": "+1 Восстановление маны",
+   "en": "+1 Mana Regeneration"
+  },
+  "color": "#40c4ff"
+ },
+ {
+  "id": "rose_from_the_temple",
+  "names": {
+   "ru": "Восставший из храма",
+   "en": "Risen from the Temple"
+  },
+  "desc": {
+   "ru": "Лежал перед троном Статуи и поднялся снова.",
+   "en": "Lay before the Statue's throne and stood up again."
+  },
+  "bonus": {
+   "ru": "+3 Максимальное здоровье",
+   "en": "+3 Max Health"
+  },
+  "color": "#e0e0e0"
+ },
+ {
+  "id": "faithful",
+  "names": {
+   "ru": "Верный своим",
+   "en": "Faithful to His Own"
+  },
+  "desc": {
+   "ru": "Не отступил, когда Хван Донсок предал группу.",
+   "en": "Did not turn away when Hwang Dongsuk betrayed the group."
+  },
+  "bonus": {
+   "ru": "+2 Броня",
+   "en": "+2 Armor"
+  },
+  "color": "#81c784"
+ }
+]

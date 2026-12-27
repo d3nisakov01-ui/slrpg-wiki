@@ -1,0 +1,27 @@
+---
+import Badges from '~/components/Badges.astro';
+import Drops from '~/components/Drops.astro';
+import Note from '~/components/Note.astro';
+import Ref from '~/components/Ref.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { gates, items, monsterById, type Gate } from '~/lib/data';
+import { cut, gateMeta } from '~/lib/entity';
+import { GATE_TYPE, LANGS, num, percent, pick, range, type Lang } from '~/lib/i18n';
+export const getStaticPaths = () => LANGS.flatMap((lang) => gates.map((g) => ({ params: { lang, slug: g.slug }, props: { g } })));
+const lang = Astro.params.lang as Lang; const t = pick(lang); const { g } = Astro.props as { g: Gate };
+const boss = monsterById(g.boss.monster); const crystal = items.find((i) => i.id === `mana_crystal_${g.rank}`);
+const near = gates.filter((x) => x !== g && x.rank === g.rank).slice(0, 5);
+const toc = [{ id: 'monsters', label: t('Монстры', 'Monsters') }, { id: 'boss', label: t('Босс', 'Boss') }, ...(g.rewards.length ? [{ id: 'rewards', label: t('Награды', 'Rewards') }] : [])];
+---
+<Wiki lang={lang} path={`gates/${g.slug}`} title={g.names[lang]} description={cut(`${gateMeta(lang, g)}. ${t('Босс', 'Boss')}: ${g.boss.name[lang]}. ${t('Монстры', 'Monsters')}: ${g.mobs.map((m) => m.name[lang]).join(', ')}.`)} group="gates" toc={toc} image={boss?.image ?? undefined} category={t('Врата', 'Gate')} keywords={`${g.names.ru}, ${g.names.en}, ${g.id}`} related={[{ path: 'guide/gates', label: t('Как устроены врата', 'How gates work') }, ...near.map((x) => ({ path: `gates/${x.slug}`, label: x.names[lang] }))]}>
+  <Badges lang={lang} rank={g.rank} list={[GATE_TYPE[g.type]![lang]]} />
+  <dl class="facts"><div><dt>{t('Уровни монстров', 'Monster levels')}</dt><dd>{range(lang, g.levels)}</dd></div>{g.rooms.max > 0 && <div><dt>{t('Комнат', 'Rooms')}</dt><dd>{range(lang, g.rooms)}</dd></div>}{g.mobsPerRoom.max > 0 && <div><dt>{t('Монстров в комнате', 'Monsters per room')}</dt><dd>{range(lang, g.mobsPerRoom)}</dd></div>}{g.timeLimit > 0 && <div><dt>{t('Время', 'Time limit')}</dt><dd>{num(lang, g.timeLimit)} {t('мин', 'min')}</dd></div>}<div><dt>{t('Опыт за зачистку', 'Clear XP')}</dt><dd>{num(lang, g.xp, 0)}</dd></div><div><dt>{t('Золото за зачистку', 'Clear gold')}</dt><dd>{num(lang, g.gold, 0)}</dd></div></dl>
+  <Note lang={lang} kind="gate" id={g.id} heading={t('Советы', 'Tips')} anchor="tips" />
+  <h2 id="monsters">{t('Монстры', 'Monsters')}</h2>
+  <div class="table"><table><thead><tr><th>{t('Монстр', 'Monster')}</th><th class="n">{t('Доля', 'Share')}</th></tr></thead><tbody>{g.mobs.map((m) => <tr><td><Ref lang={lang} id={m.monster && `monster/${m.monster}`} label={m.name[lang]} /></td><td class="n">{percent(lang, m.share)}</td></tr>)}</tbody></table></div>
+  <h2 id="boss">{t('Босс', 'Boss')}</h2>
+  <p><Ref lang={lang} id={g.boss.monster && `monster/${g.boss.monster}`} label={g.boss.name[lang]} />{g.miniboss && <> · {t('мини-босс', 'mini-boss')}: <Ref lang={lang} id={g.miniboss.monster && `monster/${g.miniboss.monster}`} label={g.miniboss.name[lang]} /></>}</p>
+  <p>{t('Атаки, фазы и личная добыча описаны на странице босса.', 'Attacks, phases and personal drops are on the boss page.')}</p>
+  {g.rewards.length > 0 && <><h2 id="rewards">{t('Награды за зачистку', 'Clear rewards')}</h2><Drops lang={lang} drops={g.rewards.flatMap((r) => r.entries)} />
+  <p>{t('Шанс указан за одну попытку выпадения. Кроме этого списка, монстры врат роняют кристаллы маны, останки и ядра', 'The chance is per roll. On top of this list, gate monsters drop mana crystals, remains and cores')}{crystal && <> (<Ref lang={lang} id={`item/${crystal.id}`} icon={false} />)</>}{t(', а босс всегда роняет снаряжение около вашего уровня.', ', and the boss always drops gear close to your level.')}</p></>}
+</Wiki>

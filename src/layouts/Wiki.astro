@@ -1,0 +1,33 @@
+---
+import type { Lang } from '~/lib/i18n';
+import { date, pick } from '~/lib/i18n';
+import { meta } from '~/lib/data';
+import { NAV } from '~/lib/nav';
+import { url } from '~/lib/site';
+import Base from './Base.astro';
+type Link = { path: string; label: string };
+interface Props { lang: Lang; path: string; title: string; description: string; group?: string; crumbs?: Link[]; toc?: { id: string; label: string }[]; related?: Link[]; image?: string; verified?: string; sourceOnly?: boolean; keywords?: string; category?: string; wide?: boolean; noindex?: boolean; section?: string; type?: string }
+const { lang, path, title, description, group, crumbs = [], toc = [], related = [], image, verified = meta.version, sourceOnly, keywords, category, wide, noindex, section, type } = Astro.props;
+const t = pick(lang); const g = NAV.find((x) => x.id === group);
+---
+<Base lang={lang} path={path} title={title} description={description} image={image} compact section={section} noindex={noindex} type={type ?? 'article'}>
+  <Fragment slot="drawer"><div class="drawer-tree">{NAV.map((n) => <details open={n.id === group}><summary>{n.label[lang]}</summary><ul>{n.items.map((i) => <li><a href={url(lang, i.path)} aria-current={i.path === path ? 'page' : undefined}>{i.label[lang]}</a></li>)}</ul></details>)}</div></Fragment>
+  <div class:list={['wiki', { wide, 'no-toc': toc.length < 2 }]}>
+    <nav class="side" aria-label={t('Разделы вики', 'Wiki sections')}>
+      {NAV.map((n) => <details open={n.id === group}><summary>{n.label[lang]}</summary><ul>{n.items.map((i) => <li><a href={url(lang, i.path)} aria-current={i.path === path ? 'page' : undefined}>{i.label[lang]}</a></li>)}</ul></details>)}
+      <a class="side-link" href={url(lang, 'updates')}>{t('Обновления', 'Updates')}</a>
+    </nav>
+    <main id="main" class="article" tabindex="-1" data-pagefind-body={noindex ? undefined : ''} data-pagefind-meta={category ? `category:${category}` : undefined}>
+      <nav class="crumbs" aria-label={t('Путь', 'Breadcrumbs')} data-pagefind-ignore><a href={url(lang, 'wiki')}>{t('Вики', 'Wiki')}</a>{g && <><span aria-hidden="true">/</span><a href={url(lang, g.items[0]!.path)}>{g.label[lang]}</a></>}{crumbs.map((c) => <><span aria-hidden="true">/</span><a href={url(lang, c.path)}>{c.label}</a></>)}</nav>
+      <slot name="title"><h1>{title}</h1></slot>
+      {keywords && <span class="sr" data-pagefind-weight="4" aria-hidden="true">{keywords}</span>}
+      <slot />
+      <footer class="article-foot" data-pagefind-ignore>
+        <p>{sourceOnly ? t(`Проверено по файлам мода версии ${verified}. В игре отдельно не проверялось.`, `Checked against the files of mod version ${verified}. Not separately tested in game.`) : t(`Проверено для версии ${verified}`, `Verified for version ${verified}`)}{meta.released && verified === meta.version ? ` (${date(lang, meta.released)})` : ''}{sourceOnly ? '' : '.'}</p>
+        {related.length > 0 && <><h2>{t('Связанные страницы', 'Related pages')}</h2><ul class="related">{related.map((r) => <li><a href={url(lang, r.path)}>{r.label}</a></li>)}</ul></>}
+        <p><a href={url(lang, `help/report`) + `?page=${encodeURIComponent(path)}`}>{t('Нашли неточность? Сообщите', 'Found a mistake? Report it')}</a></p>
+      </footer>
+    </main>
+    {toc.length > 1 && <aside class="toc" aria-label={t('На этой странице', 'On this page')}><p>{t('На этой странице', 'On this page')}</p><ul>{toc.map((x) => <li><a href={`#${x.id}`}>{x.label}</a></li>)}</ul></aside>}
+  </div>
+</Base>

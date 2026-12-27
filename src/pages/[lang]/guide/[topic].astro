@@ -1,0 +1,22 @@
+---
+import Ref from '~/components/Ref.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { handbook, type Handbook } from '~/lib/data';
+import { noteFor } from '~/lib/articles';
+import { cut } from '~/lib/entity';
+import { LANGS, pick, type Lang } from '~/lib/i18n';
+import { GUIDE_GROUP, guidePath, NAV } from '~/lib/nav';
+export const getStaticPaths = () => LANGS.flatMap((lang) => handbook.map((h) => ({ params: { lang, topic: h.id.replaceAll('_', '-') }, props: { h } })));
+const lang = Astro.params.lang as Lang; const t = pick(lang); const { h } = Astro.props as { h: Handbook };
+const group = GUIDE_GROUP[h.id]!; const note = noteFor('guide', h.id, lang);
+const heads = h.blocks.map((b, i) => (b.type === 'heading' ? { id: `s${i}`, label: b.text![lang] } : null)).filter((x) => x !== null);
+const first = h.blocks.find((b) => b.type === 'text')?.text?.[lang] ?? h.names[lang];
+const related = NAV.find((g) => g.id === group)!.items.filter((i) => i.path !== guidePath(h.id)).slice(0, 6).map((i) => ({ path: i.path, label: i.label[lang] }));
+---
+<Wiki lang={lang} path={guidePath(h.id)} title={h.names[lang]} description={cut(first)} group={group} toc={heads} related={related} category={t('Справочник', 'Handbook')}>
+  <div class="prose">
+    {note && <div class="note"><note.Content /></div>}
+    {h.blocks.map((b, i) => b.type === 'heading' ? <h2 id={`s${i}`}>{b.text![lang]}</h2> : b.type === 'text' ? b.text![lang].split('\n').map((p) => <p>{p}</p>) : <ul class="grid">{b.refs!.map((r) => <li><Ref lang={lang} id={`${b.type === 'items' ? 'item' : 'monster'}/${r}`} label={r} /></li>)}</ul>)}
+    <p><small>{t('Текст этой страницы взят из справочника охотника внутри мода.', 'The text of this page comes from the hunter handbook inside the mod.')}</small></p>
+  </div>
+</Wiki>

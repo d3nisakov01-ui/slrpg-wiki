@@ -1,0 +1,16 @@
+---
+/** Фильтры каталога. Они сразу стоят на месте, чтобы список не прыгал. Без JavaScript скрыты, список показан целиком. */
+import type { Lang } from '~/lib/i18n';
+import { pick } from '~/lib/i18n';
+type Sel = { key: string; label: string; options: { value: string; label: string }[] };
+interface Props { lang: Lang; target: string; selects: Sel[]; sorts?: { value: string; label: string }[]; placeholder?: string }
+const { lang, target, selects, sorts, placeholder } = Astro.props; const t = pick(lang);
+---
+<form class="filters" data-filters={target} data-t-count={t('Показано: {n} из {all}', 'Showing {n} of {all}')} data-t-none={t('Под такие условия ничего не подходит. Сбросьте часть фильтров.', 'Nothing matches these filters. Reset some of them.')} data-pagefind-ignore>
+  <div><label for={`${target}-name`}>{t('Название', 'Name')}</label><input id={`${target}-name`} type="search" name="name" autocomplete="off" placeholder={placeholder} /></div>
+  {selects.map((s) => <div><label for={`${target}-${s.key}`}>{s.label}</label><select id={`${target}-${s.key}`} name={s.key}><option value="">{t('Все', 'All')}</option>{s.options.map((o) => <option value={o.value}>{o.label}</option>)}</select></div>)}
+  {sorts && <div><label for={`${target}-sort`}>{t('Порядок', 'Sort by')}</label><select id={`${target}-sort`} name="sort">{sorts.map((o) => <option value={o.value}>{o.label}</option>)}</select></div>}
+  <button type="reset" class="btn ghost">{t('Сбросить', 'Reset')}</button>
+</form>
+<p class="filter-count" id={`${target}-count`} role="status" aria-live="polite" data-pagefind-ignore>&nbsp;</p>
+<noscript><style is:inline>.filters, .filter-count { display: none !important; }</style></noscript>

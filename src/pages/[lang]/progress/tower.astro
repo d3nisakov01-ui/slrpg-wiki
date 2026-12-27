@@ -1,0 +1,15 @@
+---
+import Ref from '~/components/Ref.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { tower } from '~/lib/data';
+import { langPaths, pick, RANK, type Lang } from '~/lib/i18n';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+---
+<Wiki lang={lang} path="progress/tower" title={t('Башня', 'The Tower')} description={t('Бесконечная башня для одного охотника: монстры и стражи первых 60 этажей.', 'An endless solo tower: monsters and guardians of the first 60 floors.')} group="progress" keywords="башня, этажи, tower, floors" related={[{ path: 'bosses', label: t('Боссы', 'Bosses') }, { path: 'progress/ranks', label: t('Ранги', 'Ranks') }]}>
+  <p>{t('В Башню входят через вкладку «Башня» окна Системы, в одиночку. Каждый десятый этаж охраняет страж: после победы там сохраняется контрольная точка. Башня продолжается и дальше, в таблице первые 60 этажей.', 'Enter through the Tower tab of the System window, alone. Every tenth floor has a guardian and saves a checkpoint after the win. The Tower goes on further, the table lists the first 60 floors.')}</p>
+  <h2>{t('Стражи', 'Guardians')}</h2>
+  <div class="table"><table><thead><tr><th class="n">{t('Этаж', 'Floor')}</th><th>{t('Страж', 'Guardian')}</th><th class="n">{t('Уровень', 'Level')}</th></tr></thead><tbody>{tower.filter((f) => f.boss).map((f) => <tr><td class="n">{f.floor}</td><td><Ref lang={lang} id={`monster/${f.boss}`} /></td><td class="n">{f.bossLevel}</td></tr>)}</tbody></table></div>
+  <h2>{t('Этажи', 'Floors')}</h2>
+  <div class="table"><table><thead><tr><th class="n">{t('Этаж', 'Floor')}</th><th class="n">{t('Ранг', 'Rank')}</th><th class="n">{t('Монстров', 'Monsters')}</th><th class="n">{t('Уровень', 'Level')}</th></tr></thead><tbody>{tower.map((f) => <tr><td class="n">{f.floor}</td><td class="n">{RANK[f.rank]}</td><td class="n">{f.mobs}</td><td class="n">{f.level}</td></tr>)}</tbody></table></div>
+</Wiki>

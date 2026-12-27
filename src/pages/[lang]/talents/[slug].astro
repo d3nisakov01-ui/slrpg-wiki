@@ -1,0 +1,12 @@
+---
+import Wiki from '~/layouts/Wiki.astro';
+import { classById, talents, type TalentTree } from '~/lib/data';
+import { LANGS, num, pick, type Lang } from '~/lib/i18n';
+export const getStaticPaths = () => LANGS.flatMap((lang) => talents.map((x) => ({ params: { lang, slug: x.slug }, props: { x } })));
+const lang = Astro.params.lang as Lang; const t = pick(lang); const { x } = Astro.props as { x: TalentTree }; const c = classById(x.id);
+const KIND: Record<string, string> = { notable: t('Значимый', 'Notable'), keystone: t('Ключевой', 'Keystone'), mastery: t('Мастерство', 'Mastery') };
+---
+<Wiki lang={lang} path={`talents/${x.slug}`} title={t(`Таланты: ${x.names.ru}`, `Talents: ${x.names.en}`)} description={t(`Ветви и важные узлы дерева «${x.names.ru}»: ${x.branches.map((b) => b.names.ru).join(', ')}.`, `Branches and key nodes of the ${x.names.en} tree: ${x.branches.map((b) => b.names.en).join(', ')}.`)} group="combat" crumbs={[{ path: 'talents', label: t('Деревья талантов', 'Talent trees') }]} toc={x.branches.map((b) => ({ id: b.id, label: b.names[lang] }))} category={t('Таланты', 'Talents')} keywords={x.branches.flatMap((b) => b.notable.map((n) => `${n.names.ru}, ${n.names.en}`)).join(', ')} related={[...(c ? [{ path: `classes/${c.slug}`, label: c.names[lang] }] : []), { path: 'guide/talents', label: t('Как работают таланты', 'How talents work') }]}>
+  <p>{t(`Всего узлов: ${num(lang, x.total)}. Ниже только важные узлы: значимые, ключевые и мастерства. Малые узлы между ними дают небольшие прибавки.`, `Nodes in total: ${num(lang, x.total)}. Only the important ones are listed: notables, keystones and masteries. Small nodes between them give minor bonuses.`)}</p>
+  {x.branches.map((b) => <section><h2 id={b.id}>{b.names[lang]}</h2><div class="table"><table><thead><tr><th>{t('Узел', 'Node')}</th><th>{t('Эффект', 'Effect')}</th><th class="n">{t('Цена', 'Cost')}</th></tr></thead><tbody>{b.notable.map((n) => <tr><th scope="row">{n.names[lang]}<small>{KIND[n.type]}{n.level && `, ${t('уровень', 'level')} ${n.level}`}{n.points && `, ${t('очков в ветви', 'branch points')} ${n.points}`}</small></th><td>{n.effects.map((e) => <div>{e[lang]}</div>)}{n.desc && <small>{n.desc[lang]}</small>}</td><td class="n">{n.cost}</td></tr>)}</tbody></table></div></section>)}
+</Wiki>

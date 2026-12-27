@@ -1,0 +1,11 @@
+---
+import Wiki from '~/layouts/Wiki.astro';
+import { talents } from '~/lib/data';
+import { langPaths, num, pick, type Lang } from '~/lib/i18n';
+import { url } from '~/lib/site';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+---
+<Wiki lang={lang} path="talents" title={t('Деревья талантов', 'Talent trees')} description={t('Общее дерево охотника и отдельные деревья шести классов.', 'The shared hunter tree and separate trees for the six classes.')} group="combat" related={[{ path: 'guide/talents', label: t('Как работают таланты', 'How talents work') }]}>
+  <div class="table"><table><thead><tr><th>{t('Дерево', 'Tree')}</th><th>{t('Ветви', 'Branches')}</th><th class="n">{t('Узлов', 'Nodes')}</th></tr></thead><tbody>{talents.map((x) => <tr><th scope="row"><a href={url(lang, `talents/${x.slug}`)}>{x.names[lang]}</a></th><td>{x.branches.map((b) => b.names[lang]).join(', ')}</td><td class="n">{num(lang, x.total)}</td></tr>)}</tbody></table></div>
+</Wiki>

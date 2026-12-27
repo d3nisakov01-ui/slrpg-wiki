@@ -1,0 +1,375 @@
+[
+ {
+  "kind": "class",
+  "id": "warrior",
+  "slug": "warrior",
+  "names": {
+   "ru": "Воин",
+   "en": "Warrior"
+  },
+  "icon": null,
+  "desc": {
+   "ru": "+2 к урону, +4 к здоровью. Мощный удар, затем Стремительный рывок (5), Рассекающий удар (10), Серия ударов (15) и далее до Абсолютного разрушителя (100); пробивание брони, без защитных умений. Оружие: двуручный меч.",
+   "en": "+2 attack damage, +4 health. Power Strike, then Swift Rush (5), Rending Slash (10), Strike Series (15) and on up to Absolute Breaker (100); armor penetration, no defence skills. Weapon: greatsword."
+  },
+  "color": "#E57373",
+  "mana": 20,
+  "stats": {
+   "strength": 12,
+   "agility": 6,
+   "vitality": 10,
+   "intelligence": 2,
+   "perception": 5
+  },
+  "skills": [
+   "power_strike",
+   "combat_mastery",
+   "swift_rush",
+   "rending_slash",
+   "weapon_mastery",
+   "strike_series",
+   "crushing_blow",
+   "precise_strike",
+   "deadly_lunge",
+   "crushing_force",
+   "whirling_cut",
+   "battle_onslaught",
+   "cleaving_wave",
+   "combo_attack",
+   "guard_breaker",
+   "armor_piercing",
+   "war_quake",
+   "battle_frenzy",
+   "relentless_assault",
+   "battle_rhythm",
+   "executing_strike",
+   "absolute_onslaught",
+   "veteran_fighter",
+   "legendary_warrior",
+   "absolute_breaker"
+  ],
+  "weapons": [
+   "chieftain_cleaver",
+   "crimson_knight_greatsword",
+   "demon_king_greatsword",
+   "dragon_king_greatsword",
+   "dragonbone_greatsword",
+   "executioner_greatsword",
+   "flamberge",
+   "greatsword_a",
+   "greatsword_c",
+   "greatsword_e",
+   "infernal_blade",
+   "moonlit_greatsword",
+   "rune_greatsword",
+   "wayfarer_greatsword"
+  ]
+ },
+ {
+  "kind": "class",
+  "id": "assassin",
+  "slug": "assassin",
+  "names": {
+   "ru": "Ассасин",
+   "en": "Assassin"
+  },
+  "icon": null,
+  "desc": {
+   "ru": "+10% скорости, +5% шанса крита. Быстрый теневой убийца: 15 навыков от Теневого рывка (1) до Казни (100) и 10 пассивок в слотах пассивок. Оружие: кинжал.",
+   "en": "+10% speed, +5% critical chance. A fast shadow killer: 15 skills from Shadow Dash (1) to Execution (100) and 10 passives worn in passive slots. Weapon: dagger."
+  },
+  "color": "#9575CD",
+  "mana": 25,
+  "stats": {
+   "strength": 10,
+   "agility": 14,
+   "vitality": 6,
+   "intelligence": 3,
+   "perception": 10
+  },
+  "skills": [
+   "shadow_dash",
+   "shadow_agility",
+   "shadow_daggers",
+   "deadly_precision",
+   "false_trail",
+   "backstabber",
+   "venom_fang",
+   "blade_dance",
+   "shadow_recovery",
+   "shadow_step",
+   "predator_instinct",
+   "survival_instinct",
+   "thousand_cuts",
+   "counter_master",
+   "shadow_burst",
+   "bloodthirst",
+   "phantom_leap",
+   "death_mark",
+   "chains_of_darkness",
+   "elusive_shadow",
+   "hunters_mark",
+   "phantom_pack",
+   "last_illusion",
+   "shadow_veil",
+   "execution"
+  ],
+  "weapons": [
+   "barukas_dagger",
+   "demon_king_dagger",
+   "hunter_dagger_a",
+   "hunter_dagger_c",
+   "hunter_dagger_e",
+   "kasaka_fang",
+   "keepers_fang",
+   "kukri",
+   "moonlight_dagger",
+   "nightfall_dagger",
+   "raven_dagger",
+   "serpent_dagger",
+   "stiletto",
+   "venomfang"
+  ]
+ },
+ {
+  "kind": "class",
+  "id": "mage",
+  "slug": "mage",
+  "names": {
+   "ru": "Маг",
+   "en": "Mage"
+  },
+  "icon": null,
+  "desc": {
+   "ru": "+40 маны, +15% силы навыков. Дальнобойный заклинатель: 15 заклинаний от Магического снаряда (1) до Арканного катаклизма (100) и 10 пассивок в слотах пассивок. Оружие: посох.",
+   "en": "+40 mana, +15% skill power. A ranged spellcaster: 15 spells from Magic Missile (1) to Arcane Cataclysm (100) and 10 passives worn in passive slots. Weapon: staff."
+  },
+  "color": "#4FC3F7",
+  "mana": 50,
+  "stats": {
+   "strength": 2,
+   "agility": 5,
+   "vitality": 6,
+   "intelligence": 16,
+   "perception": 6
+  },
+  "skills": [
+   "magic_missile",
+   "fireball",
+   "magic_focus",
+   "empowered_elements",
+   "ice_spear",
+   "magic_barrier",
+   "chain_lightning",
+   "efficient_casting",
+   "arcane_dash",
+   "ice_burst",
+   "mana_reserve",
+   "fire_wave",
+   "arcane_trap",
+   "elemental_mastery",
+   "arcane_volley",
+   "arcane_insight",
+   "gravity_well",
+   "destruction_beam",
+   "mana_overload",
+   "arcane_ward",
+   "meteor_shower",
+   "absolute_zero",
+   "arcane_specialization",
+   "source_of_magic",
+   "arcane_cataclysm"
+  ],
+  "weapons": [
+   "astral_staff",
+   "avarice_staff",
+   "frostbite_staff",
+   "gnarled_staff",
+   "lich_staff",
+   "mage_staff_a",
+   "mage_staff_c",
+   "mage_staff_e",
+   "void_staff"
+  ]
+ },
+ {
+  "kind": "class",
+  "id": "tank",
+  "slug": "tank",
+  "names": {
+   "ru": "Танк",
+   "en": "Tank"
+  },
+  "icon": null,
+  "desc": {
+   "ru": "+10 здоровья, +4 брони, устойчивость к отбрасыванию. Защитная стойка, затем Провокация (5), Удар щитом (10), Несокрушимая защита (15) и далее до Абсолютной крепости (100); держит монстров и защищает гильдию, урона мало. Оружие: боевой молот.",
+   "en": "+10 health, +4 armor, knockback resistance. Defensive Stance, then Provocation (5), Shield Bash (10), Unbreakable Guard (15) and on up to Absolute Fortress (100); holds monsters and shields the guild, little damage. Weapon: war hammer."
+  },
+  "color": "#90A4AE",
+  "mana": 15,
+  "stats": {
+   "strength": 6,
+   "agility": 3,
+   "vitality": 18,
+   "intelligence": 2,
+   "perception": 3
+  },
+  "skills": [
+   "defensive_stance",
+   "provocation",
+   "sturdy_build",
+   "hardened_skin",
+   "shield_bash",
+   "unbreakable_guard",
+   "intercept",
+   "steadiness",
+   "counterstrike",
+   "defense_master",
+   "iron_wall",
+   "hold_aggression",
+   "aggro_control",
+   "crushing_shield",
+   "defensive_dome",
+   "ally_protector",
+   "provoking_strike",
+   "last_stand",
+   "unyielding_will",
+   "frontline_warden",
+   "iron_charge",
+   "steadfast_defender",
+   "unwavering_defender",
+   "legendary_guardian",
+   "absolute_fortress"
+  ],
+  "weapons": [
+   "anvil_hammer",
+   "gatebreaker",
+   "mason_hammer",
+   "storm_hammer",
+   "titan_hammer",
+   "war_hammer_a",
+   "war_hammer_c",
+   "war_hammer_e",
+   "warlord_maul"
+  ]
+ },
+ {
+  "kind": "class",
+  "id": "healer",
+  "slug": "healer",
+  "names": {
+   "ru": "Целитель",
+   "en": "Healer"
+  },
+  "icon": null,
+  "desc": {
+   "ru": "+1 к восстановлению маны, +20 маны. Благословение света, затем Святой снаряд (5), Исцеляющая волна (10), Божественный барьер (15) и далее до Божественного вознесения (100); союзники — ваша гильдия. Оружие: скипетр.",
+   "en": "+1 mana regeneration, +20 mana. Light Blessing, then Holy Bolt (5), Healing Wave (10), Divine Barrier (15) and on up to Divine Ascension (100); allies are your guild. Weapon: scepter."
+  },
+  "color": "#81C784",
+  "mana": 45,
+  "stats": {
+   "strength": 2,
+   "agility": 5,
+   "vitality": 8,
+   "intelligence": 13,
+   "perception": 4
+  },
+  "skills": [
+   "light_blessing",
+   "holy_bolt",
+   "magic_concentration",
+   "blessed_vitality",
+   "healing_wave",
+   "divine_barrier",
+   "efficient_healing",
+   "purification",
+   "life_link",
+   "divine_reserve",
+   "holy_nova",
+   "sanctuary",
+   "divine_empowerment",
+   "restoration_power",
+   "judgment_beam",
+   "holy_protection",
+   "resurrection",
+   "celestial_dome",
+   "pure_energy",
+   "protective_aura",
+   "rain_of_light",
+   "absolute_healing",
+   "divine_mastery",
+   "source_of_life",
+   "divine_ascension"
+  ],
+  "weapons": [
+   "bell_scepter",
+   "glacial_scepter",
+   "healer_scepter_a",
+   "healer_scepter_c",
+   "healer_scepter_e",
+   "pharaoh_scepter",
+   "seraph_scepter",
+   "sun_scepter"
+  ]
+ },
+ {
+  "kind": "class",
+  "id": "archer",
+  "slug": "archer",
+  "names": {
+   "ru": "Лучник",
+   "en": "Archer"
+  },
+  "icon": null,
+  "desc": {
+   "ru": "+5% скорости передвижения. В боевом режиме стреляет из лука: удерживайте атаку для натяжения (быстрый, обычный, полный выстрел), использование — прицеливание. Точный выстрел, затем Залп стрел (5), Пронзающая стрела (10) и далее до Абсолютного выстрела (100); силён на расстоянии, слаб вблизи. Оружие: охотничий лук и стрелы.",
+   "en": "+5% movement speed. Shoots a bow in combat mode: hold attack to draw (quick, standard, full), use to aim. Precise Shot, then Quick Volley (5), Piercing Arrow (10) and on up to Absolute Shot (100); strong at range, weak up close. Weapon: hunter bow and arrows."
+  },
+  "color": "#FFB74D",
+  "mana": 30,
+  "stats": {
+   "strength": 7,
+   "agility": 14,
+   "vitality": 6,
+   "intelligence": 3,
+   "perception": 10
+  },
+  "skills": [
+   "precise_shot",
+   "marksman",
+   "quick_volley",
+   "piercing_arrow",
+   "quick_draw",
+   "explosive_arrow",
+   "eagle_eye",
+   "retreat_shot",
+   "frost_arrow",
+   "arrow_master",
+   "double_shot",
+   "hunters_rain",
+   "poison_arrow",
+   "rapid_reload",
+   "archer_mark",
+   "piercing_tip",
+   "shattering_arrow",
+   "hunter_instinct",
+   "lightning_shot",
+   "deadly_shot",
+   "distance_control",
+   "hunters_arsenal",
+   "light_steps",
+   "legendary_archer",
+   "absolute_shot"
+  ],
+  "weapons": [
+   "horn_bow",
+   "hunter_bow_a",
+   "hunter_bow_c",
+   "hunter_bow_e",
+   "queen_bow",
+   "starfall_bow",
+   "yew_bow"
+  ]
+ }
+]

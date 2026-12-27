@@ -1,0 +1,19 @@
+---
+summary: "Holds monsters and protects the guild. Very tough but deals little damage."
+---
+
+**Role.** The group protector with a war hammer.
+
+**Strengths**
+
+- The most health and armor at the start.
+- Provocation makes monsters attack you.
+- Shield Bash interrupts normal monsters.
+- Intercept covers an ally.
+
+**Weaknesses**
+
+- Little damage, so solo fights take longer.
+- Some skills only help in a guild.
+
+**How to start.** Put points into vitality. Enter the room first, use Defensive Stance and gather monsters with Provocation.

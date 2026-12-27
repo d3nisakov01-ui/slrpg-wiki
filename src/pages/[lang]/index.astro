@@ -1,0 +1,51 @@
+---
+import { getImage } from 'astro:assets';
+import bosses from '~/assets/art/card-bosses.png';
+import cls from '~/assets/art/card-classes.png';
+import dungeons from '~/assets/art/card-dungeons.png';
+import gear from '~/assets/art/card-gear.png';
+import tall from '~/assets/art/hero-tall.png';
+import wide from '~/assets/art/hero-wide.png';
+import Glyph from '~/components/Glyph.astro';
+import Lettering from '~/components/Lettering.astro';
+import SearchBox from '~/components/SearchBox.astro';
+import Base from '~/layouts/Base.astro';
+import { date, langPaths, pick, type Lang } from '~/lib/i18n';
+import { NAV } from '~/lib/nav';
+import { url } from '~/lib/site';
+import { updates } from '~/lib/updates';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+const cards = [
+  { img: cls, label: t('Классы', 'Classes'), path: 'classes' }, { img: dungeons, label: t('Подземелья', 'Dungeons'), path: 'gates' },
+  { img: bosses, label: t('Боссы', 'Bosses'), path: 'bosses' }, { img: gear, label: t('Экипировка', 'Equipment'), path: 'items' },
+];
+const set = async (src: ImageMetadata, widths: number[], format: 'avif' | 'webp', quality: number) => (await getImage({ src, widths, format, quality })).srcSet.attribute;
+const W = [960, 1280, 1600, 2000, 2600, 3200], T = [480, 720, 960], C = [380, 560, 744, 1116];
+const hero = { wa: await set(wide, W, 'avif', 55), ww: await set(wide, W, 'webp', 74), ta: await set(tall, T, 'avif', 55), tw: await set(tall, T, 'webp', 74), fallback: (await getImage({ src: wide, width: 1600, format: 'webp', quality: 74 })).src };
+const art = await Promise.all(cards.map(async (c) => ({ avif: await set(c.img, C, 'avif', 58), webp: await set(c.img, C, 'webp', 76), src: (await getImage({ src: c.img, width: 744, format: 'webp', quality: 76 })).src })));
+---
+<Base lang={lang} path="" title={t('Solo Leveling RPG — вики мода для Minecraft', 'Solo Leveling RPG — Minecraft mod wiki')} description={t('Вики мода Solo Leveling RPG: классы, навыки, врата, боссы, предметы, задания и обновления.', 'Solo Leveling RPG mod wiki: classes, skills, gates, bosses, items, quests and updates.')}>
+  <Fragment slot="drawer"><div class="drawer-tree">{NAV.map((n) => <details><summary>{n.label[lang]}</summary><ul>{n.items.map((i) => <li><a href={url(lang, i.path)}>{i.label[lang]}</a></li>)}</ul></details>)}</div></Fragment>
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <picture class="hero-art"><source media="(max-width: 767px)" type="image/avif" srcset={hero.ta} sizes="100vw" /><source media="(max-width: 767px)" type="image/webp" srcset={hero.tw} sizes="100vw" /><source type="image/avif" srcset={hero.wa} sizes="(max-width: 1199px) 1470px, 100vw" /><source type="image/webp" srcset={hero.ww} sizes="(max-width: 1199px) 1470px, 100vw" /><img src={hero.fallback} width="3200" height="1224" alt={t('Охотник с двумя светящимися кинжалами стоит перед огромными фиолетовыми вратами', 'A hunter with two glowing daggers stands before a giant purple gate')} fetchpriority="high" decoding="async" /></picture>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-text">
+        <p class="kicker"><span>Minecraft / {t('Вики', 'Wiki')}</span></p>
+        <h1><span class="sr">Solo Leveling RPG</span><Lettering text="SOLO LEVELING" class="l1" stretch /><Lettering text="RPG" class="l2" stretch /></h1>
+        <SearchBox lang={lang} id="hero-search" />
+        <a class="hero-start" href={url(lang, 'start/install')}>{t('С чего начать', 'Getting started')}<Glyph name="right" /></a>
+      </div>
+    </section>
+    <section class="world" aria-labelledby="world">
+      <div class="row-head"><h2 id="world">{t('Изучить мир', 'Explore the world')}</h2><a href={url(lang, 'wiki')}>{t('Все разделы', 'All sections')}<Glyph name="out" /></a></div>
+      <ul class="cards">{cards.map((c, i) => <li><a class="card" href={url(lang, c.path)}><picture><source type="image/avif" srcset={art[i]!.avif} sizes="(max-width: 767px) 94vw, (max-width: 1199px) 48vw, 24vw" /><source type="image/webp" srcset={art[i]!.webp} sizes="(max-width: 767px) 94vw, (max-width: 1199px) 48vw, 24vw" /><img src={art[i]!.src} alt="" width="1116" height="522" loading="lazy" decoding="async" /></picture><span>{c.label}</span></a></li>)}</ul>
+    </section>
+    <section class="news" aria-labelledby="news">
+      <div class="row-head"><h2 id="news">{t('Последние обновления', 'Latest updates')}</h2></div>
+      <ul class="news-list">{updates.slice(0, 3).map((u) => <li><a class="news-item" href={url(lang, `updates/${u.id}`)}><b>{u.version ?? '•'}</b><time datetime={u.publishedAt!}>{date(lang, u.publishedAt!)}</time><span class="news-title">{u.translations[lang].title}</span></a></li>)}</ul>
+      <p class="news-more"><a href={url(lang, 'updates')}>{t('Архив обновлений', 'Update archive')}</a><a href={url(lang, 'help')}>{t('Помощь и частые вопросы', 'Help and FAQ')}</a></p>
+    </section>
+  </main>
+</Base>

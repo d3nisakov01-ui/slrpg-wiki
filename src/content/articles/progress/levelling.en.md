@@ -1,0 +1,24 @@
+---
+title: 'How to level up faster'
+description: 'Where XP comes from and how not to waste it.'
+order: 2
+verified: '0.89.0'
+sourceOnly: true
+related: ['guide/progression', 'page/progress/ranks', 'page/gates', 'page/progress/tower']
+synonyms: ['как быстро качаться', 'прокачка', 'leveling', 'xp', 'опыт']
+---
+
+## Best sources of XP
+
+- **Gates.** Clearing one gives a large reward to everyone who took part.
+- **Rare monsters.** The name colour shows the rarity. An uncommon monster gives 3 times more XP, a rare one 6 times, an epic one 12 times.
+- **The Tower.** You climb it alone and every tenth floor saves a checkpoint.
+- **A group.** Hunters earn more together than alone.
+
+## How to keep your XP
+
+Death takes 25% of the XP needed for the next level, or 50% in a red gate. Your level never drops. Choose gates with monsters close to your level: every [gate](../gates) page lists it.
+
+## Hunter rank
+
+Your rank opens professions and shop goods. The [rank table](ranks) shows the level for each rank.

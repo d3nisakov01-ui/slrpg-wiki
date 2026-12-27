@@ -1,0 +1,11 @@
+---
+import Wiki from '~/layouts/Wiki.astro';
+import { byName, titles } from '~/lib/data';
+import { langPaths, pick, type Lang } from '~/lib/i18n';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+---
+<Wiki lang={lang} path="progress/titles" title={t('Титулы', 'Titles')} description={t('Все титулы мода: условия и бонусы.', 'All titles of the mod: requirements and bonuses.')} group="progress" related={[{ path: 'quests', label: t('Задания', 'Quests') }]}>
+  <p>{t('Титул надевают во вкладке «Титулы»: он показан перед именем и даёт бонус. Одновременно действует один.', 'Wear a title in the Titles tab: it is shown before your name and gives a bonus. One is active at a time.')}</p>
+  <div class="table"><table><thead><tr><th>{t('Титул', 'Title')}</th><th>{t('Как получить', 'How to earn')}</th><th>{t('Бонус', 'Bonus')}</th></tr></thead><tbody>{byName(lang, titles).map((x) => <tr id={x.id}><th scope="row">{x.names[lang]}</th><td>{x.desc[lang]}</td><td>{x.bonus[lang]}</td></tr>)}</tbody></table></div>
+</Wiki>

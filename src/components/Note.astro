@@ -1,0 +1,7 @@
+---
+import type { Lang } from '~/lib/i18n';
+import { noteFor } from '~/lib/articles';
+interface Props { lang: Lang; kind: string; id: string; heading: string; anchor: string }
+const { lang, kind, id, heading, anchor } = Astro.props; const n = noteFor(kind, id, lang);
+---
+{n && <section class="prose"><h2 id={anchor}>{heading}</h2><n.Content /></section>}

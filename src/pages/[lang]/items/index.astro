@@ -1,0 +1,18 @@
+---
+import Filters from '~/components/Filters.astro';
+import Tile from '~/components/Tile.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { byName, classes, items, RANK_ORDER } from '~/lib/data';
+import { itemMeta } from '~/lib/entity';
+import { CATEGORY, langPaths, pick, RANK, RARITY, type Lang } from '~/lib/i18n';
+import { url } from '~/lib/site';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+const quick = [['weapon', t('Оружие', 'Weapons')], ['armor', t('Броня', 'Armor')], ['accessory', t('Аксессуары', 'Accessories')]] as const;
+const RO = ['common', 'uncommon', 'rare', 'epic'];
+---
+<Wiki lang={lang} path="items" title={t('Каталог предметов', 'Item catalogue')} description={t('Все предметы мода: оружие, броня, аксессуары, материалы, трофеи и приборы с рецептами и способами получения.', 'Every item in the mod: weapons, armor, accessories, materials, trophies and devices with recipes and sources.')} group="items" wide keywords="экипировка, снаряжение, предметы, equipment, gear, items">
+  <p class="actions">{quick.map(([id, label]) => <a class="btn ghost" href={`${url(lang, 'items')}?category=${id}`} data-quick="category" data-value={id}>{label}</a>)}</p>
+  <Filters lang={lang} target="items" selects={[{ key: 'category', label: t('Категория', 'Category'), options: Object.entries(CATEGORY).map(([value, l]) => ({ value, label: l[lang] })) }, { key: 'rank', label: t('Ранг', 'Rank'), options: RANK_ORDER.map((r) => ({ value: r, label: RANK[r]! })) }, { key: 'rarity', label: t('Редкость', 'Rarity'), options: RO.map((r) => ({ value: r, label: RARITY[r]![lang] })) }, { key: 'class', label: t('Класс', 'Class'), options: classes.map((c) => ({ value: c.id, label: c.names[lang] })) }]} sorts={[{ value: 'name', label: t('По названию', 'Name') }, { value: 'rank', label: t('По рангу', 'Rank') }, { value: 'rarity', label: t('По редкости', 'Rarity') }]} />
+  <ul class="grid" id="items">{byName(lang, items).map((i) => <Tile lang={lang} path={`items/${i.slug}`} label={i.names[lang]} meta={itemMeta(lang, i)} icon={i.icon} data={{ name: `${i.names.ru} ${i.names.en}`.toLowerCase(), category: i.category, rank: i.rank, rarity: i.rarity, class: i.classId }} />)}</ul>
+</Wiki>

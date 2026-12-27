@@ -1,0 +1,12 @@
+---
+import Badges from '~/components/Badges.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { professions } from '~/lib/data';
+import { langPaths, pick, RANK, type Lang } from '~/lib/i18n';
+import { url } from '~/lib/site';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+---
+<Wiki lang={lang} path="professions" title={t('Профессии', 'Professions')} description={t('Пять профессий, которые охотник получает вместе с классом: условия и навыки.', 'Five professions a hunter takes alongside a class: requirements and skills.')} group="classes" related={[{ path: 'classes', label: t('Классы', 'Classes') }]}>
+  {professions.map((p) => <section><h2 id={p.slug}><a href={url(lang, `professions/${p.slug}`)}>{p.names[lang]}</a></h2><p>{p.desc[lang]}</p><Badges lang={lang} rank={p.minGrade} list={[t(`Доступна с ранга ${RANK[p.minGrade]}`, `Available from rank ${RANK[p.minGrade]}`)]} /></section>)}
+</Wiki>

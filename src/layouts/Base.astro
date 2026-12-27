@@ -1,0 +1,35 @@
+---
+import '@fontsource-variable/onest/index.css';
+import '~/styles/global.css';
+import { getImage } from 'astro:assets';
+import ogArt from '~/assets/art/hero-wide.png';
+import Footer from '~/components/Footer.astro';
+import Header from '~/components/Header.astro';
+import type { Lang } from '~/lib/i18n';
+import { asset, projectName, url } from '~/lib/site';
+interface Props { lang: Lang; path: string; title: string; description: string; compact?: boolean; section?: string; image?: string; noindex?: boolean; type?: string }
+const { lang, path, title, description, compact, section, image, noindex, type = 'website' } = Astro.props;
+const og = image ? asset(image) : (await getImage({ src: ogArt, width: 1200, height: 630, fit: 'cover', position: 'right', format: 'jpeg', quality: 78 })).src;
+const abs = (p: string) => new URL(p, Astro.site).href;
+const full = path === '' ? title : `${title} · ${projectName}`;
+const desc = description.length > 190 ? description.slice(0, 187).replace(/\s+\S*$/, '') + '…' : description;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="color-scheme" content="dark" /><meta name="theme-color" content="#0D0A15" />
+    <title>{full}</title><meta name="description" content={desc} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={abs(url(lang, path))} />}
+    {!noindex && <><link rel="alternate" hreflang="ru" href={abs(url('ru', path))} /><link rel="alternate" hreflang="en" href={abs(url('en', path))} /><link rel="alternate" hreflang="x-default" href={abs(url('en', path))} /></>}
+    <link rel="icon" href={asset('favicon.svg')} type="image/svg+xml" /><link rel="icon" href={asset('favicon-48.png')} sizes="48x48" type="image/png" /><link rel="apple-touch-icon" href={asset('apple-touch-icon.png')} />
+    <meta property="og:site_name" content={projectName} /><meta property="og:type" content={type} /><meta property="og:title" content={full} /><meta property="og:description" content={desc} /><meta property="og:url" content={abs(url(lang, path))} /><meta property="og:image" content={abs(og)} /><meta property="og:locale" content={lang === 'ru' ? 'ru_RU' : 'en_US'} /><meta property="og:locale:alternate" content={lang === 'ru' ? 'en_US' : 'ru_RU'} /><meta name="twitter:card" content={image ? 'summary' : 'summary_large_image'} />
+    <slot name="head" />
+  </head>
+  <body class:list={[{ home: path === '' }]}>
+    <a class="skip" href="#main">{lang === 'ru' ? 'К содержанию' : 'Skip to content'}</a>
+    <Header lang={lang} path={path} compact={compact} section={section}><slot name="drawer" slot="drawer" /></Header>
+    <slot />
+    <Footer lang={lang} />
+    <script>import '~/scripts/site';</script>
+  </body>
+</html>

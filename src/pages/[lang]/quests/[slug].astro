@@ -1,0 +1,22 @@
+---
+import Ref from '~/components/Ref.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { chapters, type Chapter } from '~/lib/data';
+import { CHAPTER_CATEGORY, LANGS, pick, RANK, type Lang } from '~/lib/i18n';
+import { cut } from '~/lib/entity';
+export const getStaticPaths = () => LANGS.flatMap((lang) => chapters.map((c) => ({ params: { lang, slug: c.slug }, props: { c } })));
+const lang = Astro.params.lang as Lang; const t = pick(lang); const { c } = Astro.props as { c: Chapter };
+const list = chapters.filter((x) => x.category === c.category).sort((a, b) => a.order - b.order), at = list.indexOf(c);
+---
+<Wiki lang={lang} path={`quests/${c.slug}`} title={c.names[lang]} description={c.spoiler ? t(`Глава книги заданий, ${c.quests.length} заданий. Описание раскрывает сюжет.`, `Quest book chapter, ${c.quests.length} quests. The description reveals the story.`) : cut(c.desc[lang])} group="progress" crumbs={[{ path: 'quests', label: t('Задания', 'Quests') }]} category={t('Задания', 'Quests')} keywords={`${c.names.ru}, ${c.names.en}, ${c.id}`} related={[list[at - 1], list[at + 1]].filter((x) => x !== undefined).map((x) => ({ path: `quests/${x.slug}`, label: x.spoiler ? (x.order < c.order ? t('Предыдущая глава', 'Previous chapter') : t('Следующая глава', 'Next chapter')) : x.names[lang] }))}>
+  <p>{CHAPTER_CATEGORY[c.category]![lang]}. {t(`Заданий: ${c.quests.length}.`, `Quests: ${c.quests.length}.`)}</p>
+  {!c.spoiler && <p class="lead">{c.desc[lang]}</p>}
+  {c.spoiler && <p class="note"><strong>{t('Осторожно, сюжет.', 'Story spoilers.')}</strong> {t('Названия и цели заданий спрятаны. Откройте только то, что вам нужно.', 'Quest names and goals are hidden. Open only what you need.')}</p>}
+  {c.quests.map((q, i) => <details class="spoiler"><summary>{c.spoiler ? t(`Задание ${i + 1}`, `Quest ${i + 1}`) : q.names[lang]}</summary><div>
+    {c.spoiler && <h3>{q.names[lang]}</h3>}{q.desc && <p>{q.desc[lang]}</p>}
+    {(q.minLevel || q.minRank) && <p>{t('Нужно', 'Requires')}: {[q.minLevel && t(`уровень ${q.minLevel}`, `level ${q.minLevel}`), q.minRank && t(`ранг ${RANK[q.minRank]}`, `rank ${RANK[q.minRank]}`)].filter(Boolean).join(', ')}</p>}
+    {q.requires.length > 0 && <p>{t('Открывается после', 'Opens after')}: {q.requires.map((r) => r[lang]).join(', ')}</p>}
+    {q.goals.length > 0 && <><h4>{t('Цели', 'Goals')}</h4><ul>{q.goals.map((g) => <li>{g[lang]}</li>)}</ul></>}{q.hint && <p>{q.hint[lang]}</p>}
+    {q.rewards.length > 0 && <><h4>{t('Награда', 'Reward')}</h4><ul>{q.rewards.map((r) => <li>{r.item ? <Ref lang={lang} id={`item/${r.item}`} label={r.text[lang]} /> : r.text[lang]}</li>)}</ul></>}
+  </div></details>)}
+</Wiki>

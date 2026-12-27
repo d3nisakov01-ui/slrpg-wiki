@@ -1,0 +1,14 @@
+---
+import SearchBox from '~/components/SearchBox.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { langPaths, pick, type Lang } from '~/lib/i18n';
+import { NAV } from '~/lib/nav';
+import { url } from '~/lib/site';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+---
+<Wiki lang={lang} path="search" title={t('Поиск', 'Search')} description={t('Поиск по вики.', 'Wiki search.')} noindex wide>
+  <div id="search-page"><SearchBox lang={lang} id="page-search" /><ul class="search-results" aria-live="polite"></ul></div>
+  <noscript><p>{t('Для поиска нужен JavaScript. Все страницы доступны через разделы:', 'Search needs JavaScript. All pages are available through the sections:')}</p></noscript>
+  <h2>{t('Разделы', 'Sections')}</h2><ul>{NAV.map((g) => <li><a href={url(lang, g.items[0]!.path)}>{g.label[lang]}</a></li>)}</ul>
+</Wiki>

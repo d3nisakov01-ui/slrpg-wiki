@@ -1,0 +1,15 @@
+---
+import Wiki from '~/layouts/Wiki.astro';
+import { date, langPaths, pick, type Lang } from '~/lib/i18n';
+import { url } from '~/lib/site';
+import { updates } from '~/lib/updates';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+const released = updates.filter((u) => u.type !== 'devlog'), logs = updates.filter((u) => u.type === 'devlog');
+const KIND: Record<string, string> = { release: t('Выпуск', 'Release'), hotfix: t('Исправление', 'Hotfix'), devlog: t('Дневник разработки', 'Devlog'), maintenance: t('Сайт и сервисы', 'Site and services') };
+---
+<Wiki lang={lang} path="updates" title={t('Обновления', 'Updates')} description={t('Архив версий мода: даты, изменения и ссылки на файлы.', 'Mod version archive: dates, changes and file links.')} section="updates" keywords="changelog, список изменений, версии">
+  <ul class="news-list">{released.map((u) => <li><a class="news-item" href={url(lang, `updates/${u.id}`)}><b>{u.version ?? KIND[u.type]}</b><time datetime={u.publishedAt!}>{date(lang, u.publishedAt!)}</time><span class="news-title">{u.translations[lang].title}<small class="sr"> {KIND[u.type]}</small></span></a></li>)}</ul>
+  <h2 id="plans">{t('Планы и дневник разработки', 'Plans and devlog')}</h2>
+  {logs.length ? <ul class="news-list">{logs.map((u) => <li><a class="news-item" href={url(lang, `updates/${u.id}`)}><b>{KIND.devlog}</b><time datetime={u.publishedAt!}>{date(lang, u.publishedAt!)}</time><span class="news-title">{u.translations[lang].title}</span></a></li>)}</ul> : <p>{t('Записей пока нет. Планы публикуются отдельно от вышедших версий: пока функция не вышла, её нет в вики.', 'Nothing here yet. Plans are kept apart from released versions: a feature appears in the wiki only after its release.')}</p>}
+</Wiki>

@@ -1,0 +1,5 @@
+---
+interface Props { name: 'search' | 'out' | 'right' | 'down' | 'menu' | 'close' | 'copy' | 'check'; class?: string }
+const P = { search: 'M10.5 3a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15Zm5.4 12.9L21 21', out: 'M6 18 18 6M9 6h9v9', right: 'M3 12h18m-7-7 7 7-7 7', down: 'm6 9 6 6 6-6', menu: 'M4 7h16M4 12h16M4 17h16', close: 'm6 6 12 12M18 6 6 18', copy: 'M9 9h11v11H9zM5 15H4V4h11v1', check: 'm5 12 5 5L20 7' };
+---
+<svg class:list={['glyph', Astro.props.class]} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true" focusable="false"><path d={P[Astro.props.name]} /></svg>

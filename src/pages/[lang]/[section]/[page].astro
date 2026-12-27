@@ -1,0 +1,19 @@
+---
+import Wiki from '~/layouts/Wiki.astro';
+import { articles, type Article } from '~/lib/articles';
+import { registry, sectionOf } from '~/lib/data';
+import { relatedOf } from '~/lib/entity';
+import { LANGS, pick, type Lang } from '~/lib/i18n';
+import { url } from '~/lib/site';
+type P = { article: Article } | { gone: { names: { ru: string; en: string }; removedIn: string; section: string } };
+export const getStaticPaths = () => LANGS.flatMap((lang) => [
+  ...articles.map((article) => ({ params: { lang, section: article.section, page: article.path.split('/')[1]! }, props: { article } as P })),
+  // Объект исчез из мода: старый адрес остаётся и объясняет, что произошло.
+  ...Object.entries(registry).filter(([, r]) => r.removedIn).map(([id, r]) => { const section = sectionOf(id.split('/')[0]!); return { params: { lang, section, page: r.slug }, props: { gone: { names: { ru: r.ru, en: r.en }, removedIn: r.removedIn!, section } } as P }; }),
+]);
+const lang = Astro.params.lang as Lang; const t = pick(lang); const props = Astro.props as P;
+const path = `${Astro.params.section}/${Astro.params.page}`;
+const a = 'article' in props ? props.article : null, gone = 'gone' in props ? props.gone : null; const mod = a?.mod[lang];
+---
+{a && mod ? <Wiki lang={lang} path={path} title={a.title[lang]} description={a.description[lang]} group={a.section} verified={a.verified} sourceOnly={a.sourceOnly} keywords={a.synonyms.join(', ')} related={relatedOf(lang, a.related)} toc={mod.getHeadings().filter((h) => h.depth === 2).map((h) => ({ id: h.slug, label: h.text }))}><div class="prose"><p class="lead">{a.description[lang]}</p><mod.Content /></div></Wiki>
+  : <Wiki lang={lang} path={path} title={gone!.names[lang]} description={t('Этого объекта больше нет в моде.', 'This object is no longer in the mod.')} noindex><p>{t(`Этого объекта больше нет в моде: он убран в версии ${gone!.removedIn}.`, `This object is no longer in the mod: it was removed in version ${gone!.removedIn}.`)}</p><p><a href={url(lang, gone!.section)}>{t('Перейти к разделу', 'Go to the section')}</a></p></Wiki>}

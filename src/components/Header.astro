@@ -1,0 +1,39 @@
+---
+import type { Lang } from '~/lib/i18n';
+import { pick } from '~/lib/i18n';
+import { links, previewLinks, url } from '~/lib/site';
+import Glyph from './Glyph.astro';
+import Lettering from './Lettering.astro';
+import SearchBox from './SearchBox.astro';
+import Sign from './Sign.astro';
+interface Props { lang: Lang; path: string; compact?: boolean; section?: string; altPath?: string }
+const { lang, compact, section, altPath } = Astro.props; const path = Astro.props.path === '404' ? '' : Astro.props.path;
+const t = pick(lang); const other: Lang = lang === 'ru' ? 'en' : 'ru';
+const nav = [
+  { href: url(lang, compact ? 'wiki' : ''), label: t('Вики', 'Wiki'), active: section !== 'updates' },
+  { href: url(lang, 'updates'), label: t('Обновления', 'Updates'), active: section === 'updates' },
+  ...(links.discord || previewLinks ? [{ href: links.discord ?? url(lang, 'help/community'), label: 'Discord', out: !!links.discord }] : []),
+  ...(links.telegram || previewLinks ? [{ href: links.telegram ?? url(lang, 'help/community'), label: 'Telegram', out: !!links.telegram }] : []),
+];
+---
+<header class:list={['top', { compact }]}>
+  <a class="brand" href={url(lang)} aria-label={t('Solo Leveling RPG, главная страница', 'Solo Leveling RPG, home page')}><Sign class="sign" /><Lettering text="SL RPG" class="brand-text" /></a>
+  <nav class="main-nav" aria-label={t('Основное меню', 'Main menu')}>
+    {nav.map((n: any) => <a href={n.href} class:list={{ active: n.active }} aria-current={n.active ? 'true' : undefined} rel={n.out ? 'noopener' : undefined}>{n.label}</a>)}
+  </nav>
+  {compact && <SearchBox lang={lang} id="top-search" compact />}
+  <details class="lang" data-menu>
+    <summary aria-label={t('RU, язык: русский', 'EN, language: English')}>{lang.toUpperCase()}<Glyph name="down" /></summary>
+    <ul><li><a href={url('ru', lang === 'ru' ? path : altPath ?? path)} hreflang="ru" lang="ru" data-lang="ru" aria-current={lang === 'ru' ? 'true' : undefined}>Русский</a></li><li><a href={url('en', lang === 'en' ? path : altPath ?? path)} hreflang="en" lang="en" data-lang="en" aria-current={lang === 'en' ? 'true' : undefined}>English</a></li></ul>
+  </details>
+  <a class="btn download" href={links.curseForge} rel="noopener" aria-label={t('Скачать мод на CurseForge', 'Download the mod on CurseForge')}><span class="long">{t('Скачать мод', 'Download mod')}</span><span class="short">{t('Скачать', 'Download')}</span><Glyph name="out" /></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="drawer"><Glyph name="menu" /><span class="sr">{t('Меню', 'Menu')}</span></button>
+</header>
+<div id="drawer" class="drawer" hidden data-other={other}>
+  <div class="drawer-head"><strong>{t('Меню', 'Menu')}</strong><button type="button" class="drawer-close"><Glyph name="close" /><span class="sr">{t('Закрыть меню', 'Close menu')}</span></button></div>
+  <nav aria-label={t('Меню для телефона', 'Mobile menu')}>
+    <ul class="drawer-main">{nav.map((n: any) => <li><a href={n.href} aria-current={n.active ? 'true' : undefined}>{n.label}</a></li>)}<li><a href={url(lang, 'help')}>{t('Помощь', 'Help')}</a></li></ul>
+    <div class="drawer-lang"><a href={url('ru', path)} lang="ru" data-lang="ru" aria-current={lang === 'ru' ? 'true' : undefined}>Русский</a><a href={url('en', path)} lang="en" data-lang="en" aria-current={lang === 'en' ? 'true' : undefined}>English</a></div>
+    <slot name="drawer" />
+  </nav>
+</div>

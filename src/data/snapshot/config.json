@@ -1,0 +1,1578 @@
+[
+ {
+  "id": "archer.aimSlowdown",
+  "names": {
+   "ru": "Замедление в прицельной стойке",
+   "en": "Aim stance slowdown"
+  },
+  "default": 0.35,
+  "range": "0.0 ~ 0.9",
+  "section": "archer"
+ },
+ {
+  "id": "archer.arrowSpeedMultiplier",
+  "names": {
+   "ru": "Скорость стрел",
+   "en": "Arrow speed"
+  },
+  "default": 1,
+  "range": "0.5 ~ 2.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.bossEffectShare",
+  "names": {
+   "ru": "Доля эффектов лучника на боссах",
+   "en": "Archer effects on bosses"
+  },
+  "default": 0.5,
+  "range": "0.0 ~ 1.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.comboFinisherDamage",
+  "names": {
+   "ru": "Урон завершающего выстрела комбо",
+   "en": "Combo finisher damage"
+  },
+  "default": 1.15,
+  "range": "1.0 ~ 2.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.comboWindowSeconds",
+  "names": {
+   "ru": "Окно комбо-стрельбы",
+   "en": "Shooting combo window"
+  },
+  "default": 1.2,
+  "range": "0.2 ~ 5.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.cooldownMultiplier",
+  "names": {
+   "ru": "Перезарядка умений лучника",
+   "en": "Archer cooldowns"
+  },
+  "default": 1,
+  "range": "0.1 ~ 5.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.damageBonusCap",
+  "names": {
+   "ru": "Лимит бонусов урона лучника",
+   "en": "Archer bonus cap"
+  },
+  "default": 0.3,
+  "range": "0.0 ~ 1.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.drawTimeMultiplier",
+  "names": {
+   "ru": "Время натяжения тетивы",
+   "en": "Bow draw time"
+  },
+  "default": 1,
+  "range": "0.5 ~ 3.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.effectDurationMultiplier",
+  "names": {
+   "ru": "Длительность эффектов лучника",
+   "en": "Archer effect duration"
+  },
+  "default": 1,
+  "range": "0.1 ~ 5.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.fullShotDamage",
+  "names": {
+   "ru": "Урон полного натяжения",
+   "en": "Full draw damage"
+  },
+  "default": 1.15,
+  "range": "1.0 ~ 2.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.manaMultiplier",
+  "names": {
+   "ru": "Стоимость маны лучника",
+   "en": "Archer mana costs"
+  },
+  "default": 1,
+  "range": "0.0 ~ 5.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.optimalDistanceMax",
+  "names": {
+   "ru": "Оптимальная дистанция до",
+   "en": "Optimal distance to"
+  },
+  "default": 24,
+  "range": "1.0 ~ 128.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.optimalDistanceMin",
+  "names": {
+   "ru": "Оптимальная дистанция от",
+   "en": "Optimal distance from"
+  },
+  "default": 10,
+  "range": "0.0 ~ 64.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.passiveBonusMultiplier",
+  "names": {
+   "ru": "Бонусы пассивок лучника",
+   "en": "Archer passive bonuses"
+  },
+  "default": 1,
+  "range": "0.0 ~ 3.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.quickShotDamage",
+  "names": {
+   "ru": "Урон быстрого выстрела",
+   "en": "Quick shot damage"
+  },
+  "default": 0.75,
+  "range": "0.1 ~ 1.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.radiusMultiplier",
+  "names": {
+   "ru": "Радиусы лучника",
+   "en": "Archer radii"
+  },
+  "default": 1,
+  "range": "0.25 ~ 3.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.shotAttackShare",
+  "names": {
+   "ru": "База выстрела: доля атаки",
+   "en": "Shot base: attack share"
+  },
+  "default": 0.7,
+  "range": "0.0 ~ 3.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.shotDelayTicks",
+  "names": {
+   "ru": "Тики между выстрелами",
+   "en": "Ticks between shots"
+  },
+  "default": 6,
+  "range": "0.0 ~ 40.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.shotPerAgility",
+  "names": {
+   "ru": "База выстрела: за очко Ловкости",
+   "en": "Shot base: per Agility point"
+  },
+  "default": 1.5,
+  "range": "0.0 ~ 10.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.skillDamageMultiplier",
+  "names": {
+   "ru": "Урон умений лучника",
+   "en": "Archer skill damage"
+  },
+  "default": 1,
+  "range": "0.1 ~ 5.0",
+  "section": "archer"
+ },
+ {
+  "id": "archer.spreadMultiplier",
+  "names": {
+   "ru": "Разброс стрел",
+   "en": "Arrow spread"
+  },
+  "default": 1,
+  "range": "0.1 ~ 5.0",
+  "section": "archer"
+ },
+ {
+  "id": "assassin.phantomPackDamageScale",
+  "names": {
+   "ru": "Множитель урона Призрачной стаи",
+   "en": "Phantom Pack damage multiplier"
+  },
+  "default": 1,
+  "range": "0.25 ~ 2.0",
+  "section": "assassin"
+ },
+ {
+  "id": "campaign.prologue",
+  "names": {
+   "ru": "Новички начинают с пролога",
+   "en": "New hunters begin with the prologue"
+  },
+  "hint": {
+   "ru": "Включено: новичка пробуждает сюжет после первого рейда. Выключено: Система предлагает пробуждение через десять секунд после входа.",
+   "en": "On: the story awakens a new hunter after the first raid. Off: the System offers the awakening ten seconds after joining."
+  },
+  "default": true,
+  "section": "campaign"
+ },
+ {
+  "id": "campaign.reconnectSeconds",
+  "names": {
+   "ru": "Ждать пропавшего, с",
+   "en": "Wait for a lost hunter, s"
+  },
+  "hint": {
+   "ru": "Сколько группа ждёт охотника, потерявшего связь, прежде чем остальные смогут идти дальше.",
+   "en": "How long a group waits for a hunter who lost the connection before the others may go on."
+  },
+  "default": 90,
+  "range": "10 ~ 1800",
+  "section": "campaign"
+ },
+ {
+  "id": "cities.citiesEnabled",
+  "names": {
+   "ru": "Города охотников",
+   "en": "Hunter cities"
+  },
+  "default": true,
+  "section": "cities"
+ },
+ {
+  "id": "cities.cityChestShare",
+  "names": {
+   "ru": "Доля домов с сундуком",
+   "en": "Share of homes with a chest"
+  },
+  "default": 0.2,
+  "range": "0.0 ~ 1.0",
+  "section": "cities"
+ },
+ {
+  "id": "cities.cityGateValue",
+  "names": {
+   "ru": "Ценность зачистки врат E",
+   "en": "Value of an E-gate clear"
+  },
+  "default": 826,
+  "range": "0 ~ 1000000",
+  "section": "cities"
+ },
+ {
+  "id": "cities.cityHomeShare",
+  "names": {
+   "ru": "Доля жилых домов",
+   "en": "Share of homes"
+  },
+  "default": 0.6,
+  "range": "0.6 ~ 0.9",
+  "section": "cities"
+ },
+ {
+  "id": "cities.cityLootShares",
+  "names": {
+   "ru": "Пределы ценности находок в городе",
+   "en": "City loot limits"
+  },
+  "default": "[0.25, 0.35, 0.45]",
+  "section": "cities"
+ },
+ {
+  "id": "cities.cityMaxChests",
+  "names": {
+   "ru": "Больше всего сундуков в городе",
+   "en": "Most chests per city"
+  },
+  "default": 7,
+  "range": "0 ~ 48",
+  "section": "cities"
+ },
+ {
+  "id": "cities.cityMinChests",
+  "names": {
+   "ru": "Меньше всего сундуков в городе",
+   "en": "Fewest chests per city"
+  },
+  "default": 2,
+  "range": "0 ~ 48",
+  "section": "cities"
+ },
+ {
+  "id": "cities.citySeparation",
+  "names": {
+   "ru": "Наименьшее расстояние между городами (чанки)",
+   "en": "City separation (chunks)"
+  },
+  "default": 32,
+  "range": "20 ~ 4095",
+  "section": "cities"
+ },
+ {
+  "id": "cities.citySizeWeights",
+  "names": {
+   "ru": "Веса размеров города",
+   "en": "City size weights"
+  },
+  "default": "[28, 16, 56]",
+  "section": "cities"
+ },
+ {
+  "id": "cities.citySpacing",
+  "names": {
+   "ru": "Шаг размещения городов (чанки)",
+   "en": "City spacing (chunks)"
+  },
+  "default": 64,
+  "range": "32 ~ 4096",
+  "section": "cities"
+ },
+ {
+  "id": "dungeons.arenaResetSeconds",
+  "names": {
+   "ru": "Сброс боя с боссом (секунд без бойцов)",
+   "en": "Boss fight reset after (seconds without fighters)"
+  },
+  "default": 15,
+  "range": "5 ~ 600",
+  "section": "dungeons"
+ },
+ {
+  "id": "dungeons.bossSummonCharges",
+  "names": {
+   "ru": "Волны призыва босса на встречу",
+   "en": "Boss summon waves per encounter"
+  },
+  "default": 3,
+  "range": "0 ~ 32",
+  "section": "dungeons"
+ },
+ {
+  "id": "dungeons.buildBudgetMicros",
+  "names": {
+   "ru": "Время сборки подземелий за тик (микросекунды)",
+   "en": "Dungeon build time per tick (microseconds)"
+  },
+  "default": 6000,
+  "range": "500 ~ 40000",
+  "section": "dungeons"
+ },
+ {
+  "id": "dungeons.maxConcurrentBuilds",
+  "names": {
+   "ru": "Подземелий строится одновременно",
+   "en": "Dungeons built at the same time"
+  },
+  "default": 2,
+  "range": "1 ~ 8",
+  "section": "dungeons"
+ },
+ {
+  "id": "dungeons.mobsPerTick",
+  "names": {
+   "ru": "Монстров за тик при пробуждении комнат во всех подземельях",
+   "en": "Room spawns per tick across all dungeons"
+  },
+  "default": 4,
+  "range": "1 ~ 32",
+  "section": "dungeons"
+ },
+ {
+  "id": "dungeons.newChunksPerTick",
+  "names": {
+   "ru": "Новых чанков за тик при сборке",
+   "en": "New chunks per tick while building"
+  },
+  "default": 4,
+  "range": "1 ~ 16",
+  "section": "dungeons"
+ },
+ {
+  "id": "dungeons.spawnBudgetMicros",
+  "names": {
+   "ru": "Время на появление монстров в комнатах за тик (мкс)",
+   "en": "Room spawn time per tick (microseconds)"
+  },
+  "default": 6000,
+  "range": "500 ~ 40000",
+  "section": "dungeons"
+ },
+ {
+  "id": "gates.dungeonBreaks",
+  "names": {
+   "ru": "gates.dungeonBreaks",
+   "en": "gates.dungeonBreaks"
+  },
+  "default": true,
+  "section": "gates"
+ },
+ {
+  "id": "gates.gateLifetimeMinutes",
+  "names": {
+   "ru": "Время жизни врат (мин)",
+   "en": "Gate lifetime (min)"
+  },
+  "default": 40,
+  "range": "1 ~ 10080",
+  "section": "gates"
+ },
+ {
+  "id": "gates.naturalGateMaxMinutes",
+  "names": {
+   "ru": "Интервал врат, макс. (мин)",
+   "en": "Gate interval max (min)"
+  },
+  "default": 60,
+  "range": "1 ~ 1440",
+  "section": "gates"
+ },
+ {
+  "id": "gates.naturalGateMinMinutes",
+  "names": {
+   "ru": "Интервал врат, мин. (мин)",
+   "en": "Gate interval min (min)"
+  },
+  "default": 30,
+  "range": "1 ~ 1440",
+  "section": "gates"
+ },
+ {
+  "id": "gates.naturalGates",
+  "names": {
+   "ru": "Естественные врата",
+   "en": "Natural gates"
+  },
+  "default": true,
+  "section": "gates"
+ },
+ {
+  "id": "gates.raidIntervalMinutes",
+  "names": {
+   "ru": "Минут между рейдами",
+   "en": "Minutes between raids"
+  },
+  "default": 180,
+  "range": "0 ~ 100000",
+  "section": "gates"
+ },
+ {
+  "id": "gates.redGateChance",
+  "names": {
+   "ru": "Шанс красных врат",
+   "en": "Red gate chance"
+  },
+  "default": 0.05,
+  "range": "0.0 ~ 1.0",
+  "section": "gates"
+ },
+ {
+  "id": "landmarks.landmarkBuildBudgetMicros",
+  "names": {
+   "ru": "Время строительства за тик (микросекунды)",
+   "en": "Build time budget per tick (microseconds)"
+  },
+  "default": 4000,
+  "range": "500 ~ 40000",
+  "section": "landmarks"
+ },
+ {
+  "id": "landmarks.landmarkDisabled",
+  "names": {
+   "ru": "Отключённые типы локаций",
+   "en": "Disabled landmark kinds"
+  },
+  "default": "[]",
+  "section": "landmarks"
+ },
+ {
+  "id": "landmarks.landmarkSameKindDistance",
+  "names": {
+   "ru": "Расстояние, ближе которого тот же тип редок",
+   "en": "Distance under which the same kind becomes rare"
+  },
+  "default": 1200,
+  "range": "0 ~ 100000",
+  "section": "landmarks"
+ },
+ {
+  "id": "landmarks.landmarkSpacing",
+  "names": {
+   "ru": "Минимальное расстояние между локациями",
+   "en": "Minimum distance between landmarks"
+  },
+  "default": 392,
+  "range": "96 ~ 10000",
+  "section": "landmarks"
+ },
+ {
+  "id": "landmarks.landmarkSpawnChance",
+  "names": {
+   "ru": "Шанс крупной локации на новый чанк",
+   "en": "Landmark chance per new chunk"
+  },
+  "default": 0.013333,
+  "range": "0.0 ~ 1.0",
+  "section": "landmarks"
+ },
+ {
+  "id": "landmarks.landmarksEnabled",
+  "names": {
+   "ru": "Генерировать крупные локации",
+   "en": "Generate landmarks"
+  },
+  "default": true,
+  "section": "landmarks"
+ },
+ {
+  "id": "loot.boxCrystalChances",
+  "names": {
+   "ru": "Шанс бонуса кристаллов по редкости коробки",
+   "en": "Crystal bonus chance per box rarity"
+  },
+  "default": "[0.35, 0.45, 0.55, 0.65, 0.75, 0.9]",
+  "section": "loot"
+ },
+ {
+  "id": "loot.dailyBoxRarityWeights",
+  "names": {
+   "ru": "Ежедневная коробка: веса редкости вложенной коробки",
+   "en": "Daily box: weights of the inner box rarity"
+  },
+  "default": "[55.0, 26.0, 12.0, 5.5, 1.5]",
+  "section": "loot"
+ },
+ {
+  "id": "loot.ordinaryContainerPercent",
+  "names": {
+   "ru": "Доля обычных контейнеров с добычей (%)",
+   "en": "Ordinary loot containers kept (%)"
+  },
+  "default": 55,
+  "range": "25 ~ 100",
+  "section": "loot"
+ },
+ {
+  "id": "loot.worldCrystalChance",
+  "names": {
+   "ru": "Шанс кристалла с монстров мира",
+   "en": "Open-world crystal drop chance"
+  },
+  "default": 0.006,
+  "range": "0.0 ~ 1.0",
+  "section": "loot"
+ },
+ {
+  "id": "loot.worldCrystalHourlyCap",
+  "names": {
+   "ru": "Кристаллов мира в час (макс.)",
+   "en": "Open-world crystals per hour (max)"
+  },
+  "default": 12,
+  "range": "0 ~ 10000",
+  "section": "loot"
+ },
+ {
+  "id": "loot.worldCrystalRankWeights",
+  "names": {
+   "ru": "Веса рангов кристаллов мира (E-A)",
+   "en": "Open-world crystal rank weights (E-A)"
+  },
+  "default": "[60.0, 25.0, 10.0, 4.0, 1.0]",
+  "section": "loot"
+ },
+ {
+  "id": "loot.worldCrystalTopChance",
+  "names": {
+   "ru": "Шанс высшего кристалла (S)",
+   "en": "Chance of the top (S) crystal"
+  },
+  "default": 0.002,
+  "range": "0.0 ~ 1.0",
+  "section": "loot"
+ },
+ {
+  "id": "monsters.bossDefence",
+  "names": {
+   "ru": "Защита боссов",
+   "en": "Boss defence"
+  },
+  "default": 1.3,
+  "range": "0.1 ~ 20.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.bossForce",
+  "names": {
+   "ru": "Сила атак боссов",
+   "en": "Boss attack force"
+  },
+  "default": 1.6,
+  "range": "0.1 ~ 20.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.bossHitDelayTicks",
+  "names": {
+   "ru": "Задержка перед уроном босса (тики)",
+   "en": "Delay before boss damage (ticks)"
+  },
+  "default": 5,
+  "range": "0 ~ 12",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.bossRarityChances",
+  "names": {
+   "ru": "Веса редкости боссов",
+   "en": "Boss rarity weights"
+  },
+  "default": "[90.0, 7.0, 2.2, 0.65, 0.13, 0.02]",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.classBalance",
+  "names": {
+   "ru": "Выравнивать урон классов по монстрам",
+   "en": "Even out class damage to monsters"
+  },
+  "default": true,
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.gearDropChance",
+  "names": {
+   "ru": "Шанс снаряжения: обычный монстр",
+   "en": "Gear drop chance: ordinary monster"
+  },
+  "default": 0.05,
+  "range": "0.0 ~ 1.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.gearDropChanceBoss",
+  "names": {
+   "ru": "Шанс снаряжения: босс врат",
+   "en": "Gear drop chance: gate boss"
+  },
+  "default": 1,
+  "range": "0.0 ~ 1.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.gearDropChanceBossSecond",
+  "names": {
+   "ru": "Шанс второго предмета с босса врат",
+   "en": "Chance of a second item from a gate boss"
+  },
+  "default": 0.35,
+  "range": "0.0 ~ 1.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.gearDropChanceElite",
+  "names": {
+   "ru": "Шанс снаряжения: элитный монстр",
+   "en": "Gear drop chance: elite"
+  },
+  "default": 0.15,
+  "range": "0.0 ~ 1.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.gearDropChanceMiniboss",
+  "names": {
+   "ru": "Шанс снаряжения: мини-босс",
+   "en": "Gear drop chance: mini-boss"
+  },
+  "default": 0.5,
+  "range": "0.0 ~ 1.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.levelGapDamageCurve",
+  "names": {
+   "ru": "Физический урон по более сильным монстрам - их броня (разница 0/5/10/15/20/30)",
+   "en": "Physical damage vs stronger monsters - their armor (gaps 0/5/10/15/20/30)"
+  },
+  "default": "[1.0, 0.9, 0.75, 0.6, 0.45, 0.25]",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.levelGapDamageMinimum",
+  "names": {
+   "ru": "Минимальная доля урона по сильным монстрам",
+   "en": "Lowest damage share vs stronger monsters"
+  },
+  "default": 0.18,
+  "range": "0.01 ~ 1.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.levelGapGrace",
+  "names": {
+   "ru": "Разница уровней без дополнительной защиты",
+   "en": "Levels above the hunter with no extra defence"
+  },
+  "default": 3,
+  "range": "0 ~ 30",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.levelGapMagicCurve",
+  "names": {
+   "ru": "Магический урон по более сильным монстрам - их сопротивление (разница 0/5/10/15/20/30)",
+   "en": "Magic damage vs stronger monsters - their resistance (gaps 0/5/10/15/20/30)"
+  },
+  "default": "[1.0, 0.9, 0.75, 0.6, 0.45, 0.25]",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.monsterArmorGrowth",
+  "names": {
+   "ru": "Броня монстра за уровень",
+   "en": "Monster armor per level"
+  },
+  "default": 0.4,
+  "range": "0.0 ~ 5.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.monsterDamageGrowth",
+  "names": {
+   "ru": "Урон монстра за уровень",
+   "en": "Monster damage per level"
+  },
+  "default": 0.08,
+  "range": "0.0 ~ 1.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.monsterDefence",
+  "names": {
+   "ru": "Защита монстров",
+   "en": "Monster defence"
+  },
+  "default": 1.6,
+  "range": "0.1 ~ 20.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.monsterForce",
+  "names": {
+   "ru": "Сила атак монстров",
+   "en": "Monster attack force"
+  },
+  "default": 2,
+  "range": "0.1 ~ 20.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.monsterHealthGrowth",
+  "names": {
+   "ru": "Здоровье монстра за уровень",
+   "en": "Monster health per level"
+  },
+  "default": 0.15,
+  "range": "0.0 ~ 1.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.monsterRarityWeights",
+  "names": {
+   "ru": "Веса редкости монстров",
+   "en": "Monster rarity weights"
+  },
+  "default": "[95.0, 4.0, 0.8, 0.17, 0.025, 0.005]",
+  "section": "monsters"
+ },
+ {
+  "id": "potions.healthCooldownTicks",
+  "names": {
+   "ru": "Перезарядка лечебных зелий (тики)",
+   "en": "Health potion cooldown (ticks)"
+  },
+  "default": 100,
+  "range": "1 ~ 1200",
+  "section": "potions"
+ },
+ {
+  "id": "potions.manaCooldownTicks",
+  "names": {
+   "ru": "Перезарядка зелий маны (тики)",
+   "en": "Mana potion cooldown (ticks)"
+  },
+  "default": 80,
+  "range": "1 ~ 1200",
+  "section": "potions"
+ },
+ {
+  "id": "progression.antiFarmFloorKills",
+  "names": {
+   "ru": "progression.antiFarmFloorKills",
+   "en": "progression.antiFarmFloorKills"
+  },
+  "default": 60,
+  "range": "2 ~ 100000",
+  "section": "progression"
+ },
+ {
+  "id": "progression.antiFarmFreeKills",
+  "names": {
+   "ru": "Порог анти-фарма (убийств)",
+   "en": "Anti-farm kill threshold"
+  },
+  "default": 30,
+  "range": "1 ~ 100000",
+  "section": "progression"
+ },
+ {
+  "id": "progression.antiFarmMinimum",
+  "names": {
+   "ru": "Множитель анти-фарма",
+   "en": "Anti-farm multiplier"
+  },
+  "default": 0.3,
+  "range": "0.0 ~ 1.0",
+  "section": "progression"
+ },
+ {
+  "id": "progression.antiFarmWindowSeconds",
+  "names": {
+   "ru": "Окно анти-фарма (с)",
+   "en": "Anti-farm window (s)"
+  },
+  "default": 600,
+  "range": "10 ~ 86400",
+  "section": "progression"
+ },
+ {
+  "id": "progression.contractDays",
+  "names": {
+   "ru": "Срок контракта (игровых дней)",
+   "en": "Contract lifetime (game days)"
+  },
+  "default": 2,
+  "range": "1 ~ 30",
+  "section": "progression"
+ },
+ {
+  "id": "progression.contractRanksBelow",
+  "names": {
+   "ru": "Контракты ниже своего ранга (рангов)",
+   "en": "Contract ranks below own rank"
+  },
+  "default": 1,
+  "range": "0 ~ 5",
+  "section": "progression"
+ },
+ {
+  "id": "progression.contractSlots",
+  "names": {
+   "ru": "Контрактов на доске",
+   "en": "Contracts per board"
+  },
+  "default": 4,
+  "range": "1 ~ 6",
+  "section": "progression"
+ },
+ {
+  "id": "progression.deathXpPenaltyOfNextLevel",
+  "names": {
+   "ru": "Потеря опыта при смерти (% от нужного для уровня)",
+   "en": "Death penalty (% of the experience for the next level)"
+  },
+  "default": 25,
+  "range": "0 ~ 100",
+  "section": "progression"
+ },
+ {
+  "id": "progression.guildXpShareRadius",
+  "names": {
+   "ru": "Радиус дележа опыта в гильдии",
+   "en": "Guild experience sharing radius"
+  },
+  "default": 64,
+  "range": "0 ~ 256",
+  "section": "progression"
+ },
+ {
+  "id": "progression.hunterLevelCap",
+  "names": {
+   "ru": "Максимальный уровень",
+   "en": "Max level"
+  },
+  "default": 0,
+  "range": "0 ~ 2147483646",
+  "section": "progression"
+ },
+ {
+  "id": "progression.killXpMultiplier",
+  "names": {
+   "ru": "Опыт за единицу здоровья моба",
+   "en": "Experience per mob max health"
+  },
+  "default": 1,
+  "range": "0.0 ~ 100.0",
+  "section": "progression"
+ },
+ {
+  "id": "progression.levelStatPoints",
+  "names": {
+   "ru": "Очков характеристик за уровень",
+   "en": "Stat points per level"
+  },
+  "default": 1,
+  "range": "0 ~ 100",
+  "section": "progression"
+ },
+ {
+  "id": "progression.levelTalentPoints",
+  "names": {
+   "ru": "Очков талантов за уровень",
+   "en": "Talent points per level"
+  },
+  "default": 1,
+  "range": "0 ~ 100",
+  "section": "progression"
+ },
+ {
+  "id": "progression.passiveMobXpMultiplier",
+  "names": {
+   "ru": "Множитель мирных мобов",
+   "en": "Passive mob multiplier"
+  },
+  "default": 0.2,
+  "range": "0.0 ~ 10.0",
+  "section": "progression"
+ },
+ {
+  "id": "progression.spawnerXpMultiplier",
+  "names": {
+   "ru": "Множитель мобов из спавнеров",
+   "en": "Spawner mob multiplier"
+  },
+  "default": 0.1,
+  "range": "0.0 ~ 10.0",
+  "section": "progression"
+ },
+ {
+  "id": "progression.summonedRewardMultiplier",
+  "names": {
+   "ru": "progression.summonedRewardMultiplier",
+   "en": "progression.summonedRewardMultiplier"
+  },
+  "default": 0.1,
+  "range": "0.0 ~ 1.0",
+  "section": "progression"
+ },
+ {
+  "id": "progression.talentBuildCooldown",
+  "names": {
+   "ru": "Пауза между загрузками билдов (с)",
+   "en": "Talent build load cooldown (s)"
+  },
+  "default": 300,
+  "range": "0 ~ 86400",
+  "section": "progression"
+ },
+ {
+  "id": "progression.talentResetGold",
+  "names": {
+   "ru": "Золото за очко при сбросе талантов",
+   "en": "Talent reset gold per point"
+  },
+  "default": 10,
+  "range": "0 ~ 100000",
+  "section": "progression"
+ },
+ {
+  "id": "progression.xpMultiplier",
+  "names": {
+   "ru": "Множитель опыта",
+   "en": "Experience multiplier"
+  },
+  "default": 1,
+  "range": "0.0 ~ 100.0",
+  "section": "progression"
+ },
+ {
+  "id": "progression.xpPenaltyFreeLevelGap",
+  "names": {
+   "ru": "Разница уровней без штрафа опыта",
+   "en": "Levels below you without XP penalty"
+  },
+  "default": 5,
+  "range": "0 ~ 1000",
+  "section": "progression"
+ },
+ {
+  "id": "progression.xpPenaltyMinMultiplier",
+  "names": {
+   "ru": "Минимальная доля опыта",
+   "en": "Minimum XP share"
+  },
+  "default": 0.05,
+  "range": "0.0 ~ 1.0",
+  "section": "progression"
+ },
+ {
+  "id": "progression.xpPenaltyPerLevel",
+  "names": {
+   "ru": "Штраф опыта за каждый уровень",
+   "en": "XP penalty per extra level"
+  },
+  "default": 0.12,
+  "range": "0.0 ~ 1.0",
+  "section": "progression"
+ },
+ {
+  "id": "quests.dailyPenaltyEnabled",
+  "names": {
+   "ru": "Наказание за ежедневное задание",
+   "en": "Daily quest penalty"
+  },
+  "default": true,
+  "section": "quests"
+ },
+ {
+  "id": "quests.dailyResetMode",
+  "names": {
+   "ru": "Сброс ежедневного задания",
+   "en": "Daily quest reset"
+  },
+  "default": "GAME_DAY",
+  "section": "quests"
+ },
+ {
+  "id": "quests.gateClearGold",
+  "names": {
+   "ru": "Золото за зачистку врат",
+   "en": "Gold for a cleared gate"
+  },
+  "default": 3,
+  "range": "0.0 ~ 100.0",
+  "section": "quests"
+ },
+ {
+  "id": "quests.mendingRuneChance",
+  "names": {
+   "ru": "Шанс руны восстановления",
+   "en": "Mending rune chance"
+  },
+  "default": 0.35,
+  "range": "0.0 ~ 1.0",
+  "section": "quests"
+ },
+ {
+  "id": "quests.penaltyZoneSeconds",
+  "names": {
+   "ru": "quests.penaltyZoneSeconds",
+   "en": "quests.penaltyZoneSeconds"
+  },
+  "default": 240,
+  "range": "30 ~ 14400",
+  "section": "quests"
+ },
+ {
+  "id": "quests.questGoldMultiplier",
+  "names": {
+   "ru": "Доля золота за задания",
+   "en": "Quest gold share"
+  },
+  "default": 0.166667,
+  "range": "0.0 ~ 10.0",
+  "section": "quests"
+ },
+ {
+  "id": "shadows.bossExtractionChance",
+  "names": {
+   "ru": "Шанс восстания босса",
+   "en": "Chance to raise a boss"
+  },
+  "default": 0.01,
+  "range": "0.0 ~ 1.0",
+  "section": "shadows"
+ },
+ {
+  "id": "shadows.corpseSeconds",
+  "names": {
+   "ru": "Время жизни трупа (с)",
+   "en": "Corpse lifetime (s)"
+  },
+  "default": 10,
+  "range": "1 ~ 600",
+  "section": "shadows"
+ },
+ {
+  "id": "shadows.extractionAttempts",
+  "names": {
+   "ru": "Попыток извлечения",
+   "en": "Extraction attempts"
+  },
+  "default": 3,
+  "range": "1 ~ 100",
+  "section": "shadows"
+ },
+ {
+  "id": "tank.aggroPriorityMultiplier",
+  "names": {
+   "ru": "Приоритет агро",
+   "en": "Aggro priority"
+  },
+  "default": 1,
+  "range": "0.0 ~ 3.0",
+  "section": "tank"
+ },
+ {
+  "id": "tank.allyReductionCap",
+  "names": {
+   "ru": "Лимит защиты союзников от танков",
+   "en": "Tank ally reduction cap"
+  },
+  "default": 0.25,
+  "range": "0.0 ~ 0.6",
+  "section": "tank"
+ },
+ {
+  "id": "tank.bossPriorityShare",
+  "names": {
+   "ru": "Доля приоритета агро на боссах",
+   "en": "Aggro priority share on bosses"
+  },
+  "default": 0.5,
+  "range": "0.0 ~ 1.0",
+  "section": "tank"
+ },
+ {
+  "id": "tank.bossTauntShare",
+  "names": {
+   "ru": "Доля провокации на боссах",
+   "en": "Taunt share on bosses"
+  },
+  "default": 0.5,
+  "range": "0.0 ~ 1.0",
+  "section": "tank"
+ },
+ {
+  "id": "tank.buffDurationMultiplier",
+  "names": {
+   "ru": "Длительность эффектов танка",
+   "en": "Tank effect duration"
+  },
+  "default": 1,
+  "range": "0.1 ~ 5.0",
+  "section": "tank"
+ },
+ {
+  "id": "tank.classReductionCap",
+  "names": {
+   "ru": "Общий лимит классовых снижений урона",
+   "en": "All class reductions cap"
+  },
+  "default": 0.6,
+  "range": "0.0 ~ 0.9",
+  "section": "tank"
+ },
+ {
+  "id": "tank.cooldownMultiplier",
+  "names": {
+   "ru": "Перезарядка умений танка",
+   "en": "Tank cooldowns"
+  },
+  "default": 1,
+  "range": "0.1 ~ 5.0",
+  "section": "tank"
+ },
+ {
+  "id": "tank.manaMultiplier",
+  "names": {
+   "ru": "Стоимость маны танка",
+   "en": "Tank mana costs"
+  },
+  "default": 1,
+  "range": "0.0 ~ 5.0",
+  "section": "tank"
+ },
+ {
+  "id": "tank.passiveBonusMultiplier",
+  "names": {
+   "ru": "Бонусы пассивок танка",
+   "en": "Tank passive bonuses"
+  },
+  "default": 1,
+  "range": "0.0 ~ 3.0",
+  "section": "tank"
+ },
+ {
+  "id": "tank.radiusMultiplier",
+  "names": {
+   "ru": "Радиусы танка",
+   "en": "Tank radii"
+  },
+  "default": 1,
+  "range": "0.25 ~ 3.0",
+  "section": "tank"
+ },
+ {
+  "id": "tank.redirectShareMultiplier",
+  "names": {
+   "ru": "Доля перехвата",
+   "en": "Intercept share"
+  },
+  "default": 1,
+  "range": "0.0 ~ 2.0",
+  "section": "tank"
+ },
+ {
+  "id": "tank.reductionMultiplier",
+  "names": {
+   "ru": "Снижение урона танка",
+   "en": "Tank damage reductions"
+  },
+  "default": 1,
+  "range": "0.0 ~ 3.0",
+  "section": "tank"
+ },
+ {
+  "id": "tank.selfReductionCap",
+  "names": {
+   "ru": "Лимит собственной защиты танка",
+   "en": "Tank own reduction cap"
+  },
+  "default": 0.5,
+  "range": "0.0 ~ 0.8",
+  "section": "tank"
+ },
+ {
+  "id": "tank.skillDamageMultiplier",
+  "names": {
+   "ru": "Урон умений танка",
+   "en": "Tank skill damage"
+  },
+  "default": 1,
+  "range": "0.1 ~ 5.0",
+  "section": "tank"
+ },
+ {
+  "id": "tank.tauntDurationMultiplier",
+  "names": {
+   "ru": "Длительность провокации",
+   "en": "Taunt duration"
+  },
+  "default": 1,
+  "range": "0.1 ~ 5.0",
+  "section": "tank"
+ },
+ {
+  "id": "tower.towerMinLevel",
+  "names": {
+   "ru": "Минимальный уровень для Башни",
+   "en": "Tower minimum level"
+  },
+  "default": 10,
+  "range": "1 ~ 1000",
+  "section": "tower"
+ },
+ {
+  "id": "tower.towerRetryDays",
+  "names": {
+   "ru": "Блокировка Башни после поражения (игровые сутки)",
+   "en": "Tower lock after a defeat (game days)"
+  },
+  "default": 1,
+  "range": "0 ~ 30",
+  "section": "tower"
+ },
+ {
+  "id": "town.cabinChance",
+  "names": {
+   "ru": "Шанс заброшенной хижины на чанк",
+   "en": "Abandoned cabin chance per chunk"
+  },
+  "default": 0.0008,
+  "range": "0.0 ~ 1.0",
+  "section": "town"
+ },
+ {
+  "id": "town.guardedRuinsChance",
+  "names": {
+   "ru": "Шанс руин со стражей на чанк",
+   "en": "Guarded ruins chance per chunk"
+  },
+  "default": 0.002133,
+  "range": "0.0 ~ 1.0",
+  "section": "town"
+ },
+ {
+  "id": "town.guildOutpostChancePerChunk",
+  "names": {
+   "ru": "Шанс аванпоста на новый чанк",
+   "en": "Outpost chance per new chunk"
+  },
+  "default": 0.004,
+  "range": "0.0 ~ 1.0",
+  "section": "town"
+ },
+ {
+  "id": "town.guildOutpostSpacingAnyKind",
+  "names": {
+   "ru": "Мин. расстояние между любыми аванпостами гильдий",
+   "en": "Min. distance between any guild outposts"
+  },
+  "default": 100,
+  "range": "0 ~ 10000",
+  "section": "town"
+ },
+ {
+  "id": "town.guildOutpostSpacingSameKind",
+  "names": {
+   "ru": "Мин. расстояние между аванпостами одной гильдии",
+   "en": "Min. distance between guild outposts of one kind"
+  },
+  "default": 300,
+  "range": "0 ~ 10000",
+  "section": "town"
+ },
+ {
+  "id": "town.starterGuilds",
+  "names": {
+   "ru": "Стартовые гильдии в новом мире",
+   "en": "Starter guilds on a new world"
+  },
+  "default": true,
+  "section": "town"
+ },
+ {
+  "id": "trade.dailyBudgetByRank",
+  "names": {
+   "ru": "Дневной бюджет торговли по рангам",
+   "en": "Daily trade budget by rank"
+  },
+  "default": "[2000, 5000, 12000, 25000, 50000, 100000]",
+  "section": "trade"
+ },
+ {
+  "id": "trade.demandMaxPercent",
+  "names": {
+   "ru": "Максимальный спрос дня, %",
+   "en": "Highest daily demand, %"
+  },
+  "default": 25,
+  "range": "0 ~ 100",
+  "section": "trade"
+ },
+ {
+  "id": "trade.demandMinPercent",
+  "names": {
+   "ru": "Минимальный спрос дня, %",
+   "en": "Lowest daily demand, %"
+  },
+  "default": -25,
+  "range": "-50 ~ 0",
+  "section": "trade"
+ },
+ {
+  "id": "trade.demandNeutralChance",
+  "names": {
+   "ru": "Шанс неизменного спроса",
+   "en": "Chance of unchanged demand"
+  },
+  "default": 0.2,
+  "range": "0.0 ~ 1.0",
+  "section": "trade"
+ },
+ {
+  "id": "trade.demandRareFactor",
+  "names": {
+   "ru": "Доля спроса у редких трофеев",
+   "en": "Demand share of rare trophies"
+  },
+  "default": 0.5,
+  "range": "0.0 ~ 1.0",
+  "section": "trade"
+ },
+ {
+  "id": "trade.remoteSalePercent",
+  "names": {
+   "ru": "Доля удалённой продажи, %",
+   "en": "Remote sale share, %"
+  },
+  "default": 67,
+  "range": "1 ~ 100",
+  "section": "trade"
+ },
+ {
+  "id": "trade.remoteTradePrice",
+  "names": {
+   "ru": "Цена услуги удалённой торговли",
+   "en": "Remote trade service price"
+  },
+  "default": 25000,
+  "range": "0 ~ 10000000",
+  "section": "trade"
+ },
+ {
+  "id": "trial.trialGradeShares",
+  "names": {
+   "ru": "Доля очков для оценок C, B, A, S",
+   "en": "Share of points for grades C, B, A, S"
+  },
+  "default": "[0.2, 0.4, 0.65, 0.85]",
+  "section": "trial"
+ },
+ {
+  "id": "trial.trialPoints",
+  "names": {
+   "ru": "Очки испытания (обычный, элита, мини-босс, босс, полная зачистка, быстрая зачистка)",
+   "en": "Trial points (normal, elite, mini-boss, boss, full clear, fast clear)"
+  },
+  "default": "[10, 25, 60, 200, 100, 60]",
+  "section": "trial"
+ },
+ {
+  "id": "warrior.bossArmorReductionShare",
+  "names": {
+   "ru": "Доля Разрушителя защиты на боссах",
+   "en": "Guard Breaker share on bosses"
+  },
+  "default": 0.5,
+  "range": "0.0 ~ 1.0",
+  "section": "warrior"
+ },
+ {
+  "id": "warrior.buffDurationMultiplier",
+  "names": {
+   "ru": "Длительность эффектов воина",
+   "en": "Warrior buff and debuff duration"
+  },
+  "default": 1,
+  "range": "0.1 ~ 5.0",
+  "section": "warrior"
+ },
+ {
+  "id": "warrior.cooldownMultiplier",
+  "names": {
+   "ru": "Перезарядка умений воина",
+   "en": "Warrior cooldowns"
+  },
+  "default": 1,
+  "range": "0.1 ~ 5.0",
+  "section": "warrior"
+ },
+ {
+  "id": "warrior.manaMultiplier",
+  "names": {
+   "ru": "Стоимость маны воина",
+   "en": "Warrior mana costs"
+  },
+  "default": 1,
+  "range": "0.0 ~ 5.0",
+  "section": "warrior"
+ },
+ {
+  "id": "warrior.passiveBonusMultiplier",
+  "names": {
+   "ru": "Бонусы пассивок воина",
+   "en": "Warrior passive bonuses"
+  },
+  "default": 1,
+  "range": "0.0 ~ 3.0",
+  "section": "warrior"
+ },
+ {
+  "id": "warrior.penetrationMultiplier",
+  "names": {
+   "ru": "Пробивание брони воина",
+   "en": "Warrior armor penetration"
+  },
+  "default": 1,
+  "range": "0.0 ~ 3.0",
+  "section": "warrior"
+ },
+ {
+  "id": "warrior.radiusMultiplier",
+  "names": {
+   "ru": "Радиусы и дальность воина",
+   "en": "Warrior radii and ranges"
+  },
+  "default": 1,
+  "range": "0.25 ~ 3.0",
+  "section": "warrior"
+ },
+ {
+  "id": "warrior.skillDamageMultiplier",
+  "names": {
+   "ru": "Урон умений воина",
+   "en": "Warrior skill damage"
+  },
+  "default": 1,
+  "range": "0.1 ~ 5.0",
+  "section": "warrior"
+ },
+ {
+  "id": "world.dayLengthMultiplier",
+  "names": {
+   "ru": "Множитель длины дня",
+   "en": "Day length multiplier"
+  },
+  "default": 2,
+  "range": "1 ~ 8",
+  "section": "world"
+ },
+ {
+  "id": "world.landmarkWakeLead",
+  "names": {
+   "ru": "Опережение пробуждения стражей построек",
+   "en": "Landmark guard wake lead"
+  },
+  "default": 12,
+  "range": "0 ~ 64",
+  "section": "world"
+ },
+ {
+  "id": "world.nearbyLevelRadius",
+  "names": {
+   "ru": "Радиус учёта охотников для уровня монстров",
+   "en": "Radius of hunters counted for monster levels"
+  },
+  "default": 64,
+  "range": "16 ~ 256",
+  "section": "world"
+ },
+ {
+  "id": "world.openWorldLevelsAbove",
+  "names": {
+   "ru": "Уровень монстров мира выше охотников (макс.)",
+   "en": "Open-world monster levels above hunters (max)"
+  },
+  "default": 5,
+  "range": "0 ~ 1000",
+  "section": "world"
+ },
+ {
+  "id": "world.structureWakeRadius",
+  "names": {
+   "ru": "Радиус пробуждения стражей структур",
+   "en": "Structure guard wake-up radius"
+  },
+  "default": 40,
+  "range": "8 ~ 128",
+  "section": "world"
+ }
+]

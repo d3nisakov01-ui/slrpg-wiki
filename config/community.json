@@ -1,0 +1,12 @@
+{
+  "projectName": "Solo Leveling RPG",
+  "locales": ["ru", "en"],
+  "fallbackLocale": "en",
+  "siteOrigin": "https://d3nisakov01-ui.github.io",
+  "basePath": "/slrpg-wiki",
+  "curseForge": "https://www.curseforge.com/minecraft/mc-mods/solo-leveling-rpg",
+  "discordInvite": null,
+  "telegramChannel": null,
+  "telegramBot": null,
+  "youtube": null
+}

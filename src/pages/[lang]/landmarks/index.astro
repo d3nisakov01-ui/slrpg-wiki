@@ -1,0 +1,11 @@
+---
+import Tile from '~/components/Tile.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { byName, landmarks, monsterById } from '~/lib/data';
+import { langPaths, pick, type Lang } from '~/lib/i18n';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+---
+<Wiki lang={lang} path="landmarks" title={t('Достопримечательности', 'Landmarks')} description={t('Крупные охраняемые места обычного мира: стражи, элита и добыча.', 'Large guarded places of the Overworld: guards, elites and loot.')} group="progress" related={[{ path: 'guide/structures', label: t('Малые постройки', 'Small structures') }, { path: 'guide/world', label: t('Мир', 'World') }]}>
+  <ul class="grid">{byName(lang, landmarks).map((l) => <Tile lang={lang} path={`landmarks/${l.slug}`} label={l.names[lang]} meta={t(`Опасность ${l.danger}`, `Danger ${l.danger}`)} icon={monsterById(l.boss ?? l.elite ?? l.guards[0])?.icon} />)}</ul>
+</Wiki>

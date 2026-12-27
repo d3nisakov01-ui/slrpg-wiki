@@ -1,0 +1,14 @@
+---
+import Wiki from '~/layouts/Wiki.astro';
+import issues from '~/data/editorial/known-issues.json';
+import { langPaths, pick, type Lang } from '~/lib/i18n';
+import { url } from '~/lib/site';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+const STATUS: Record<string, string> = { open: t('Не исправлено', 'Not fixed'), planned: t('Исправление запланировано', 'Fix planned'), fixed: t('Исправлено', 'Fixed') };
+---
+<Wiki lang={lang} path="help/known-issues" title={t('Известные ошибки', 'Known issues')} description={t('Ошибки, о которых разработчик уже знает, с версиями и обходными путями.', 'Issues the developer already knows about, with versions and workarounds.')} group="help" related={[{ path: 'help/report', label: t('Сообщить об ошибке', 'Report a bug') }, { path: 'help/faq', label: t('Частые вопросы', 'FAQ') }]}>
+  <p>{t('Прежде чем писать об ошибке, проверьте этот список.', 'Check this list before reporting a bug.')}</p>
+  {issues.map((i) => <section><h2 id={i.id}>{i.title[lang]}</h2><ul class="badges"><li class="badge">{STATUS[i.status]}</li><li class="badge">{t('Замечено в', 'Seen in')} {i.since}</li>{i.fixed && <li class="badge">{t('Исправлено в', 'Fixed in')} {i.fixed}</li>}</ul><p>{i.text[lang]}</p>{i.workaround && <p><strong>{t('Что делать.', 'Workaround.')}</strong> {i.workaround[lang]}</p>}</section>)}
+  <p class="actions"><a class="btn" href={url(lang, 'help/report')}>{t('Моей ошибки здесь нет', 'My issue is not listed')}</a></p>
+</Wiki>

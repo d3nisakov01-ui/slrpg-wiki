@@ -1,0 +1,218 @@
+[
+ {
+  "id": "combat_mode",
+  "names": {
+   "ru": "Боевой режим",
+   "en": "Combat mode"
+  },
+  "key": "R"
+ },
+ {
+  "id": "dodge",
+  "names": {
+   "ru": "Уклонение; удерживать - кувырок (режим боя, тратит выносливость)",
+   "en": "Dodge; hold to roll (combat mode, costs stamina)"
+  },
+  "key": "Z"
+ },
+ {
+  "id": "extract",
+  "names": {
+   "ru": "Извлечь тень",
+   "en": "Extract shadow"
+  },
+  "key": "B"
+ },
+ {
+  "id": "quest_book",
+  "names": {
+   "ru": "Книга заданий",
+   "en": "Quest book"
+  },
+  "key": "O"
+ },
+ {
+  "id": "quests",
+  "names": {
+   "ru": "Задания",
+   "en": "Quests"
+  },
+  "key": "I"
+ },
+ {
+  "id": "roll",
+  "names": {
+   "ru": "Боевой кувырок (режим боя, тратит выносливость)",
+   "en": "Combat roll (combat mode, costs stamina)"
+  },
+  "key": "C"
+ },
+ {
+  "id": "shadow_attack",
+  "names": {
+   "ru": "Тени: атаковать цель",
+   "en": "Shadows: attack target"
+  },
+  "key": "H"
+ },
+ {
+  "id": "shadows",
+  "names": {
+   "ru": "Армия теней",
+   "en": "Shadow army"
+  },
+  "key": "U"
+ },
+ {
+  "id": "skill_1",
+  "names": {
+   "ru": "Навык, слот 1",
+   "en": "Skill slot 1"
+  },
+  "key": "1"
+ },
+ {
+  "id": "skill_10",
+  "names": {
+   "ru": "Слот навыка 10",
+   "en": "Skill slot 10"
+  },
+  "key": "0"
+ },
+ {
+  "id": "skill_2",
+  "names": {
+   "ru": "Навык, слот 2",
+   "en": "Skill slot 2"
+  },
+  "key": "2"
+ },
+ {
+  "id": "skill_3",
+  "names": {
+   "ru": "Навык, слот 3",
+   "en": "Skill slot 3"
+  },
+  "key": "3"
+ },
+ {
+  "id": "skill_4",
+  "names": {
+   "ru": "Навык, слот 4",
+   "en": "Skill slot 4"
+  },
+  "key": "4"
+ },
+ {
+  "id": "skill_5",
+  "names": {
+   "ru": "Навык, слот 5",
+   "en": "Skill slot 5"
+  },
+  "key": "5"
+ },
+ {
+  "id": "skill_6",
+  "names": {
+   "ru": "Слот навыка 6",
+   "en": "Skill slot 6"
+  },
+  "key": "6"
+ },
+ {
+  "id": "skill_7",
+  "names": {
+   "ru": "Слот навыка 7",
+   "en": "Skill slot 7"
+  },
+  "key": "7"
+ },
+ {
+  "id": "skill_8",
+  "names": {
+   "ru": "Слот навыка 8",
+   "en": "Skill slot 8"
+  },
+  "key": "8"
+ },
+ {
+  "id": "skill_9",
+  "names": {
+   "ru": "Слот навыка 9",
+   "en": "Skill slot 9"
+  },
+  "key": "9"
+ },
+ {
+  "id": "skill_page",
+  "names": {
+   "ru": "Следующий набор навыков",
+   "en": "Next skill set"
+  },
+  "key": "X"
+ },
+ {
+  "id": "skill_wheel",
+  "names": {
+   "ru": "Круговая панель навыков (удерживать)",
+   "en": "Skill wheel (hold)"
+  },
+  "key": "Left Alt"
+ },
+ {
+  "id": "skills",
+  "names": {
+   "ru": "Навыки",
+   "en": "Skills"
+  },
+  "key": "J"
+ },
+ {
+  "id": "status",
+  "names": {
+   "ru": "Окно статуса",
+   "en": "Status window"
+  },
+  "key": "K"
+ },
+ {
+  "id": "summon",
+  "names": {
+   "ru": "Призвать / отозвать тени",
+   "en": "Summon / dismiss shadows"
+  },
+  "key": "N"
+ },
+ {
+  "id": "system_storage",
+  "names": {
+   "ru": "Инвентарь Системы",
+   "en": "System inventory"
+  },
+  "key": "P"
+ },
+ {
+  "id": "target_lock",
+  "names": {
+   "ru": "Захват цели (режим боя)",
+   "en": "Lock on target (combat mode)"
+  },
+  "key": "V"
+ },
+ {
+  "id": "target_next",
+  "names": {
+   "ru": "Следующая цель (режим боя)",
+   "en": "Next target (combat mode)"
+  },
+  "key": "G"
+ },
+ {
+  "id": "trophy_bag",
+  "names": {
+   "ru": "Сумка охотника",
+   "en": "Hunter's bag"
+  },
+  "key": "Y"
+ }
+]

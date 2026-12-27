@@ -1,0 +1,51 @@
+---
+import Badges from '~/components/Badges.astro';
+import Drops from '~/components/Drops.astro';
+import Note from '~/components/Note.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { noteFor } from '~/lib/articles';
+import { landmarkById, gateById, monsters, tower, type Monster } from '~/lib/data';
+import { cut, gateMeta, monsterMeta, monsterRanks } from '~/lib/entity';
+import { ARCHETYPE, ATTRIBUTE, EFFECT, LANGS, num, percent, pick, RANK, SHAPE, type Lang } from '~/lib/i18n';
+import { asset, url } from '~/lib/site';
+export const getStaticPaths = () => LANGS.flatMap((lang) => monsters.map((m) => ({ params: { lang, slug: m.slug }, props: { m } })));
+const lang = Astro.params.lang as Lang; const t = pick(lang); const { m } = Astro.props as { m: Monster };
+const boss = m.kind === 'boss'; const sec = t('с', 's');
+const ROLE: Record<string, string> = { boss: t('босс', 'boss'), miniboss: t('мини-босс', 'mini-boss'), mob: t('монстр', 'monster') };
+const gates = m.gates.map((g) => ({ role: g.role, gate: gateById(g.gate)! })).filter((g) => g.gate);
+const floors = tower.filter((f) => f.boss === m.id).map((f) => f.floor).concat(m.towerFloors).filter((v, i, a) => a.indexOf(v) === i);
+// Подсказки считаются из чисел мода, а не придумываются.
+const worst = [...m.attacks].sort((a, b) => b.damage * b.blows - a.damage * a.blows)[0]; const open = [...m.attacks].sort((a, b) => b.recovery - a.recovery)[0]; const fast = [...m.attacks].sort((a, b) => a.windup - b.windup)[0];
+const tips = m.attacks.length > 1 ? [
+  worst && t(`Опаснее всего «${worst.names.ru}»: ${num(lang, worst.damage * worst.blows)}× силы атаки${worst.blows > 1 ? ` за ${worst.blows} удара(ов)` : ''}. От начала замаха до удара ${num(lang, worst.windup)} с.`, `The most dangerous attack is “${worst.names.en}”: ${num(lang, worst.damage * worst.blows)}× attack damage${worst.blows > 1 ? ` over ${worst.blows} hits` : ''}. It lands ${num(lang, worst.windup)} s after the wind-up starts.`),
+  open && t(`Самое длинное окно для ответа после «${open.names.ru}»: ${num(lang, open.recovery)} с.`, `The longest opening comes after “${open.names.en}”: ${num(lang, open.recovery)} s.`),
+  fast && fast !== worst && t(`Меньше всего времени на реакцию даёт «${fast.names.ru}»: ${num(lang, fast.windup)} с.`, `“${fast.names.en}” gives the least time to react: ${num(lang, fast.windup)} s.`),
+].filter((x): x is string => !!x) : [];
+const named = m.attacks.some((a) => a.nameFrom === 'wiki'); const phases = m.phases.filter((p) => p.phase > 1);
+const toc = [{ id: 'facts', label: t('Характеристики', 'Stats') }, ...(m.attacks.length ? [{ id: 'attacks', label: t('Атаки', 'Attacks') }] : []), ...(tips.length || noteFor('monster', m.id, lang) ? [{ id: 'tactics', label: t('Тактика', 'Tactics') }] : []), { id: 'where', label: t('Где встретить', 'Where to find') }, { id: 'drops', label: t('Добыча', 'Drops') }];
+const same = monsters.filter((x) => x !== m && x.gates.some((g) => m.gates.some((h) => h.gate === g.gate))).slice(0, 6);
+---
+<Wiki lang={lang} path={`bestiary/${m.slug}`} title={m.names[lang]} description={cut(`${m.names[lang]}: ${monsterMeta(lang, m).toLowerCase()}. ${gates.length ? `${t('Встречается', 'Found in')}: ${gates.map((g) => g.gate.names[lang]).join(', ')}.` : ''} ${m.attacks.length ? `${t('Атаки', 'Attacks')}: ${m.attacks.map((a) => a.names[lang]).join(', ')}.` : ''}`)} group="bestiary" toc={toc} image={m.image ?? undefined} category={boss ? t('Босс', 'Boss') : t('Монстр', 'Monster')} keywords={`${m.names.ru}, ${m.names.en}, ${m.id}`} related={[{ path: 'guide/monsters', label: t('Как читать атаки', 'How to read attacks') }, ...same.map((x) => ({ path: `bestiary/${x.slug}`, label: x.names[lang] }))]}>
+  <div class="beast"><div>
+    <Badges lang={lang} list={[boss ? t('Босс', 'Boss') : t('Монстр', 'Monster'), ARCHETYPE[m.archetype]?.[lang], ...monsterRanks(m).map((r) => t(`Врата ранга ${RANK[r]}`, `Rank ${RANK[r]} gates`))]} />
+    <h2 id="facts">{t('Характеристики', 'Stats')}</h2>
+    <dl class="facts">{Object.entries(m.attributes).filter(([k]) => ATTRIBUTE[k]).map(([k, v]) => <div><dt>{ATTRIBUTE[k]![lang]}</dt><dd>{num(lang, v)}</dd></div>)}<div><dt>{t('Рост', 'Height')}</dt><dd>{num(lang, m.size.height, 1)} {t('бл.', 'blocks')}</dd></div></dl>
+    <p>{t('Это базовые числа до уровня. С уровнем и редкостью монстра растут здоровье, атака и броня.', 'These are base numbers before level. Health, attack and armor grow with the monster level and rarity.')}</p>
+    {phases.length > 0 && <><h3>{t('Фазы', 'Phases')}</h3><ul>{phases.map((p) => <li>{t(`Фаза ${p.phase}`, `Phase ${p.phase}`)}{p.health !== null && t(`: при ${percent(lang, p.health)} здоровья`, `: at ${percent(lang, p.health)} health`)}{p.line && <>. {p.line[lang]}</>}</li>)}</ul></>}
+  </div>{m.image && <div class="beast-pic"><img src={asset(m.image)} width="560" height="560" alt={t(`Модель: ${m.names.ru}`, `Model: ${m.names.en}`)} fetchpriority="high" /></div>}</div>
+  {m.attacks.length > 0 && <><h2 id="attacks">{t('Атаки', 'Attacks')}</h2>
+  <div class="table" tabindex="0" role="region" aria-label={t('Атаки', 'Attacks')}><table><thead><tr><th>{t('Атака', 'Attack')}</th>{phases.length > 0 && <th class="n">{t('Фаза', 'Phase')}</th>}<th class="n">{t('Замах', 'Wind-up')}</th><th class="n">{t('Окно после', 'Opening after')}</th><th class="n">{t('Перезарядка', 'Cooldown')}</th><th class="n">{t('Урон', 'Damage')}</th><th class="n">{t('Дальность', 'Range')}</th></tr></thead><tbody>
+    {m.attacks.map((a) => { const extra = [a.shapes.map((s) => SHAPE[s]?.[lang] ?? s).join(', '), a.effect && (EFFECT[a.effect]?.[lang] ?? a.effect), a.hint?.[lang]].filter(Boolean).join('; '); return <tr><th scope="row">{a.names[lang]}{extra && <small>{extra}</small>}</th>{phases.length > 0 && <td class="n">{a.phase}</td>}<td class="n">{num(lang, a.windup)} {sec}</td><td class="n">{num(lang, a.recovery)} {sec}</td><td class="n">{a.cooldown ? `${num(lang, a.cooldown)} ${sec}` : '—'}</td><td class="n">{num(lang, a.damage)}×{a.blows > 1 && ` ×${a.blows}`}</td><td class="n">{a.range ? num(lang, a.range, 1) : '—'}</td></tr>; })}
+  </tbody></table></div>
+  <p>{t('Урон указан как множитель силы атаки. Замах: время от предупреждения до удара.', 'Damage is a multiplier of attack damage. Wind-up is the time from the warning to the hit.')} {named && t('Названия атак дала вики: в моде у них есть только технические имена.', 'Attack names were given by the wiki: the mod itself only has technical names.')}</p></>}
+  {(tips.length > 0 || noteFor('monster', m.id, lang)) && <><h2 id="tactics">{t('Тактика', 'Tactics')}</h2><p>{t('Выводы из чисел таблицы выше.', 'Conclusions from the numbers in the table above.')}</p><ul>{tips.map((x) => <li>{x}</li>)}</ul></>}
+  <Note lang={lang} kind="monster" id={m.id} heading={t('Советы вики', 'Wiki tips')} anchor="tips" />
+  <h2 id="where">{t('Где встретить', 'Where to find')}</h2>
+  {gates.length + floors.length + m.landmarks.length === 0 && <p>{boss ? t('Этот босс не живёт в обычных вратах: он встречается в кампании.', 'This boss does not live in regular gates: it appears in the campaign.') : t('Этот монстр не привязан к вратам и встречается в событиях или кампании.', 'This monster is not tied to gates and appears in events or the campaign.')} <a href={url(lang, 'quests')}>{t('Задания', 'Quests')}</a></p>}
+  {gates.length > 0 && <ul>{gates.map(({ gate, role }) => <li><a href={url(lang, `gates/${gate.slug}`)}>{gate.names[lang]}</a> ({ROLE[role] ?? role}). {gateMeta(lang, gate)}</li>)}</ul>}
+  {m.landmarks.length > 0 && <p>{t('Достопримечательности', 'Landmarks')}: {m.landmarks.map((id, i) => <>{i > 0 && ', '}<a href={url(lang, `landmarks/${landmarkById(id)!.slug}`)}>{landmarkById(id)!.names[lang]}</a></>)}</p>}
+  {floors.length > 0 && <p><a href={url(lang, 'progress/tower')}>{t('Башня', 'The Tower')}</a>: {t('этажи', 'floors')} {floors.join(', ')}</p>}
+  <h2 id="drops">{t('Добыча', 'Drops')}</h2>
+  {m.drops.length > 0 ? <Drops lang={lang} drops={m.drops} /> : <p>{t('Личной добычи нет.', 'No personal drops.')}</p>}
+  {gates.length > 0 && (boss ? <p>{t('Как босс врат также роняет 3–5 трофеев, 3–5 кристаллов ранга врат, ядро и останки. Снаряжение около вашего уровня падает всегда.', 'As a gate boss it also drops 3–5 trophies, 3–5 crystals of the gate rank, a core and remains. A piece of gear close to your level always drops.')}</p> : <p>{t('Во вратах любой монстр может уронить кристалл маны ранга врат (25 %), останки (8 %), ядро (3 %) и снаряжение (5 %).', 'In gates any monster can drop a mana crystal of the gate rank (25%), remains (8%), a core (3%) and gear (5%).')}</p>)}
+</Wiki>

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "0.40.0",
+  "status": "published",
+  "type": "release",
+  "version": "0.40.0",
+  "publishedAt": "2026-12-07T12:00:00Z",
+  "minecraft": "1.21.1",
+  "loader": "NeoForge",
+  "loaderVersion": null,
+  "curseForgeFileUrl": "https://www.curseforge.com/minecraft/mc-mods/solo-leveling-rpg/files/10110258",
+  "cover": null,
+  "relatedWikiIds": [],
+  "translations": {
+    "ru": {
+      "title": "Выпуск на CurseForge",
+      "summary": "Подробный список изменений для этой версии не публиковался.",
+      "added": [],
+      "changed": [],
+      "fixed": [],
+      "knownIssues": [],
+      "upgradeNotes": []
+    },
+    "en": {
+      "title": "Release on CurseForge",
+      "summary": "No detailed list of changes was published for this version.",
+      "added": [],
+      "changed": [],
+      "fixed": [],
+      "knownIssues": [],
+      "upgradeNotes": []
+    }
+  }
+}

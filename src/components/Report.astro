@@ -1,0 +1,19 @@
+---
+import Glyph from '~/components/Glyph.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { meta } from '~/lib/data';
+import { pick, type Lang } from '~/lib/i18n';
+import { links } from '~/lib/site';
+interface Props { lang: Lang; kind: 'bug' | 'idea' }
+const { lang, kind } = Astro.props; const t = pick(lang); const bug = kind === 'bug';
+const template = bug
+  ? t(`Версия мода: ${meta.version}\nMinecraft и NeoForge: ${meta.minecraft}, 21.1.\nОдиночная игра или сервер: \nКласс и уровень: \nЧто я делал: \nЧто ожидал увидеть: \nЧто произошло: \nПовторяется ли ошибка: \nДругие моды: `, `Mod version: ${meta.version}\nMinecraft and NeoForge: ${meta.minecraft}, 21.1.\nSingle player or server: \nClass and level: \nWhat I was doing: \nWhat I expected: \nWhat happened: \nDoes it happen again: \nOther mods: `)
+  : t('Что предлагаю: \nКакую проблему это решает: \nКак это могло бы работать: \nПример из игры или другого мода: ', 'What I suggest: \nWhat problem it solves: \nHow it could work: \nExample from the game or another mod: ');
+---
+<Wiki lang={lang} path={bug ? 'help/report' : 'help/suggest'} title={bug ? t('Сообщить об ошибке', 'Report a bug') : t('Предложить идею', 'Suggest an idea')} description={bug ? t('Что написать, чтобы ошибку нашли и исправили.', 'What to write so the bug can be found and fixed.') : t('Как описать идею для мода.', 'How to describe an idea for the mod.')} group="help" related={[{ path: 'help/known-issues', label: t('Известные ошибки', 'Known issues') }, { path: 'help/faq', label: t('Частые вопросы', 'FAQ') }]}>
+  <p>{bug ? t('Скопируйте шаблон, заполните его и отправьте по одной из ссылок ниже. Чем точнее шаги, тем быстрее ошибку повторят.', 'Copy the template, fill it in and send it through one of the links below. Precise steps make the bug easier to reproduce.') : t('Скопируйте шаблон, заполните его и отправьте по одной из ссылок ниже.', 'Copy the template, fill it in and send it through one of the links below.')}</p>
+  <div class="template"><pre id="template" data-page-label={t('Страница вики: ', 'Wiki page: ')}>{template}</pre></div>
+  <p class="actions"><button type="button" class="btn ghost" data-copy="template" data-done={t('Скопировано', 'Copied')} hidden><Glyph name="copy" /><span>{t('Скопировать шаблон', 'Copy the template')}</span></button><a class="btn" href={links.curseForge + '/comments'} rel="noopener">{t('Комментарии CurseForge', 'CurseForge comments')}<Glyph name="out" /></a>{links.discord && <a class="btn ghost" href={links.discord} rel="noopener">Discord</a>}{links.telegramBot && <a class="btn ghost" href={`${links.telegramBot}?start=${kind}`} data-bot={`${links.telegramBot}?start=${kind}`} rel="noopener">Telegram</a>}</p>
+  {bug && <><h2>{t('Где взять лог', 'Where to find the log')}</h2><p>{t('Файл', 'The file')} <code>logs/latest.log</code> {t('лежит в папке игры. После вылета рядом появляется папка', 'is in the game folder. After a crash there is also a')} <code>crash-reports</code>{t('.', ' folder.')}</p></>}
+  <p class="note"><strong>{t('Не публикуйте личные данные.', 'Do not share personal data.')}</strong> {t('В логе может быть имя пользователя компьютера и адрес сервера. Просмотрите файл и уберите лишнее. Пароли и коды входа никому не нужны.', 'A log may contain your computer user name and the server address. Look through the file and remove them. Nobody needs your passwords or login codes.')}</p>
+</Wiki>

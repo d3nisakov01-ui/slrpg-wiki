@@ -1,0 +1,9 @@
+---
+/** Ссылка на игровой объект с иконкой. Нет страницы: обычный текст. */
+import type { Lang } from '~/lib/i18n';
+import { resolve } from '~/lib/entity';
+import { asset, url } from '~/lib/site';
+interface Props { lang: Lang; id?: string | null; label?: string; icon?: boolean }
+const { lang, id, label, icon = true } = Astro.props; const e = id ? resolve(id) : null; const pix = e?.icon && !e.icon.includes('/monster/');
+---
+{e ? <a class="ref" href={url(lang, e.path)}>{icon && e.icon && <img src={asset(e.icon)} alt="" width="32" height="32" loading="lazy" class:list={{ pix }} />}<span>{label ?? e.label[lang]}</span></a> : <span>{label}</span>}

@@ -1,0 +1,3052 @@
+[
+ {
+  "id": "army_guilds",
+  "names": {
+   "ru": "Тени и гильдии",
+   "en": "Shadows & guilds"
+  },
+  "blocks": [
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Армия теней (профессия Некромант)",
+     "en": "Shadow army (Necromancer profession)"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Извлекать тени может только Некромант: посмотрите на свежий труп и нажмите B. Призывайте их клавишей N или во вкладке «Армия». Тени растут в уровне и ранге.",
+     "en": "Only a Necromancer can extract shadows: look at a fresh corpse and press B. Summon them with N or in the Army tab. Shadows grow in level and grade."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Тени боссов",
+     "en": "Shadows of bosses"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Павший босс даёт одну попытку, и его душа покоряется один раз из ста, какой бы у вас ни был уровень. Такая тень отмечена короной и словом «Босс» в армии и над головой.",
+     "en": "A fallen boss gives one attempt, and its soul submits once in a hundred times, whatever your level. Such a shadow is marked with a crown and the word Boss in the army and over its head."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Поведение теней",
+     "en": "Shadow behaviour"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Во вкладке «Армия» выберите стойку: пассивные (не атакуют), нейтральные (защищают вас) или агрессивные (еще и охотятся). Режим «одна цель» направляет всех на одного врага, «разные цели» распределяет их. Можно разрешить им драться с враждебными игроками. Вас и вашу гильдию они не трогают.",
+     "en": "In the Army tab choose a stance: passive (never attack), neutral (defend you) or aggressive (also hunt). One target makes all shadows attack one enemy; spread splits them up. You can allow them to fight hostile players. They never touch you or your guild."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Гильдии",
+     "en": "Guilds"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Оснуйте гильдию во вкладке «Гильдия» и приглашайте охотников по имени. Члены гильдии - союзники: не наносят урон друг другу, их теням и питомцам, а навыки поддержки (лечение, щиты, усиления) действуют на них.",
+     "en": "Found a guild in the Guild tab and invite other hunters by name. Guild members are allies: they cannot hurt each other or each other's shadows and pets, and support skills (healing, shields, buffs) affect them."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Группы во вратах",
+     "en": "Groups in gates"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Все внутри одних врат поровну делят опыт и золото за убийства и награду за зачистку. Добыча делится по вкладу, поэтому целители и танки получают справедливую долю.",
+     "en": "Everyone inside the same gate shares experience and gold from kills and the clear reward equally. Loot is split by contribution, so healers and tanks are rewarded fairly."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Хранилище теней",
+     "en": "Shadow vault"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Павшая призванная тень сразу восстаёт снова, пока у вас хватает маны; без маны она возвращается в хранилище. «Призвать лучших» вызывает сильнейшие тени в пределах лимита и заменяет слабых, не тратя ману на уже призванных. Тени можно назвать кнопкой с карандашом.",
+     "en": "A summoned shadow that falls rises again at once while you have the mana for it; without mana it returns to the vault. \"Summon best\" calls your strongest shadows up to the limit and swaps out weaker ones without wasting mana on those already out. Shadows can be named with the pencil button."
+    }
+   }
+  ]
+ },
+ {
+  "id": "basics",
+  "names": {
+   "ru": "Первые шаги",
+   "en": "First steps"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "hunter_handbook",
+     "gate_locator",
+     "gate_gauge",
+     "gate_key",
+     "magic_stone"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Система",
+     "en": "The System"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Вы избраны. Вскоре после первых шагов Система предложит Пробуждение. Примите его, чтобы стать охотником.",
+     "en": "You have been chosen. Shortly after your first steps the System offers you the Awakening. Accept it to become a hunter."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Клавиши",
+     "en": "Keys"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "K - окно Системы (статус, навыки, класс, задания, врата, армия, магазин, приборы, гильдия).",
+     "en": "K - System window (status, skills, class, quests, gates, army, shop, devices, guild)."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "I - задания, J - навыки, U - армия теней.",
+     "en": "I - quests, J - skills, U - shadow army."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "R - боевой режим: навыки работают только когда он включён (красная рамка «БОЙ» вокруг панели навыков). В боевом режиме клавиши 1-0 применяют десять быстрых слотов вместо смены слота хотбара или окон других модов. X - переключиться на следующий из трёх наборов.",
+     "en": "R - combat mode: skills work only while it is on (a red COMBAT frame around the skill bar). In combat mode the keys 1-0 cast the ten quick slots instead of switching hotbar slots or opening other mods' windows. X - switch to the next of three skill sets."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Зажмите левый Alt - колесо навыков с десятью слотами активного набора: наведите и отпустите (тоже в боевом режиме).",
+     "en": "Hold Left Alt - skill wheel with the ten slots of the active set: point at a skill and release to cast (combat mode too)."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Все клавиши меняются в Настройки > Управление или из окна навыков.",
+     "en": "All keys can be changed in Options > Controls or from the Skills window."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Куда идти",
+     "en": "Where to go"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Ассоциация охотников стоит к западу от точки появления мира, Торговая гильдия - к востоку. Их филиалы разбросаны по миру: исследуйте, чтобы найти.",
+     "en": "The Hunter Association stands west of the world spawn, the Trade Guild east of it. More of both are scattered over the world: explore to find them."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Пройдите проверку в Ассоциации, чтобы получить ранг и класс.",
+     "en": "Take the Association test to get your rank and class."
+    }
+   }
+  ]
+ },
+ {
+  "id": "combat",
+  "names": {
+   "ru": "Бой и навыки",
+   "en": "Combat and Skills"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "skill_rune",
+     "tome_of_mastery",
+     "mana_potion",
+     "greater_mana_potion",
+     "arcane_tonic",
+     "mana_surge_potion"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Боевой режим",
+     "en": "Combat mode"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "R переключает боевой режим. Навыки применяются только когда он включён: вокруг панели навыков красная рамка «БОЙ». В боевом режиме клавиши навыков (по умолчанию 1-0) применяют десять быстрых слотов активного набора и больше ничего не делают - предмет в руке не меняется, окна других модов на тех же клавишах не открываются. Выключите режим - клавиши работают как обычно. Колесо (левый Alt) показывает те же десять слотов.",
+     "en": "Press R to switch combat mode. Skills can be cast only while it is on: a red COMBAT frame surrounds the skill bar. In combat mode the skill keys (1-0 by default) cast the ten quick slots of the active set and do nothing else - the held item stays and other mods' windows on the same keys do not open. Turn it off and the keys work as usual. The wheel (Left Alt) shows the same ten slots."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Дальность атаки",
+     "en": "Attack reach"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Дальность удара - 3 блока. Ловкость добавляет до +1,5 блока; двуручные мечи, молоты и трезубец +1, посохи, боевые молоты и булава +0,5; кинжалы -0,5 (нужно подойти вплотную). Окно статуса показывает вашу дальность. Доводка в ближнем бою: если вы бьёте рядом с монстром (прицел чуть в стороне, даже на блоке за ним), удар попадает в ближайшего к прицелу монстра в пределах дальности.",
+     "en": "Melee reach is 3 blocks. Agility adds up to +1.5 blocks; greatswords, mauls and tridents +1, staffs, war hammers and the mace +0.5; daggers -0.5 (you must get close). The Status window shows your reach. Melee aim assist: if you swing next to a monster (the crosshair just beside it, even on a block behind it), the hit lands on the monster nearest to the crosshair within reach."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Прицел",
+     "en": "Aiming"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Навыки с целью используют доводку: если прицел немного в стороне, они берут врага, ближайшего к нему (вблизи конус шире). Стены по-прежнему мешают. Навыки по точке (Метеор, Ядовитая колба) падают на врага в прицеле, иначе туда, куда вы смотрите.",
+     "en": "Skills that need a target use aim assist: if the crosshair is slightly off, they take the enemy closest to it (a wider cone up close). Walls still block them. Area skills aimed at a point (Meteor, Toxic Flask) land on the aimed enemy, otherwise where you look."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Урон",
+     "en": "Damage"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждый навык показывает точные цифры в окне навыков. Физические навыки добавляют долю силы атаки (оружие, сила, свойства, Мощь); магические добавляют интеллект и умножаются на силу навыков; физические получают половину бонуса силы навыков. Оружие своего класса даёт +15%. Каждый уровень навыка добавляет 6%. Удары навыков могут быть критическими (шанс и урон крита от восприятия) и не ждут окна неуязвимости цели.",
+     "en": "Every skill shows its exact numbers in the Skills window. Physical skills add a share of your attack damage (weapon, Strength, affixes, Might); magic skills add Intelligence and are multiplied by skill power; physical skills get half of the skill power bonus. A weapon of your own class adds 15%. Each skill level adds 6%. Skill hits can crit (crit chance and crit damage from Perception) and are not slowed down by the target's hit cooldown."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Пробивание брони",
+     "en": "Armor penetration"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждый атакующий навык игнорирует часть брони и прочности брони цели: от 15% (Вихрь) до 60% (Град монет). Это важнее всего против сильных бронированных монстров высокого уровня.",
+     "en": "Each damaging skill ignores part of the target's armor and toughness: from 15% (Whirlwind) to 60% (Coin Barrage). It matters most against strong armored monsters of high levels."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Периодический урон",
+     "en": "Damage over time"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Кровотечение, горение, яд, шок и святой огонь бьют каждую секунду несколько секунд, игнорируют броню и засчитываются как ваши убийства. Их сила - доля удара, который их вызвал. Святой огонь наносит нежити двойной урон. Очищение снимает их с союзников.",
+     "en": "Bleeding, burning, poison, shock and holy fire deal damage every second for a few seconds, ignore armor and count as your kills. Their strength is a share of the hit that caused them. Holy fire deals double damage to the undead. Purify removes them from allies."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Ослабления",
+     "en": "Debuffs"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Оглушение: монстр не двигается и не наносит урон (боссы сбрасывают половину). Раскол брони: -10% брони за уровень. Уязвимость: +10% получаемого урона за уровень. Слабость: -12% урона врага за уровень.",
+     "en": "Stun: the monster cannot move or deal damage (bosses shrug off half of it). Sunder: -10% armor per level. Vulnerability: +10% damage taken per level. Weakness: -12% enemy damage per level."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Поддержка",
+     "en": "Support"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Лечение и щиты растут с интеллектом и силой навыков и дают долю максимального здоровья каждого союзника, поэтому полезны на любом уровне. Щиты танка растут с максимальным здоровьем и живучестью. Мощь: +10% силы атаки за уровень.",
+     "en": "Heals and shields grow with Intelligence and skill power and also give a share of each ally's max health, so they stay useful at any level. Tank shields grow with max health and Vitality. Might: +10% attack damage per level."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Здоровье",
+     "en": "Health"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждые 2 секунды восстанавливается 1% максимального здоровья + 0.02 за очко живучести, вне боя вдвое быстрее; яд и иссушение останавливают это. Еда больше не единственный источник здоровья.",
+     "en": "You regenerate 1% of max health + 0.02 per Vitality point every 2 seconds, twice as fast out of combat; poison and wither stop it. Food is no longer the only source of health."
+    }
+   }
+  ]
+ },
+ {
+  "id": "daily",
+  "names": {
+   "ru": "Ежедневка",
+   "en": "Daily quest"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "daily_box",
+     "healing_potion",
+     "mana_potion"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Ежедневное задание",
+     "en": "Daily quest"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждый игровой день Система дает задание: охота, добыча, путешествие. Прогресс виден в правом верхнем углу экрана.",
+     "en": "Every Minecraft day the System gives you a daily quest: hunt monsters, mine, travel. Its progress is shown at the top right of the screen."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Награда",
+     "en": "Reward"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Выполните его и выберите награду в окне заданий: Ящик Системы со случайной добычей, 2 очка характеристик или полное восстановление здоровья, голода и маны вместе с 1 очком таланта. Всего ежедневные задания дают не больше одного очка характеристик и одного очка таланта за каждый ваш уровень: когда предел достигнут, возьмите другую награду или вернитесь после нового уровня - награда подождёт.",
+     "en": "Complete it and choose a reward in the quest window: a System Box with random loot, 2 stat points, or a full restore of health, hunger and mana that also gives 1 talent point. Daily quests give at most one stat point and one talent point per hunter level in all: when the limit is reached, take another reward or come back after a level - the reward waits."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Зона наказания",
+     "en": "Penalty Zone"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Если день закончился, а задание не выполнено, Система отправит вас в Зону наказания - огороженную пустыню, полную монстров. Продержитесь до конца таймера, чтобы вернуться. Смерть или выход из игры не помогут - вас вернут обратно.",
+     "en": "If the day ends and the quest is unfinished, the System sends you to the Penalty Zone: a walled desert full of monsters. Survive until the timer runs out to be returned. Dying or logging out does not help - you will be pulled back in."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Задание, выданное поздно вечером, никогда не наказывается.",
+     "en": "A quest handed out late in the day is never punished."
+    }
+   }
+  ]
+ },
+ {
+  "id": "dungeons",
+  "names": {
+   "ru": "Подземелья",
+   "en": "Dungeons"
+  },
+  "blocks": [
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Внутри врат",
+     "en": "Inside a gate"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждое подземелье строится заново: широкие залы разных форм (со срезанными углами, крестом, восьмиугольником), соединённые широкими коридорами с арками, контрфорсами или нишами склепа, с тупиковыми боковыми комнатами, комнатой-шахтой с рудой врат и восьмиугольной ареной босса в конце. В каждом походе свои любимые типы комнат - колоннады, утопленные залы, святилища на помостах, ниши в стенах, архивы с книжными полками или обрушенные залы, - поэтому двух одинаковых подземелий не бывает.",
+     "en": "Every dungeon is built anew: wide halls of many shapes (cut corners, crosses, octagons), chained by broad arched, buttressed or crypt-niched corridors, with dead-end side rooms, a mine room with gate ore and an octagonal boss arena at the end. Each run favours its own kinds of rooms - colonnades, sunken halls, raised shrines, wall niches, archives of bookshelves or collapsed halls - so no two dungeons look alike."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Подземелье нельзя изменить: в измерении подземелий можно ломать только руду врат, нельзя ставить блоки и разливать жидкости. Взрывы и монстры не разрушают стены.",
+     "en": "A dungeon cannot be changed: inside the dungeon dimension you can break nothing but gate ore, place no blocks and pour no liquids. Explosions and monsters leave the walls intact."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "У каждого подземелья свои монстры",
+     "en": "Every dungeon has its own monsters"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "У каждого типа врат своя фауна. Ранг, монстры и босс каждого подземелья:",
+     "en": "Each gate type keeps its own fauna. Rank, monsters and boss of every dungeon:"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Затопленный склеп (E): Гуль, Костяной лучник, Пещерный краб, Гигантская пиявка. Босс: Хранитель склепа.",
+     "en": "Flooded Crypt (E): Ghoul, Bone Archer, Cave Crab, Giant Leech. Boss: Crypt Keeper."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ghoul",
+     "bone_archer",
+     "cave_crab",
+     "giant_leech",
+     "crypt_keeper"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Гоблинские норы (E): Пещерный гоблин, Гоблин-шаман, Гоблин-громила, Гигантская крыса. Босс: Вождь гоблинов.",
+     "en": "Goblin Warren (E): Cave Goblin, Goblin Shaman, Goblin Brute, Giant Rat. Boss: Goblin Chieftain."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "cave_goblin",
+     "goblin_shaman",
+     "goblin_brute",
+     "giant_rat",
+     "goblin_chieftain"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Рудник кобольдов (E): Кобольд-рудокоп, Гигантский крот. Босс: Король кобольдов.",
+     "en": "Kobold Mine (E): Kobold Miner, Giant Mole. Boss: Kobold King."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "kobold",
+     "giant_mole",
+     "kobold_king"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Грибная пещера (D): Грибник, Споровый жук, Заражённый рудокоп. Босс: Грибной патриарх.",
+     "en": "Fungal Cavern (D): Myconid, Spore Beetle, Infected Miner. Boss: Fungal Patriarch."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "myconid",
+     "spore_beetle",
+     "infected_miner",
+     "fungal_patriarch"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Крепость гоблинов (D): Пещерный гоблин, Гоблин-шаман, Гоблин-громила, Гигантская крыса, Боевой кабан. Босс: Вождь гоблинов.",
+     "en": "Goblin Fortress (D): Cave Goblin, Goblin Shaman, Goblin Brute, Giant Rat, War Boar. Boss: Goblin Chieftain."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "cave_goblin",
+     "goblin_shaman",
+     "goblin_brute",
+     "giant_rat",
+     "war_boar",
+     "goblin_chieftain"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Логово Касаки (D): Красный муравей, Склеповый ползун, Белый муравей. Босс: Касака.",
+     "en": "Kasaka's Den (D): Red Ant, Crypt Crawler, White Ant. Boss: Kasaka."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ant",
+     "crypt_crawler",
+     "white_ant",
+     "kasaka"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Паучье гнездо (D): Склеповый ползун, Ядовитый паук, Красный муравей, Белый муравей. Босс: Мать выводка.",
+     "en": "Spider Nest (D): Crypt Crawler, Venom Spider, Red Ant, White Ant. Boss: Brood Mother."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "crypt_crawler",
+     "venom_spider",
+     "ant",
+     "white_ant",
+     "brood_mother"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Погребённые казармы (D): Скелет-легионер, Костяной лучник, Гуль, Скелет-маг. Босс: Хранитель склепа.",
+     "en": "Sunken Barracks (D): Skeleton Legionary, Bone Archer, Ghoul, Skeleton Mage. Boss: Crypt Keeper."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "skeleton_legionary",
+     "bone_archer",
+     "ghoul",
+     "skeleton_mage",
+     "crypt_keeper"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Костяные чертоги (C): Костяной лучник, Скелет-легионер, Костяная гончая, Скелет-маг. Босс: Хранитель склепа.",
+     "en": "Bone Halls (C): Bone Archer, Skeleton Legionary, Bone Hound, Skeleton Mage. Boss: Crypt Keeper."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "bone_archer",
+     "skeleton_legionary",
+     "bone_hound",
+     "skeleton_mage",
+     "crypt_keeper"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Шахта после паука (C): Разбойник, Поборник, Гигантский крот. Босс: Хван Донсок.",
+     "en": "The Mine behind the Spider (C): Pillager, Vindicator, Giant Mole. Boss: Hwang Dongsuk."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "giant_mole",
+     "dongsuk"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Цитадель нежити (C): Скелет-легионер, Скелет-маг, Костяной лучник, Гуль, Рыцарь смерти, Склеповый ползун. Босс: Игрис Кровавый.",
+     "en": "Undead Citadel (C): Skeleton Legionary, Skeleton Mage, Bone Archer, Ghoul, Death Knight, Crypt Crawler. Boss: Igris the Blood-Red."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "skeleton_legionary",
+     "skeleton_mage",
+     "bone_archer",
+     "ghoul",
+     "death_knight",
+     "crypt_crawler",
+     "igris"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Зал Алого рыцаря (C): Скелет-легионер, Костяной лучник, Костяная гончая. Босс: Игрис Кровавый.",
+     "en": "Hall of the Red Knight (C): Skeleton Legionary, Bone Archer, Bone Hound. Boss: Igris the Blood-Red."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "skeleton_legionary",
+     "bone_archer",
+     "bone_hound",
+     "igris"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Крепость орков (C): Орк-воин, Красный орк, Боевой кабан, Оборотень. Босс: Военачальник орков.",
+     "en": "Orc Stronghold (C): Orc Warrior, Red Ork, War Boar, Werewolf. Boss: Orc Warlord."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "orc_warrior",
+     "ork",
+     "war_boar",
+     "werewolf",
+     "orc_warlord"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Болотные руины (C): Ящер-воин, Болотная жаба, Нага, Болотная ведьма. Босс: Болотная гидра.",
+     "en": "Swamp Ruins (C): Lizardman Warrior, Bog Toad, Naga, Bog Witch. Boss: Swamp Hydra."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "lizardman",
+     "bog_toad",
+     "naga",
+     "bog_witch",
+     "swamp_hydra"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Храм испытаний (C): Горгулья, Каменный голем, Минотавр. Босс: Хранитель склепа.",
+     "en": "Trial Temple (C): Gargoyle, Stone Golem, Minotaur. Boss: Crypt Keeper."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "gargoyle",
+     "stone_golem",
+     "minotaur",
+     "crypt_keeper"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Деревня ледяных эльфов (B): Ледяной эльф-воин, Ледяной медведь, Ледяной призрак. Босс: Барука.",
+     "en": "Ice Elf Village (B): Ice Elf Warrior, Frost Bear, Frost Wraith. Boss: Baruka."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ice_elf",
+     "bear",
+     "frost_wraith",
+     "baruka"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Ледяная пустошь (B): Ледяной призрак, Ледяной медведь, Йети, Ледяная гарпия. Босс: Ледяной колосс.",
+     "en": "Frozen Hollow (B): Frost Wraith, Frost Bear, Yeti, Frost Harpy. Boss: Frost Colossus."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "frost_wraith",
+     "bear",
+     "yeti",
+     "frost_harpy",
+     "frost_colossus"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Ледяная цитадель (B): Ледяной эльф-воин, Ледяной призрак, Ледяная гарпия. Босс: Разоритель.",
+     "en": "Frozen Keep (B): Ice Elf Warrior, Frost Wraith, Frost Harpy. Boss: Ravager."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ice_elf",
+     "frost_wraith",
+     "frost_harpy"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Заброшенная лаборатория (B): Кристальный скорпион, Око бездны, Заражённый рудокоп, Каменный голем, Обсидиановый страж. Босс: Кристальный бегемот.",
+     "en": "Abandoned Laboratory (B): Crystal Scorpion, Abyss Eye, Infected Miner, Stone Golem, Obsidian Sentinel. Boss: Crystal Behemoth."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "crystal_scorpion",
+     "abyss_eye",
+     "infected_miner",
+     "stone_golem",
+     "obsidian_sentinel",
+     "crystal_behemoth"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Железный бастион (B): Красный орк, Орк-воин, Боевой кабан. Босс: Железный рыцарь Айрон.",
+     "en": "Iron Bastion (B): Red Ork, Orc Warrior, War Boar. Boss: Iron."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ork",
+     "orc_warrior",
+     "war_boar",
+     "iron"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Лагерь Красных Врат (B): Ледяной эльф-воин, Ледяной медведь, Ледяной призрак. Босс: Ким Чхоль.",
+     "en": "Camp of the Red Gate (B): Ice Elf Warrior, Frost Bear, Frost Wraith. Boss: Kim Chul."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ice_elf",
+     "bear",
+     "frost_wraith",
+     "kim_chul"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Песчаная гробница (B): Мумия, Золотой скарабей, Шакал-воин, Песчаный призрак. Босс: Проклятый фараон.",
+     "en": "Sand Tomb (B): Mummy, Golden Scarab, Jackal Warrior, Sand Wraith. Boss: Cursed Pharaoh."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "mummy",
+     "scarab",
+     "jackal_warrior",
+     "sand_wraith",
+     "cursed_pharaoh"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Развилка конвоя (B): Тёмный эльф-клинок, Разбойник, Костяная гончая. Босс: Кан Тхэсик.",
+     "en": "The Convoy's Fork (B): Dark Elf Blade, Pillager, Bone Hound. Boss: Kang Taeshik."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "dark_elf",
+     "bone_hound",
+     "taeshik"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Святилище Гроктара (B): Красный орк, Орк-воин, Гоблин-шаман. Босс: Шаман Гроктар.",
+     "en": "Groctar's Sanctum (B): Red Ork, Orc Warrior, Goblin Shaman. Boss: Groctar the Shaman."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ork",
+     "orc_warrior",
+     "goblin_shaman",
+     "tusk"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Зал рыцарской экспедиции (A): Скелет-маг, Скелет-легионер, Рыцарь смерти. Босс: Архилич.",
+     "en": "Hall of the Knights' Expedition (A): Skeleton Mage, Skeleton Legionary, Death Knight. Boss: Arch Lich."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "skeleton_mage",
+     "skeleton_legionary",
+     "death_knight",
+     "arch_lich"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Врата Цербера (A): Адская гончая, Скелет-иссушитель. Босс: Цербер.",
+     "en": "Cerberus's Gate (A): Hellhound, Wither Skeleton. Boss: Cerberus."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "hellhound",
+     "cerberus"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Кристальная пещера (A): Кристальный скорпион, Каменный голем, Пещерный тролль. Босс: Кристальный бегемот.",
+     "en": "Crystal Cavern (A): Crystal Scorpion, Stone Golem, Cave Troll. Boss: Crystal Behemoth."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "crystal_scorpion",
+     "stone_golem",
+     "cave_troll",
+     "crystal_behemoth"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Древний храм (A): Горгулья, Каменный голем, Мумия, Золотой скарабей, Шакал-воин. Босс: Статуя бога.",
+     "en": "Ancient Temple (A): Gargoyle, Stone Golem, Mummy, Golden Scarab, Jackal Warrior. Boss: Statue of God."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "gargoyle",
+     "stone_golem",
+     "mummy",
+     "scarab",
+     "jackal_warrior",
+     "statue_of_god"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Бездна Грида (A): Поборник, Разбойник, Демон-солдат. Босс: Грид.",
+     "en": "Greed's Abyss (A): Vindicator, Pillager, Demon Soldier. Boss: Greed."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "demon_soldier",
+     "greed"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Адская бездна (A): Адская гончая, Огненный бес, Лавовая саламандра, Огненный змей. Босс: Владыка пламени.",
+     "en": "Infernal Pit (A): Hellhound, Fire Imp, Lava Salamander, Flame Serpent. Boss: Infernal Lord."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "hellhound",
+     "fire_imp",
+     "lava_salamander",
+     "flame_serpent",
+     "infernal_lord"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Гнездо дракона (A): Стальной волк, Адская гончая. Босс: Кайсель.",
+     "en": "Dragon's Roost (A): Steel Wolf, Hellhound. Boss: Kaisel."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "steel_wolf",
+     "hellhound",
+     "kasel"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Семьдесят пятый этаж (A): Скелет-легионер, Скелет-маг, Рыцарь смерти. Босс: Метус.",
+     "en": "The Seventy-Fifth Floor (A): Skeleton Legionary, Skeleton Mage, Death Knight. Boss: Metus."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "skeleton_legionary",
+     "skeleton_mage",
+     "death_knight",
+     "metus"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Затопленная галерея (A): Нага, Ящер-воин, Пещерный краб. Босс: Вождь нагов.",
+     "en": "The Flooded Gallery (A): Naga, Lizardman Warrior, Cave Crab. Boss: Naga Chief."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "naga",
+     "lizardman",
+     "cave_crab",
+     "naga_chief"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Огненное хранилище (A): Рыцарь смерти, Обсидиановый страж, Лавовая саламандра, Огненный бес. Босс: Заклинатель.",
+     "en": "Infernal Vault (A): Death Knight, Obsidian Sentinel, Lava Salamander, Fire Imp. Boss: Evoker."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "death_knight",
+     "obsidian_sentinel",
+     "lava_salamander",
+     "fire_imp"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Врата Замка демонов (A): Адская гончая, Огненный бес, Лавовая саламандра. Босс: Вулкан.",
+     "en": "Gate of the Demon Castle (A): Hellhound, Fire Imp, Lava Salamander. Boss: Vulcan."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "hellhound",
+     "fire_imp",
+     "lava_salamander",
+     "vulcan"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Трон бездны (S): Рыцарь смерти, Демон-солдат, Око бездны, Тёмный эльф-клинок. Босс: Хранитель.",
+     "en": "Abyssal Throne (S): Death Knight, Demon Soldier, Abyss Eye, Dark Elf Blade. Boss: Warden."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "death_knight",
+     "demon_soldier",
+     "abyss_eye",
+     "dark_elf"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Маточная камера (S): Красный муравей, Белый муравей, Склеповый ползун. Босс: Королева муравьёв.",
+     "en": "The Brood Chamber (S): Red Ant, White Ant, Crypt Crawler. Boss: Ant Queen."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ant",
+     "white_ant",
+     "crypt_crawler",
+     "ant_queen"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Разлом последней битвы (S): Демон-солдат, Адская гончая, Огненный змей. Босс: Антарес.",
+     "en": "Rift of the Last Battle (S): Demon Soldier, Hellhound, Flame Serpent. Boss: Antares."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "demon_soldier",
+     "hellhound",
+     "flame_serpent",
+     "antares"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Возвращение в храм (S): Каменный голем, Горгулья, Обсидиановый страж. Босс: Архитектор.",
+     "en": "Return to the Temple (S): Stone Golem, Gargoyle, Obsidian Sentinel. Boss: The Architect."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "stone_golem",
+     "gargoyle",
+     "obsidian_sentinel",
+     "architect"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Трон Короля демонов (S): Адская гончая, Демон-солдат, Огненный бес. Босс: Баран, Король демонов.",
+     "en": "Throne of the Demon King (S): Hellhound, Demon Soldier, Fire Imp. Boss: Baran, the Demon King."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "hellhound",
+     "demon_soldier",
+     "fire_imp",
+     "baran"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Гнездо муравьиной королевы (S): Красный муравей, Белый муравей. Босс: Беру, Король муравьёв.",
+     "en": "Ant Queen's Nest (S): Red Ant, White Ant. Boss: Beru, the Ant King."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ant",
+     "white_ant",
+     "beru"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Промышленный ангар (S): Поборник, Разбойник, Демон-солдат. Босс: Хван Донсу.",
+     "en": "The Industrial Hangar (S): Vindicator, Pillager, Demon Soldier. Boss: Hwang Dongsoo."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "demon_soldier",
+     "dongsoo"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Площадь прорыва (S): Красный орк, Минотавр, Пещерный тролль. Босс: Гигант у Врат.",
+     "en": "The Breach Square (S): Red Ork, Minotaur, Cave Troll. Boss: Giant at the Gate."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ork",
+     "minotaur",
+     "cave_troll",
+     "gate_giant"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Муравейник (S): Красный муравей, Белый муравей, Ядовитый паук. Босс: Беру, Король муравьёв.",
+     "en": "Ant Nest (S): Red Ant, White Ant, Venom Spider. Boss: Beru, the Ant King."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ant",
+     "white_ant",
+     "venom_spider",
+     "beru"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Подземная темница (S): Пещерный тролль, Рыцарь смерти, Обсидиановый страж. Босс: Легия.",
+     "en": "The Dungeon Below (S): Cave Troll, Death Knight, Obsidian Sentinel. Boss: Legia."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "cave_troll",
+     "death_knight",
+     "obsidian_sentinel",
+     "legia"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Первый участник триады (S): Ядовитый паук, Белый муравей, Гигантская многоножка. Босс: Квереша.",
+     "en": "The First of the Triad (S): Venom Spider, White Ant, Giant Centipede. Boss: Querehsha."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "venom_spider",
+     "white_ant",
+     "centipede",
+     "querehsha"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Второй участник триады (S): Оборотень, Стальной волк, Ледяной медведь. Босс: Ракан.",
+     "en": "The Second of the Triad (S): Werewolf, Steel Wolf, Frost Bear. Boss: Rakan."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "werewolf",
+     "steel_wolf",
+     "bear",
+     "rakan"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Третий участник триады (S): Ледяной эльф-воин, Ледяная гарпия, Йети. Босс: Силлад.",
+     "en": "The Third of the Triad (S): Ice Elf Warrior, Frost Harpy, Yeti. Boss: Sillad."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ice_elf",
+     "frost_harpy",
+     "yeti",
+     "sillad"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Двойное подземелье (S): Каменный голем, Горгулья, Рыцарь смерти. Босс: Статуя бога.",
+     "en": "Double Dungeon (S): Stone Golem, Gargoyle, Death Knight. Boss: Statue of God."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "stone_golem",
+     "gargoyle",
+     "death_knight",
+     "statue_of_god"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Дополнительный фронт (S): Адская гончая, Лавовая саламандра, Демон-солдат. Босс: Тарнак.",
+     "en": "The Second Front (S): Hellhound, Lava Salamander, Demon Soldier. Boss: Tarnak."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "hellhound",
+     "lava_salamander",
+     "demon_soldier",
+     "tarnak"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Арена международной гильдии (S): Минотавр, Каменный голем, Поборник. Босс: Томас Андре.",
+     "en": "The International Guild's Arena (S): Minotaur, Stone Golem, Vindicator. Boss: Thomas Andre."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "minotaur",
+     "stone_golem",
+     "thomas"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Дополнительный разлом (S): Око бездны, Тёмный эльф-клинок, Демон-солдат. Босс: Йогумунт.",
+     "en": "The Second Rift (S): Abyss Eye, Dark Elf Blade, Demon Soldier. Boss: Yogumunt."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "abyss_eye",
+     "dark_elf",
+     "demon_soldier",
+     "yogumunt"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Зона наказания",
+     "en": "The penalty zone"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Гигантские многоножки не живут нигде, кроме зоны наказания Системы - пустынной арены за невыполненное ежедневное задание.",
+     "en": "Giant centipedes live nowhere but the System's penalty zone: the desert arena for a missed daily quest."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "centipede"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "economy",
+  "names": {
+   "ru": "Золото и торговля",
+   "en": "Gold & trade"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "magic_stone",
+     "monster_core",
+     "monster_remains",
+     "goblin_fang",
+     "golden_scarab",
+     "daily_box"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Золото",
+     "en": "Gold"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Монстры дают золото: больше всего монстры Системы, обычные монстры мира вдвое меньше; вне врат любой монстр даёт 40% от того, что дал бы во вратах. Редкие монстры дают намного больше. Зачистка врат дает намного больше. Баланс виден в шапке окна Системы.",
+     "en": "Monsters give gold: System monsters the most, ordinary monsters of the world half as much; outside gates every monster gives 40% of what it would give in a gate. Rarer monsters give much more. Clearing gates gives a lot more. Your balance is shown in the System window header."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Добыча",
+     "en": "Monster drops"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Монстры врат роняют кристаллы маны ранга врат, иногда останки и редко ядра монстров. Боссы всегда роняют несколько.",
+     "en": "Gate monsters drop mana crystals of the gate's rank, sometimes monster remains and rarely monster cores. Bosses always drop several."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Оружие и броня с монстров",
+     "en": "Weapons and armor from monsters"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Любой монстр Системы может уронить оружие, предмет для левой руки или часть брони: обычный примерно в 1 случае из 20, элитный и редкий чаще, мини-босс в половине случаев, босс врат всегда. Предмет подходит вашему рангу и чаще всего вашему классу, а его уровень определяется рядом с вашим, когда вы его поднимаете.",
+     "en": "Every System monster can drop a weapon, an off-hand item or a piece of armor: about 1 in 20 ordinary ones, more often elites and rare monsters, half of the mini-bosses and every gate boss. The item suits your rank and usually your class; its level is rolled near yours when you pick it up."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Торговая гильдия",
+     "en": "Trade Guild"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Скупщик платит золотом за кристаллы, ядра и останки. Один стоит к востоку от точки появления, другие разбросаны по миру. Высокие ранги стоят намного дороже.",
+     "en": "The buyer pays gold for crystals, cores and remains. One stands east of spawn, more are scattered over the world. Higher ranks are worth far more."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Магазин Системы",
+     "en": "System Shop"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Во вкладке «Магазин» продаются ключи, зелья, приборы и снаряжение. Ассортимент меняется каждый день, часть требует минимальный ранг.",
+     "en": "The Shop tab sells keys, potions, devices and gear. Offers change every day; some need a minimum rank."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Слава",
+     "en": "Fame"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждый убитый монстр Системы добавляет славу. Слава снижает цены в магазине и повышает цены в Торговой гильдии - до 20%. Профессия Торговец добавляет еще 15%.",
+     "en": "Every System monster you slay adds fame. Fame lowers shop prices and raises Trade Guild prices, up to 20%. The Merchant profession adds 15% more."
+    }
+   }
+  ]
+ },
+ {
+  "id": "equipment",
+  "names": {
+   "ru": "Снаряжение",
+   "en": "Equipment"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "e_swift_chestplate",
+     "e_guardian_chestplate",
+     "e_arcane_chestplate",
+     "e_berserker_chestplate",
+     "s_guardian_helmet",
+     "s_guardian_chestplate",
+     "s_guardian_leggings",
+     "s_guardian_boots",
+     "wanderer_necklace",
+     "mana_weaver_ring",
+     "blood_hunter_bracelet",
+     "monarch_earring"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Броня охотника",
+     "en": "Hunter armor"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Монстры Системы пробивают 80% защиты обычной брони и изнашивают её в десять раз быстрее. Полностью защищает только броня охотника.",
+     "en": "System monsters pierce 80% of the protection of ordinary armor and wear it down ten times faster. Only hunter armor protects fully."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Сеты брони",
+     "en": "Armor sets"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "У каждого ранга от E до S четыре сета: Скорость, Защита, Магия и Сила (физический урон). Две части одного сета дают 40% бонуса комплекта, все четыре - весь бонус, который растёт с рангом. Рецепты в главе «Рецепты».",
+     "en": "Every rank from E to S has four sets: Swiftness (speed), Guardian (defence), Arcane (magic) and Berserker (physical damage). Two pieces of one set give 40% of its set bonus, all four the whole bonus, which grows with the rank. Recipes are in the Recipes chapter."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Стартовый набор",
+     "en": "Starter kit"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Когда Ассоциация выдаёт вам ранг и класс, вы получаете оружие класса ранга E, сет брони ранга E и зелья.",
+     "en": "When the Association gives you a rank and class, you receive the class's E-rank weapon, an E-rank armor set and potions."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Аксессуары",
+     "en": "Accessories"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Во вкладке «Снаряжение» есть слоты для ожерелья, двух колец, браслета и серьги. Аксессуары добавляют характеристики; четыре части одного сета (ожерелье, кольцо, браслет, серьга) дают бонус сета. Странник: крафт. Ткач маны: магазин Системы. Кровавый охотник: Гильдия торговцев (вкладка «Купить»). Монарх: боссы врат и руины прорывов.",
+     "en": "The Equipment tab has slots for a necklace, two rings, a bracelet and an earring. Accessories add stats; four pieces of one set (necklace, ring, bracelet, earring) give a set bonus. Wanderer: crafted. Mana Weaver: System shop. Blood Hunter: Trade Guild (Buy tab). Monarch: gate bosses and breach ruins."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Характеристики",
+     "en": "Stats"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждый класс начинает со своих характеристик и маны (у мага 50 маны, у убийцы 25). Одно очко Живучести даёт 1,5 здоровья, одно очко Силы — половину единицы урона.",
+     "en": "Each class starts with its own stats and mana (a mage has 50 mana, an assassin 25). One point of Vitality gives 1.5 health, one point of Strength half a point of damage."
+    }
+   }
+  ]
+ },
+ {
+  "id": "forge",
+  "names": {
+   "ru": "Кузница",
+   "en": "Forge"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "enhancement_table",
+     "repair_bench",
+     "awakening_altar",
+     "inscription_table",
+     "salvage_table",
+     "tool_workbench"
+    ]
+   },
+   {
+    "type": "items",
+    "refs": [
+     "enhancement_stone",
+     "blessed_scroll",
+     "luck_charm",
+     "prefix_orb",
+     "suffix_orb",
+     "change_scroll",
+     "gear_shard",
+     "magic_essence",
+     "star_dust",
+     "abyss_crystal",
+     "gem_ruby",
+     "gem_emerald",
+     "gem_sapphire",
+     "gem_topaz",
+     "gem_amethyst",
+     "gem_onyx"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Стол заточки",
+     "en": "Enhancement Table"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Затачивает снаряжение до +10: каждый уровень добавляет 8% к характеристикам предмета. Шансы: 95, 90, 80, 70, 60, 50, 40, 30, 20, 10%. Попытка стоит от 1 до 4 камней заточки; талисман удачи добавляет 10%, благословенный свиток 25%. Неудачная заточка УНИЧТОЖАЕТ предмет.",
+     "en": "Enhances gear up to +10: every level adds 8% to the item's stats. Chances: 95, 90, 80, 70, 60, 50, 40, 30, 20, 10%. Each attempt costs 1 to 4 enhancement stones; a Luck Charm adds 10%, a Blessed Scroll 25%. A failed enhancement DESTROYS the item."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Вторая вкладка вставляет самоцветы в свободные гнёзда (рубин - урон, изумруд - здоровье, сапфир - мана, топаз - шанс крита, аметист - сила навыков, оникс - броня).",
+     "en": "Its second tab sets gems into free sockets (ruby: damage, emerald: health, sapphire: mana, topaz: crit chance, amethyst: skill power, onyx: armor)."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Четыре станции",
+     "en": "Four stations"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "У каждой работы своя станция: стол заточки (заточка и самоцветы), ремонтный верстак (ремонтные наборы восстанавливают прочность, сломанное снова работает), алтарь пробуждения (свиток пробуждения раскрывает созданное снаряжение) и стол начертания (свойства).",
+     "en": "Each job has its own station: the Enhancement Table (enhancement and gems), the Repair Bench (repair kits restore durability, broken gear works again), the Awakening Altar (a Scroll of Awakening reveals crafted gear) and the Inscription Table (properties)."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Стол начертания",
+     "en": "Inscription Table"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Сфера префикса или суффикса добавляет случайную строку (не больше 3 каждого вида). Свиток перемен предлагает новое свойство вместо выбранной строки: примите его или оставьте старое - свиток тратится в любом случае. Спящее снаряжение сначала нужно пробудить.",
+     "en": "An Orb of Prefixes or Suffixes adds a random line (at most 3 of each). A Scroll of Change offers a new property in place of the line you select: accept it or keep the old one - the scroll is spent either way. Dormant gear must be awakened first."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Ремонтные наборы",
+     "en": "Repair kits"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждый набор восстанавливает прочность по своей редкости: грубый 50, железный 100, мифриловый 200, мана 300, кристальный 400, бездны 500. Верстак тратит ровно столько наборов, сколько нужно предмету. Грубый: 3 осколка + нить = 2 набора; каждый следующий - предыдущий плюс железо, мифрил, кристаллы маны и эссенция, звёздная пыль и кристалл B, кристалл бездны и кристалл A.",
+     "en": "Each kit restores durability by its rarity: Crude 50, Iron 100, Mithril 200, Mana 300, Crystal 400, Abyss 500. The bench uses only as many kits as the item needs. Crude: 3 gear shards + string = 2 kits; every next kit is the previous one plus iron, mithril, mana crystals and essence, star dust and a B crystal, an abyss crystal and an A crystal."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Рецепты станций",
+     "en": "Station recipes"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Ремонтный верстак: осколок, мифриловый слиток, осколок / железо, наковальня, железо / 3 булыжника. Алтарь пробуждения: кристалл маны, блок лазурита, кристалл маны / кварц, блок аметиста, кварц / 3 блока кварца. Стол начертания: перо, кристалл маны, чернильный мешок / книжная полка, кафедра, книжная полка / 3 доски тёмного дуба.",
+     "en": "Repair Bench: gear shard, mithril ingot, gear shard / iron, anvil, iron / 3 cobblestone. Awakening Altar: mana crystal, lapis block, mana crystal / quartz, amethyst block, quartz / 3 quartz blocks. Inscription Table: feather, mana crystal, ink sac / bookshelf, lectern, bookshelf / 3 dark oak planks."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Стол разбора",
+     "en": "Salvage Table"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Разбирает снаряжение: осколки, магическая эссенция, звёздная пыль и кристаллы бездны по редкости, камни заточки за заточенные предметы, вставленные самоцветы возвращаются. Предмет исчезает.",
+     "en": "Takes gear apart: gear shards, magic essence, star dust and abyss crystals by rarity, enhancement stones back from enhanced items, socketed gems come back. The item is destroyed."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Рецепты",
+     "en": "Recipes"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Шесть осколков дают эссенцию, шесть эссенций - звёздную пыль. Камни, талисманы, свитки, сферы и самоцветы крафтятся из этих материалов; все рецепты есть в главе «Кузнец» книги заданий.",
+     "en": "Six gear shards make magic essence, six essences make star dust. Stones, charms, scrolls, orbs and gems are crafted from these materials; the Blacksmith chapter of the quest book lists every recipe."
+    }
+   }
+  ]
+ },
+ {
+  "id": "gates",
+  "names": {
+   "ru": "Врата",
+   "en": "Gates"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "gate_key",
+     "gate_locator",
+     "gate_gauge",
+     "trial_key",
+     "magic_stone",
+     "monster_core",
+     "monster_remains",
+     "return_scroll"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Что такое врата",
+     "en": "What gates are"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Врата открываются рядом с охотниками каждые 20-40 минут. По вратам не видно, насколько они опасны: на замковом камне горит знак вопроса. С Измерителем врат в слоте приборов вы увидите букву ранга, его цвет и настоящий размер арки. Войти в любые врата может кто угодно - ограничений по рангу и численности нет, но врата высокого ранга смертельно опасны.",
+     "en": "Gates open near hunters every 20-40 minutes. A gate does not show how dangerous it is: a question mark burns on its keystone. With a Gate Gauge in a device slot you see the letter of its rank, its colour and the true size of the arch. Anyone can enter any gate - there are no rank or group limits, but high-rank gates are deadly."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Внутри",
+     "en": "Inside"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Комнаты с монстрами ведут к боссу. Убейте босса, чтобы закрыть врата: появится портал выхода, а награда делится по вкладу - урон, поглощенный урон, лечение, поддержка и убийства.",
+     "en": "Rooms full of monsters lead to the boss. Kill the boss to clear the gate; an exit portal appears and the reward is shared by contribution: damage, damage absorbed, healing, support and kills all count."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Смерть внутри выбрасывает вас из врат.",
+     "en": "Dying inside throws you out of the gate."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Прорыв подземелья",
+     "en": "Dungeon break"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Врата, которые никто не закрыл вовремя, прорываются: монстры выходят наружу вокруг входа!",
+     "en": "A gate that nobody clears in time breaks: its monsters pour out around the entrance!"
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Поиск врат",
+     "en": "Finding gates"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Без приборов вы лишь чувствуете, что где-то открылись врата. Локатор врат в слоте приборов сообщает координаты и позволяет следить за вратами стрелкой (вкладка «Врата»). Измеритель врат показывает ранг и рекомендуемую силу. Профессия Искатель врат работает как оба прибора.",
+     "en": "Without devices you only feel that a gate opened somewhere. A Gate Locator in the device slots reports coordinates and lets you track a gate with an arrow (Gates tab). A Gate Gauge reveals rank and recommended power. The Gate Seeker profession works like both."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Известные врата",
+     "en": "Known gates"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "E: Затопленный склеп, Гоблинские норы (Вождь гоблинов).",
+     "en": "E: Flooded Crypt, Goblin Warren (Goblin Chieftain)."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "D: Погребённые казармы, Паучье гнездо (Мать выводка).",
+     "en": "D: Sunken Barracks, Spider Nest (Brood Mother)."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "C: Костяные чертоги, Крепость орков (Военачальник орков).",
+     "en": "C: Bone Halls, Orc Stronghold (Orc Warlord)."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "B: Ледяная цитадель, Ледяная пустошь (Ледяной колосс).",
+     "en": "B: Frozen Keep, Frozen Hollow (Frost Colossus)."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "A: Огненное хранилище, Адская бездна (Владыка пламени).",
+     "en": "A: Infernal Vault, Infernal Pit (Infernal Lord)."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "S: Трон бездны.",
+     "en": "S: Abyssal Throne."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Врата кишат монстрами: в комнатах, коридорах и в свите босса.",
+     "en": "Gates are packed with monsters: rooms, corridors and the boss's own guard."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Красные врата",
+     "en": "Red gates"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Иногда врата светятся красным. Внутри выход запечатан, пока не падёт босс или не кончится время; монстры сильнее, смерть стоит вдвое больше опыта, награда в 2,5 раза больше.",
+     "en": "Sometimes a gate glows red. Inside, the exit is sealed until the boss falls or time runs out; monsters are stronger, death costs twice the experience, rewards are 2.5 times bigger."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Рейды",
+     "en": "Raids"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Время от времени Система объявляет всему серверу рейдовые S-врата. Босс сильнее с каждым охотником внутри, награда делится по вкладу.",
+     "en": "Now and then the System announces an S-rank raid gate to the whole server. The boss grows with every hunter inside; rewards are shared by contribution."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Башня",
+     "en": "The Tower"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Во вкладке «Башня» можно в одиночку подниматься по бесконечной башне. Каждый 10-й этаж охраняет страж, там сохраняется контрольная точка.",
+     "en": "Open the Tower tab to climb an endless tower alone. Every 10th floor has a guardian and saves a checkpoint."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Титулы",
+     "en": "Titles"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "За достижения даются титулы (вкладка «Титулы»). Надетый титул даёт бонус и показан перед именем. Трое сильнейших охотников рейтинга носят звезду.",
+     "en": "Achievements earn titles (Titles tab). Wear one for its bonus; it is shown before your name. The three strongest hunters of the Ranking wear a star."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Ключи врат",
+     "en": "Gate keys"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Ключ врат открывает врата своего ранга рядом с вами. Ключи высоких рангов крафтятся из кристаллов.",
+     "en": "A Gate Key opens a gate of its rank next to you. Keys of higher ranks are crafted from crystals."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Храм испытаний",
+     "en": "Trial Temple"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Белый храм, открываемый Ключом испытания. Пройдите его быстро и без смертей ради лучшей оценки, затем выберите профессию.",
+     "en": "A white temple opened by a Trial Key. Clear it fast and without deaths for a better grade, then choose a profession."
+    }
+   }
+  ]
+ },
+ {
+  "id": "gear",
+  "names": {
+   "ru": "Свойства предметов",
+   "en": "Item Properties"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "awakening_scroll",
+     "awakening_altar",
+     "repair_kit_common",
+     "repair_kit_uncommon",
+     "repair_kit_rare",
+     "repair_kit_epic",
+     "repair_kit_legendary",
+     "repair_kit_mythic",
+     "greatsword_a",
+     "e_guardian_chestplate",
+     "monarch_ring"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Свойства предметов",
+     "en": "Item properties"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "У оружия, брони и аксессуаров есть уровень предмета, редкость, строки свойств (префиксы и суффиксы), гнёзда для самоцветов, уровень заточки, требование характеристики и классы, которым они доступны. Уровень зависит от вашего: чем вы выше, тем он ближе.",
+     "en": "Weapons, armor and accessories have an item level, a rarity, property lines (prefixes and suffixes), gem sockets, an enhancement level, a stat requirement and the classes that may use them. The level follows your own: the higher you are, the closer it gets."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Редкость",
+     "en": "Rarity"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Обычный, необычный, редкий, эпический, легендарный, мифический. У редкого снаряжения больше строк (от 1 до 6), больше гнёзд (от 0 до 3), строки сильнее, а собственные характеристики предмета выше (до +40% у мифического). Рамка иконки и подсказки показывает редкость сразу.",
+     "en": "Common, Uncommon, Rare, Epic, Legendary, Mythic. Rarer gear has more lines (1 to 6), more sockets (0 to 3), stronger lines and raises the item's own stats (up to +40% for Mythic). The icon frame and the tooltip frame show the rarity at a glance."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Уровень предмета",
+     "en": "Item level"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Собственные характеристики предмета растут на 2% за каждый уровень предмета (×1,98 на 50-м уровне); строки свойств тоже растут вместе с уровнем.",
+     "en": "The item's own stats grow +2% per item level (x1.98 at level 50), and its property lines grow with the level too."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Оценка",
+     "en": "Score"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Оценка складывается из уровня, качества строк, гнёзд, редкости и заточки. Звёзды показывают, насколько удачно выпали строки; полоска у каждой строки в подсказке - её собственное качество.",
+     "en": "The score sums up level, line quality, sockets, rarity and enhancement. The stars show how well the lines rolled; the small bar next to each line in the tooltip shows its own quality."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Требования и классы",
+     "en": "Requirements and classes"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Снаряжение, которым вы не можете пользоваться (чужой класс или не хватает характеристики), не даёт бонусов: оружие не бьёт, броня снимается.",
+     "en": "Gear you cannot use (wrong class or missing stat) gives no bonuses: weapons do not hit, armor is taken off."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Пробуждение",
+     "en": "Awakening"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Созданное, купленное или выданное снаряжение спит: у него нет уровня, редкости и свойств. Свиток пробуждения раскрывает их - только на алтаре пробуждения (положите снаряжение и свиток, нажмите «Пробудить»). Свитки изредка падают с монстров (часто с боссов), лежат в сундуках и боксах, а также крафтятся. Снаряжение из добычи раскрывается само, когда вы его подбираете.",
+     "en": "Crafted, bought or given gear is dormant: no level, rarity or properties. A Scroll of Awakening reveals them - only at the Awakening Altar (put the gear and the scroll in, press Awaken). Scrolls drop rarely from monsters (often from bosses), lie in chests and boxes, and can be crafted. Gear from loot reveals itself when you pick it up."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Прочность",
+     "en": "Durability"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Предметы мода не рассыпаются: на 1 прочности они ломаются и ничего не дают, пока их не починят на наковальне или ремонтном верстаке (ремонтные наборы).",
+     "en": "Items of this mod never break apart: at 1 durability they become broken and give nothing until repaired at an anvil or the Repair Bench (repair kits)."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Руны починки",
+     "en": "Mending runes"
+    }
+   },
+   {
+    "type": "items",
+    "refs": [
+     "mending_rune_common",
+     "mending_rune_uncommon",
+     "mending_rune_rare",
+     "mending_rune_epic",
+     "mending_rune_legendary",
+     "mending_rune_mythic"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "В зачищенных вратах иногда находится руна, которая чинит снаряжение где угодно: возьмите руну в инвентаре и нажмите правой кнопкой на изношенный предмет или нажмите правую кнопку с руной в руке. По редкости она возвращает 10 / 20 / 35 / 50 / 75 / 100% прочности. Создать руну нельзя; высокие ранги, Красные врата и рейды дают их чаще и лучше.",
+     "en": "A cleared gate sometimes leaves a rune that mends gear anywhere: take the rune in the inventory and right-click the worn item, or right-click with the rune in your hand. By rarity it gives back 10 / 20 / 35 / 50 / 75 / 100% of the durability. Runes cannot be crafted; higher gates, red gates and raids give better ones and more often."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Снаряжение во всех рангах",
+     "en": "Gear in every rank"
+    }
+   },
+   {
+    "type": "items",
+    "refs": [
+     "e_wolf_hunter_helmet",
+     "d_crimson_knight_helmet",
+     "c_frost_monarch_helmet",
+     "b_shadow_monarch_helmet",
+     "a_wolf_hunter_helmet",
+     "s_dragon_king_helmet",
+     "frostborn_necklace_e",
+     "dragonheart_ring_c",
+     "phantom_earring_s"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Пять обликов брони, семь щитов и три набора аксессуаров есть во всех рангах от E до S, ранг виден по цвету: серый, зелёный, синий, фиолетовый, золотой, красный. У обликов брони те же числа, что у обычного набора этого ранга. Четыре великих набора падают только со своих боссов: Игриса, Силлада, Барана и Антареса.",
+     "en": "Five armor looks, seven shields and three accessory sets exist in all ranks from E to S; the colour tells the rank: grey, green, blue, violet, gold, red. The armor looks have the numbers of the plain set of their rank. Four great sets drop only from their bosses: Igris, Sillad, Baran and Antares."
+    }
+   }
+  ]
+ },
+ {
+  "id": "monsters",
+  "names": {
+   "ru": "Атаки монстров",
+   "en": "Monsters' Attacks"
+  },
+  "blocks": [
+   {
+    "type": "mobs",
+    "refs": [
+     "orc_warrior",
+     "bone_archer",
+     "venom_spider",
+     "frost_wraith",
+     "fire_imp"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Одна атака, и о ней всегда предупреждают",
+     "en": "One attack, always announced"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "У каждого обычного монстра ровно одна атака, и ранить вас может только она: прикосновение к монстру безвредно. Перед каждой атакой на полу рисуется её область.",
+     "en": "Every ordinary monster has exactly one attack, and it alone can hurt you: touching a monster does nothing. Before each attack its area is drawn on the floor."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Тонкий подвижный контур: монстр ещё целится. Короткий звук и яркая сплошная кромка: область зафиксирована, больше она не следует за вами и не растёт. Удар придёт через мгновение.",
+     "en": "A thin moving outline means the monster still aims. A short sound and a bright solid edge mean the area is fixed: from now on it neither follows you nor grows. The blow comes a moment later."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Пока внутри стоите именно вы, кромка красно-белая. Выйдите из области или сделайте перекат в момент удара. Кто стоит на самой линии, считается внутри.",
+     "en": "While your own feet are inside, the edge turns red and white. Walk out of the area, or roll through the moment of the blow. Whoever stands on the edge line counts as inside."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Одна атака ранит вас не больше одного раза. После неё монстр недолго отдыхает: это время для ответа.",
+     "en": "One attack can wound you only once. After it the monster rests for a moment: that is the time to strike back."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Шесть видов предупреждений",
+     "en": "Six warnings"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Удар: сплошные дуги. Рывок: стрелки вдоль дорожки, опасен только участок, который монстр пробегает. Прыжок: кольцо, сходящееся к месту приземления. Выстрел: узкая дорожка, опасен только сам снаряд, и стены его останавливают. Бросок навесом: круг-мишень, безвредный до падения. Магия: узор из рун.",
+     "en": "Blow: solid arcs. Rush: arrows along the lane, only the stretch the monster has run through is dangerous. Pounce: a ring that closes on the landing place. Shot: a narrow lane, only the missile itself is dangerous and walls stop it. Lobbed throw: a target circle, harmless until it falls. Magic: a pattern of runes."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Кто как атакует",
+     "en": "Who attacks how"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Широкий взмах: Красный муравей, Ледяной медведь, Пещерный краб, Пещерный гоблин, Гигантская многоножка, Рыцарь смерти, Гуль, Гигантский крот, Заражённый рудокоп, Шакал-воин, Нага, Красный орк, Оборотень.",
+     "en": "Sweeping blow: Red Ant, Frost Bear, Cave Crab, Cave Goblin, Giant Centipede, Death Knight, Ghoul, Giant Mole, Infected Miner, Jackal Warrior, Naga, Red Ork, Werewolf."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Прямой выпад: Болотная жаба, Демон-солдат, Гигантская пиявка, Кобольд-рудокоп, Мумия, Скелет-легионер.",
+     "en": "Straight thrust: Bog Toad, Demon Soldier, Giant Leech, Kobold Miner, Mummy, Skeleton Legionary."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Удар в точку: Пещерный тролль, Кристальный скорпион, Гоблин-громила.",
+     "en": "Blow at a point: Cave Troll, Crystal Scorpion, Goblin Brute."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Удар вокруг себя: Грибник, Каменный голем.",
+     "en": "Blow around itself: Myconid, Stone Golem."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Рывок по прямой: Костяная гончая, Тёмный эльф-клинок, Гигантская крыса, Минотавр, Орк-воин, Золотой скарабей, Стальной волк, Боевой кабан.",
+     "en": "Rush: Bone Hound, Dark Elf Blade, Giant Rat, Minotaur, Orc Warrior, Golden Scarab, Steel Wolf, War Boar."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Прыжок: Склеповый ползун, Ледяная гарпия, Горгулья, Адская гончая, Ядовитый паук.",
+     "en": "Pounce: Crypt Crawler, Frost Harpy, Gargoyle, Hellhound, Venom Spider."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Выстрел: Костяной лучник, Ледяной эльф-воин, Ящер-воин.",
+     "en": "Shot: Bone Archer, Ice Elf Warrior, Lizardman Warrior."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Бросок навесом: Огненный бес, Лавовая саламандра, Споровый жук, Белый муравей, Йети.",
+     "en": "Lobbed throw: Fire Imp, Lava Salamander, Spore Beetle, White Ant, Yeti."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Луч: Око бездны.",
+     "en": "Beam: Abyss Eye."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Веер: Огненный змей, Песчаный призрак.",
+     "en": "Breath: Flame Serpent, Sand Wraith."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Круглая руна: Болотная ведьма, Ледяной призрак, Гоблин-шаман.",
+     "en": "Round rune: Bog Witch, Frost Wraith, Goblin Shaman."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Квадратная руна: Обсидиановый страж, Скелет-маг.",
+     "en": "Square rune: Obsidian Sentinel, Skeleton Mage."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Яд, холод и угли",
+     "en": "Venom, cold and embers"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Некоторые атаки могут оставить слабый эффект, и только если удар действительно отнял здоровье. После одного эффекта ни один монстр 6 секунд не наложит другой. Эффекты не складываются и убить не могут.",
+     "en": "Some attacks may leave a small status, only if the blow really cost you health. After one takes hold no monster can give you another for 6 seconds. They do not add up and cannot kill."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Яд монстра: за 3 с дважды отнимает по 1% максимального здоровья. Шанс: Ядовитый паук 22%, Кристальный скорпион 20%, Грибник 18%, Гигантская многоножка 18%, Споровый жук 15%, Болотная жаба 15%.",
+     "en": "Monster Venom: for 3 s takes 1% of your maximum health twice. Chance: Venom Spider 22%, Crystal Scorpion 20%, Myconid 18%, Giant Centipede 18%, Spore Beetle 15%, Bog Toad 15%."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Упадок сил: 3 с вы наносите на 8% меньше урона. Шанс: Скелет-маг 18%, Песчаный призрак 15%, Рыцарь смерти 15%, Око бездны 15%, Гигантская пиявка 12%.",
+     "en": "Drained Strength: for 3 s you deal 8% less damage. Chance: Skeleton Mage 18%, Sand Wraith 15%, Death Knight 15%, Abyss Eye 15%, Giant Leech 12%."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Тяжёлый шаг: 2 с вы ходите на 12% медленнее; длина переката не меняется. Шанс: Ледяной призрак 20%, Болотная ведьма 20%, Мумия 15%, Ледяной эльф-воин 15%.",
+     "en": "Heavy Steps: for 2 s you walk 12% slower; a roll keeps its length. Chance: Frost Wraith 20%, Bog Witch 20%, Mummy 15%, Ice Elf Warrior 15%."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Тлеющие угли: за 2 с дважды отнимает по 1% максимального здоровья; вода гасит. Шанс: Лавовая саламандра 20%, Огненный бес 18%, Огненный змей 15%, Адская гончая 12%.",
+     "en": "Embers: for 2 s takes 1% of your maximum health twice; water puts it out. Chance: Lava Salamander 20%, Fire Imp 18%, Flame Serpent 15%, Hellhound 12%."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Разъедание брони: 3 с ваша броня на 8% слабее. Шанс: Белый муравей 18%.",
+     "en": "Corroded Armor: for 3 s your armor is 8% weaker. Chance: White Ant 18%."
+    }
+   }
+  ]
+ },
+ {
+  "id": "ores",
+  "names": {
+   "ru": "Руды и кристаллы",
+   "en": "Ores and Crystals"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "mithril_ore",
+     "deepslate_mithril_ore",
+     "raw_mithril",
+     "mithril_nugget",
+     "mithril_ingot",
+     "mana_crystal_ore",
+     "deepslate_mana_crystal_ore",
+     "mana_crystal"
+    ]
+   },
+   {
+    "type": "items",
+    "refs": [
+     "gate_ore_e",
+     "gate_ore_d",
+     "gate_ore_c",
+     "gate_ore_b",
+     "gate_ore_a",
+     "gate_ore_s",
+     "gate_crystal_e",
+     "gate_crystal_d",
+     "gate_crystal_c",
+     "gate_crystal_b",
+     "gate_crystal_a",
+     "gate_crystal_s"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Мифрил и кристаллы маны",
+     "en": "Mithril and mana crystals"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Под землёй растут две новые руды. Мифриловая руда (глубоко, ниже y=40, нужна железная кирка) даёт необработанный мифрил: переплавьте его в мифриловые слитки для мифриловых инструментов, стола мастера и ремонтного верстака. Руда кристаллов маны (везде ниже y=48, слабо светится) даёт кристаллы маны для алтаря пробуждения, стола начертания и свитков пробуждения. У обеих есть глубинные варианты.",
+     "en": "Two new ores grow underground. Mithril ore (deep, below y=40, needs an iron pickaxe) gives raw mithril: smelt it into mithril ingots for mithril tools, the Tool Workbench and the Repair Bench. Mana crystal ore (everywhere below y=48, glows faintly) gives mana crystals for the Awakening Altar, the Inscription Table and Scrolls of Awakening. Both have deepslate variants."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Руда врат",
+     "en": "Gate ore"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "В каждом подземелье врат есть комната-шахта в стороне от основного пути: деревянные крепи, щебень и несколько блоков светящейся руды рангов от E до S в стенах. Руда врат - единственное, что охотник может сломать в подземелье. При добыче она даёт кристаллы своего ранга; в подземелье высокого ранга руда выше рангом и с каждой выпадают дополнительные кристаллы (до одного за каждый ранг выше E). Чаще всего руда совпадает с рангом подземелья, иногда ниже и изредка на ранг выше; руда ранга S крайне редка и встречается только в подземельях рангов A и S. Для E и D нужна каменная кирка, для C и B - железная, для A и S - алмазная (или мифриловая).",
+     "en": "Every gate dungeon has a mine room off its main path: timber frames, rubble and a handful of glowing rank ore (E to S) in the walls. Gate ore is the only thing a hunter can break inside a dungeon. Mined, it gives crystals of its rank; a dungeon of a higher rank grows higher-ranked ore and gives extra crystals from every ore (up to one more per rank above E). Mostly the ore matches the dungeon, sometimes it is lower and rarely one rank higher; S ore is extremely rare, only in A- and S-rank dungeons. E and D ore need a stone pickaxe, C and B an iron one, A and S a diamond (or mithril) one."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Кристаллы",
+     "en": "Crystals"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Кристаллы продаются Гильдии торговцев (E 20 ... S 1000 золота) и идут на материалы кузницы: 2 E + железо = 2 камня заточки, D + бумага = свиток пробуждения, C = 2 магические эссенции, 2 B + золото = талисман удачи, A + бумага = благословенный свиток, S = 2 кристалла бездны.",
+     "en": "Crystals sell to the Trade Guild (E 20 ... S 1000 gold) and craft forge materials: 2 E + iron = 2 enhancement stones, D + paper = Scroll of Awakening, C = 2 magic essence, 2 B + gold = Luck Charm, A + paper = Blessed Scroll, S = 2 abyss crystals."
+    }
+   }
+  ]
+ },
+ {
+  "id": "progression",
+  "names": {
+   "ru": "Уровни и статы",
+   "en": "Levels & stats"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "xp_scroll",
+     "xp_scroll_greater",
+     "xp_scroll_supreme",
+     "redistribution_stone",
+     "rebirth_rune",
+     "awakening_elixir",
+     "skill_rune",
+     "tome_of_mastery"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Опыт",
+     "en": "Experience"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Больше всего опыта и золота дают монстры Системы (врата, прорывы, Зона наказания, существа мода). Обычные монстры мира тоже имеют уровень и редкость: опыта они дают столько же, сколько монстры Системы их уровня, а золота меньше. Вне врат и Башни монстр не более чем на 5 уровней выше охотников рядом с ним (и среднего уровня охотников на сервере). Зачистка врат даёт большой бонус на всех внутри, кто участвовал: наносил или принимал урон, лечил или поддерживал.",
+     "en": "System monsters (gate monsters, dungeon breaks, the Penalty Zone, the mod's own creatures) give the most experience and gold. Ordinary monsters of the world also have a level and a rarity: they give the same experience as System monsters of their level, but less gold. Outside gates and the Tower a monster is at most 5 levels above the hunters around it (and above the average of the hunters online). Clearing a gate gives a large bonus shared by everyone inside who took part: dealt or took damage, healed or supported."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Охота группой",
+     "en": "Hunting together"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Группа вместе зарабатывает больше одного охотника, опыт делится поровну. Убийство засчитывается в задания всей группе, кто бы ни нанёс последний удар: в мире - членам гильдии рядом, во вратах - всем, кто помогал.",
+     "en": "A group earns more in all than one hunter, and the experience is split evenly. A kill counts for the quests of the whole group, whoever lands the last blow: guild members nearby in the world, and inside a gate everyone who helped."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Над каждым монстром виден его уровень: цвет предупреждает об опасности.",
+     "en": "Every monster shows its level above its head: the colour warns of the danger."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Смерть",
+     "en": "Death"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Смерть отнимает 25% опыта, нужного для следующего уровня. Если опыта меньше, он просто становится 0: сам уровень никогда не понижается. В красных вратах смерть стоит вдвое дороже (50%).",
+     "en": "Dying costs 25% of the experience your next level needs. With less experience than that, it simply drops to 0: the level itself never goes down. In a red gate death costs twice as much (50%)."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Очки характеристик",
+     "en": "Stat points"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждый уровень дает очки. Вкладывайте их в окне статуса (Shift - 5 очков). Наведите на характеристику, чтобы увидеть точный эффект:",
+     "en": "Every level gives stat points. Invest them in the Status window (Shift-click = 5 points). Hover a stat to see exactly what it gives:"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Сила - урон в ближнем бою и отбрасывание.",
+     "en": "Strength - melee damage and knockback."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Ловкость - скорость бега и атаки, дальность атаки.",
+     "en": "Agility - movement and attack speed, attack reach."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Живучесть - здоровье, броня, устойчивость к отбрасыванию.",
+     "en": "Vitality - health, armor and knockback resistance."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Интеллект - мана, ее восстановление и сила навыков.",
+     "en": "Intelligence - mana, mana regeneration and skill power."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Восприятие - шанс и урон крита.",
+     "en": "Perception - critical chance and damage."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Навыки",
+     "en": "Skills"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Навыки открываются с уровнем, классом и профессией. Использование навыка повышает его уровень (до 10). Ставьте активные навыки в десять быстрых слотов любого из трёх наборов; колесо показывает активный набор. Окно навыков фильтрует их: ваши, общие, одного класса или профессии, все.",
+     "en": "Skills unlock with level, class and profession. Using a skill levels it up (up to 10). Put active skills on the ten quick slots of any of the three sets; the wheel shows the active set. The Skills window filters skills: yours, general, one class or profession, all."
+    }
+   }
+  ]
+ },
+ {
+  "id": "quest_book",
+  "names": {
+   "ru": "Книга заданий",
+   "en": "Quest Book"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "quest_book",
+     "daily_box",
+     "space_rune",
+     "awakening_scroll"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Книга заданий",
+     "en": "Quest Book"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Открывается клавишей O, значком книги у левого края окна инвентаря или правым кликом предметом «Книга заданий» (если потеряете - книга и перо). Главы - это страницы связанных заданий: задание открывается, когда выполнены предыдущие (выполненное засчитывается, даже если награда ещё не забрана). Выберите задание, чтобы увидеть, что и как сделать и какие награды. Награды ждут сколько угодно: продолжайте и забирайте их позже по одной или все сразу кнопкой «Забрать все награды» (справа вверху).",
+     "en": "Open it with O, the book icon at the left edge of the inventory window or a right-click with the Quest Book item (a book and a feather if you lose yours). Chapters are pages of linked quests: a quest opens when the ones before it are done (a completed quest counts even before you claim it). Select a quest to see what to do, how to do it and the rewards. Rewards wait as long as you like: keep going and take them later one by one or all at once with Claim all rewards (top right)."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Задания гильдии",
+     "en": "Guild quests"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Задания книги общие для гильдии: прогресс каждого участника засчитывается всей гильдии, и когда один выполняет задание, оно выполнено у всех - даже у тех, кто не в сети или откроет его позже. Награду каждый забирает сам.",
+     "en": "Quest-book quests are shared inside a guild: every member's progress counts for the whole guild, and when one member finishes a quest it is finished for all of them - even for members who are offline or unlock it later. Each member claims his own reward."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Очки талантов",
+     "en": "Talent points"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "272 задания книги дают ещё и очки талантов - всего 300: 1 за задание с эпическим или легендарным ящиком, 2 за задание с мифическим ящиком и за ранг охотника S. Списки охоты (Бестиарий, Мастер охоты, Трофеи, Охота за головами) и улучшения Инвентаря Системы очков не дают.",
+     "en": "272 quests of the book also give talent points - 300 in all: 1 for a quest with an epic or legendary box, 2 for a mythic one and for hunter rank S. The hunting lists (Bestiary, Master Hunter, Trophies, Bounties) and System Inventory upgrades give none."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Главы",
+     "en": "Chapters"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Выживание, история Слабейшего охотника, Двойное подземелье и Монарх теней, ремесло, Кузнец (заточка и пробуждение), Путь охотника (уровни, ранги, навыки), Охотник за вратами, Бестиарий (все монстры и где они живут), Повелители подземелий (все боссы), Инвентарь Системы, Исследователь, Фермер, Шахтёр, Коллекционер трофеев (трофеи всех монстров и боссов), Истребитель, Мастер охоты (усложнённая охота на каждого монстра), Рыболов, Строитель, Инструменты и руды, Охота за головами и Добыча во вратах.",
+     "en": "Survival, the story of the Weakest Hunter, the Double Dungeon and the Shadow Monarch, crafting, the Blacksmith (forge and awakening), the Hunter's Path (levels, ranks, skills), Gate Hunter, the Bestiary (every monster and where it lives), Dungeon Lords (every boss), the System Inventory, Explorer, Farmer, Miner, Trophy Collector (every monster and boss trophy), Slayer, Master Hunter (a harder hunt for every monster), Fisherman, Builder, Tools and Ores, Bounties and Gate Mining."
+    }
+   }
+  ]
+ },
+ {
+  "id": "storage",
+  "names": {
+   "ru": "Инвентарь Системы",
+   "en": "System Inventory"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "space_rune",
+     "compression_seal"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Инвентарь Системы",
+     "en": "System Inventory"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Хранилище, которое можете открыть только вы: нажмите P или кликните по значку сундука Края у левого края окна инвентаря. Сначала в нём 10 слотов, максимум 250 в одном списке: прокручивайте его колёсиком мыши или тяните полосу. Содержимое остаётся с вами после смерти.",
+     "en": "A storage only you can open: press P, or click the ender chest icon at the left edge of the inventory window. It starts with 10 slots and grows up to 250 on one list: scroll it with the mouse wheel or drag the bar. Its contents stay with you after death."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Поиск",
+     "en": "Search"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Пишите в строке поиска над ячейками: название предмета находит подходящие предметы, @ и id мода (например @slrpg или @minecraft) показывает предметы этого мода. Кнопка «Фильтр» открывает строку фильтра под ячейками.",
+     "en": "Type in the search line above the cells: an item name finds matching items, @ and a mod id (for example @slrpg or @minecraft) shows the items of that mod. The Filter button opens the filter row under the cells."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Больше слотов",
+     "en": "More slots"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Покупайте слоты за золото в боковой панели или используйте руну пространства (ПКМ, +1 слот). У каждого слота своя фиксированная цена: слот 11 стоит 100 золота, каждый следующий на 50 больше - как бы вы ни открыли предыдущие.",
+     "en": "Buy slots for gold in the side panel or use a Rune of Space (right-click, +1 slot). Every slot has its own fixed price: slot 11 costs 100 gold and each next slot 50 more - no matter how you opened the earlier ones."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Больше ячейки",
+     "en": "Bigger cells"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Печать сжатия удваивает число предметов в ячейке: 64, 128, 256, 512, 1024. Печати требуют 10, 25, 40 и 60 уровня охотника.",
+     "en": "A Compression Seal doubles how many items one cell holds: 64, 128, 256, 512, 1024. Seals need hunter level 10, 25, 40 and 60."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Настройки",
+     "en": "Settings"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждая настройка покупается один раз за золото, когда достигнут её уровень охотника: сортировка - 5 уровень, 500 золота; автоподбор - 12 уровень, 1200 золота; фильтр - 20 уровень, 1800 золота; магнит - 30 уровень, 2500 золота. Когда уровень достигнут, на кнопке появляется цена: нажмите, чтобы купить.",
+     "en": "Each setting is bought once for gold after you reach its hunter level: Sort - level 5, 500 gold; Auto-pickup - level 12, 1200 gold; Filter - level 20, 1800 gold; Magnet - level 30, 2500 gold. When the level is reached the button shows the price: click it to buy."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Сортировка: объединяет одинаковые предметы и упорядочивает ячейки. Автоподбор: подобранные предметы идут в инвентарь Системы - те, что уже лежат там, или только предметы фильтра, если фильтр включён. Фильтр: нажимайте предметами по строке фильтра, чтобы выбрать их. Магнит: предметы в радиусе 7 блоков летят к вам (с фильтром - только предметы из фильтра).",
+     "en": "Sort: merges equal items and orders the cells. Auto-pickup: picked-up items go into the System inventory - items you already keep there, or only the filter items when the filter is on. Filter: click the filter row with items to choose them. Magnet: items within 7 blocks fly to you (only filter items when the filter is on)."
+    }
+   }
+  ]
+ },
+ {
+  "id": "structures",
+  "names": {
+   "ru": "Постройки",
+   "en": "Structures"
+  },
+  "blocks": [
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Места для добычи",
+     "en": "Places to loot"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Кроме хижин, мест прорыва и руин, в мире появляются ещё шестнадцать мест. Каждое охраняется: монстры поднимаются, когда вы подходите, тем больше и сильнее, чем дальше от спавна. В каждом есть тематический сундук и сундук ранга места.",
+     "en": "Besides cabins, breach sites and ruins, sixteen more places appear in the world. Each is guarded: monsters rise when you come close, more and stronger farther from spawn. Each has a themed chest and a chest of the site's rank."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Башня мага (кристаллы маны, свитки, сферы), заброшенная шахта (ствол вниз к штольне с открытой мифриловой рудой и рудой маны), аванпост охотников (зелья, снаряжение, ключи), святилище Системы (свитки пробуждения, камни заточки, руны), разбитый караван (золото, изумруды, самоцветы), склеп (лестница вниз в погребальный зал), лагерь гоблинов (трофеи, кристаллы низких рангов), хижина алхимика (зелья, ингредиенты), остатки врат (рама закрытых врат с рудой врат в земле и кристаллами в сундуке), разрушенная кузница (камни, осколки, мифрил), сторожевая башня охотников (каменная башня со смотровой площадкой: стрелы, зелья, подзорная труба), сад статуй (кольцо каменных стражей вокруг алтаря у статуи бога: свитки, звёздная пыль, камни заточки), кости великана (полузасыпанный скелет великана: кости, ядра монстров, останки), источник маны (светящийся пруд среди аметистов и руды маны: кристаллы маны и зелья), алтарь культистов (круг из чернокамня с фонарями душ: печати демонов, кристаллы бездны, проклятые кости), заброшенная библиотека (разрушенный зал с книжными полками: книги, свитки опыта, тома мастерства).",
+     "en": "Mage Tower (mana crystals, scrolls, orbs), Abandoned Mine (a shaft down to a gallery with exposed mithril and mana ore), Hunter Outpost (potions, gear, keys), System Shrine (awakening scrolls, enhancement stones, runes), Wrecked Caravan (gold, emeralds, gems), Crypt (stairs down to a burial vault), Goblin Camp (trophies, low-rank crystals), Alchemist's Hut (potions, brewing ingredients), Gate Remnant (the frame of a closed gate with gate ore in the ground and crystals in the chest), Ruined Forge (stones, shards, mithril), Hunters' Watchtower (a stone tower with a lookout on top: arrows, potions, a spyglass), Garden of Statues (a ring of stone guards around an altar under the statue of a god: scrolls, star dust, enhancement stones), Bones of a Giant (a half-buried giant skeleton: bones, monster cores and remains), Mana Spring (a glowing pool among amethyst and mana crystal ore: mana crystals and potions), Cultists' Altar (a blackstone circle with soul lanterns: demon sigils, abyss crystals, cursed bones), Abandoned Library (a ruined hall of bookshelves: books, experience scrolls, tomes of mastery)."
+    }
+   }
+  ]
+ },
+ {
+  "id": "talents",
+  "names": {
+   "ru": "Таланты",
+   "en": "Talents"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "talent_oblivion_scroll"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Сеть талантов",
+     "en": "The talent web"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Система > Таланты (вкладка «Таланты» в окне Системы) открывает огромную сеть талантов: в центре дерево Охотника для всех, вокруг шесть классовых деревьев и связывающее их кольцо Рубежа. Перетаскивайте мышью, колесо - масштаб, R - к центру, F - дерево вашего класса. Поиск находит таланты по названию или эффекту; Enter - следующее совпадение; миникарта двигает вид.",
+     "en": "System > Talents (or the Talents tab of the System window) opens a huge web of talents: the Hunter tree in the middle for everyone, the six class trees around it and the Frontier ring joining them. Drag with the mouse to move, wheel to zoom, R - back to the centre, F - your class tree. The search box finds talents by name or effect; Enter jumps to the next match; the minimap moves the view."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Очки",
+     "en": "Points"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждый уровень после первого даёт 1 очко таланта. Ещё очки дают награды: 1 за полное восстановление в ежедневке и всего 300 за книгу заданий. Очки из наград сохраняются при сбросе и смене уровня.",
+     "en": "Every level above the first gives 1 talent point. More come from rewards: 1 for the daily full restore and 300 in all from the Quest Book. Reward points stay through resets and level changes."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Изучение",
+     "en": "Learning"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Щелчок по таланту изучает его (один ранг за щелчок). Талант можно изучить, если рядом есть изученный, хватает уровня и очков в ветке и есть свободные очки. Голубые пульсирующие таланты доступны сейчас, золотые изучены. Наведите на талант, чтобы увидеть эффект, ранг и требования. Деревья чужих классов тусклые: их не изучить, а при смене класса их очки возвращаются бесплатно.",
+     "en": "Click a talent to learn it (one rank per click). A talent can be learned when it is next to one you have, its level and points in its branch are reached and you have the points. Blue pulsing talents can be learned now; gold ones are learned. Hover a talent for its effects, rank and requirements. Trees of other classes stay dim: you cannot learn them, and changing class returns their points for free."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Виды",
+     "en": "Kinds"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Малые таланты дают понемногу (характеристики, здоровье, урон). Крупные в центре кластеров - больше. Краеугольные таланты в конце ветки меняют стиль боя: свойства как у снаряжения (уклонение, вампиризм, поджог, шипы...) и особые эффекты - Несломленный переживает смертельный удар, Кровавое неистовство усиливает удары при потере здоровья, Первый удар, Натиск, Всплеск маны, Стойкость, Обновление, Удар в спину, Снайпер - но у большинства есть минус.",
+     "en": "Small talents give a little (stats, health, damage). Large talents in the middle of a cluster give more. Keystones at the end of a branch change how you fight: properties like gear (evasion, lifesteal, burning, thorns...) and special effects - Unbroken survives a lethal blow, Blood Frenzy hits harder as health falls, Opening Strike, Momentum, Arcane Surge, Stalwart, Renewal, Backstab, Sharpshooter - but most have a drawback."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Сброс",
+     "en": "Reset"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Кнопка «Сброс» забывает все таланты и возвращает очки: со свитком «Забвение талантов» (лавка) бесплатно, иначе за золото, и каждый сброс дороже прошлого. Свиток при использовании открывает окно сброса. Нельзя в бою и внутри врат.",
+     "en": "The Reset button forgets every talent and returns the points: with a Talent Oblivion scroll (shop) it is free, otherwise it costs gold, more after every reset. Using the scroll opens the reset window. Not during combat and not inside a gate."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Билды",
+     "en": "Builds"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Кнопка «Билды» хранит три билда: сохранить текущие таланты, переименовать, удалить, наведение показывает состав. Загрузка билда бесплатна: таланты изучаются заново по обычным правилам, а недоступное сейчас пропускается. Нельзя в бою и во вратах, после загрузки - 5 минут до следующей.",
+     "en": "The Builds button keeps three builds: save the current talents, rename, delete, hover to see what a build holds. Loading a build is free: your talents are learned again by the usual rules and what you cannot learn now is skipped. Not during combat or inside a gate, and then 5 minutes until the next load."
+    }
+   }
+  ]
+ },
+ {
+  "id": "tools",
+  "names": {
+   "ru": "Мифриловые инструменты",
+   "en": "Mithril Tools"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "mithril_pickaxe",
+     "mithril_axe",
+     "mithril_shovel",
+     "mithril_hoe",
+     "tool_workbench"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Мифриловые инструменты",
+     "en": "Mithril tools"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Мифриловые кирка, топор, лопата и мотыга (крафтятся как ванильные, из мифриловых слитков и палок) растут вместе с работой. Ванильные инструменты так не умеют.",
+     "en": "A mithril pickaxe, axe, shovel and hoe (crafted like vanilla tools from mithril ingots and sticks) grow with their work. Vanilla tools never do."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Опыт инструмента",
+     "en": "Tool experience"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Кирка получает опыт от руд: уголь и медь 2, редстоун 3, железо 4, лазурит 5, золото 6, кристалл маны 8, мифрил 10, алмаз 15, изумруд 20, древние обломки 30, руда врат от 10 (E) до 120 (S). Топор получает 2 за бревно, лопата 1 за блок земли, песка или гравия, мотыга 2 за спелый урожай. Сумма опыта определяет уровень инструмента (до 30); в подсказке видны уровень, прогресс и свободный опыт.",
+     "en": "The pickaxe earns experience from ores: coal and copper 2, redstone 3, iron 4, lapis 5, gold 6, mana crystal 8, mithril 10, diamond 15, emerald 20, ancient debris 30, gate ore 10 (E) to 120 (S). The axe earns 2 per log, the shovel 1 per block of soil, sand or gravel, the hoe 2 per ripe crop. The total decides the tool level (up to 30); the tooltip shows level, progress and unspent experience."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Стол мастера инструментов",
+     "en": "Tool Workbench"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Свободный опыт тратится на улучшения: скорость (+2 к эффективности добычи за уровень, до 10), прочность (+15% за уровень, до 10), дальность (+0,5 блока за уровень, до 4). И на зачарования: эффективность I-V, прочность I-III, удача I-III, шёлковое касание, починка. Лучшие зачарования и высокие уровни стоят больше опыта и требуют более высокого уровня инструмента (починка - 25 уровень). Потраченный опыт исчезает, уровень инструмента остаётся. Рецепт: мифриловый слиток, кристалл маны, мифриловый слиток / еловые доски, верстак, еловые доски / 3 еловые доски.",
+     "en": "Spend the unspent experience on upgrades: Speed (+2 mining efficiency per level, up to 10), Durability (+15% per level, up to 10), Reach (+0.5 blocks per level, up to 4). And on enchantments: Efficiency I-V, Unbreaking I-III, Fortune I-III, Silk Touch, Mending. Better enchantments and higher levels cost more experience and need a higher tool level (Mending: level 25). Spent experience is gone, the tool level stays. Recipe: mithril ingot, mana crystal, mithril ingot / spruce planks, crafting table, spruce planks / 3 spruce planks."
+    }
+   }
+  ]
+ },
+ {
+  "id": "weapons",
+  "names": {
+   "ru": "Хват оружия и левая рука",
+   "en": "Weapon Grip and Off Hand"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "greatsword_a",
+     "mage_staff_a",
+     "warlord_maul",
+     "chieftain_cleaver",
+     "frostbite_staff"
+    ]
+   },
+   {
+    "type": "items",
+    "refs": [
+     "hunter_dagger_a",
+     "venomfang",
+     "keepers_fang"
+    ]
+   },
+   {
+    "type": "items",
+    "refs": [
+     "war_hammer_a",
+     "healer_scepter_a",
+     "grimoire_e",
+     "grimoire_c",
+     "grimoire_a",
+     "hunter_totem_e",
+     "hunter_totem_c",
+     "hunter_totem_a",
+     "buckler_e",
+     "round_shield_e",
+     "heater_shield_d",
+     "kite_shield_c",
+     "tower_shield_b",
+     "winged_aegis_a",
+     "dragonscale_shield_s",
+     "eclipse_shield_s"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Как держат оружие",
+     "en": "How weapons are held"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "В подсказке каждого оружия указан хват. Двуручное: двуручные мечи, посохи мага, Тесак вождя, Инфернальный клинок, Молот полководца и Морозный посох. Им нужна свободная левая рука: любой предмет в ней (даже факел) даёт -40% урона, скорости атаки и силы навыков.",
+     "en": "The tooltip of every weapon shows its grip. Two-handed: greatswords, mage staffs, the Chieftain's Cleaver, the Infernal Blade, the Warlord's Maul and the Frostbite Staff. They need a free off hand: anything in it (even a torch) gives -40% attack damage, attack speed and skill power."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Парное оружие",
+     "en": "Paired weapons"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Все кинжалы - парные: со вторым парным оружием в левой руке вы получаете 35% его урона, +15% скорости атаки и +3% шанса крита.",
+     "en": "All daggers are paired: with a second paired weapon in the off hand you get 35% of its attack damage, +15% attack speed and +3% crit chance."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Одноручное оружие и левая рука",
+     "en": "One-handed weapons and the off hand"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Всё остальное одноручное: в левую руку берут предмет, который даёт характеристики, пока вы его держите.",
+     "en": "Everything else is one-handed: the off hand takes an item that adds stats while held there."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Гримуар E / C / A: +0.16 / 0.3 / 0.5 силы навыков, +40 / 80 / 160 маны, +1 / 2 / 4 восстановления маны.",
+     "en": "Grimoire E / C / A: +0.16 / 0.3 / 0.5 skill power, +40 / 80 / 160 mana, +1 / 2 / 4 mana regeneration."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Тотем охотника E / C / A: +12 / 24 / 48 здоровья, +10 / 20 / 40% урона крита, +2 / 4 / 6 прочности брони.",
+     "en": "Hunter Totem E / C / A: +12 / 24 / 48 health, +10 / 20 / 40% crit damage, +2 / 4 / 6 armor toughness."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Щиты E / D / C / B / A / S: +6 / 8 / 10 / 13 / 16 / 20 брони, +10 / 15 / 20 / 25 / 30 / 35% сопротивления отбрасыванию, +2 / 3 / 4 / 5 / 6 / 8 урона. В каждом ранге семь форм, форма меняет только вид; простой баклер есть в рангах E, C и A.",
+     "en": "Shields E / D / C / B / A / S: +6 / 8 / 10 / 13 / 16 / 20 armor, +10 / 15 / 20 / 25 / 30 / 35% knockback resistance, +2 / 3 / 4 / 5 / 6 / 8 attack damage. Seven shapes in every rank, the shape changes only the look; the plain buckler exists in E, C and A."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Обычный щит даёт +2 брони и 10% сопротивления отбрасыванию, тотем бессмертия +4 здоровья.",
+     "en": "A vanilla shield adds +2 armor and 10% knockback resistance, a Totem of Undying +4 health."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Создание",
+     "en": "Crafting"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Гримуар E: книга, 2 лазурита и магическая эссенция. Тотем охотника E: золотой самородок, кость и 3 дубовых бревна. Баклер E: 4 железных слитка вокруг дубовых досок. Ранг C: предмет E + кристалл врат C + 2 кристалла маны / 2 магические эссенции / 2 алмаза. Ранг A: предмет C + кристалл врат A + 2 мифриловых слитка.",
+     "en": "Grimoire E: book, 2 lapis lazuli and magic essence. Hunter Totem E: gold nugget, bone and 3 oak logs. Buckler E: 4 iron ingots around oak planks. Grade C: the E item + a C gate crystal + 2 mana crystals / 2 magic essence / 2 diamonds. Grade A: the C item + an A gate crystal + 2 mithril ingots."
+    }
+   }
+  ]
+ },
+ {
+  "id": "world",
+  "names": {
+   "ru": "Мир",
+   "en": "World"
+  },
+  "blocks": [
+   {
+    "type": "mobs",
+    "refs": [
+     "cave_goblin",
+     "orc_warrior",
+     "skeleton_legionary",
+     "yeti",
+     "demon_soldier"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Уровни монстров",
+     "en": "Monster levels"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "У каждого монстра есть уровень. Чем он выше, тем больше у монстра здоровья, атаки и брони, и тем больше опыта и золота он даёт. В открытом мире (и в руинах прорывов, и в достопримечательностях) монстр не более чем на 5 уровней выше охотников рядом с ним. Все монстры стали на 30% сильнее (здоровье и атака) и дают в 1,5 раза больше опыта и в 1,2 раза больше золота.",
+     "en": "Every monster has a level. The higher it is, the more health, attack and armor the monster has, and the more experience and gold it gives. In the open world (breach ruins and landmarks too) a monster is at most 5 levels above the hunters around it. All monsters are 30% stronger (health and attack) than before and give 1.5 times the experience and 1.2 times the gold."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Редкость монстров",
+     "en": "Monster rarity"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Имя над монстром показывает его редкость: обычный (серый), необычный (зелёный), редкий (синий), эпический (фиолетовый), легендарный (золотой), мифический (красный). Редкие монстры намного сильнее (у мифического до 6,5 раза больше здоровья и 2,5 раза больше атаки) и встречаются крайне редко: примерно 1 из 25 монстров необычный, 1 из 125 редкий, 1 из 600 эпический, 1 из 4 000 легендарный, 1 из 20 000 мифический. Зато опыта и золота они дают намного больше: в 3, 6, 12, 25 и 50 раз больше обычного монстра. Боссы врат получают редкость по своей таблице, чуть чаще.",
+     "en": "The name above a monster shows its rarity: Common (grey), Uncommon (green), Rare (blue), Epic (purple), Legendary (gold), Mythic (red). Rarer monsters are much stronger (up to 6.5 times the health and 2.5 times the attack for Mythic) and very rare: about 1 in 25 monsters is Uncommon, 1 in 125 Rare, 1 in 600 Epic, 1 in 4 000 Legendary, 1 in 20 000 Mythic. In return they give far more experience and gold: 3, 6, 12, 25 and 50 times a common monster. Gate bosses roll their own rarity, a little more often."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Заброшенные хижины",
+     "en": "Abandoned cabins"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "В глуши стоят старые хижины. В их сундуках скромные находки: кристаллы ранга E, зелья, иногда свиток или аксессуар.",
+     "en": "Old shacks stand in the wild. Their chests hold modest finds: rank E crystals, potions, now and then a scroll or an accessory."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Руины прорывов",
+     "en": "Breach ruins"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Сломанная рамка врат из плачущего обсидиана отмечает место, где когда-то прорвались врата. Там до сих пор скрываются монстры: когда вы подходите, они пробуждаются. Чем дальше от спавна, тем выше ранг: больше и сильнее монстры, богаче сундуки. Опыт и золото за них такие же, как за любых монстров Системы.",
+     "en": "A broken gate frame of crying obsidian marks a place where a gate once broke. Monsters still lurk there: when you come near, they rise. The farther from spawn, the higher the rank: more and stronger monsters and richer chests. They give experience and gold like any System monster."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Старт некромантом",
+     "en": "Start as a Necromancer"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "При создании мира откройте «Правила игры» и включите «Старт некромантом» (на сервере: /gamerule slrpgNecromancerStart true). Тогда каждый новый игрок сразу пробуждается некромантом.",
+     "en": "When creating a world, open Game Rules and turn on \"Start as a Necromancer\" (on a server: /gamerule slrpgNecromancerStart true). Every new player is then awakened at once as a Necromancer."
+    }
+   }
+  ]
+ }
+]

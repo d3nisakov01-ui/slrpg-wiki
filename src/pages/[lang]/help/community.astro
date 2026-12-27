@@ -1,0 +1,11 @@
+---
+import Wiki from '~/layouts/Wiki.astro';
+import { langPaths, pick, type Lang } from '~/lib/i18n';
+import { links } from '~/lib/site';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+---
+<Wiki lang={lang} path="help/community" title={t('Сообщество', 'Community')} description={t('Где обсуждают мод.', 'Where the mod is discussed.')} group="help" noindex={!links.discord && !links.telegram}>
+  <ul><li><a href={links.curseForge} rel="noopener">CurseForge</a></li>{links.discord && <li><a href={links.discord} rel="noopener">Discord</a></li>}{links.telegram && <li><a href={links.telegram} rel="noopener">Telegram</a></li>}</ul>
+  {!links.discord && !links.telegram && <p>{t('Площадки Discord и Telegram ещё не открыты. Пока пишите в комментариях CurseForge.', 'Discord and Telegram are not open yet. For now, write in the CurseForge comments.')}</p>}
+</Wiki>

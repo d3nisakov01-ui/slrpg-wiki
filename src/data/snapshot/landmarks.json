@@ -1,0 +1,200 @@
+[
+ {
+  "kind": "landmark",
+  "id": "ancient_sanctuary",
+  "slug": "ancient-sanctuary",
+  "names": {
+   "ru": "Древнее святилище",
+   "en": "Ancient Sanctuary"
+  },
+  "icon": null,
+  "danger": 2,
+  "variants": 3,
+  "guards": [
+   "gargoyle",
+   "skeleton_mage",
+   "stone_golem"
+  ],
+  "elite": "obsidian_sentinel",
+  "boss": null
+ },
+ {
+  "kind": "landmark",
+  "id": "ancient_treasury",
+  "slug": "ancient-treasury",
+  "names": {
+   "ru": "Сокровищница древней цивилизации",
+   "en": "Treasury of an Ancient Civilisation"
+  },
+  "icon": null,
+  "danger": 3,
+  "variants": 3,
+  "guards": [
+   "crystal_scorpion",
+   "mummy",
+   "sand_wraith",
+   "scarab"
+  ],
+  "elite": "obsidian_sentinel",
+  "boss": "cursed_pharaoh"
+ },
+ {
+  "kind": "landmark",
+  "id": "guild_mine",
+  "slug": "guild-mine",
+  "names": {
+   "ru": "Заброшенная шахта гильдии",
+   "en": "Abandoned Guild Mine"
+  },
+  "icon": null,
+  "danger": 2,
+  "variants": 3,
+  "guards": [
+   "cave_goblin",
+   "giant_mole",
+   "infected_miner",
+   "kobold"
+  ],
+  "elite": "cave_troll",
+  "boss": "kobold_king"
+ },
+ {
+  "kind": "landmark",
+  "id": "hunter_castle",
+  "slug": "hunter-castle",
+  "names": {
+   "ru": "Заброшенный замок охотников",
+   "en": "Abandoned Hunters' Castle"
+  },
+  "icon": null,
+  "danger": 3,
+  "variants": 3,
+  "guards": [
+   "bone_archer",
+   "skeleton_legionary",
+   "skeleton_mage"
+  ],
+  "elite": "death_knight",
+  "boss": "orc_warlord"
+ },
+ {
+  "kind": "landmark",
+  "id": "hunter_manor",
+  "slug": "hunter-manor",
+  "names": {
+   "ru": "Усадьба знатного охотника",
+   "en": "Manor of a Noble Hunter"
+  },
+  "icon": null,
+  "danger": 1,
+  "variants": 3,
+  "guards": [
+   "bone_hound",
+   "ghoul",
+   "giant_rat"
+  ],
+  "elite": "werewolf",
+  "boss": null
+ },
+ {
+  "kind": "landmark",
+  "id": "military_outpost",
+  "slug": "military-outpost",
+  "names": {
+   "ru": "Заброшенный военный форпост",
+   "en": "Abandoned Military Outpost"
+  },
+  "icon": null,
+  "danger": 2,
+  "variants": 3,
+  "guards": [
+   "goblin_brute",
+   "orc_warrior",
+   "ork",
+   "war_boar"
+  ],
+  "elite": "demon_soldier",
+  "boss": "orc_warlord"
+ },
+ {
+  "kind": "landmark",
+  "id": "necropolis",
+  "slug": "necropolis",
+  "names": {
+   "ru": "Древний некрополь",
+   "en": "Ancient Necropolis"
+  },
+  "icon": null,
+  "danger": 3,
+  "variants": 3,
+  "guards": [
+   "bone_hound",
+   "crypt_crawler",
+   "ghoul",
+   "mummy",
+   "skeleton_legionary"
+  ],
+  "elite": "death_knight",
+  "boss": "crypt_keeper"
+ },
+ {
+  "kind": "landmark",
+  "id": "ruined_mage_tower",
+  "slug": "ruined-mage-tower",
+  "names": {
+   "ru": "Разрушенная башня магов",
+   "en": "Ruined Mage Tower"
+  },
+  "icon": null,
+  "danger": 2,
+  "variants": 3,
+  "guards": [
+   "dark_elf",
+   "frost_wraith",
+   "goblin_shaman",
+   "skeleton_mage"
+  ],
+  "elite": "ice_elf",
+  "boss": null
+ },
+ {
+  "kind": "landmark",
+  "id": "ruined_trade_town",
+  "slug": "ruined-trade-town",
+  "names": {
+   "ru": "Разрушенный торговый городок",
+   "en": "Ruined Trade Town"
+  },
+  "icon": null,
+  "danger": 1,
+  "variants": 3,
+  "guards": [
+   "giant_rat",
+   "jackal_warrior",
+   "kobold",
+   "lizardman"
+  ],
+  "elite": "goblin_brute",
+  "boss": null
+ },
+ {
+  "kind": "landmark",
+  "id": "underground_laboratory",
+  "slug": "underground-laboratory",
+  "names": {
+   "ru": "Подземная лаборатория",
+   "en": "Underground Laboratory"
+  },
+  "icon": null,
+  "danger": 2,
+  "variants": 3,
+  "guards": [
+   "ghoul",
+   "giant_rat",
+   "spore_beetle",
+   "venom_spider"
+  ],
+  "elite": "werewolf",
+  "boss": "fungal_patriarch"
+ }
+]

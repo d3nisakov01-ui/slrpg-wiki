@@ -1,0 +1,15 @@
+---
+import Wiki from '~/layouts/Wiki.astro';
+import { langPaths, pick, type Lang } from '~/lib/i18n';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+---
+<Wiki lang={lang} path="help/privacy" title={t('Данные и материалы', 'Privacy and assets')} description={t('Что сайт хранит, что делает бот поддержки и откуда взяты изображения.', 'What the site stores, what the support bot does and where the images come from.')} group="help">
+  <h2>{t('Этот сайт', 'This site')}</h2>
+  <p>{t('На сайте нет регистрации, рекламы и счётчиков посещений. В браузере хранится только выбранный язык. Поиск работает на вашем устройстве, запросы никуда не отправляются. Сайт размещён на GitHub Pages, поэтому GitHub видит технические данные посещений, например IP-адрес.', 'The site has no accounts, ads or visit counters. Your browser stores only the chosen language. Search runs on your device and queries are not sent anywhere. The site is hosted on GitHub Pages, so GitHub can see technical visit data such as the IP address.')}</p>
+  <h2>{t('Заявки в Discord и Telegram', 'Tickets in Discord and Telegram')}</h2>
+  <p>{t('Когда вы сообщаете об ошибке через бота, он хранит текст заявки, вложения, язык и ваш номер на площадке, чтобы разработчик мог ответить. Вложения удаляются через 30 дней после закрытия заявки, сама заявка через 90 дней. Удалить свои данные раньше можно командой /delete в Telegram или обратившись к модератору в Discord.', 'When you report a bug through the bot, it stores the ticket text, attachments, language and your platform ID so the developer can reply. Attachments are removed 30 days after the ticket is closed, the ticket itself after 90 days. You can delete your data earlier with /delete in Telegram or by asking a moderator in Discord.')}</p>
+  <h2>{t('Изображения и данные', 'Images and data')}</h2>
+  <p>{t('Главная панорама и карточки собраны из моделей мода специально для этой вики. Портреты монстров, значки предметов и навыков, числа и описания взяты из файлов мода. Шрифт Onest распространяется по лицензии SIL Open Font License 1.1.', 'The main panorama and the cards were built from the mod models for this wiki. Monster portraits, item and skill icons, numbers and descriptions come from the mod files. The Onest font is distributed under the SIL Open Font License 1.1.')}</p>
+  <p>{t('Имена и образы Solo Leveling принадлежат их правообладателям. Мод и вики сделаны поклонниками, не связаны с правообладателями, Mojang и Microsoft и не одобрены ими.', 'Solo Leveling names and characters belong to their rights holders. The mod and the wiki are made by fans and are not affiliated with or endorsed by the rights holders, Mojang or Microsoft.')}</p>
+</Wiki>

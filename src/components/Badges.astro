@@ -1,0 +1,7 @@
+---
+import { RANK, type Lang, pick } from '~/lib/i18n';
+import { rankColor } from '~/lib/data';
+interface Props { lang: Lang; rank?: string; rarity?: { id: string; label: string }; list?: (string | false | undefined)[] }
+const { lang, rank, rarity, list = [] } = Astro.props;
+---
+<ul class="badges">{rank && <li class="badge" style={`--c:${rankColor(rank)}`}>{pick(lang)('Ранг', 'Rank')} {RANK[rank]}</li>}{rarity && <li class={`badge rarity-${rarity.id}`}>{rarity.label}</li>}{list.filter(Boolean).map((x) => <li class="badge">{x}</li>)}</ul>

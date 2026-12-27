@@ -1,0 +1,482 @@
+[
+ {
+  "floor": 1,
+  "rank": "e",
+  "mobs": 4,
+  "level": 1,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 2,
+  "rank": "e",
+  "mobs": 5,
+  "level": 2,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 3,
+  "rank": "e",
+  "mobs": 5,
+  "level": 3,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 4,
+  "rank": "e",
+  "mobs": 6,
+  "level": 4,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 5,
+  "rank": "e",
+  "mobs": 6,
+  "level": 5,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 6,
+  "rank": "e",
+  "mobs": 7,
+  "level": 5,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 7,
+  "rank": "e",
+  "mobs": 7,
+  "level": 6,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 8,
+  "rank": "e",
+  "mobs": 8,
+  "level": 7,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 9,
+  "rank": "e",
+  "mobs": 8,
+  "level": 8,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 10,
+  "rank": "e",
+  "mobs": 4,
+  "level": 9,
+  "boss": "goblin_chieftain",
+  "bossLevel": 10
+ },
+ {
+  "floor": 11,
+  "rank": "d",
+  "mobs": 9,
+  "level": 10,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 12,
+  "rank": "d",
+  "mobs": 10,
+  "level": 12,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 13,
+  "rank": "d",
+  "mobs": 10,
+  "level": 13,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 14,
+  "rank": "d",
+  "mobs": 11,
+  "level": 15,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 15,
+  "rank": "d",
+  "mobs": 11,
+  "level": 16,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 16,
+  "rank": "d",
+  "mobs": 12,
+  "level": 18,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 17,
+  "rank": "d",
+  "mobs": 12,
+  "level": 19,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 18,
+  "rank": "d",
+  "mobs": 13,
+  "level": 21,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 19,
+  "rank": "d",
+  "mobs": 13,
+  "level": 22,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 20,
+  "rank": "d",
+  "mobs": 7,
+  "level": 24,
+  "boss": "brood_mother",
+  "bossLevel": 25
+ },
+ {
+  "floor": 21,
+  "rank": "c",
+  "mobs": 14,
+  "level": 25,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 22,
+  "rank": "c",
+  "mobs": 15,
+  "level": 27,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 23,
+  "rank": "c",
+  "mobs": 15,
+  "level": 28,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 24,
+  "rank": "c",
+  "mobs": 16,
+  "level": 30,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 25,
+  "rank": "c",
+  "mobs": 16,
+  "level": 31,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 26,
+  "rank": "c",
+  "mobs": 17,
+  "level": 33,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 27,
+  "rank": "c",
+  "mobs": 17,
+  "level": 34,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 28,
+  "rank": "c",
+  "mobs": 18,
+  "level": 36,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 29,
+  "rank": "c",
+  "mobs": 18,
+  "level": 37,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 30,
+  "rank": "c",
+  "mobs": 9,
+  "level": 39,
+  "boss": "orc_warlord",
+  "bossLevel": 40
+ },
+ {
+  "floor": 31,
+  "rank": "b",
+  "mobs": 18,
+  "level": 40,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 32,
+  "rank": "b",
+  "mobs": 18,
+  "level": 42,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 33,
+  "rank": "b",
+  "mobs": 18,
+  "level": 44,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 34,
+  "rank": "b",
+  "mobs": 18,
+  "level": 46,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 35,
+  "rank": "b",
+  "mobs": 18,
+  "level": 48,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 36,
+  "rank": "b",
+  "mobs": 18,
+  "level": 51,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 37,
+  "rank": "b",
+  "mobs": 18,
+  "level": 53,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 38,
+  "rank": "b",
+  "mobs": 18,
+  "level": 55,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 39,
+  "rank": "b",
+  "mobs": 18,
+  "level": 57,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 40,
+  "rank": "b",
+  "mobs": 9,
+  "level": 59,
+  "boss": "frost_colossus",
+  "bossLevel": 60
+ },
+ {
+  "floor": 41,
+  "rank": "a",
+  "mobs": 18,
+  "level": 60,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 42,
+  "rank": "a",
+  "mobs": 18,
+  "level": 62,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 43,
+  "rank": "a",
+  "mobs": 18,
+  "level": 64,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 44,
+  "rank": "a",
+  "mobs": 18,
+  "level": 66,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 45,
+  "rank": "a",
+  "mobs": 18,
+  "level": 68,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 46,
+  "rank": "a",
+  "mobs": 18,
+  "level": 71,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 47,
+  "rank": "a",
+  "mobs": 18,
+  "level": 73,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 48,
+  "rank": "a",
+  "mobs": 18,
+  "level": 75,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 49,
+  "rank": "a",
+  "mobs": 18,
+  "level": 77,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 50,
+  "rank": "a",
+  "mobs": 9,
+  "level": 79,
+  "boss": "infernal_lord",
+  "bossLevel": 80
+ },
+ {
+  "floor": 51,
+  "rank": "s",
+  "mobs": 18,
+  "level": 80,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 52,
+  "rank": "s",
+  "mobs": 18,
+  "level": 82,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 53,
+  "rank": "s",
+  "mobs": 18,
+  "level": 84,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 54,
+  "rank": "s",
+  "mobs": 18,
+  "level": 86,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 55,
+  "rank": "s",
+  "mobs": 18,
+  "level": 88,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 56,
+  "rank": "s",
+  "mobs": 18,
+  "level": 91,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 57,
+  "rank": "s",
+  "mobs": 18,
+  "level": 93,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 58,
+  "rank": "s",
+  "mobs": 18,
+  "level": 95,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 59,
+  "rank": "s",
+  "mobs": 18,
+  "level": 97,
+  "boss": null,
+  "bossLevel": null
+ },
+ {
+  "floor": 60,
+  "rank": "s",
+  "mobs": 9,
+  "level": 99,
+  "boss": "crypt_keeper",
+  "bossLevel": 100
+ }
+]

@@ -1,0 +1,4887 @@
+{
+ "chapter/achievements": {
+  "slug": "achievements",
+  "ru": "Достижения",
+  "en": "Achievements"
+ },
+ "chapter/arsenal": {
+  "slug": "arsenal",
+  "ru": "Арсенал",
+  "en": "Arsenal"
+ },
+ "chapter/association_investigation": {
+  "slug": "association-investigation",
+  "ru": "Дела Ассоциации",
+  "en": "Association case files"
+ },
+ "chapter/bestiary": {
+  "slug": "bestiary",
+  "ru": "Бестиарий",
+  "en": "Bestiary"
+ },
+ "chapter/blacksmith": {
+  "slug": "blacksmith",
+  "ru": "Кузнец",
+  "en": "Blacksmith"
+ },
+ "chapter/borrowed_seal": {
+  "slug": "borrowed-seal",
+  "ru": "Чужая печать",
+  "en": "The borrowed seal"
+ },
+ "chapter/bounties": {
+  "slug": "bounties",
+  "ru": "Охота за головами",
+  "en": "Bounties"
+ },
+ "chapter/builder": {
+  "slug": "builder",
+  "ru": "Строитель",
+  "en": "Builder"
+ },
+ "chapter/campaign_1": {
+  "slug": "campaign-1",
+  "ru": "Первый рейд",
+  "en": "The first raid"
+ },
+ "chapter/campaign_10": {
+  "slug": "campaign-10",
+  "ru": "Повторный замер",
+  "en": "The second measurement"
+ },
+ "chapter/campaign_11": {
+  "slug": "campaign-11",
+  "ru": "Чужой рейд",
+  "en": "Someone else's raid"
+ },
+ "chapter/campaign_12": {
+  "slug": "campaign-12",
+  "ru": "Ради одной кровати",
+  "en": "For the sake of one bed"
+ },
+ "chapter/campaign_13": {
+  "slug": "campaign-13",
+  "ru": "Остров",
+  "en": "The island"
+ },
+ "chapter/campaign_14": {
+  "slug": "campaign-14",
+  "ru": "Предложения",
+  "en": "Offers"
+ },
+ "chapter/campaign_15": {
+  "slug": "campaign-15",
+  "ru": "Свой флаг",
+  "en": "Your own flag"
+ },
+ "chapter/campaign_16": {
+  "slug": "campaign-16",
+  "ru": "Докажи веру",
+  "en": "Prove your faith"
+ },
+ "chapter/campaign_17": {
+  "slug": "campaign-17",
+  "ru": "Город за стеной",
+  "en": "The city behind the wall"
+ },
+ "chapter/campaign_18": {
+  "slug": "campaign-18",
+  "ru": "На четыре минуты раньше",
+  "en": "Four minutes early"
+ },
+ "chapter/campaign_19": {
+  "slug": "campaign-19",
+  "ru": "Монарх Теней",
+  "en": "The Monarch of Shadows"
+ },
+ "chapter/campaign_2": {
+  "slug": "campaign-2",
+  "ru": "Седьмая палата",
+  "en": "Ward seven"
+ },
+ "chapter/campaign_20": {
+  "slug": "campaign-20",
+  "ru": "Последний проспект",
+  "en": "The last avenue"
+ },
+ "chapter/campaign_21": {
+  "slug": "campaign-21",
+  "ru": "Никто не узнает",
+  "en": "Nobody will know"
+ },
+ "chapter/campaign_3": {
+  "slug": "campaign-3",
+  "ru": "Станция без поездов",
+  "en": "The station without trains"
+ },
+ "chapter/campaign_4": {
+  "slug": "campaign-4",
+  "ru": "Шахта",
+  "en": "The mine"
+ },
+ "chapter/campaign_5": {
+  "slug": "campaign-5",
+  "ru": "Врата и темница",
+  "en": "The gate and the prison"
+ },
+ "chapter/campaign_6": {
+  "slug": "campaign-6",
+  "ru": "Три контракта",
+  "en": "Three contracts"
+ },
+ "chapter/campaign_7": {
+  "slug": "campaign-7",
+  "ru": "Красный рыцарь",
+  "en": "The red knight"
+ },
+ "chapter/campaign_8": {
+  "slug": "campaign-8",
+  "ru": "Красные Врата",
+  "en": "The Red Gate"
+ },
+ "chapter/campaign_9": {
+  "slug": "campaign-9",
+  "ru": "Всё выше",
+  "en": "Higher and higher"
+ },
+ "chapter/campaign_fronts": {
+  "slug": "campaign-fronts",
+  "ru": "Фронты войны",
+  "en": "Fronts of the war"
+ },
+ "chapter/cold_lamps": {
+  "slug": "cold-lamps",
+  "ru": "Холодные лампы",
+  "en": "Cold lamps"
+ },
+ "chapter/craftsman": {
+  "slug": "craftsman",
+  "ru": "Мастер на все руки",
+  "en": "Jack of All Trades"
+ },
+ "chapter/daily_orders": {
+  "slug": "daily-orders",
+  "ru": "Ежедневные поручения",
+  "en": "Daily Orders"
+ },
+ "chapter/double_dungeon": {
+  "slug": "double-dungeon",
+  "ru": "Двойное подземелье",
+  "en": "The Double Dungeon"
+ },
+ "chapter/dungeon_lords": {
+  "slug": "dungeon-lords",
+  "ru": "Повелители подземелий",
+  "en": "Dungeon Lords"
+ },
+ "chapter/ember_line": {
+  "slug": "ember-line",
+  "ru": "Тлеющая линия",
+  "en": "The ember line"
+ },
+ "chapter/expeditions": {
+  "slug": "expeditions",
+  "ru": "Экспедиции",
+  "en": "Expeditions"
+ },
+ "chapter/explorer": {
+  "slug": "explorer",
+  "ru": "Исследователь",
+  "en": "Explorer"
+ },
+ "chapter/farmer": {
+  "slug": "farmer",
+  "ru": "Фермер",
+  "en": "Farmer"
+ },
+ "chapter/fisherman": {
+  "slug": "fisherman",
+  "ru": "Рыболов",
+  "en": "Fisherman"
+ },
+ "chapter/gate_hunter": {
+  "slug": "gate-hunter",
+  "ru": "Охотник за вратами",
+  "en": "Gate Hunter"
+ },
+ "chapter/gate_mining": {
+  "slug": "gate-mining",
+  "ru": "Добыча во вратах",
+  "en": "Gate Mining"
+ },
+ "chapter/guild_affairs": {
+  "slug": "guild-affairs",
+  "ru": "Дела гильдии",
+  "en": "Guild Affairs"
+ },
+ "chapter/hunter_path": {
+  "slug": "hunter-path",
+  "ru": "Путь охотника",
+  "en": "The Hunter's Path"
+ },
+ "chapter/hunting_contracts": {
+  "slug": "hunting-contracts",
+  "ru": "Охотничьи контракты",
+  "en": "Hunting Contracts"
+ },
+ "chapter/last_roll_call": {
+  "slug": "last-roll-call",
+  "ru": "Последняя перекличка",
+  "en": "The last roll call"
+ },
+ "chapter/master_hunter": {
+  "slug": "master-hunter",
+  "ru": "Мастер охоты",
+  "en": "Master Hunter"
+ },
+ "chapter/miner": {
+  "slug": "miner",
+  "ru": "Шахтёр",
+  "en": "Miner"
+ },
+ "chapter/shadow_monarch": {
+  "slug": "shadow-monarch",
+  "ru": "Монарх теней",
+  "en": "Shadow Monarch"
+ },
+ "chapter/sixth_line": {
+  "slug": "sixth-line",
+  "ru": "В списке шестеро",
+  "en": "Six on the list"
+ },
+ "chapter/slayer": {
+  "slug": "slayer",
+  "ru": "Истребитель",
+  "en": "Slayer"
+ },
+ "chapter/story_jeju": {
+  "slug": "story-jeju",
+  "ru": "Остров Чеджу",
+  "en": "Jeju Island"
+ },
+ "chapter/story_monarchs": {
+  "slug": "story-monarchs",
+  "ru": "Война Монархов",
+  "en": "War of the Monarchs"
+ },
+ "chapter/survival": {
+  "slug": "survival",
+  "ru": "Выживание",
+  "en": "Survival"
+ },
+ "chapter/system_inventory": {
+  "slug": "system-inventory",
+  "ru": "Инвентарь Системы",
+  "en": "System Inventory"
+ },
+ "chapter/tools_ores": {
+  "slug": "tools-ores",
+  "ru": "Инструменты и руды",
+  "en": "Tools and Ores"
+ },
+ "chapter/trials": {
+  "slug": "trials",
+  "ru": "Испытания",
+  "en": "Trials"
+ },
+ "chapter/trophy_collector": {
+  "slug": "trophy-collector",
+  "ru": "Коллекционер трофеев",
+  "en": "Trophy Collector"
+ },
+ "chapter/weakest": {
+  "slug": "weakest",
+  "ru": "Слабейший охотник",
+  "en": "The Weakest Hunter"
+ },
+ "chapter/weekly_orders": {
+  "slug": "weekly-orders",
+  "ru": "Еженедельные контракты",
+  "en": "Weekly Contracts"
+ },
+ "class/archer": {
+  "slug": "archer",
+  "ru": "Лучник",
+  "en": "Archer"
+ },
+ "class/assassin": {
+  "slug": "assassin",
+  "ru": "Ассасин",
+  "en": "Assassin"
+ },
+ "class/healer": {
+  "slug": "healer",
+  "ru": "Целитель",
+  "en": "Healer"
+ },
+ "class/mage": {
+  "slug": "mage",
+  "ru": "Маг",
+  "en": "Mage"
+ },
+ "class/tank": {
+  "slug": "tank",
+  "ru": "Танк",
+  "en": "Tank"
+ },
+ "class/warrior": {
+  "slug": "warrior",
+  "ru": "Воин",
+  "en": "Warrior"
+ },
+ "gate/abyssal_throne": {
+  "slug": "abyssal-throne",
+  "ru": "Трон бездны",
+  "en": "Abyssal Throne"
+ },
+ "gate/ant_queen_lair": {
+  "slug": "ant-queen-lair",
+  "ru": "Маточная камера",
+  "en": "The Brood Chamber"
+ },
+ "gate/antares_lair": {
+  "slug": "antares-lair",
+  "ru": "Разлом последней битвы",
+  "en": "Rift of the Last Battle"
+ },
+ "gate/arch_lich_lair": {
+  "slug": "arch-lich-lair",
+  "ru": "Зал рыцарской экспедиции",
+  "en": "Hall of the Knights' Expedition"
+ },
+ "gate/architect_lair": {
+  "slug": "architect-lair",
+  "ru": "Возвращение в храм",
+  "en": "Return to the Temple"
+ },
+ "gate/baran_lair": {
+  "slug": "baran-lair",
+  "ru": "Трон Короля демонов",
+  "en": "Throne of the Demon King"
+ },
+ "gate/baruka_lair": {
+  "slug": "baruka-lair",
+  "ru": "Деревня ледяных эльфов",
+  "en": "Ice Elf Village"
+ },
+ "gate/beru_lair": {
+  "slug": "beru-lair",
+  "ru": "Гнездо муравьиной королевы",
+  "en": "Ant Queen's Nest"
+ },
+ "gate/bone_halls": {
+  "slug": "bone-halls",
+  "ru": "Костяные чертоги",
+  "en": "Bone Halls"
+ },
+ "gate/cerberus_lair": {
+  "slug": "cerberus-lair",
+  "ru": "Врата Цербера",
+  "en": "Cerberus's Gate"
+ },
+ "gate/crystal_cavern": {
+  "slug": "crystal-cavern",
+  "ru": "Кристальная пещера",
+  "en": "Crystal Cavern"
+ },
+ "gate/dongsoo_lair": {
+  "slug": "dongsoo-lair",
+  "ru": "Промышленный ангар",
+  "en": "The Industrial Hangar"
+ },
+ "gate/dongsuk_lair": {
+  "slug": "dongsuk-lair",
+  "ru": "Шахта после паука",
+  "en": "The Mine behind the Spider"
+ },
+ "gate/flooded_crypt": {
+  "slug": "flooded-crypt",
+  "ru": "Затопленный склеп",
+  "en": "Flooded Crypt"
+ },
+ "gate/frost_hollow": {
+  "slug": "frost-hollow",
+  "ru": "Ледяная пустошь",
+  "en": "Frozen Hollow"
+ },
+ "gate/frozen_keep": {
+  "slug": "frozen-keep",
+  "ru": "Ледяная цитадель",
+  "en": "Frozen Keep"
+ },
+ "gate/fungal_cavern": {
+  "slug": "fungal-cavern",
+  "ru": "Грибная пещера",
+  "en": "Fungal Cavern"
+ },
+ "gate/gate_giant_lair": {
+  "slug": "gate-giant-lair",
+  "ru": "Площадь прорыва",
+  "en": "The Breach Square"
+ },
+ "gate/goblin_warren": {
+  "slug": "goblin-warren",
+  "ru": "Гоблинские норы",
+  "en": "Goblin Warren"
+ },
+ "gate/grand_ancient_temple": {
+  "slug": "grand-ancient-temple",
+  "ru": "Древний храм",
+  "en": "Ancient Temple"
+ },
+ "gate/grand_ant_nest": {
+  "slug": "grand-ant-nest",
+  "ru": "Муравейник",
+  "en": "Ant Nest"
+ },
+ "gate/grand_goblin_fortress": {
+  "slug": "grand-goblin-fortress",
+  "ru": "Крепость гоблинов",
+  "en": "Goblin Fortress"
+ },
+ "gate/grand_laboratory": {
+  "slug": "grand-laboratory",
+  "ru": "Заброшенная лаборатория",
+  "en": "Abandoned Laboratory"
+ },
+ "gate/grand_undead_citadel": {
+  "slug": "grand-undead-citadel",
+  "ru": "Цитадель нежити",
+  "en": "Undead Citadel"
+ },
+ "gate/greed_lair": {
+  "slug": "greed-lair",
+  "ru": "Бездна Грида",
+  "en": "Greed's Abyss"
+ },
+ "gate/igris_lair": {
+  "slug": "igris-lair",
+  "ru": "Зал Алого рыцаря",
+  "en": "Hall of the Red Knight"
+ },
+ "gate/infernal_pit": {
+  "slug": "infernal-pit",
+  "ru": "Адская бездна",
+  "en": "Infernal Pit"
+ },
+ "gate/iron_lair": {
+  "slug": "iron-lair",
+  "ru": "Железный бастион",
+  "en": "Iron Bastion"
+ },
+ "gate/kasaka_lair": {
+  "slug": "kasaka-lair",
+  "ru": "Логово Касаки",
+  "en": "Kasaka's Den"
+ },
+ "gate/kasel_lair": {
+  "slug": "kasel-lair",
+  "ru": "Гнездо дракона",
+  "en": "Dragon's Roost"
+ },
+ "gate/kim_chul_lair": {
+  "slug": "kim-chul-lair",
+  "ru": "Лагерь Красных Врат",
+  "en": "Camp of the Red Gate"
+ },
+ "gate/kobold_mine": {
+  "slug": "kobold-mine",
+  "ru": "Рудник кобольдов",
+  "en": "Kobold Mine"
+ },
+ "gate/legia_lair": {
+  "slug": "legia-lair",
+  "ru": "Подземная темница",
+  "en": "The Dungeon Below"
+ },
+ "gate/metus_lair": {
+  "slug": "metus-lair",
+  "ru": "Семьдесят пятый этаж",
+  "en": "The Seventy-Fifth Floor"
+ },
+ "gate/naga_chief_lair": {
+  "slug": "naga-chief-lair",
+  "ru": "Затопленная галерея",
+  "en": "The Flooded Gallery"
+ },
+ "gate/nether_vault": {
+  "slug": "nether-vault",
+  "ru": "Огненное хранилище",
+  "en": "Infernal Vault"
+ },
+ "gate/orc_stronghold": {
+  "slug": "orc-stronghold",
+  "ru": "Крепость орков",
+  "en": "Orc Stronghold"
+ },
+ "gate/querehsha_lair": {
+  "slug": "querehsha-lair",
+  "ru": "Первый участник триады",
+  "en": "The First of the Triad"
+ },
+ "gate/raid_abyssal_siege": {
+  "slug": "raid-abyssal-siege",
+  "ru": "Осада Бездны",
+  "en": "Abyssal Siege"
+ },
+ "gate/rakan_lair": {
+  "slug": "rakan-lair",
+  "ru": "Второй участник триады",
+  "en": "The Second of the Triad"
+ },
+ "gate/sand_tomb": {
+  "slug": "sand-tomb",
+  "ru": "Песчаная гробница",
+  "en": "Sand Tomb"
+ },
+ "gate/sillad_lair": {
+  "slug": "sillad-lair",
+  "ru": "Третий участник триады",
+  "en": "The Third of the Triad"
+ },
+ "gate/spider_nest": {
+  "slug": "spider-nest",
+  "ru": "Паучье гнездо",
+  "en": "Spider Nest"
+ },
+ "gate/statue_of_god_lair": {
+  "slug": "statue-of-god-lair",
+  "ru": "Двойное подземелье",
+  "en": "Double Dungeon"
+ },
+ "gate/sunken_barracks": {
+  "slug": "sunken-barracks",
+  "ru": "Погребённые казармы",
+  "en": "Sunken Barracks"
+ },
+ "gate/swamp_ruins": {
+  "slug": "swamp-ruins",
+  "ru": "Болотные руины",
+  "en": "Swamp Ruins"
+ },
+ "gate/taeshik_lair": {
+  "slug": "taeshik-lair",
+  "ru": "Развилка конвоя",
+  "en": "The Convoy's Fork"
+ },
+ "gate/tarnak_lair": {
+  "slug": "tarnak-lair",
+  "ru": "Дополнительный фронт",
+  "en": "The Second Front"
+ },
+ "gate/thomas_lair": {
+  "slug": "thomas-lair",
+  "ru": "Арена международной гильдии",
+  "en": "The International Guild's Arena"
+ },
+ "gate/trial_temple": {
+  "slug": "trial-temple",
+  "ru": "Храм испытаний",
+  "en": "Trial Temple"
+ },
+ "gate/tusk_lair": {
+  "slug": "tusk-lair",
+  "ru": "Святилище Гроктара",
+  "en": "Groctar's Sanctum"
+ },
+ "gate/vulcan_lair": {
+  "slug": "vulcan-lair",
+  "ru": "Врата Замка демонов",
+  "en": "Gate of the Demon Castle"
+ },
+ "gate/yogumunt_lair": {
+  "slug": "yogumunt-lair",
+  "ru": "Дополнительный разлом",
+  "en": "The Second Rift"
+ },
+ "item/a_arcane_boots": {
+  "slug": "a-arcane-boots",
+  "ru": "Сапоги магии (A)",
+  "en": "Arcane Boots (A)"
+ },
+ "item/a_arcane_chestplate": {
+  "slug": "a-arcane-chestplate",
+  "ru": "Нагрудник магии (A)",
+  "en": "Arcane Chestplate (A)"
+ },
+ "item/a_arcane_helmet": {
+  "slug": "a-arcane-helmet",
+  "ru": "Шлем магии (A)",
+  "en": "Arcane Helmet (A)"
+ },
+ "item/a_arcane_leggings": {
+  "slug": "a-arcane-leggings",
+  "ru": "Поножи магии (A)",
+  "en": "Arcane Leggings (A)"
+ },
+ "item/a_berserker_boots": {
+  "slug": "a-berserker-boots",
+  "ru": "Сапоги силы (A)",
+  "en": "Berserker Boots (A)"
+ },
+ "item/a_berserker_chestplate": {
+  "slug": "a-berserker-chestplate",
+  "ru": "Нагрудник силы (A)",
+  "en": "Berserker Chestplate (A)"
+ },
+ "item/a_berserker_helmet": {
+  "slug": "a-berserker-helmet",
+  "ru": "Шлем силы (A)",
+  "en": "Berserker Helmet (A)"
+ },
+ "item/a_berserker_leggings": {
+  "slug": "a-berserker-leggings",
+  "ru": "Поножи силы (A)",
+  "en": "Berserker Leggings (A)"
+ },
+ "item/a_crimson_knight_boots": {
+  "slug": "a-crimson-knight-boots",
+  "ru": "Сапоги кровавого рыцаря (A)",
+  "en": "Crimson Knight's Boots (A)"
+ },
+ "item/a_crimson_knight_chestplate": {
+  "slug": "a-crimson-knight-chestplate",
+  "ru": "Нагрудник кровавого рыцаря (A)",
+  "en": "Crimson Knight's Chestplate (A)"
+ },
+ "item/a_crimson_knight_helmet": {
+  "slug": "a-crimson-knight-helmet",
+  "ru": "Шлем кровавого рыцаря (A)",
+  "en": "Crimson Knight's Helmet (A)"
+ },
+ "item/a_crimson_knight_leggings": {
+  "slug": "a-crimson-knight-leggings",
+  "ru": "Поножи кровавого рыцаря (A)",
+  "en": "Crimson Knight's Leggings (A)"
+ },
+ "item/a_dragon_king_boots": {
+  "slug": "a-dragon-king-boots",
+  "ru": "Сапоги драконьего стража (A)",
+  "en": "Dragon Guard's Boots (A)"
+ },
+ "item/a_dragon_king_chestplate": {
+  "slug": "a-dragon-king-chestplate",
+  "ru": "Нагрудник драконьего стража (A)",
+  "en": "Dragon Guard's Chestplate (A)"
+ },
+ "item/a_dragon_king_helmet": {
+  "slug": "a-dragon-king-helmet",
+  "ru": "Шлем драконьего стража (A)",
+  "en": "Dragon Guard's Helmet (A)"
+ },
+ "item/a_dragon_king_leggings": {
+  "slug": "a-dragon-king-leggings",
+  "ru": "Поножи драконьего стража (A)",
+  "en": "Dragon Guard's Leggings (A)"
+ },
+ "item/a_frost_monarch_boots": {
+  "slug": "a-frost-monarch-boots",
+  "ru": "Сапоги адепта льда (A)",
+  "en": "Frost Adept's Boots (A)"
+ },
+ "item/a_frost_monarch_chestplate": {
+  "slug": "a-frost-monarch-chestplate",
+  "ru": "Нагрудник адепта льда (A)",
+  "en": "Frost Adept's Chestplate (A)"
+ },
+ "item/a_frost_monarch_helmet": {
+  "slug": "a-frost-monarch-helmet",
+  "ru": "Шлем адепта льда (A)",
+  "en": "Frost Adept's Helmet (A)"
+ },
+ "item/a_frost_monarch_leggings": {
+  "slug": "a-frost-monarch-leggings",
+  "ru": "Поножи адепта льда (A)",
+  "en": "Frost Adept's Leggings (A)"
+ },
+ "item/a_guardian_boots": {
+  "slug": "a-guardian-boots",
+  "ru": "Сапоги защиты (A)",
+  "en": "Guardian Boots (A)"
+ },
+ "item/a_guardian_chestplate": {
+  "slug": "a-guardian-chestplate",
+  "ru": "Нагрудник защиты (A)",
+  "en": "Guardian Chestplate (A)"
+ },
+ "item/a_guardian_helmet": {
+  "slug": "a-guardian-helmet",
+  "ru": "Шлем защиты (A)",
+  "en": "Guardian Helmet (A)"
+ },
+ "item/a_guardian_leggings": {
+  "slug": "a-guardian-leggings",
+  "ru": "Поножи защиты (A)",
+  "en": "Guardian Leggings (A)"
+ },
+ "item/a_shadow_monarch_boots": {
+  "slug": "a-shadow-monarch-boots",
+  "ru": "Сапоги теневого охотника (A)",
+  "en": "Shadow Stalker's Boots (A)"
+ },
+ "item/a_shadow_monarch_chestplate": {
+  "slug": "a-shadow-monarch-chestplate",
+  "ru": "Нагрудник теневого охотника (A)",
+  "en": "Shadow Stalker's Chestplate (A)"
+ },
+ "item/a_shadow_monarch_helmet": {
+  "slug": "a-shadow-monarch-helmet",
+  "ru": "Шлем теневого охотника (A)",
+  "en": "Shadow Stalker's Helmet (A)"
+ },
+ "item/a_shadow_monarch_leggings": {
+  "slug": "a-shadow-monarch-leggings",
+  "ru": "Поножи теневого охотника (A)",
+  "en": "Shadow Stalker's Leggings (A)"
+ },
+ "item/a_swift_boots": {
+  "slug": "a-swift-boots",
+  "ru": "Сапоги скорости (A)",
+  "en": "Swift Boots (A)"
+ },
+ "item/a_swift_chestplate": {
+  "slug": "a-swift-chestplate",
+  "ru": "Нагрудник скорости (A)",
+  "en": "Swift Chestplate (A)"
+ },
+ "item/a_swift_helmet": {
+  "slug": "a-swift-helmet",
+  "ru": "Шлем скорости (A)",
+  "en": "Swift Helmet (A)"
+ },
+ "item/a_swift_leggings": {
+  "slug": "a-swift-leggings",
+  "ru": "Поножи скорости (A)",
+  "en": "Swift Leggings (A)"
+ },
+ "item/a_wolf_hunter_boots": {
+  "slug": "a-wolf-hunter-boots",
+  "ru": "Сапоги охотника на волков (A)",
+  "en": "Wolf Hunter's Boots (A)"
+ },
+ "item/a_wolf_hunter_chestplate": {
+  "slug": "a-wolf-hunter-chestplate",
+  "ru": "Нагрудник охотника на волков (A)",
+  "en": "Wolf Hunter's Chestplate (A)"
+ },
+ "item/a_wolf_hunter_helmet": {
+  "slug": "a-wolf-hunter-helmet",
+  "ru": "Шлем охотника на волков (A)",
+  "en": "Wolf Hunter's Helmet (A)"
+ },
+ "item/a_wolf_hunter_leggings": {
+  "slug": "a-wolf-hunter-leggings",
+  "ru": "Поножи охотника на волков (A)",
+  "en": "Wolf Hunter's Leggings (A)"
+ },
+ "item/abyss_crystal": {
+  "slug": "abyss-crystal",
+  "ru": "Кристалл бездны",
+  "en": "Abyss Crystal"
+ },
+ "item/abyssal_eye": {
+  "slug": "abyssal-eye",
+  "ru": "Око бездны",
+  "en": "Abyssal Eye"
+ },
+ "item/ancient_bandage": {
+  "slug": "ancient-bandage",
+  "ru": "Древний бинт",
+  "en": "Ancient Bandage"
+ },
+ "item/anvil_hammer": {
+  "slug": "anvil-hammer",
+  "ru": "Молот-наковальня (C)",
+  "en": "Anvil Hammer (C)"
+ },
+ "item/arcane_tonic": {
+  "slug": "arcane-tonic",
+  "ru": "Тайный тоник",
+  "en": "Arcane Tonic"
+ },
+ "item/astral_staff": {
+  "slug": "astral-staff",
+  "ru": "Астральный посох (C)",
+  "en": "Astral Staff (C)"
+ },
+ "item/avarice_staff": {
+  "slug": "avarice-staff",
+  "ru": "Посох алчности",
+  "en": "Staff of Avarice"
+ },
+ "item/awakening_altar": {
+  "slug": "awakening-altar",
+  "ru": "Алтарь пробуждения",
+  "en": "Awakening Altar"
+ },
+ "item/awakening_elixir": {
+  "slug": "awakening-elixir",
+  "ru": "Эликсир пробуждения",
+  "en": "Awakening Elixir"
+ },
+ "item/awakening_scroll": {
+  "slug": "awakening-scroll",
+  "ru": "Свиток пробуждения",
+  "en": "Scroll of Awakening"
+ },
+ "item/b_arcane_boots": {
+  "slug": "b-arcane-boots",
+  "ru": "Сапоги магии (B)",
+  "en": "Arcane Boots (B)"
+ },
+ "item/b_arcane_chestplate": {
+  "slug": "b-arcane-chestplate",
+  "ru": "Нагрудник магии (B)",
+  "en": "Arcane Chestplate (B)"
+ },
+ "item/b_arcane_helmet": {
+  "slug": "b-arcane-helmet",
+  "ru": "Шлем магии (B)",
+  "en": "Arcane Helmet (B)"
+ },
+ "item/b_arcane_leggings": {
+  "slug": "b-arcane-leggings",
+  "ru": "Поножи магии (B)",
+  "en": "Arcane Leggings (B)"
+ },
+ "item/b_berserker_boots": {
+  "slug": "b-berserker-boots",
+  "ru": "Сапоги силы (B)",
+  "en": "Berserker Boots (B)"
+ },
+ "item/b_berserker_chestplate": {
+  "slug": "b-berserker-chestplate",
+  "ru": "Нагрудник силы (B)",
+  "en": "Berserker Chestplate (B)"
+ },
+ "item/b_berserker_helmet": {
+  "slug": "b-berserker-helmet",
+  "ru": "Шлем силы (B)",
+  "en": "Berserker Helmet (B)"
+ },
+ "item/b_berserker_leggings": {
+  "slug": "b-berserker-leggings",
+  "ru": "Поножи силы (B)",
+  "en": "Berserker Leggings (B)"
+ },
+ "item/b_crimson_knight_boots": {
+  "slug": "b-crimson-knight-boots",
+  "ru": "Сапоги королевского рыцаря (B)",
+  "en": "Royal Knight's Boots (B)"
+ },
+ "item/b_crimson_knight_chestplate": {
+  "slug": "b-crimson-knight-chestplate",
+  "ru": "Нагрудник королевского рыцаря (B)",
+  "en": "Royal Knight's Chestplate (B)"
+ },
+ "item/b_crimson_knight_helmet": {
+  "slug": "b-crimson-knight-helmet",
+  "ru": "Шлем королевского рыцаря (B)",
+  "en": "Royal Knight's Helmet (B)"
+ },
+ "item/b_crimson_knight_leggings": {
+  "slug": "b-crimson-knight-leggings",
+  "ru": "Поножи королевского рыцаря (B)",
+  "en": "Royal Knight's Leggings (B)"
+ },
+ "item/b_dragon_king_boots": {
+  "slug": "b-dragon-king-boots",
+  "ru": "Сапоги драконьего стража (B)",
+  "en": "Dragon Guard's Boots (B)"
+ },
+ "item/b_dragon_king_chestplate": {
+  "slug": "b-dragon-king-chestplate",
+  "ru": "Нагрудник драконьего стража (B)",
+  "en": "Dragon Guard's Chestplate (B)"
+ },
+ "item/b_dragon_king_helmet": {
+  "slug": "b-dragon-king-helmet",
+  "ru": "Шлем драконьего стража (B)",
+  "en": "Dragon Guard's Helmet (B)"
+ },
+ "item/b_dragon_king_leggings": {
+  "slug": "b-dragon-king-leggings",
+  "ru": "Поножи драконьего стража (B)",
+  "en": "Dragon Guard's Leggings (B)"
+ },
+ "item/b_frost_monarch_boots": {
+  "slug": "b-frost-monarch-boots",
+  "ru": "Сапоги адепта льда (B)",
+  "en": "Frost Adept's Boots (B)"
+ },
+ "item/b_frost_monarch_chestplate": {
+  "slug": "b-frost-monarch-chestplate",
+  "ru": "Нагрудник адепта льда (B)",
+  "en": "Frost Adept's Chestplate (B)"
+ },
+ "item/b_frost_monarch_helmet": {
+  "slug": "b-frost-monarch-helmet",
+  "ru": "Шлем адепта льда (B)",
+  "en": "Frost Adept's Helmet (B)"
+ },
+ "item/b_frost_monarch_leggings": {
+  "slug": "b-frost-monarch-leggings",
+  "ru": "Поножи адепта льда (B)",
+  "en": "Frost Adept's Leggings (B)"
+ },
+ "item/b_guardian_boots": {
+  "slug": "b-guardian-boots",
+  "ru": "Сапоги защиты (B)",
+  "en": "Guardian Boots (B)"
+ },
+ "item/b_guardian_chestplate": {
+  "slug": "b-guardian-chestplate",
+  "ru": "Нагрудник защиты (B)",
+  "en": "Guardian Chestplate (B)"
+ },
+ "item/b_guardian_helmet": {
+  "slug": "b-guardian-helmet",
+  "ru": "Шлем защиты (B)",
+  "en": "Guardian Helmet (B)"
+ },
+ "item/b_guardian_leggings": {
+  "slug": "b-guardian-leggings",
+  "ru": "Поножи защиты (B)",
+  "en": "Guardian Leggings (B)"
+ },
+ "item/b_shadow_monarch_boots": {
+  "slug": "b-shadow-monarch-boots",
+  "ru": "Сапоги теневого охотника (B)",
+  "en": "Shadow Stalker's Boots (B)"
+ },
+ "item/b_shadow_monarch_chestplate": {
+  "slug": "b-shadow-monarch-chestplate",
+  "ru": "Нагрудник теневого охотника (B)",
+  "en": "Shadow Stalker's Chestplate (B)"
+ },
+ "item/b_shadow_monarch_helmet": {
+  "slug": "b-shadow-monarch-helmet",
+  "ru": "Шлем теневого охотника (B)",
+  "en": "Shadow Stalker's Helmet (B)"
+ },
+ "item/b_shadow_monarch_leggings": {
+  "slug": "b-shadow-monarch-leggings",
+  "ru": "Поножи теневого охотника (B)",
+  "en": "Shadow Stalker's Leggings (B)"
+ },
+ "item/b_swift_boots": {
+  "slug": "b-swift-boots",
+  "ru": "Сапоги скорости (B)",
+  "en": "Swift Boots (B)"
+ },
+ "item/b_swift_chestplate": {
+  "slug": "b-swift-chestplate",
+  "ru": "Нагрудник скорости (B)",
+  "en": "Swift Chestplate (B)"
+ },
+ "item/b_swift_helmet": {
+  "slug": "b-swift-helmet",
+  "ru": "Шлем скорости (B)",
+  "en": "Swift Helmet (B)"
+ },
+ "item/b_swift_leggings": {
+  "slug": "b-swift-leggings",
+  "ru": "Поножи скорости (B)",
+  "en": "Swift Leggings (B)"
+ },
+ "item/b_wolf_hunter_boots": {
+  "slug": "b-wolf-hunter-boots",
+  "ru": "Сапоги охотника на волков (B)",
+  "en": "Wolf Hunter's Boots (B)"
+ },
+ "item/b_wolf_hunter_chestplate": {
+  "slug": "b-wolf-hunter-chestplate",
+  "ru": "Нагрудник охотника на волков (B)",
+  "en": "Wolf Hunter's Chestplate (B)"
+ },
+ "item/b_wolf_hunter_helmet": {
+  "slug": "b-wolf-hunter-helmet",
+  "ru": "Шлем охотника на волков (B)",
+  "en": "Wolf Hunter's Helmet (B)"
+ },
+ "item/b_wolf_hunter_leggings": {
+  "slug": "b-wolf-hunter-leggings",
+  "ru": "Поножи охотника на волков (B)",
+  "en": "Wolf Hunter's Leggings (B)"
+ },
+ "item/barukas_dagger": {
+  "slug": "barukas-dagger",
+  "ru": "Кинжал Баруки",
+  "en": "Baruka's Dagger"
+ },
+ "item/behemoth_horn": {
+  "slug": "behemoth-horn",
+  "ru": "Рог бегемота",
+  "en": "Behemoth Horn"
+ },
+ "item/bell_scepter": {
+  "slug": "bell-scepter",
+  "ru": "Жезл с колокольчиком (E)",
+  "en": "Bell Scepter (E)"
+ },
+ "item/blessed_scroll": {
+  "slug": "blessed-scroll",
+  "ru": "Благословенный свиток",
+  "en": "Blessed Scroll"
+ },
+ "item/blood_hunter_bracelet": {
+  "slug": "blood-hunter-bracelet",
+  "ru": "Браслет «Кровавый охотник»",
+  "en": "Blood Hunter Bracelet"
+ },
+ "item/blood_hunter_earring": {
+  "slug": "blood-hunter-earring",
+  "ru": "Серьга «Кровавый охотник»",
+  "en": "Blood Hunter Earring"
+ },
+ "item/blood_hunter_necklace": {
+  "slug": "blood-hunter-necklace",
+  "ru": "Ожерелье «Кровавый охотник»",
+  "en": "Blood Hunter Necklace"
+ },
+ "item/blood_hunter_ring": {
+  "slug": "blood-hunter-ring",
+  "ru": "Кольцо «Кровавый охотник»",
+  "en": "Blood Hunter Ring"
+ },
+ "item/boar_tusk": {
+  "slug": "boar-tusk",
+  "ru": "Клык кабана",
+  "en": "Boar Tusk"
+ },
+ "item/brute_tusk": {
+  "slug": "brute-tusk",
+  "ru": "Клык громилы",
+  "en": "Brute Tusk"
+ },
+ "item/buckler_a": {
+  "slug": "buckler-a",
+  "ru": "Баклер (A)",
+  "en": "Buckler (A)"
+ },
+ "item/buckler_c": {
+  "slug": "buckler-c",
+  "ru": "Баклер (C)",
+  "en": "Buckler (C)"
+ },
+ "item/buckler_e": {
+  "slug": "buckler-e",
+  "ru": "Баклер (E)",
+  "en": "Buckler (E)"
+ },
+ "item/c_arcane_boots": {
+  "slug": "c-arcane-boots",
+  "ru": "Сапоги магии (C)",
+  "en": "Arcane Boots (C)"
+ },
+ "item/c_arcane_chestplate": {
+  "slug": "c-arcane-chestplate",
+  "ru": "Нагрудник магии (C)",
+  "en": "Arcane Chestplate (C)"
+ },
+ "item/c_arcane_helmet": {
+  "slug": "c-arcane-helmet",
+  "ru": "Шлем магии (C)",
+  "en": "Arcane Helmet (C)"
+ },
+ "item/c_arcane_leggings": {
+  "slug": "c-arcane-leggings",
+  "ru": "Поножи магии (C)",
+  "en": "Arcane Leggings (C)"
+ },
+ "item/c_berserker_boots": {
+  "slug": "c-berserker-boots",
+  "ru": "Сапоги силы (C)",
+  "en": "Berserker Boots (C)"
+ },
+ "item/c_berserker_chestplate": {
+  "slug": "c-berserker-chestplate",
+  "ru": "Нагрудник силы (C)",
+  "en": "Berserker Chestplate (C)"
+ },
+ "item/c_berserker_helmet": {
+  "slug": "c-berserker-helmet",
+  "ru": "Шлем силы (C)",
+  "en": "Berserker Helmet (C)"
+ },
+ "item/c_berserker_leggings": {
+  "slug": "c-berserker-leggings",
+  "ru": "Поножи силы (C)",
+  "en": "Berserker Leggings (C)"
+ },
+ "item/c_crimson_knight_boots": {
+  "slug": "c-crimson-knight-boots",
+  "ru": "Сапоги королевского рыцаря (C)",
+  "en": "Royal Knight's Boots (C)"
+ },
+ "item/c_crimson_knight_chestplate": {
+  "slug": "c-crimson-knight-chestplate",
+  "ru": "Нагрудник королевского рыцаря (C)",
+  "en": "Royal Knight's Chestplate (C)"
+ },
+ "item/c_crimson_knight_helmet": {
+  "slug": "c-crimson-knight-helmet",
+  "ru": "Шлем королевского рыцаря (C)",
+  "en": "Royal Knight's Helmet (C)"
+ },
+ "item/c_crimson_knight_leggings": {
+  "slug": "c-crimson-knight-leggings",
+  "ru": "Поножи королевского рыцаря (C)",
+  "en": "Royal Knight's Leggings (C)"
+ },
+ "item/c_dragon_king_boots": {
+  "slug": "c-dragon-king-boots",
+  "ru": "Сапоги драконьего стража (C)",
+  "en": "Dragon Guard's Boots (C)"
+ },
+ "item/c_dragon_king_chestplate": {
+  "slug": "c-dragon-king-chestplate",
+  "ru": "Нагрудник драконьего стража (C)",
+  "en": "Dragon Guard's Chestplate (C)"
+ },
+ "item/c_dragon_king_helmet": {
+  "slug": "c-dragon-king-helmet",
+  "ru": "Шлем драконьего стража (C)",
+  "en": "Dragon Guard's Helmet (C)"
+ },
+ "item/c_dragon_king_leggings": {
+  "slug": "c-dragon-king-leggings",
+  "ru": "Поножи драконьего стража (C)",
+  "en": "Dragon Guard's Leggings (C)"
+ },
+ "item/c_frost_monarch_boots": {
+  "slug": "c-frost-monarch-boots",
+  "ru": "Сапоги адепта льда (C)",
+  "en": "Frost Adept's Boots (C)"
+ },
+ "item/c_frost_monarch_chestplate": {
+  "slug": "c-frost-monarch-chestplate",
+  "ru": "Нагрудник адепта льда (C)",
+  "en": "Frost Adept's Chestplate (C)"
+ },
+ "item/c_frost_monarch_helmet": {
+  "slug": "c-frost-monarch-helmet",
+  "ru": "Шлем адепта льда (C)",
+  "en": "Frost Adept's Helmet (C)"
+ },
+ "item/c_frost_monarch_leggings": {
+  "slug": "c-frost-monarch-leggings",
+  "ru": "Поножи адепта льда (C)",
+  "en": "Frost Adept's Leggings (C)"
+ },
+ "item/c_guardian_boots": {
+  "slug": "c-guardian-boots",
+  "ru": "Сапоги защиты (C)",
+  "en": "Guardian Boots (C)"
+ },
+ "item/c_guardian_chestplate": {
+  "slug": "c-guardian-chestplate",
+  "ru": "Нагрудник защиты (C)",
+  "en": "Guardian Chestplate (C)"
+ },
+ "item/c_guardian_helmet": {
+  "slug": "c-guardian-helmet",
+  "ru": "Шлем защиты (C)",
+  "en": "Guardian Helmet (C)"
+ },
+ "item/c_guardian_leggings": {
+  "slug": "c-guardian-leggings",
+  "ru": "Поножи защиты (C)",
+  "en": "Guardian Leggings (C)"
+ },
+ "item/c_shadow_monarch_boots": {
+  "slug": "c-shadow-monarch-boots",
+  "ru": "Сапоги теневого охотника (C)",
+  "en": "Shadow Stalker's Boots (C)"
+ },
+ "item/c_shadow_monarch_chestplate": {
+  "slug": "c-shadow-monarch-chestplate",
+  "ru": "Нагрудник теневого охотника (C)",
+  "en": "Shadow Stalker's Chestplate (C)"
+ },
+ "item/c_shadow_monarch_helmet": {
+  "slug": "c-shadow-monarch-helmet",
+  "ru": "Шлем теневого охотника (C)",
+  "en": "Shadow Stalker's Helmet (C)"
+ },
+ "item/c_shadow_monarch_leggings": {
+  "slug": "c-shadow-monarch-leggings",
+  "ru": "Поножи теневого охотника (C)",
+  "en": "Shadow Stalker's Leggings (C)"
+ },
+ "item/c_swift_boots": {
+  "slug": "c-swift-boots",
+  "ru": "Сапоги скорости (C)",
+  "en": "Swift Boots (C)"
+ },
+ "item/c_swift_chestplate": {
+  "slug": "c-swift-chestplate",
+  "ru": "Нагрудник скорости (C)",
+  "en": "Swift Chestplate (C)"
+ },
+ "item/c_swift_helmet": {
+  "slug": "c-swift-helmet",
+  "ru": "Шлем скорости (C)",
+  "en": "Swift Helmet (C)"
+ },
+ "item/c_swift_leggings": {
+  "slug": "c-swift-leggings",
+  "ru": "Поножи скорости (C)",
+  "en": "Swift Leggings (C)"
+ },
+ "item/c_wolf_hunter_boots": {
+  "slug": "c-wolf-hunter-boots",
+  "ru": "Сапоги охотника на волков (C)",
+  "en": "Wolf Hunter's Boots (C)"
+ },
+ "item/c_wolf_hunter_chestplate": {
+  "slug": "c-wolf-hunter-chestplate",
+  "ru": "Нагрудник охотника на волков (C)",
+  "en": "Wolf Hunter's Chestplate (C)"
+ },
+ "item/c_wolf_hunter_helmet": {
+  "slug": "c-wolf-hunter-helmet",
+  "ru": "Шлем охотника на волков (C)",
+  "en": "Wolf Hunter's Helmet (C)"
+ },
+ "item/c_wolf_hunter_leggings": {
+  "slug": "c-wolf-hunter-leggings",
+  "ru": "Поножи охотника на волков (C)",
+  "en": "Wolf Hunter's Leggings (C)"
+ },
+ "item/change_scroll": {
+  "slug": "change-scroll",
+  "ru": "Свиток перемен",
+  "en": "Scroll of Change"
+ },
+ "item/chieftain_cleaver": {
+  "slug": "chieftain-cleaver",
+  "ru": "Тесак вождя",
+  "en": "Chieftain's Cleaver"
+ },
+ "item/compression_seal": {
+  "slug": "compression-seal",
+  "ru": "Печать сжатия",
+  "en": "Compression Seal"
+ },
+ "item/crab_shell": {
+  "slug": "crab-shell",
+  "ru": "Панцирь краба",
+  "en": "Crab Shell"
+ },
+ "item/crimson_knight_greatsword": {
+  "slug": "crimson-knight-greatsword",
+  "ru": "Меч алого рыцаря",
+  "en": "Crimson Knight's Greatsword"
+ },
+ "item/cursed_bone": {
+  "slug": "cursed-bone",
+  "ru": "Проклятая кость",
+  "en": "Cursed Bone"
+ },
+ "item/d_arcane_boots": {
+  "slug": "d-arcane-boots",
+  "ru": "Сапоги магии (D)",
+  "en": "Arcane Boots (D)"
+ },
+ "item/d_arcane_chestplate": {
+  "slug": "d-arcane-chestplate",
+  "ru": "Нагрудник магии (D)",
+  "en": "Arcane Chestplate (D)"
+ },
+ "item/d_arcane_helmet": {
+  "slug": "d-arcane-helmet",
+  "ru": "Шлем магии (D)",
+  "en": "Arcane Helmet (D)"
+ },
+ "item/d_arcane_leggings": {
+  "slug": "d-arcane-leggings",
+  "ru": "Поножи магии (D)",
+  "en": "Arcane Leggings (D)"
+ },
+ "item/d_berserker_boots": {
+  "slug": "d-berserker-boots",
+  "ru": "Сапоги силы (D)",
+  "en": "Berserker Boots (D)"
+ },
+ "item/d_berserker_chestplate": {
+  "slug": "d-berserker-chestplate",
+  "ru": "Нагрудник силы (D)",
+  "en": "Berserker Chestplate (D)"
+ },
+ "item/d_berserker_helmet": {
+  "slug": "d-berserker-helmet",
+  "ru": "Шлем силы (D)",
+  "en": "Berserker Helmet (D)"
+ },
+ "item/d_berserker_leggings": {
+  "slug": "d-berserker-leggings",
+  "ru": "Поножи силы (D)",
+  "en": "Berserker Leggings (D)"
+ },
+ "item/d_crimson_knight_boots": {
+  "slug": "d-crimson-knight-boots",
+  "ru": "Сапоги королевского рыцаря (D)",
+  "en": "Royal Knight's Boots (D)"
+ },
+ "item/d_crimson_knight_chestplate": {
+  "slug": "d-crimson-knight-chestplate",
+  "ru": "Нагрудник королевского рыцаря (D)",
+  "en": "Royal Knight's Chestplate (D)"
+ },
+ "item/d_crimson_knight_helmet": {
+  "slug": "d-crimson-knight-helmet",
+  "ru": "Шлем королевского рыцаря (D)",
+  "en": "Royal Knight's Helmet (D)"
+ },
+ "item/d_crimson_knight_leggings": {
+  "slug": "d-crimson-knight-leggings",
+  "ru": "Поножи королевского рыцаря (D)",
+  "en": "Royal Knight's Leggings (D)"
+ },
+ "item/d_dragon_king_boots": {
+  "slug": "d-dragon-king-boots",
+  "ru": "Сапоги драконьего стража (D)",
+  "en": "Dragon Guard's Boots (D)"
+ },
+ "item/d_dragon_king_chestplate": {
+  "slug": "d-dragon-king-chestplate",
+  "ru": "Нагрудник драконьего стража (D)",
+  "en": "Dragon Guard's Chestplate (D)"
+ },
+ "item/d_dragon_king_helmet": {
+  "slug": "d-dragon-king-helmet",
+  "ru": "Шлем драконьего стража (D)",
+  "en": "Dragon Guard's Helmet (D)"
+ },
+ "item/d_dragon_king_leggings": {
+  "slug": "d-dragon-king-leggings",
+  "ru": "Поножи драконьего стража (D)",
+  "en": "Dragon Guard's Leggings (D)"
+ },
+ "item/d_frost_monarch_boots": {
+  "slug": "d-frost-monarch-boots",
+  "ru": "Сапоги адепта льда (D)",
+  "en": "Frost Adept's Boots (D)"
+ },
+ "item/d_frost_monarch_chestplate": {
+  "slug": "d-frost-monarch-chestplate",
+  "ru": "Нагрудник адепта льда (D)",
+  "en": "Frost Adept's Chestplate (D)"
+ },
+ "item/d_frost_monarch_helmet": {
+  "slug": "d-frost-monarch-helmet",
+  "ru": "Шлем адепта льда (D)",
+  "en": "Frost Adept's Helmet (D)"
+ },
+ "item/d_frost_monarch_leggings": {
+  "slug": "d-frost-monarch-leggings",
+  "ru": "Поножи адепта льда (D)",
+  "en": "Frost Adept's Leggings (D)"
+ },
+ "item/d_guardian_boots": {
+  "slug": "d-guardian-boots",
+  "ru": "Сапоги защиты (D)",
+  "en": "Guardian Boots (D)"
+ },
+ "item/d_guardian_chestplate": {
+  "slug": "d-guardian-chestplate",
+  "ru": "Нагрудник защиты (D)",
+  "en": "Guardian Chestplate (D)"
+ },
+ "item/d_guardian_helmet": {
+  "slug": "d-guardian-helmet",
+  "ru": "Шлем защиты (D)",
+  "en": "Guardian Helmet (D)"
+ },
+ "item/d_guardian_leggings": {
+  "slug": "d-guardian-leggings",
+  "ru": "Поножи защиты (D)",
+  "en": "Guardian Leggings (D)"
+ },
+ "item/d_shadow_monarch_boots": {
+  "slug": "d-shadow-monarch-boots",
+  "ru": "Сапоги теневого охотника (D)",
+  "en": "Shadow Stalker's Boots (D)"
+ },
+ "item/d_shadow_monarch_chestplate": {
+  "slug": "d-shadow-monarch-chestplate",
+  "ru": "Нагрудник теневого охотника (D)",
+  "en": "Shadow Stalker's Chestplate (D)"
+ },
+ "item/d_shadow_monarch_helmet": {
+  "slug": "d-shadow-monarch-helmet",
+  "ru": "Шлем теневого охотника (D)",
+  "en": "Shadow Stalker's Helmet (D)"
+ },
+ "item/d_shadow_monarch_leggings": {
+  "slug": "d-shadow-monarch-leggings",
+  "ru": "Поножи теневого охотника (D)",
+  "en": "Shadow Stalker's Leggings (D)"
+ },
+ "item/d_swift_boots": {
+  "slug": "d-swift-boots",
+  "ru": "Сапоги скорости (D)",
+  "en": "Swift Boots (D)"
+ },
+ "item/d_swift_chestplate": {
+  "slug": "d-swift-chestplate",
+  "ru": "Нагрудник скорости (D)",
+  "en": "Swift Chestplate (D)"
+ },
+ "item/d_swift_helmet": {
+  "slug": "d-swift-helmet",
+  "ru": "Шлем скорости (D)",
+  "en": "Swift Helmet (D)"
+ },
+ "item/d_swift_leggings": {
+  "slug": "d-swift-leggings",
+  "ru": "Поножи скорости (D)",
+  "en": "Swift Leggings (D)"
+ },
+ "item/d_wolf_hunter_boots": {
+  "slug": "d-wolf-hunter-boots",
+  "ru": "Сапоги охотника на волков (D)",
+  "en": "Wolf Hunter's Boots (D)"
+ },
+ "item/d_wolf_hunter_chestplate": {
+  "slug": "d-wolf-hunter-chestplate",
+  "ru": "Нагрудник охотника на волков (D)",
+  "en": "Wolf Hunter's Chestplate (D)"
+ },
+ "item/d_wolf_hunter_helmet": {
+  "slug": "d-wolf-hunter-helmet",
+  "ru": "Шлем охотника на волков (D)",
+  "en": "Wolf Hunter's Helmet (D)"
+ },
+ "item/d_wolf_hunter_leggings": {
+  "slug": "d-wolf-hunter-leggings",
+  "ru": "Поножи охотника на волков (D)",
+  "en": "Wolf Hunter's Leggings (D)"
+ },
+ "item/daily_box": {
+  "slug": "daily-box",
+  "ru": "Ящик Системы",
+  "en": "System Box"
+ },
+ "item/deepslate_mana_crystal_ore": {
+  "slug": "deepslate-mana-crystal-ore",
+  "ru": "Глубинная руда кристаллов маны",
+  "en": "Deepslate Mana Crystal Ore"
+ },
+ "item/deepslate_mithril_ore": {
+  "slug": "deepslate-mithril-ore",
+  "ru": "Глубинная мифриловая руда",
+  "en": "Deepslate Mithril Ore"
+ },
+ "item/demon_king_dagger": {
+  "slug": "demon-king-dagger",
+  "ru": "Кинжал Короля демонов",
+  "en": "Demon King's Dagger"
+ },
+ "item/demon_king_greatsword": {
+  "slug": "demon-king-greatsword",
+  "ru": "Меч Короля демонов",
+  "en": "Demon King's Greatsword"
+ },
+ "item/demon_sigil": {
+  "slug": "demon-sigil",
+  "ru": "Печать демона",
+  "en": "Demon Sigil"
+ },
+ "item/dragon_king_greatsword": {
+  "slug": "dragon-king-greatsword",
+  "ru": "Меч Короля драконов",
+  "en": "Dragon King's Greatsword"
+ },
+ "item/dragonbone_greatsword": {
+  "slug": "dragonbone-greatsword",
+  "ru": "Меч из драконьей кости (A)",
+  "en": "Dragonbone Greatsword (A)"
+ },
+ "item/dragonheart_bracelet_a": {
+  "slug": "dragonheart-bracelet-a",
+  "ru": "Браслет «Сердце дракона» (A)",
+  "en": "Dragonheart Bracelet (A)"
+ },
+ "item/dragonheart_bracelet_b": {
+  "slug": "dragonheart-bracelet-b",
+  "ru": "Браслет «Сердце дракона» (B)",
+  "en": "Dragonheart Bracelet (B)"
+ },
+ "item/dragonheart_bracelet_c": {
+  "slug": "dragonheart-bracelet-c",
+  "ru": "Браслет «Сердце дракона» (C)",
+  "en": "Dragonheart Bracelet (C)"
+ },
+ "item/dragonheart_bracelet_d": {
+  "slug": "dragonheart-bracelet-d",
+  "ru": "Браслет «Сердце дракона» (D)",
+  "en": "Dragonheart Bracelet (D)"
+ },
+ "item/dragonheart_bracelet_e": {
+  "slug": "dragonheart-bracelet-e",
+  "ru": "Браслет «Сердце дракона» (E)",
+  "en": "Dragonheart Bracelet (E)"
+ },
+ "item/dragonheart_bracelet_s": {
+  "slug": "dragonheart-bracelet-s",
+  "ru": "Браслет «Сердце дракона» (S)",
+  "en": "Dragonheart Bracelet (S)"
+ },
+ "item/dragonheart_earring_a": {
+  "slug": "dragonheart-earring-a",
+  "ru": "Серьга «Сердце дракона» (A)",
+  "en": "Dragonheart Earring (A)"
+ },
+ "item/dragonheart_earring_b": {
+  "slug": "dragonheart-earring-b",
+  "ru": "Серьга «Сердце дракона» (B)",
+  "en": "Dragonheart Earring (B)"
+ },
+ "item/dragonheart_earring_c": {
+  "slug": "dragonheart-earring-c",
+  "ru": "Серьга «Сердце дракона» (C)",
+  "en": "Dragonheart Earring (C)"
+ },
+ "item/dragonheart_earring_d": {
+  "slug": "dragonheart-earring-d",
+  "ru": "Серьга «Сердце дракона» (D)",
+  "en": "Dragonheart Earring (D)"
+ },
+ "item/dragonheart_earring_e": {
+  "slug": "dragonheart-earring-e",
+  "ru": "Серьга «Сердце дракона» (E)",
+  "en": "Dragonheart Earring (E)"
+ },
+ "item/dragonheart_earring_s": {
+  "slug": "dragonheart-earring-s",
+  "ru": "Серьга «Сердце дракона» (S)",
+  "en": "Dragonheart Earring (S)"
+ },
+ "item/dragonheart_necklace_a": {
+  "slug": "dragonheart-necklace-a",
+  "ru": "Ожерелье «Сердце дракона» (A)",
+  "en": "Dragonheart Necklace (A)"
+ },
+ "item/dragonheart_necklace_b": {
+  "slug": "dragonheart-necklace-b",
+  "ru": "Ожерелье «Сердце дракона» (B)",
+  "en": "Dragonheart Necklace (B)"
+ },
+ "item/dragonheart_necklace_c": {
+  "slug": "dragonheart-necklace-c",
+  "ru": "Ожерелье «Сердце дракона» (C)",
+  "en": "Dragonheart Necklace (C)"
+ },
+ "item/dragonheart_necklace_d": {
+  "slug": "dragonheart-necklace-d",
+  "ru": "Ожерелье «Сердце дракона» (D)",
+  "en": "Dragonheart Necklace (D)"
+ },
+ "item/dragonheart_necklace_e": {
+  "slug": "dragonheart-necklace-e",
+  "ru": "Ожерелье «Сердце дракона» (E)",
+  "en": "Dragonheart Necklace (E)"
+ },
+ "item/dragonheart_necklace_s": {
+  "slug": "dragonheart-necklace-s",
+  "ru": "Ожерелье «Сердце дракона» (S)",
+  "en": "Dragonheart Necklace (S)"
+ },
+ "item/dragonheart_ring_a": {
+  "slug": "dragonheart-ring-a",
+  "ru": "Кольцо «Сердце дракона» (A)",
+  "en": "Dragonheart Ring (A)"
+ },
+ "item/dragonheart_ring_b": {
+  "slug": "dragonheart-ring-b",
+  "ru": "Кольцо «Сердце дракона» (B)",
+  "en": "Dragonheart Ring (B)"
+ },
+ "item/dragonheart_ring_c": {
+  "slug": "dragonheart-ring-c",
+  "ru": "Кольцо «Сердце дракона» (C)",
+  "en": "Dragonheart Ring (C)"
+ },
+ "item/dragonheart_ring_d": {
+  "slug": "dragonheart-ring-d",
+  "ru": "Кольцо «Сердце дракона» (D)",
+  "en": "Dragonheart Ring (D)"
+ },
+ "item/dragonheart_ring_e": {
+  "slug": "dragonheart-ring-e",
+  "ru": "Кольцо «Сердце дракона» (E)",
+  "en": "Dragonheart Ring (E)"
+ },
+ "item/dragonheart_ring_s": {
+  "slug": "dragonheart-ring-s",
+  "ru": "Кольцо «Сердце дракона» (S)",
+  "en": "Dragonheart Ring (S)"
+ },
+ "item/dragonscale_shield_a": {
+  "slug": "dragonscale-shield-a",
+  "ru": "Щит из драконьей чешуи (A)",
+  "en": "Dragonscale Shield (A)"
+ },
+ "item/dragonscale_shield_b": {
+  "slug": "dragonscale-shield-b",
+  "ru": "Щит из драконьей чешуи (B)",
+  "en": "Dragonscale Shield (B)"
+ },
+ "item/dragonscale_shield_c": {
+  "slug": "dragonscale-shield-c",
+  "ru": "Щит из драконьей чешуи (C)",
+  "en": "Dragonscale Shield (C)"
+ },
+ "item/dragonscale_shield_d": {
+  "slug": "dragonscale-shield-d",
+  "ru": "Щит из драконьей чешуи (D)",
+  "en": "Dragonscale Shield (D)"
+ },
+ "item/dragonscale_shield_e": {
+  "slug": "dragonscale-shield-e",
+  "ru": "Щит из драконьей чешуи (E)",
+  "en": "Dragonscale Shield (E)"
+ },
+ "item/dragonscale_shield_s": {
+  "slug": "dragonscale-shield-s",
+  "ru": "Щит из драконьей чешуи (S)",
+  "en": "Dragonscale Shield (S)"
+ },
+ "item/e_arcane_boots": {
+  "slug": "e-arcane-boots",
+  "ru": "Сапоги магии (E)",
+  "en": "Arcane Boots (E)"
+ },
+ "item/e_arcane_chestplate": {
+  "slug": "e-arcane-chestplate",
+  "ru": "Нагрудник магии (E)",
+  "en": "Arcane Chestplate (E)"
+ },
+ "item/e_arcane_helmet": {
+  "slug": "e-arcane-helmet",
+  "ru": "Шлем магии (E)",
+  "en": "Arcane Helmet (E)"
+ },
+ "item/e_arcane_leggings": {
+  "slug": "e-arcane-leggings",
+  "ru": "Поножи магии (E)",
+  "en": "Arcane Leggings (E)"
+ },
+ "item/e_berserker_boots": {
+  "slug": "e-berserker-boots",
+  "ru": "Сапоги силы (E)",
+  "en": "Berserker Boots (E)"
+ },
+ "item/e_berserker_chestplate": {
+  "slug": "e-berserker-chestplate",
+  "ru": "Нагрудник силы (E)",
+  "en": "Berserker Chestplate (E)"
+ },
+ "item/e_berserker_helmet": {
+  "slug": "e-berserker-helmet",
+  "ru": "Шлем силы (E)",
+  "en": "Berserker Helmet (E)"
+ },
+ "item/e_berserker_leggings": {
+  "slug": "e-berserker-leggings",
+  "ru": "Поножи силы (E)",
+  "en": "Berserker Leggings (E)"
+ },
+ "item/e_crimson_knight_boots": {
+  "slug": "e-crimson-knight-boots",
+  "ru": "Сапоги королевского рыцаря (E)",
+  "en": "Royal Knight's Boots (E)"
+ },
+ "item/e_crimson_knight_chestplate": {
+  "slug": "e-crimson-knight-chestplate",
+  "ru": "Нагрудник королевского рыцаря (E)",
+  "en": "Royal Knight's Chestplate (E)"
+ },
+ "item/e_crimson_knight_helmet": {
+  "slug": "e-crimson-knight-helmet",
+  "ru": "Шлем королевского рыцаря (E)",
+  "en": "Royal Knight's Helmet (E)"
+ },
+ "item/e_crimson_knight_leggings": {
+  "slug": "e-crimson-knight-leggings",
+  "ru": "Поножи королевского рыцаря (E)",
+  "en": "Royal Knight's Leggings (E)"
+ },
+ "item/e_dragon_king_boots": {
+  "slug": "e-dragon-king-boots",
+  "ru": "Сапоги драконьего стража (E)",
+  "en": "Dragon Guard's Boots (E)"
+ },
+ "item/e_dragon_king_chestplate": {
+  "slug": "e-dragon-king-chestplate",
+  "ru": "Нагрудник драконьего стража (E)",
+  "en": "Dragon Guard's Chestplate (E)"
+ },
+ "item/e_dragon_king_helmet": {
+  "slug": "e-dragon-king-helmet",
+  "ru": "Шлем драконьего стража (E)",
+  "en": "Dragon Guard's Helmet (E)"
+ },
+ "item/e_dragon_king_leggings": {
+  "slug": "e-dragon-king-leggings",
+  "ru": "Поножи драконьего стража (E)",
+  "en": "Dragon Guard's Leggings (E)"
+ },
+ "item/e_frost_monarch_boots": {
+  "slug": "e-frost-monarch-boots",
+  "ru": "Сапоги адепта льда (E)",
+  "en": "Frost Adept's Boots (E)"
+ },
+ "item/e_frost_monarch_chestplate": {
+  "slug": "e-frost-monarch-chestplate",
+  "ru": "Нагрудник адепта льда (E)",
+  "en": "Frost Adept's Chestplate (E)"
+ },
+ "item/e_frost_monarch_helmet": {
+  "slug": "e-frost-monarch-helmet",
+  "ru": "Шлем адепта льда (E)",
+  "en": "Frost Adept's Helmet (E)"
+ },
+ "item/e_frost_monarch_leggings": {
+  "slug": "e-frost-monarch-leggings",
+  "ru": "Поножи адепта льда (E)",
+  "en": "Frost Adept's Leggings (E)"
+ },
+ "item/e_guardian_boots": {
+  "slug": "e-guardian-boots",
+  "ru": "Сапоги защиты (E)",
+  "en": "Guardian Boots (E)"
+ },
+ "item/e_guardian_chestplate": {
+  "slug": "e-guardian-chestplate",
+  "ru": "Нагрудник защиты (E)",
+  "en": "Guardian Chestplate (E)"
+ },
+ "item/e_guardian_helmet": {
+  "slug": "e-guardian-helmet",
+  "ru": "Шлем защиты (E)",
+  "en": "Guardian Helmet (E)"
+ },
+ "item/e_guardian_leggings": {
+  "slug": "e-guardian-leggings",
+  "ru": "Поножи защиты (E)",
+  "en": "Guardian Leggings (E)"
+ },
+ "item/e_shadow_monarch_boots": {
+  "slug": "e-shadow-monarch-boots",
+  "ru": "Сапоги теневого охотника (E)",
+  "en": "Shadow Stalker's Boots (E)"
+ },
+ "item/e_shadow_monarch_chestplate": {
+  "slug": "e-shadow-monarch-chestplate",
+  "ru": "Нагрудник теневого охотника (E)",
+  "en": "Shadow Stalker's Chestplate (E)"
+ },
+ "item/e_shadow_monarch_helmet": {
+  "slug": "e-shadow-monarch-helmet",
+  "ru": "Шлем теневого охотника (E)",
+  "en": "Shadow Stalker's Helmet (E)"
+ },
+ "item/e_shadow_monarch_leggings": {
+  "slug": "e-shadow-monarch-leggings",
+  "ru": "Поножи теневого охотника (E)",
+  "en": "Shadow Stalker's Leggings (E)"
+ },
+ "item/e_swift_boots": {
+  "slug": "e-swift-boots",
+  "ru": "Сапоги скорости (E)",
+  "en": "Swift Boots (E)"
+ },
+ "item/e_swift_chestplate": {
+  "slug": "e-swift-chestplate",
+  "ru": "Нагрудник скорости (E)",
+  "en": "Swift Chestplate (E)"
+ },
+ "item/e_swift_helmet": {
+  "slug": "e-swift-helmet",
+  "ru": "Шлем скорости (E)",
+  "en": "Swift Helmet (E)"
+ },
+ "item/e_swift_leggings": {
+  "slug": "e-swift-leggings",
+  "ru": "Поножи скорости (E)",
+  "en": "Swift Leggings (E)"
+ },
+ "item/e_wolf_hunter_boots": {
+  "slug": "e-wolf-hunter-boots",
+  "ru": "Сапоги охотника на волков (E)",
+  "en": "Wolf Hunter's Boots (E)"
+ },
+ "item/e_wolf_hunter_chestplate": {
+  "slug": "e-wolf-hunter-chestplate",
+  "ru": "Нагрудник охотника на волков (E)",
+  "en": "Wolf Hunter's Chestplate (E)"
+ },
+ "item/e_wolf_hunter_helmet": {
+  "slug": "e-wolf-hunter-helmet",
+  "ru": "Шлем охотника на волков (E)",
+  "en": "Wolf Hunter's Helmet (E)"
+ },
+ "item/e_wolf_hunter_leggings": {
+  "slug": "e-wolf-hunter-leggings",
+  "ru": "Поножи охотника на волков (E)",
+  "en": "Wolf Hunter's Leggings (E)"
+ },
+ "item/eclipse_shield_a": {
+  "slug": "eclipse-shield-a",
+  "ru": "Щит затмения (A)",
+  "en": "Eclipse Shield (A)"
+ },
+ "item/eclipse_shield_b": {
+  "slug": "eclipse-shield-b",
+  "ru": "Щит затмения (B)",
+  "en": "Eclipse Shield (B)"
+ },
+ "item/eclipse_shield_c": {
+  "slug": "eclipse-shield-c",
+  "ru": "Щит затмения (C)",
+  "en": "Eclipse Shield (C)"
+ },
+ "item/eclipse_shield_d": {
+  "slug": "eclipse-shield-d",
+  "ru": "Щит затмения (D)",
+  "en": "Eclipse Shield (D)"
+ },
+ "item/eclipse_shield_e": {
+  "slug": "eclipse-shield-e",
+  "ru": "Щит затмения (E)",
+  "en": "Eclipse Shield (E)"
+ },
+ "item/eclipse_shield_s": {
+  "slug": "eclipse-shield-s",
+  "ru": "Щит затмения (S)",
+  "en": "Eclipse Shield (S)"
+ },
+ "item/elixir_of_fortune": {
+  "slug": "elixir-of-fortune",
+  "ru": "Эликсир удачи",
+  "en": "Elixir of Fortune"
+ },
+ "item/elixir_of_insight": {
+  "slug": "elixir-of-insight",
+  "ru": "Эликсир озарения",
+  "en": "Elixir of Insight"
+ },
+ "item/elven_ice_shard": {
+  "slug": "elven-ice-shard",
+  "ru": "Эльфийский осколок льда",
+  "en": "Elven Ice Shard"
+ },
+ "item/enhancement_stone": {
+  "slug": "enhancement-stone",
+  "ru": "Камень заточки",
+  "en": "Enhancement Stone"
+ },
+ "item/enhancement_table": {
+  "slug": "enhancement-table",
+  "ru": "Стол заточки",
+  "en": "Enhancement Table"
+ },
+ "item/executioner_greatsword": {
+  "slug": "executioner-greatsword",
+  "ru": "Меч палача (E)",
+  "en": "Executioner's Greatsword (E)"
+ },
+ "item/flamberge": {
+  "slug": "flamberge",
+  "ru": "Фламберг (C)",
+  "en": "Flamberge (C)"
+ },
+ "item/frost_essence": {
+  "slug": "frost-essence",
+  "ru": "Эссенция мороза",
+  "en": "Frost Essence"
+ },
+ "item/frostbite_staff": {
+  "slug": "frostbite-staff",
+  "ru": "Посох обморожения",
+  "en": "Frostbite Staff"
+ },
+ "item/frostborn_bracelet_a": {
+  "slug": "frostborn-bracelet-a",
+  "ru": "Браслет «Рождённый льдом» (A)",
+  "en": "Frostborn Bracelet (A)"
+ },
+ "item/frostborn_bracelet_b": {
+  "slug": "frostborn-bracelet-b",
+  "ru": "Браслет «Рождённый льдом» (B)",
+  "en": "Frostborn Bracelet (B)"
+ },
+ "item/frostborn_bracelet_c": {
+  "slug": "frostborn-bracelet-c",
+  "ru": "Браслет «Рождённый льдом» (C)",
+  "en": "Frostborn Bracelet (C)"
+ },
+ "item/frostborn_bracelet_d": {
+  "slug": "frostborn-bracelet-d",
+  "ru": "Браслет «Рождённый льдом» (D)",
+  "en": "Frostborn Bracelet (D)"
+ },
+ "item/frostborn_bracelet_e": {
+  "slug": "frostborn-bracelet-e",
+  "ru": "Браслет «Рождённый льдом» (E)",
+  "en": "Frostborn Bracelet (E)"
+ },
+ "item/frostborn_bracelet_s": {
+  "slug": "frostborn-bracelet-s",
+  "ru": "Браслет «Рождённый льдом» (S)",
+  "en": "Frostborn Bracelet (S)"
+ },
+ "item/frostborn_earring_a": {
+  "slug": "frostborn-earring-a",
+  "ru": "Серьга «Рождённый льдом» (A)",
+  "en": "Frostborn Earring (A)"
+ },
+ "item/frostborn_earring_b": {
+  "slug": "frostborn-earring-b",
+  "ru": "Серьга «Рождённый льдом» (B)",
+  "en": "Frostborn Earring (B)"
+ },
+ "item/frostborn_earring_c": {
+  "slug": "frostborn-earring-c",
+  "ru": "Серьга «Рождённый льдом» (C)",
+  "en": "Frostborn Earring (C)"
+ },
+ "item/frostborn_earring_d": {
+  "slug": "frostborn-earring-d",
+  "ru": "Серьга «Рождённый льдом» (D)",
+  "en": "Frostborn Earring (D)"
+ },
+ "item/frostborn_earring_e": {
+  "slug": "frostborn-earring-e",
+  "ru": "Серьга «Рождённый льдом» (E)",
+  "en": "Frostborn Earring (E)"
+ },
+ "item/frostborn_earring_s": {
+  "slug": "frostborn-earring-s",
+  "ru": "Серьга «Рождённый льдом» (S)",
+  "en": "Frostborn Earring (S)"
+ },
+ "item/frostborn_necklace_a": {
+  "slug": "frostborn-necklace-a",
+  "ru": "Ожерелье «Рождённый льдом» (A)",
+  "en": "Frostborn Necklace (A)"
+ },
+ "item/frostborn_necklace_b": {
+  "slug": "frostborn-necklace-b",
+  "ru": "Ожерелье «Рождённый льдом» (B)",
+  "en": "Frostborn Necklace (B)"
+ },
+ "item/frostborn_necklace_c": {
+  "slug": "frostborn-necklace-c",
+  "ru": "Ожерелье «Рождённый льдом» (C)",
+  "en": "Frostborn Necklace (C)"
+ },
+ "item/frostborn_necklace_d": {
+  "slug": "frostborn-necklace-d",
+  "ru": "Ожерелье «Рождённый льдом» (D)",
+  "en": "Frostborn Necklace (D)"
+ },
+ "item/frostborn_necklace_e": {
+  "slug": "frostborn-necklace-e",
+  "ru": "Ожерелье «Рождённый льдом» (E)",
+  "en": "Frostborn Necklace (E)"
+ },
+ "item/frostborn_necklace_s": {
+  "slug": "frostborn-necklace-s",
+  "ru": "Ожерелье «Рождённый льдом» (S)",
+  "en": "Frostborn Necklace (S)"
+ },
+ "item/frostborn_ring_a": {
+  "slug": "frostborn-ring-a",
+  "ru": "Кольцо «Рождённый льдом» (A)",
+  "en": "Frostborn Ring (A)"
+ },
+ "item/frostborn_ring_b": {
+  "slug": "frostborn-ring-b",
+  "ru": "Кольцо «Рождённый льдом» (B)",
+  "en": "Frostborn Ring (B)"
+ },
+ "item/frostborn_ring_c": {
+  "slug": "frostborn-ring-c",
+  "ru": "Кольцо «Рождённый льдом» (C)",
+  "en": "Frostborn Ring (C)"
+ },
+ "item/frostborn_ring_d": {
+  "slug": "frostborn-ring-d",
+  "ru": "Кольцо «Рождённый льдом» (D)",
+  "en": "Frostborn Ring (D)"
+ },
+ "item/frostborn_ring_e": {
+  "slug": "frostborn-ring-e",
+  "ru": "Кольцо «Рождённый льдом» (E)",
+  "en": "Frostborn Ring (E)"
+ },
+ "item/frostborn_ring_s": {
+  "slug": "frostborn-ring-s",
+  "ru": "Кольцо «Рождённый льдом» (S)",
+  "en": "Frostborn Ring (S)"
+ },
+ "item/gargoyle_heart": {
+  "slug": "gargoyle-heart",
+  "ru": "Сердце горгульи",
+  "en": "Gargoyle Heartstone"
+ },
+ "item/gate_crystal_a": {
+  "slug": "gate-crystal-a",
+  "ru": "Кристалл ранга A",
+  "en": "A-Rank Crystal"
+ },
+ "item/gate_crystal_b": {
+  "slug": "gate-crystal-b",
+  "ru": "Кристалл ранга B",
+  "en": "B-Rank Crystal"
+ },
+ "item/gate_crystal_c": {
+  "slug": "gate-crystal-c",
+  "ru": "Кристалл ранга C",
+  "en": "C-Rank Crystal"
+ },
+ "item/gate_crystal_d": {
+  "slug": "gate-crystal-d",
+  "ru": "Кристалл ранга D",
+  "en": "D-Rank Crystal"
+ },
+ "item/gate_crystal_e": {
+  "slug": "gate-crystal-e",
+  "ru": "Кристалл ранга E",
+  "en": "E-Rank Crystal"
+ },
+ "item/gate_crystal_s": {
+  "slug": "gate-crystal-s",
+  "ru": "Кристалл ранга S",
+  "en": "S-Rank Crystal"
+ },
+ "item/gate_gauge": {
+  "slug": "gate-gauge",
+  "ru": "Измеритель врат",
+  "en": "Gate Gauge"
+ },
+ "item/gate_key": {
+  "slug": "gate-key",
+  "ru": "Ключ врат",
+  "en": "Gate Key"
+ },
+ "item/gate_locator": {
+  "slug": "gate-locator",
+  "ru": "Локатор врат",
+  "en": "Gate Locator"
+ },
+ "item/gate_ore_a": {
+  "slug": "gate-ore-a",
+  "ru": "Руда врат ранга A",
+  "en": "A-Rank Gate Ore"
+ },
+ "item/gate_ore_b": {
+  "slug": "gate-ore-b",
+  "ru": "Руда врат ранга B",
+  "en": "B-Rank Gate Ore"
+ },
+ "item/gate_ore_c": {
+  "slug": "gate-ore-c",
+  "ru": "Руда врат ранга C",
+  "en": "C-Rank Gate Ore"
+ },
+ "item/gate_ore_d": {
+  "slug": "gate-ore-d",
+  "ru": "Руда врат ранга D",
+  "en": "D-Rank Gate Ore"
+ },
+ "item/gate_ore_e": {
+  "slug": "gate-ore-e",
+  "ru": "Руда врат ранга E",
+  "en": "E-Rank Gate Ore"
+ },
+ "item/gate_ore_s": {
+  "slug": "gate-ore-s",
+  "ru": "Руда врат ранга S",
+  "en": "S-Rank Gate Ore"
+ },
+ "item/gatebreaker": {
+  "slug": "gatebreaker",
+  "ru": "Сокрушитель врат",
+  "en": "Gatebreaker"
+ },
+ "item/gear_shard": {
+  "slug": "gear-shard",
+  "ru": "Осколок снаряжения",
+  "en": "Gear Shard"
+ },
+ "item/gem_amethyst": {
+  "slug": "gem-amethyst",
+  "ru": "Аметист",
+  "en": "Amethyst"
+ },
+ "item/gem_emerald": {
+  "slug": "gem-emerald",
+  "ru": "Изумруд",
+  "en": "Emerald"
+ },
+ "item/gem_onyx": {
+  "slug": "gem-onyx",
+  "ru": "Оникс",
+  "en": "Onyx"
+ },
+ "item/gem_ruby": {
+  "slug": "gem-ruby",
+  "ru": "Рубин",
+  "en": "Ruby"
+ },
+ "item/gem_sapphire": {
+  "slug": "gem-sapphire",
+  "ru": "Сапфир",
+  "en": "Sapphire"
+ },
+ "item/gem_topaz": {
+  "slug": "gem-topaz",
+  "ru": "Топаз",
+  "en": "Topaz"
+ },
+ "item/ghoul_fang": {
+  "slug": "ghoul-fang",
+  "ru": "Клык гуля",
+  "en": "Ghoul Fang"
+ },
+ "item/glacial_scepter": {
+  "slug": "glacial-scepter",
+  "ru": "Ледниковый скипетр",
+  "en": "Glacial Scepter"
+ },
+ "item/glowing_spores": {
+  "slug": "glowing-spores",
+  "ru": "Светящиеся споры",
+  "en": "Glowing Spores"
+ },
+ "item/gnarled_staff": {
+  "slug": "gnarled-staff",
+  "ru": "Узловатый посох (E)",
+  "en": "Gnarled Staff (E)"
+ },
+ "item/goblin_fang": {
+  "slug": "goblin-fang",
+  "ru": "Клык гоблина",
+  "en": "Goblin Fang"
+ },
+ "item/golden_scarab": {
+  "slug": "golden-scarab",
+  "ru": "Золотой скарабей",
+  "en": "Golden Scarab"
+ },
+ "item/greater_elixir_of_insight": {
+  "slug": "greater-elixir-of-insight",
+  "ru": "Большой эликсир озарения",
+  "en": "Greater Elixir of Insight"
+ },
+ "item/greater_healing_potion": {
+  "slug": "greater-healing-potion",
+  "ru": "Большое зелье лечения",
+  "en": "Greater Healing Potion"
+ },
+ "item/greater_mana_potion": {
+  "slug": "greater-mana-potion",
+  "ru": "Большое зелье маны",
+  "en": "Greater Mana Potion"
+ },
+ "item/greatsword_a": {
+  "slug": "greatsword-a",
+  "ru": "Двуручный меч охотника (A)",
+  "en": "Hunter's Greatsword (A)"
+ },
+ "item/greatsword_c": {
+  "slug": "greatsword-c",
+  "ru": "Двуручный меч охотника (C)",
+  "en": "Hunter's Greatsword (C)"
+ },
+ "item/greatsword_e": {
+  "slug": "greatsword-e",
+  "ru": "Двуручный меч охотника (E)",
+  "en": "Hunter's Greatsword (E)"
+ },
+ "item/grimoire_a": {
+  "slug": "grimoire-a",
+  "ru": "Гримуар (A)",
+  "en": "Grimoire (A)"
+ },
+ "item/grimoire_c": {
+  "slug": "grimoire-c",
+  "ru": "Гримуар (C)",
+  "en": "Grimoire (C)"
+ },
+ "item/grimoire_e": {
+  "slug": "grimoire-e",
+  "ru": "Гримуар (E)",
+  "en": "Grimoire (E)"
+ },
+ "item/harpy_feather": {
+  "slug": "harpy-feather",
+  "ru": "Перо ледяной гарпии",
+  "en": "Frost Harpy Feather"
+ },
+ "item/healer_scepter_a": {
+  "slug": "healer-scepter-a",
+  "ru": "Скипетр света (A)",
+  "en": "Scepter of Light (A)"
+ },
+ "item/healer_scepter_c": {
+  "slug": "healer-scepter-c",
+  "ru": "Скипетр света (C)",
+  "en": "Scepter of Light (C)"
+ },
+ "item/healer_scepter_e": {
+  "slug": "healer-scepter-e",
+  "ru": "Скипетр света (E)",
+  "en": "Scepter of Light (E)"
+ },
+ "item/healing_potion": {
+  "slug": "healing-potion",
+  "ru": "Зелье лечения",
+  "en": "Healing Potion"
+ },
+ "item/heater_shield_a": {
+  "slug": "heater-shield-a",
+  "ru": "Рыцарский щит (A)",
+  "en": "Knight's Shield (A)"
+ },
+ "item/heater_shield_b": {
+  "slug": "heater-shield-b",
+  "ru": "Рыцарский щит (B)",
+  "en": "Knight's Shield (B)"
+ },
+ "item/heater_shield_c": {
+  "slug": "heater-shield-c",
+  "ru": "Рыцарский щит (C)",
+  "en": "Knight's Shield (C)"
+ },
+ "item/heater_shield_d": {
+  "slug": "heater-shield-d",
+  "ru": "Рыцарский щит (D)",
+  "en": "Knight's Shield (D)"
+ },
+ "item/heater_shield_e": {
+  "slug": "heater-shield-e",
+  "ru": "Рыцарский щит (E)",
+  "en": "Knight's Shield (E)"
+ },
+ "item/heater_shield_s": {
+  "slug": "heater-shield-s",
+  "ru": "Рыцарский щит (S)",
+  "en": "Knight's Shield (S)"
+ },
+ "item/horn_bow": {
+  "slug": "horn-bow",
+  "ru": "Роговой лук (C)",
+  "en": "Horn Bow (C)"
+ },
+ "item/hound_skull": {
+  "slug": "hound-skull",
+  "ru": "Череп гончей",
+  "en": "Hound Skull"
+ },
+ "item/hunter_bow_a": {
+  "slug": "hunter-bow-a",
+  "ru": "Охотничий лук (A)",
+  "en": "Hunter's Bow (A)"
+ },
+ "item/hunter_bow_c": {
+  "slug": "hunter-bow-c",
+  "ru": "Охотничий лук (C)",
+  "en": "Hunter's Bow (C)"
+ },
+ "item/hunter_bow_e": {
+  "slug": "hunter-bow-e",
+  "ru": "Охотничий лук (E)",
+  "en": "Hunter's Bow (E)"
+ },
+ "item/hunter_dagger_a": {
+  "slug": "hunter-dagger-a",
+  "ru": "Кинжал охотника (A)",
+  "en": "Hunter's Dagger (A)"
+ },
+ "item/hunter_dagger_c": {
+  "slug": "hunter-dagger-c",
+  "ru": "Кинжал охотника (C)",
+  "en": "Hunter's Dagger (C)"
+ },
+ "item/hunter_dagger_e": {
+  "slug": "hunter-dagger-e",
+  "ru": "Кинжал охотника (E)",
+  "en": "Hunter's Dagger (E)"
+ },
+ "item/hunter_handbook": {
+  "slug": "hunter-handbook",
+  "ru": "Справочник охотника",
+  "en": "Hunter's Handbook"
+ },
+ "item/hunter_ration": {
+  "slug": "hunter-ration",
+  "ru": "Паёк охотника",
+  "en": "Hunter's Ration"
+ },
+ "item/hunter_totem_a": {
+  "slug": "hunter-totem-a",
+  "ru": "Тотем охотника (A)",
+  "en": "Hunter Totem (A)"
+ },
+ "item/hunter_totem_c": {
+  "slug": "hunter-totem-c",
+  "ru": "Тотем охотника (C)",
+  "en": "Hunter Totem (C)"
+ },
+ "item/hunter_totem_e": {
+  "slug": "hunter-totem-e",
+  "ru": "Тотем охотника (E)",
+  "en": "Hunter Totem (E)"
+ },
+ "item/hunter_trophy_bag": {
+  "slug": "hunter-trophy-bag",
+  "ru": "Сумка охотника",
+  "en": "Hunter's Bag"
+ },
+ "item/hydra_fang": {
+  "slug": "hydra-fang",
+  "ru": "Клык гидры",
+  "en": "Hydra Fang"
+ },
+ "item/imp_horn": {
+  "slug": "imp-horn",
+  "ru": "Рог беса",
+  "en": "Imp Horn"
+ },
+ "item/infernal_blade": {
+  "slug": "infernal-blade",
+  "ru": "Адский клинок",
+  "en": "Infernal Blade"
+ },
+ "item/infernal_ember": {
+  "slug": "infernal-ember",
+  "ru": "Адский уголь",
+  "en": "Infernal Ember"
+ },
+ "item/inscription_table": {
+  "slug": "inscription-table",
+  "ru": "Стол начертания",
+  "en": "Inscription Table"
+ },
+ "item/jackal_fang": {
+  "slug": "jackal-fang",
+  "ru": "Клык шакала",
+  "en": "Jackal Fang"
+ },
+ "item/kasaka_fang": {
+  "slug": "kasaka-fang",
+  "ru": "Клык Касаки",
+  "en": "Kasaka's Fang"
+ },
+ "item/keepers_fang": {
+  "slug": "keepers-fang",
+  "ru": "Клык хранителя",
+  "en": "Keeper's Fang"
+ },
+ "item/kite_shield_a": {
+  "slug": "kite-shield-a",
+  "ru": "Соколиный щит (A)",
+  "en": "Falcon Kite Shield (A)"
+ },
+ "item/kite_shield_b": {
+  "slug": "kite-shield-b",
+  "ru": "Соколиный щит (B)",
+  "en": "Falcon Kite Shield (B)"
+ },
+ "item/kite_shield_c": {
+  "slug": "kite-shield-c",
+  "ru": "Соколиный щит (C)",
+  "en": "Falcon Kite Shield (C)"
+ },
+ "item/kite_shield_d": {
+  "slug": "kite-shield-d",
+  "ru": "Соколиный щит (D)",
+  "en": "Falcon Kite Shield (D)"
+ },
+ "item/kite_shield_e": {
+  "slug": "kite-shield-e",
+  "ru": "Соколиный щит (E)",
+  "en": "Falcon Kite Shield (E)"
+ },
+ "item/kite_shield_s": {
+  "slug": "kite-shield-s",
+  "ru": "Соколиный щит (S)",
+  "en": "Falcon Kite Shield (S)"
+ },
+ "item/kobold_crown": {
+  "slug": "kobold-crown",
+  "ru": "Корона кобольдов",
+  "en": "Kobold Crown"
+ },
+ "item/kukri": {
+  "slug": "kukri",
+  "ru": "Кукри (E)",
+  "en": "Kukri (E)"
+ },
+ "item/leech_sac": {
+  "slug": "leech-sac",
+  "ru": "Кровяной мешок пиявки",
+  "en": "Leech Blood Sac"
+ },
+ "item/legion_badge": {
+  "slug": "legion-badge",
+  "ru": "Знак легиона",
+  "en": "Legion Badge"
+ },
+ "item/lich_staff": {
+  "slug": "lich-staff",
+  "ru": "Посох Архилича",
+  "en": "Arch-Lich's Staff"
+ },
+ "item/loot_box_common": {
+  "slug": "loot-box-common",
+  "ru": "Бокс: Обычный",
+  "en": "Common Box"
+ },
+ "item/loot_box_epic": {
+  "slug": "loot-box-epic",
+  "ru": "Бокс: Эпический",
+  "en": "Epic Box"
+ },
+ "item/loot_box_legendary": {
+  "slug": "loot-box-legendary",
+  "ru": "Бокс: Легендарный",
+  "en": "Legendary Box"
+ },
+ "item/loot_box_mythic": {
+  "slug": "loot-box-mythic",
+  "ru": "Бокс: Мифический",
+  "en": "Mythic Box"
+ },
+ "item/loot_box_rare": {
+  "slug": "loot-box-rare",
+  "ru": "Бокс: Редкий",
+  "en": "Rare Box"
+ },
+ "item/loot_box_uncommon": {
+  "slug": "loot-box-uncommon",
+  "ru": "Бокс: Необычный",
+  "en": "Uncommon Box"
+ },
+ "item/luck_charm": {
+  "slug": "luck-charm",
+  "ru": "Талисман удачи",
+  "en": "Luck Charm"
+ },
+ "item/mage_skull": {
+  "slug": "mage-skull",
+  "ru": "Череп мага",
+  "en": "Mage's Skull"
+ },
+ "item/mage_staff_a": {
+  "slug": "mage-staff-a",
+  "ru": "Тайный посох (A)",
+  "en": "Arcane Staff (A)"
+ },
+ "item/mage_staff_c": {
+  "slug": "mage-staff-c",
+  "ru": "Тайный посох (C)",
+  "en": "Arcane Staff (C)"
+ },
+ "item/mage_staff_e": {
+  "slug": "mage-staff-e",
+  "ru": "Тайный посох (E)",
+  "en": "Arcane Staff (E)"
+ },
+ "item/magic_essence": {
+  "slug": "magic-essence",
+  "ru": "Магическая эссенция",
+  "en": "Magic Essence"
+ },
+ "item/magic_stone": {
+  "slug": "magic-stone",
+  "ru": "Магический камень",
+  "en": "Magic Stone"
+ },
+ "item/mana_crystal": {
+  "slug": "mana-crystal",
+  "ru": "Кристалл маны",
+  "en": "Mana Crystal"
+ },
+ "item/mana_crystal_ore": {
+  "slug": "mana-crystal-ore",
+  "ru": "Руда кристаллов маны",
+  "en": "Mana Crystal Ore"
+ },
+ "item/mana_potion": {
+  "slug": "mana-potion",
+  "ru": "Зелье маны",
+  "en": "Mana Potion"
+ },
+ "item/mana_surge_potion": {
+  "slug": "mana-surge-potion",
+  "ru": "Зелье прилива маны",
+  "en": "Mana Surge Potion"
+ },
+ "item/mana_weaver_bracelet": {
+  "slug": "mana-weaver-bracelet",
+  "ru": "Браслет «Ткач маны»",
+  "en": "Mana Weaver Bracelet"
+ },
+ "item/mana_weaver_earring": {
+  "slug": "mana-weaver-earring",
+  "ru": "Серьга «Ткач маны»",
+  "en": "Mana Weaver Earring"
+ },
+ "item/mana_weaver_necklace": {
+  "slug": "mana-weaver-necklace",
+  "ru": "Ожерелье «Ткач маны»",
+  "en": "Mana Weaver Necklace"
+ },
+ "item/mana_weaver_ring": {
+  "slug": "mana-weaver-ring",
+  "ru": "Кольцо «Ткач маны»",
+  "en": "Mana Weaver Ring"
+ },
+ "item/mason_hammer": {
+  "slug": "mason-hammer",
+  "ru": "Молот каменщика (E)",
+  "en": "Mason's Hammer (E)"
+ },
+ "item/mending_rune_common": {
+  "slug": "mending-rune-common",
+  "ru": "Тусклая руна восстановления",
+  "en": "Dim Mending Rune"
+ },
+ "item/mending_rune_epic": {
+  "slug": "mending-rune-epic",
+  "ru": "Древняя руна восстановления",
+  "en": "Ancient Mending Rune"
+ },
+ "item/mending_rune_legendary": {
+  "slug": "mending-rune-legendary",
+  "ru": "Сияющая руна восстановления",
+  "en": "Radiant Mending Rune"
+ },
+ "item/mending_rune_mythic": {
+  "slug": "mending-rune-mythic",
+  "ru": "Руна восстановления Монарха",
+  "en": "Monarch's Mending Rune"
+ },
+ "item/mending_rune_rare": {
+  "slug": "mending-rune-rare",
+  "ru": "Яркая руна восстановления",
+  "en": "Bright Mending Rune"
+ },
+ "item/mending_rune_uncommon": {
+  "slug": "mending-rune-uncommon",
+  "ru": "Руна восстановления",
+  "en": "Mending Rune"
+ },
+ "item/minotaur_horn": {
+  "slug": "minotaur-horn",
+  "ru": "Рог минотавра",
+  "en": "Minotaur Horn"
+ },
+ "item/mithril_axe": {
+  "slug": "mithril-axe",
+  "ru": "Мифриловый топор",
+  "en": "Mithril Axe"
+ },
+ "item/mithril_hoe": {
+  "slug": "mithril-hoe",
+  "ru": "Мифриловая мотыга",
+  "en": "Mithril Hoe"
+ },
+ "item/mithril_ingot": {
+  "slug": "mithril-ingot",
+  "ru": "Мифриловый слиток",
+  "en": "Mithril Ingot"
+ },
+ "item/mithril_nugget": {
+  "slug": "mithril-nugget",
+  "ru": "Мифриловый самородок",
+  "en": "Mithril Nugget"
+ },
+ "item/mithril_ore": {
+  "slug": "mithril-ore",
+  "ru": "Мифриловая руда",
+  "en": "Mithril Ore"
+ },
+ "item/mithril_pickaxe": {
+  "slug": "mithril-pickaxe",
+  "ru": "Мифриловая кирка",
+  "en": "Mithril Pickaxe"
+ },
+ "item/mithril_shovel": {
+  "slug": "mithril-shovel",
+  "ru": "Мифриловая лопата",
+  "en": "Mithril Shovel"
+ },
+ "item/mole_claw": {
+  "slug": "mole-claw",
+  "ru": "Коготь крота",
+  "en": "Mole Claw"
+ },
+ "item/monarch_bracelet": {
+  "slug": "monarch-bracelet",
+  "ru": "Браслет «Монарх»",
+  "en": "Monarch Bracelet"
+ },
+ "item/monarch_earring": {
+  "slug": "monarch-earring",
+  "ru": "Серьга «Монарх»",
+  "en": "Monarch Earring"
+ },
+ "item/monarch_necklace": {
+  "slug": "monarch-necklace",
+  "ru": "Ожерелье «Монарх»",
+  "en": "Monarch Necklace"
+ },
+ "item/monarch_ring": {
+  "slug": "monarch-ring",
+  "ru": "Кольцо «Монарх»",
+  "en": "Monarch Ring"
+ },
+ "item/monster_core": {
+  "slug": "monster-core",
+  "ru": "Ядро монстра",
+  "en": "Monster Core"
+ },
+ "item/monster_remains": {
+  "slug": "monster-remains",
+  "ru": "Останки монстра",
+  "en": "Monster Remains"
+ },
+ "item/moonlight_dagger": {
+  "slug": "moonlight-dagger",
+  "ru": "Лунный кинжал (A)",
+  "en": "Moonlight Dagger (A)"
+ },
+ "item/moonlit_greatsword": {
+  "slug": "moonlit-greatsword",
+  "ru": "Меч лунного света (A)",
+  "en": "Moonlit Greatsword (A)"
+ },
+ "item/myconid_cap": {
+  "slug": "myconid-cap",
+  "ru": "Шляпка грибника",
+  "en": "Myconid Cap"
+ },
+ "item/nightfall_dagger": {
+  "slug": "nightfall-dagger",
+  "ru": "Кинжал сумерек (A)",
+  "en": "Nightfall Dagger (A)"
+ },
+ "item/orc_tusk": {
+  "slug": "orc-tusk",
+  "ru": "Клык орка",
+  "en": "Orc Tusk"
+ },
+ "item/patriarch_heartcap": {
+  "slug": "patriarch-heartcap",
+  "ru": "Сердце-шляпка патриарха",
+  "en": "Heartcap of the Patriarch"
+ },
+ "item/phantom_bracelet_a": {
+  "slug": "phantom-bracelet-a",
+  "ru": "Браслет «Фантом» (A)",
+  "en": "Phantom Bracelet (A)"
+ },
+ "item/phantom_bracelet_b": {
+  "slug": "phantom-bracelet-b",
+  "ru": "Браслет «Фантом» (B)",
+  "en": "Phantom Bracelet (B)"
+ },
+ "item/phantom_bracelet_c": {
+  "slug": "phantom-bracelet-c",
+  "ru": "Браслет «Фантом» (C)",
+  "en": "Phantom Bracelet (C)"
+ },
+ "item/phantom_bracelet_d": {
+  "slug": "phantom-bracelet-d",
+  "ru": "Браслет «Фантом» (D)",
+  "en": "Phantom Bracelet (D)"
+ },
+ "item/phantom_bracelet_e": {
+  "slug": "phantom-bracelet-e",
+  "ru": "Браслет «Фантом» (E)",
+  "en": "Phantom Bracelet (E)"
+ },
+ "item/phantom_bracelet_s": {
+  "slug": "phantom-bracelet-s",
+  "ru": "Браслет «Фантом» (S)",
+  "en": "Phantom Bracelet (S)"
+ },
+ "item/phantom_earring_a": {
+  "slug": "phantom-earring-a",
+  "ru": "Серьга «Фантом» (A)",
+  "en": "Phantom Earring (A)"
+ },
+ "item/phantom_earring_b": {
+  "slug": "phantom-earring-b",
+  "ru": "Серьга «Фантом» (B)",
+  "en": "Phantom Earring (B)"
+ },
+ "item/phantom_earring_c": {
+  "slug": "phantom-earring-c",
+  "ru": "Серьга «Фантом» (C)",
+  "en": "Phantom Earring (C)"
+ },
+ "item/phantom_earring_d": {
+  "slug": "phantom-earring-d",
+  "ru": "Серьга «Фантом» (D)",
+  "en": "Phantom Earring (D)"
+ },
+ "item/phantom_earring_e": {
+  "slug": "phantom-earring-e",
+  "ru": "Серьга «Фантом» (E)",
+  "en": "Phantom Earring (E)"
+ },
+ "item/phantom_earring_s": {
+  "slug": "phantom-earring-s",
+  "ru": "Серьга «Фантом» (S)",
+  "en": "Phantom Earring (S)"
+ },
+ "item/phantom_necklace_a": {
+  "slug": "phantom-necklace-a",
+  "ru": "Ожерелье «Фантом» (A)",
+  "en": "Phantom Necklace (A)"
+ },
+ "item/phantom_necklace_b": {
+  "slug": "phantom-necklace-b",
+  "ru": "Ожерелье «Фантом» (B)",
+  "en": "Phantom Necklace (B)"
+ },
+ "item/phantom_necklace_c": {
+  "slug": "phantom-necklace-c",
+  "ru": "Ожерелье «Фантом» (C)",
+  "en": "Phantom Necklace (C)"
+ },
+ "item/phantom_necklace_d": {
+  "slug": "phantom-necklace-d",
+  "ru": "Ожерелье «Фантом» (D)",
+  "en": "Phantom Necklace (D)"
+ },
+ "item/phantom_necklace_e": {
+  "slug": "phantom-necklace-e",
+  "ru": "Ожерелье «Фантом» (E)",
+  "en": "Phantom Necklace (E)"
+ },
+ "item/phantom_necklace_s": {
+  "slug": "phantom-necklace-s",
+  "ru": "Ожерелье «Фантом» (S)",
+  "en": "Phantom Necklace (S)"
+ },
+ "item/phantom_ring_a": {
+  "slug": "phantom-ring-a",
+  "ru": "Кольцо «Фантом» (A)",
+  "en": "Phantom Ring (A)"
+ },
+ "item/phantom_ring_b": {
+  "slug": "phantom-ring-b",
+  "ru": "Кольцо «Фантом» (B)",
+  "en": "Phantom Ring (B)"
+ },
+ "item/phantom_ring_c": {
+  "slug": "phantom-ring-c",
+  "ru": "Кольцо «Фантом» (C)",
+  "en": "Phantom Ring (C)"
+ },
+ "item/phantom_ring_d": {
+  "slug": "phantom-ring-d",
+  "ru": "Кольцо «Фантом» (D)",
+  "en": "Phantom Ring (D)"
+ },
+ "item/phantom_ring_e": {
+  "slug": "phantom-ring-e",
+  "ru": "Кольцо «Фантом» (E)",
+  "en": "Phantom Ring (E)"
+ },
+ "item/phantom_ring_s": {
+  "slug": "phantom-ring-s",
+  "ru": "Кольцо «Фантом» (S)",
+  "en": "Phantom Ring (S)"
+ },
+ "item/pharaoh_mask": {
+  "slug": "pharaoh-mask",
+  "ru": "Посмертная маска фараона",
+  "en": "Pharaoh's Death Mask"
+ },
+ "item/pharaoh_scepter": {
+  "slug": "pharaoh-scepter",
+  "ru": "Скипетр фараона",
+  "en": "Pharaoh's Scepter"
+ },
+ "item/prefix_orb": {
+  "slug": "prefix-orb",
+  "ru": "Сфера префикса",
+  "en": "Orb of Prefixes"
+ },
+ "item/queen_bow": {
+  "slug": "queen-bow",
+  "ru": "Лук Королевы муравьёв",
+  "en": "Ant Queen's Bow"
+ },
+ "item/quest_book": {
+  "slug": "quest-book",
+  "ru": "Книга заданий",
+  "en": "Quest Book"
+ },
+ "item/rat_tail": {
+  "slug": "rat-tail",
+  "ru": "Крысиный хвост",
+  "en": "Rat Tail"
+ },
+ "item/raven_dagger": {
+  "slug": "raven-dagger",
+  "ru": "Кинжал ворона (C)",
+  "en": "Raven Dagger (C)"
+ },
+ "item/raw_mithril": {
+  "slug": "raw-mithril",
+  "ru": "Необработанный мифрил",
+  "en": "Raw Mithril"
+ },
+ "item/rebirth_rune": {
+  "slug": "rebirth-rune",
+  "ru": "Руна перерождения",
+  "en": "Rune of Rebirth"
+ },
+ "item/redistribution_stone": {
+  "slug": "redistribution-stone",
+  "ru": "Камень перераспределения",
+  "en": "Stone of Redistribution"
+ },
+ "item/repair_bench": {
+  "slug": "repair-bench",
+  "ru": "Ремонтный верстак",
+  "en": "Repair Bench"
+ },
+ "item/repair_kit_common": {
+  "slug": "repair-kit-common",
+  "ru": "Грубый ремонтный набор",
+  "en": "Crude Repair Kit"
+ },
+ "item/repair_kit_epic": {
+  "slug": "repair-kit-epic",
+  "ru": "Мана-ремонтный набор",
+  "en": "Mana Repair Kit"
+ },
+ "item/repair_kit_legendary": {
+  "slug": "repair-kit-legendary",
+  "ru": "Кристальный ремонтный набор",
+  "en": "Crystal Repair Kit"
+ },
+ "item/repair_kit_mythic": {
+  "slug": "repair-kit-mythic",
+  "ru": "Ремонтный набор бездны",
+  "en": "Abyss Repair Kit"
+ },
+ "item/repair_kit_rare": {
+  "slug": "repair-kit-rare",
+  "ru": "Мифриловый ремонтный набор",
+  "en": "Mithril Repair Kit"
+ },
+ "item/repair_kit_uncommon": {
+  "slug": "repair-kit-uncommon",
+  "ru": "Железный ремонтный набор",
+  "en": "Iron Repair Kit"
+ },
+ "item/return_scroll": {
+  "slug": "return-scroll",
+  "ru": "Свиток возвращения",
+  "en": "Return Scroll"
+ },
+ "item/ring_of_swiftness": {
+  "slug": "ring-of-swiftness",
+  "ru": "Кольцо проворства",
+  "en": "Ring of Swiftness"
+ },
+ "item/ring_of_vitality": {
+  "slug": "ring-of-vitality",
+  "ru": "Кольцо живучести",
+  "en": "Ring of Vitality"
+ },
+ "item/round_shield_a": {
+  "slug": "round-shield-a",
+  "ru": "Круглый щит (A)",
+  "en": "Round Shield (A)"
+ },
+ "item/round_shield_b": {
+  "slug": "round-shield-b",
+  "ru": "Круглый щит (B)",
+  "en": "Round Shield (B)"
+ },
+ "item/round_shield_c": {
+  "slug": "round-shield-c",
+  "ru": "Круглый щит (C)",
+  "en": "Round Shield (C)"
+ },
+ "item/round_shield_d": {
+  "slug": "round-shield-d",
+  "ru": "Круглый щит (D)",
+  "en": "Round Shield (D)"
+ },
+ "item/round_shield_e": {
+  "slug": "round-shield-e",
+  "ru": "Круглый щит (E)",
+  "en": "Round Shield (E)"
+ },
+ "item/round_shield_s": {
+  "slug": "round-shield-s",
+  "ru": "Круглый щит (S)",
+  "en": "Round Shield (S)"
+ },
+ "item/rune_greatsword": {
+  "slug": "rune-greatsword",
+  "ru": "Рунный двуручный меч (C)",
+  "en": "Rune Greatsword (C)"
+ },
+ "item/s_arcane_boots": {
+  "slug": "s-arcane-boots",
+  "ru": "Сапоги магии (S)",
+  "en": "Arcane Boots (S)"
+ },
+ "item/s_arcane_chestplate": {
+  "slug": "s-arcane-chestplate",
+  "ru": "Нагрудник магии (S)",
+  "en": "Arcane Chestplate (S)"
+ },
+ "item/s_arcane_helmet": {
+  "slug": "s-arcane-helmet",
+  "ru": "Шлем магии (S)",
+  "en": "Arcane Helmet (S)"
+ },
+ "item/s_arcane_leggings": {
+  "slug": "s-arcane-leggings",
+  "ru": "Поножи магии (S)",
+  "en": "Arcane Leggings (S)"
+ },
+ "item/s_berserker_boots": {
+  "slug": "s-berserker-boots",
+  "ru": "Сапоги силы (S)",
+  "en": "Berserker Boots (S)"
+ },
+ "item/s_berserker_chestplate": {
+  "slug": "s-berserker-chestplate",
+  "ru": "Нагрудник силы (S)",
+  "en": "Berserker Chestplate (S)"
+ },
+ "item/s_berserker_helmet": {
+  "slug": "s-berserker-helmet",
+  "ru": "Шлем силы (S)",
+  "en": "Berserker Helmet (S)"
+ },
+ "item/s_berserker_leggings": {
+  "slug": "s-berserker-leggings",
+  "ru": "Поножи силы (S)",
+  "en": "Berserker Leggings (S)"
+ },
+ "item/s_crimson_knight_boots": {
+  "slug": "s-crimson-knight-boots",
+  "ru": "Сапоги кровавого рыцаря (S)",
+  "en": "Crimson Knight's Boots (S)"
+ },
+ "item/s_crimson_knight_chestplate": {
+  "slug": "s-crimson-knight-chestplate",
+  "ru": "Нагрудник кровавого рыцаря (S)",
+  "en": "Crimson Knight's Chestplate (S)"
+ },
+ "item/s_crimson_knight_helmet": {
+  "slug": "s-crimson-knight-helmet",
+  "ru": "Шлем кровавого рыцаря (S)",
+  "en": "Crimson Knight's Helmet (S)"
+ },
+ "item/s_crimson_knight_leggings": {
+  "slug": "s-crimson-knight-leggings",
+  "ru": "Поножи кровавого рыцаря (S)",
+  "en": "Crimson Knight's Leggings (S)"
+ },
+ "item/s_dragon_king_boots": {
+  "slug": "s-dragon-king-boots",
+  "ru": "Сапоги Короля Драконов (S)",
+  "en": "Dragon King's Boots (S)"
+ },
+ "item/s_dragon_king_chestplate": {
+  "slug": "s-dragon-king-chestplate",
+  "ru": "Нагрудник Короля Драконов (S)",
+  "en": "Dragon King's Chestplate (S)"
+ },
+ "item/s_dragon_king_helmet": {
+  "slug": "s-dragon-king-helmet",
+  "ru": "Шлем Короля Драконов (S)",
+  "en": "Dragon King's Helmet (S)"
+ },
+ "item/s_dragon_king_leggings": {
+  "slug": "s-dragon-king-leggings",
+  "ru": "Поножи Короля Драконов (S)",
+  "en": "Dragon King's Leggings (S)"
+ },
+ "item/s_frost_monarch_boots": {
+  "slug": "s-frost-monarch-boots",
+  "ru": "Сапоги Монарха Льда (S)",
+  "en": "Frost Monarch's Boots (S)"
+ },
+ "item/s_frost_monarch_chestplate": {
+  "slug": "s-frost-monarch-chestplate",
+  "ru": "Нагрудник Монарха Льда (S)",
+  "en": "Frost Monarch's Chestplate (S)"
+ },
+ "item/s_frost_monarch_helmet": {
+  "slug": "s-frost-monarch-helmet",
+  "ru": "Шлем Монарха Льда (S)",
+  "en": "Frost Monarch's Helmet (S)"
+ },
+ "item/s_frost_monarch_leggings": {
+  "slug": "s-frost-monarch-leggings",
+  "ru": "Поножи Монарха Льда (S)",
+  "en": "Frost Monarch's Leggings (S)"
+ },
+ "item/s_guardian_boots": {
+  "slug": "s-guardian-boots",
+  "ru": "Сапоги защиты (S)",
+  "en": "Guardian Boots (S)"
+ },
+ "item/s_guardian_chestplate": {
+  "slug": "s-guardian-chestplate",
+  "ru": "Нагрудник защиты (S)",
+  "en": "Guardian Chestplate (S)"
+ },
+ "item/s_guardian_helmet": {
+  "slug": "s-guardian-helmet",
+  "ru": "Шлем защиты (S)",
+  "en": "Guardian Helmet (S)"
+ },
+ "item/s_guardian_leggings": {
+  "slug": "s-guardian-leggings",
+  "ru": "Поножи защиты (S)",
+  "en": "Guardian Leggings (S)"
+ },
+ "item/s_shadow_monarch_boots": {
+  "slug": "s-shadow-monarch-boots",
+  "ru": "Сапоги Монарха Теней (S)",
+  "en": "Shadow Monarch's Boots (S)"
+ },
+ "item/s_shadow_monarch_chestplate": {
+  "slug": "s-shadow-monarch-chestplate",
+  "ru": "Нагрудник Монарха Теней (S)",
+  "en": "Shadow Monarch's Chestplate (S)"
+ },
+ "item/s_shadow_monarch_helmet": {
+  "slug": "s-shadow-monarch-helmet",
+  "ru": "Шлем Монарха Теней (S)",
+  "en": "Shadow Monarch's Helmet (S)"
+ },
+ "item/s_shadow_monarch_leggings": {
+  "slug": "s-shadow-monarch-leggings",
+  "ru": "Поножи Монарха Теней (S)",
+  "en": "Shadow Monarch's Leggings (S)"
+ },
+ "item/s_swift_boots": {
+  "slug": "s-swift-boots",
+  "ru": "Сапоги скорости (S)",
+  "en": "Swift Boots (S)"
+ },
+ "item/s_swift_chestplate": {
+  "slug": "s-swift-chestplate",
+  "ru": "Нагрудник скорости (S)",
+  "en": "Swift Chestplate (S)"
+ },
+ "item/s_swift_helmet": {
+  "slug": "s-swift-helmet",
+  "ru": "Шлем скорости (S)",
+  "en": "Swift Helmet (S)"
+ },
+ "item/s_swift_leggings": {
+  "slug": "s-swift-leggings",
+  "ru": "Поножи скорости (S)",
+  "en": "Swift Leggings (S)"
+ },
+ "item/s_wolf_hunter_boots": {
+  "slug": "s-wolf-hunter-boots",
+  "ru": "Сапоги охотника на волков (S)",
+  "en": "Wolf Hunter's Boots (S)"
+ },
+ "item/s_wolf_hunter_chestplate": {
+  "slug": "s-wolf-hunter-chestplate",
+  "ru": "Нагрудник охотника на волков (S)",
+  "en": "Wolf Hunter's Chestplate (S)"
+ },
+ "item/s_wolf_hunter_helmet": {
+  "slug": "s-wolf-hunter-helmet",
+  "ru": "Шлем охотника на волков (S)",
+  "en": "Wolf Hunter's Helmet (S)"
+ },
+ "item/s_wolf_hunter_leggings": {
+  "slug": "s-wolf-hunter-leggings",
+  "ru": "Поножи охотника на волков (S)",
+  "en": "Wolf Hunter's Leggings (S)"
+ },
+ "item/salamander_scale": {
+  "slug": "salamander-scale",
+  "ru": "Чешуя саламандры",
+  "en": "Salamander Scale"
+ },
+ "item/salvage_table": {
+  "slug": "salvage-table",
+  "ru": "Стол разбора",
+  "en": "Salvage Table"
+ },
+ "item/scorpion_stinger": {
+  "slug": "scorpion-stinger",
+  "ru": "Кристальное жало",
+  "en": "Crystal Stinger"
+ },
+ "item/sentinel_core": {
+  "slug": "sentinel-core",
+  "ru": "Ядро стража",
+  "en": "Sentinel Core"
+ },
+ "item/seraph_scepter": {
+  "slug": "seraph-scepter",
+  "ru": "Жезл серафима (A)",
+  "en": "Seraph's Scepter (A)"
+ },
+ "item/serpent_dagger": {
+  "slug": "serpent-dagger",
+  "ru": "Змеиный кинжал (C)",
+  "en": "Serpent Dagger (C)"
+ },
+ "item/serpent_scale": {
+  "slug": "serpent-scale",
+  "ru": "Чешуя огненного змея",
+  "en": "Flame Serpent Scale"
+ },
+ "item/shadow_crystal": {
+  "slug": "shadow-crystal",
+  "ru": "Теневой кристалл",
+  "en": "Shadow Crystal"
+ },
+ "item/skill_rune": {
+  "slug": "skill-rune",
+  "ru": "Руна навыка",
+  "en": "Skill Rune"
+ },
+ "item/space_rune": {
+  "slug": "space-rune",
+  "ru": "Руна пространства",
+  "en": "Rune of Space"
+ },
+ "item/spore_sac": {
+  "slug": "spore-sac",
+  "ru": "Споровый мешок",
+  "en": "Spore Sac"
+ },
+ "item/star_dust": {
+  "slug": "star-dust",
+  "ru": "Звёздная пыль",
+  "en": "Star Dust"
+ },
+ "item/starfall_bow": {
+  "slug": "starfall-bow",
+  "ru": "Лук звездопада (A)",
+  "en": "Starfall Bow (A)"
+ },
+ "item/stiletto": {
+  "slug": "stiletto",
+  "ru": "Стилет (E)",
+  "en": "Stiletto (E)"
+ },
+ "item/storm_hammer": {
+  "slug": "storm-hammer",
+  "ru": "Грозовой молот (C)",
+  "en": "Storm Hammer (C)"
+ },
+ "item/story_key": {
+  "slug": "story-key",
+  "ru": "Сюжетный ключ",
+  "en": "Story key"
+ },
+ "item/suffix_orb": {
+  "slug": "suffix-orb",
+  "ru": "Сфера суффикса",
+  "en": "Orb of Suffixes"
+ },
+ "item/sun_scepter": {
+  "slug": "sun-scepter",
+  "ru": "Солнечный жезл (C)",
+  "en": "Sun Scepter (C)"
+ },
+ "item/talent_oblivion_scroll": {
+  "slug": "talent-oblivion-scroll",
+  "ru": "Забвение талантов",
+  "en": "Talent Oblivion"
+ },
+ "item/titan_hammer": {
+  "slug": "titan-hammer",
+  "ru": "Молот титана (A)",
+  "en": "Titan's Hammer (A)"
+ },
+ "item/toad_gland": {
+  "slug": "toad-gland",
+  "ru": "Железа жабы",
+  "en": "Toad Gland"
+ },
+ "item/tome_of_mastery": {
+  "slug": "tome-of-mastery",
+  "ru": "Том мастерства",
+  "en": "Tome of Mastery"
+ },
+ "item/tool_workbench": {
+  "slug": "tool-workbench",
+  "ru": "Стол мастера инструментов",
+  "en": "Tool Workbench"
+ },
+ "item/tower_shield_a": {
+  "slug": "tower-shield-a",
+  "ru": "Башенный щит (A)",
+  "en": "Tower Shield (A)"
+ },
+ "item/tower_shield_b": {
+  "slug": "tower-shield-b",
+  "ru": "Башенный щит (B)",
+  "en": "Tower Shield (B)"
+ },
+ "item/tower_shield_c": {
+  "slug": "tower-shield-c",
+  "ru": "Башенный щит (C)",
+  "en": "Tower Shield (C)"
+ },
+ "item/tower_shield_d": {
+  "slug": "tower-shield-d",
+  "ru": "Башенный щит (D)",
+  "en": "Tower Shield (D)"
+ },
+ "item/tower_shield_e": {
+  "slug": "tower-shield-e",
+  "ru": "Башенный щит (E)",
+  "en": "Tower Shield (E)"
+ },
+ "item/tower_shield_s": {
+  "slug": "tower-shield-s",
+  "ru": "Башенный щит (S)",
+  "en": "Tower Shield (S)"
+ },
+ "item/trial_key": {
+  "slug": "trial-key",
+  "ru": "Ключ испытания",
+  "en": "Trial Key"
+ },
+ "item/troll_hide": {
+  "slug": "troll-hide",
+  "ru": "Шкура тролля",
+  "en": "Troll Hide"
+ },
+ "item/venom_gland": {
+  "slug": "venom-gland",
+  "ru": "Ядовитая железа",
+  "en": "Venom Gland"
+ },
+ "item/venom_sac": {
+  "slug": "venom-sac",
+  "ru": "Ядовитая железа",
+  "en": "Venom Sac"
+ },
+ "item/venomfang": {
+  "slug": "venomfang",
+  "ru": "Ядовитый клык",
+  "en": "Venomfang"
+ },
+ "item/void_staff": {
+  "slug": "void-staff",
+  "ru": "Посох бездны (A)",
+  "en": "Void Staff (A)"
+ },
+ "item/wanderer_bracelet": {
+  "slug": "wanderer-bracelet",
+  "ru": "Браслет «Странник»",
+  "en": "Wanderer Bracelet"
+ },
+ "item/wanderer_earring": {
+  "slug": "wanderer-earring",
+  "ru": "Серьга «Странник»",
+  "en": "Wanderer Earring"
+ },
+ "item/wanderer_necklace": {
+  "slug": "wanderer-necklace",
+  "ru": "Ожерелье «Странник»",
+  "en": "Wanderer Necklace"
+ },
+ "item/wanderer_ring": {
+  "slug": "wanderer-ring",
+  "ru": "Кольцо «Странник»",
+  "en": "Wanderer Ring"
+ },
+ "item/war_hammer_a": {
+  "slug": "war-hammer-a",
+  "ru": "Боевой молот стража (A)",
+  "en": "Guardian's War Hammer (A)"
+ },
+ "item/war_hammer_c": {
+  "slug": "war-hammer-c",
+  "ru": "Боевой молот стража (C)",
+  "en": "Guardian's War Hammer (C)"
+ },
+ "item/war_hammer_e": {
+  "slug": "war-hammer-e",
+  "ru": "Боевой молот стража (E)",
+  "en": "Guardian's War Hammer (E)"
+ },
+ "item/warlord_maul": {
+  "slug": "warlord-maul",
+  "ru": "Молот военачальника",
+  "en": "Warlord's Maul"
+ },
+ "item/wayfarer_greatsword": {
+  "slug": "wayfarer-greatsword",
+  "ru": "Двуручный меч странника (E)",
+  "en": "Wayfarer's Greatsword (E)"
+ },
+ "item/werewolf_pelt": {
+  "slug": "werewolf-pelt",
+  "ru": "Шкура оборотня",
+  "en": "Werewolf Pelt"
+ },
+ "item/winged_aegis_a": {
+  "slug": "winged-aegis-a",
+  "ru": "Крылатая эгида (A)",
+  "en": "Winged Aegis (A)"
+ },
+ "item/winged_aegis_b": {
+  "slug": "winged-aegis-b",
+  "ru": "Крылатая эгида (B)",
+  "en": "Winged Aegis (B)"
+ },
+ "item/winged_aegis_c": {
+  "slug": "winged-aegis-c",
+  "ru": "Крылатая эгида (C)",
+  "en": "Winged Aegis (C)"
+ },
+ "item/winged_aegis_d": {
+  "slug": "winged-aegis-d",
+  "ru": "Крылатая эгида (D)",
+  "en": "Winged Aegis (D)"
+ },
+ "item/winged_aegis_e": {
+  "slug": "winged-aegis-e",
+  "ru": "Крылатая эгида (E)",
+  "en": "Winged Aegis (E)"
+ },
+ "item/winged_aegis_s": {
+  "slug": "winged-aegis-s",
+  "ru": "Крылатая эгида (S)",
+  "en": "Winged Aegis (S)"
+ },
+ "item/witch_charm": {
+  "slug": "witch-charm",
+  "ru": "Амулет болотной ведьмы",
+  "en": "Bog Witch Charm"
+ },
+ "item/wraith_dust": {
+  "slug": "wraith-dust",
+  "ru": "Прах призрака",
+  "en": "Wraith Dust"
+ },
+ "item/xp_scroll": {
+  "slug": "xp-scroll",
+  "ru": "Свиток опыта",
+  "en": "Scroll of Experience"
+ },
+ "item/xp_scroll_greater": {
+  "slug": "xp-scroll-greater",
+  "ru": "Большой свиток опыта",
+  "en": "Greater Scroll of Experience"
+ },
+ "item/xp_scroll_supreme": {
+  "slug": "xp-scroll-supreme",
+  "ru": "Высший свиток опыта",
+  "en": "Supreme Scroll of Experience"
+ },
+ "item/yeti_fur": {
+  "slug": "yeti-fur",
+  "ru": "Мех йети",
+  "en": "Yeti Fur"
+ },
+ "item/yew_bow": {
+  "slug": "yew-bow",
+  "ru": "Тисовый лук (E)",
+  "en": "Yew Bow (E)"
+ },
+ "landmark/ancient_sanctuary": {
+  "slug": "ancient-sanctuary",
+  "ru": "Древнее святилище",
+  "en": "Ancient Sanctuary"
+ },
+ "landmark/ancient_treasury": {
+  "slug": "ancient-treasury",
+  "ru": "Сокровищница древней цивилизации",
+  "en": "Treasury of an Ancient Civilisation"
+ },
+ "landmark/guild_mine": {
+  "slug": "guild-mine",
+  "ru": "Заброшенная шахта гильдии",
+  "en": "Abandoned Guild Mine"
+ },
+ "landmark/hunter_castle": {
+  "slug": "hunter-castle",
+  "ru": "Заброшенный замок охотников",
+  "en": "Abandoned Hunters' Castle"
+ },
+ "landmark/hunter_manor": {
+  "slug": "hunter-manor",
+  "ru": "Усадьба знатного охотника",
+  "en": "Manor of a Noble Hunter"
+ },
+ "landmark/military_outpost": {
+  "slug": "military-outpost",
+  "ru": "Заброшенный военный форпост",
+  "en": "Abandoned Military Outpost"
+ },
+ "landmark/necropolis": {
+  "slug": "necropolis",
+  "ru": "Древний некрополь",
+  "en": "Ancient Necropolis"
+ },
+ "landmark/ruined_mage_tower": {
+  "slug": "ruined-mage-tower",
+  "ru": "Разрушенная башня магов",
+  "en": "Ruined Mage Tower"
+ },
+ "landmark/ruined_trade_town": {
+  "slug": "ruined-trade-town",
+  "ru": "Разрушенный торговый городок",
+  "en": "Ruined Trade Town"
+ },
+ "landmark/underground_laboratory": {
+  "slug": "underground-laboratory",
+  "ru": "Подземная лаборатория",
+  "en": "Underground Laboratory"
+ },
+ "monster/abyss_eye": {
+  "slug": "abyss-eye",
+  "ru": "Око бездны",
+  "en": "Abyss Eye"
+ },
+ "monster/ant": {
+  "slug": "ant",
+  "ru": "Красный муравей",
+  "en": "Red Ant"
+ },
+ "monster/ant_queen": {
+  "slug": "ant-queen",
+  "ru": "Королева муравьёв",
+  "en": "Ant Queen"
+ },
+ "monster/antares": {
+  "slug": "antares",
+  "ru": "Антарес",
+  "en": "Antares"
+ },
+ "monster/arch_lich": {
+  "slug": "arch-lich",
+  "ru": "Архилич",
+  "en": "Arch Lich"
+ },
+ "monster/architect": {
+  "slug": "architect",
+  "ru": "Архитектор",
+  "en": "The Architect"
+ },
+ "monster/baran": {
+  "slug": "baran",
+  "ru": "Баран, Король демонов",
+  "en": "Baran, the Demon King"
+ },
+ "monster/baruka": {
+  "slug": "baruka",
+  "ru": "Барука",
+  "en": "Baruka"
+ },
+ "monster/bear": {
+  "slug": "bear",
+  "ru": "Ледяной медведь",
+  "en": "Frost Bear"
+ },
+ "monster/beru": {
+  "slug": "beru",
+  "ru": "Беру, Король муравьёв",
+  "en": "Beru, the Ant King"
+ },
+ "monster/bog_toad": {
+  "slug": "bog-toad",
+  "ru": "Болотная жаба",
+  "en": "Bog Toad"
+ },
+ "monster/bog_witch": {
+  "slug": "bog-witch",
+  "ru": "Болотная ведьма",
+  "en": "Bog Witch"
+ },
+ "monster/bone_archer": {
+  "slug": "bone-archer",
+  "ru": "Костяной лучник",
+  "en": "Bone Archer"
+ },
+ "monster/bone_hound": {
+  "slug": "bone-hound",
+  "ru": "Костяная гончая",
+  "en": "Bone Hound"
+ },
+ "monster/brood_mother": {
+  "slug": "brood-mother",
+  "ru": "Мать выводка",
+  "en": "Brood Mother"
+ },
+ "monster/cave_crab": {
+  "slug": "cave-crab",
+  "ru": "Пещерный краб",
+  "en": "Cave Crab"
+ },
+ "monster/cave_goblin": {
+  "slug": "cave-goblin",
+  "ru": "Пещерный гоблин",
+  "en": "Cave Goblin"
+ },
+ "monster/cave_troll": {
+  "slug": "cave-troll",
+  "ru": "Пещерный тролль",
+  "en": "Cave Troll"
+ },
+ "monster/centipede": {
+  "slug": "centipede",
+  "ru": "Гигантская многоножка",
+  "en": "Giant Centipede"
+ },
+ "monster/cerberus": {
+  "slug": "cerberus",
+  "ru": "Цербер",
+  "en": "Cerberus"
+ },
+ "monster/crypt_crawler": {
+  "slug": "crypt-crawler",
+  "ru": "Склеповый ползун",
+  "en": "Crypt Crawler"
+ },
+ "monster/crypt_keeper": {
+  "slug": "crypt-keeper",
+  "ru": "Хранитель склепа",
+  "en": "Crypt Keeper"
+ },
+ "monster/crystal_behemoth": {
+  "slug": "crystal-behemoth",
+  "ru": "Кристальный бегемот",
+  "en": "Crystal Behemoth"
+ },
+ "monster/crystal_scorpion": {
+  "slug": "crystal-scorpion",
+  "ru": "Кристальный скорпион",
+  "en": "Crystal Scorpion"
+ },
+ "monster/cursed_pharaoh": {
+  "slug": "cursed-pharaoh",
+  "ru": "Проклятый фараон",
+  "en": "Cursed Pharaoh"
+ },
+ "monster/dark_elf": {
+  "slug": "dark-elf",
+  "ru": "Тёмный эльф-клинок",
+  "en": "Dark Elf Blade"
+ },
+ "monster/death_knight": {
+  "slug": "death-knight",
+  "ru": "Рыцарь смерти",
+  "en": "Death Knight"
+ },
+ "monster/demon_soldier": {
+  "slug": "demon-soldier",
+  "ru": "Демон-солдат",
+  "en": "Demon Soldier"
+ },
+ "monster/dongsoo": {
+  "slug": "dongsoo",
+  "ru": "Хван Донсу",
+  "en": "Hwang Dongsoo"
+ },
+ "monster/dongsuk": {
+  "slug": "dongsuk",
+  "ru": "Хван Донсок",
+  "en": "Hwang Dongsuk"
+ },
+ "monster/fire_imp": {
+  "slug": "fire-imp",
+  "ru": "Огненный бес",
+  "en": "Fire Imp"
+ },
+ "monster/flame_serpent": {
+  "slug": "flame-serpent",
+  "ru": "Огненный змей",
+  "en": "Flame Serpent"
+ },
+ "monster/frost_colossus": {
+  "slug": "frost-colossus",
+  "ru": "Ледяной колосс",
+  "en": "Frost Colossus"
+ },
+ "monster/frost_harpy": {
+  "slug": "frost-harpy",
+  "ru": "Ледяная гарпия",
+  "en": "Frost Harpy"
+ },
+ "monster/frost_wraith": {
+  "slug": "frost-wraith",
+  "ru": "Ледяной призрак",
+  "en": "Frost Wraith"
+ },
+ "monster/fungal_patriarch": {
+  "slug": "fungal-patriarch",
+  "ru": "Грибной патриарх",
+  "en": "Fungal Patriarch"
+ },
+ "monster/gargoyle": {
+  "slug": "gargoyle",
+  "ru": "Горгулья",
+  "en": "Gargoyle"
+ },
+ "monster/gate_giant": {
+  "slug": "gate-giant",
+  "ru": "Гигант у Врат",
+  "en": "Giant at the Gate"
+ },
+ "monster/ghoul": {
+  "slug": "ghoul",
+  "ru": "Гуль",
+  "en": "Ghoul"
+ },
+ "monster/giant_leech": {
+  "slug": "giant-leech",
+  "ru": "Гигантская пиявка",
+  "en": "Giant Leech"
+ },
+ "monster/giant_mole": {
+  "slug": "giant-mole",
+  "ru": "Гигантский крот",
+  "en": "Giant Mole"
+ },
+ "monster/giant_rat": {
+  "slug": "giant-rat",
+  "ru": "Гигантская крыса",
+  "en": "Giant Rat"
+ },
+ "monster/giant_stone_golem": {
+  "slug": "giant-stone-golem",
+  "ru": "Большой каменный голем",
+  "en": "Giant Stone Golem"
+ },
+ "monster/goblin_brute": {
+  "slug": "goblin-brute",
+  "ru": "Гоблин-громила",
+  "en": "Goblin Brute"
+ },
+ "monster/goblin_chieftain": {
+  "slug": "goblin-chieftain",
+  "ru": "Вождь гоблинов",
+  "en": "Goblin Chieftain"
+ },
+ "monster/goblin_shaman": {
+  "slug": "goblin-shaman",
+  "ru": "Гоблин-шаман",
+  "en": "Goblin Shaman"
+ },
+ "monster/greed": {
+  "slug": "greed",
+  "ru": "Грид",
+  "en": "Greed"
+ },
+ "monster/hellhound": {
+  "slug": "hellhound",
+  "ru": "Адская гончая",
+  "en": "Hellhound"
+ },
+ "monster/ice_elf": {
+  "slug": "ice-elf",
+  "ru": "Ледяной эльф-воин",
+  "en": "Ice Elf Warrior"
+ },
+ "monster/igris": {
+  "slug": "igris",
+  "ru": "Игрис Кровавый",
+  "en": "Igris the Blood-Red"
+ },
+ "monster/infected_miner": {
+  "slug": "infected-miner",
+  "ru": "Заражённый рудокоп",
+  "en": "Infected Miner"
+ },
+ "monster/infernal_lord": {
+  "slug": "infernal-lord",
+  "ru": "Владыка пламени",
+  "en": "Infernal Lord"
+ },
+ "monster/iron": {
+  "slug": "iron",
+  "ru": "Железный рыцарь Айрон",
+  "en": "Iron"
+ },
+ "monster/jackal_warrior": {
+  "slug": "jackal-warrior",
+  "ru": "Шакал-воин",
+  "en": "Jackal Warrior"
+ },
+ "monster/kasaka": {
+  "slug": "kasaka",
+  "ru": "Касака",
+  "en": "Kasaka"
+ },
+ "monster/kasel": {
+  "slug": "kasel",
+  "ru": "Кайсель",
+  "en": "Kaisel"
+ },
+ "monster/kim_chul": {
+  "slug": "kim-chul",
+  "ru": "Ким Чхоль",
+  "en": "Kim Chul"
+ },
+ "monster/kobold": {
+  "slug": "kobold",
+  "ru": "Кобольд-рудокоп",
+  "en": "Kobold Miner"
+ },
+ "monster/kobold_king": {
+  "slug": "kobold-king",
+  "ru": "Король кобольдов",
+  "en": "Kobold King"
+ },
+ "monster/lava_salamander": {
+  "slug": "lava-salamander",
+  "ru": "Лавовая саламандра",
+  "en": "Lava Salamander"
+ },
+ "monster/legia": {
+  "slug": "legia",
+  "ru": "Легия",
+  "en": "Legia"
+ },
+ "monster/lizardman": {
+  "slug": "lizardman",
+  "ru": "Ящер-воин",
+  "en": "Lizardman Warrior"
+ },
+ "monster/metus": {
+  "slug": "metus",
+  "ru": "Метус",
+  "en": "Metus"
+ },
+ "monster/minotaur": {
+  "slug": "minotaur",
+  "ru": "Минотавр",
+  "en": "Minotaur"
+ },
+ "monster/mummy": {
+  "slug": "mummy",
+  "ru": "Мумия",
+  "en": "Mummy"
+ },
+ "monster/myconid": {
+  "slug": "myconid",
+  "ru": "Грибник",
+  "en": "Myconid"
+ },
+ "monster/naga": {
+  "slug": "naga",
+  "ru": "Нага",
+  "en": "Naga"
+ },
+ "monster/naga_chief": {
+  "slug": "naga-chief",
+  "ru": "Вождь нагов",
+  "en": "Naga Chief"
+ },
+ "monster/obsidian_sentinel": {
+  "slug": "obsidian-sentinel",
+  "ru": "Обсидиановый страж",
+  "en": "Obsidian Sentinel"
+ },
+ "monster/orc_warlord": {
+  "slug": "orc-warlord",
+  "ru": "Военачальник орков",
+  "en": "Orc Warlord"
+ },
+ "monster/orc_warrior": {
+  "slug": "orc-warrior",
+  "ru": "Орк-воин",
+  "en": "Orc Warrior"
+ },
+ "monster/ork": {
+  "slug": "ork",
+  "ru": "Красный орк",
+  "en": "Red Ork"
+ },
+ "monster/querehsha": {
+  "slug": "querehsha",
+  "ru": "Квереша",
+  "en": "Querehsha"
+ },
+ "monster/rakan": {
+  "slug": "rakan",
+  "ru": "Ракан",
+  "en": "Rakan"
+ },
+ "monster/sand_wraith": {
+  "slug": "sand-wraith",
+  "ru": "Песчаный призрак",
+  "en": "Sand Wraith"
+ },
+ "monster/scarab": {
+  "slug": "scarab",
+  "ru": "Золотой скарабей",
+  "en": "Golden Scarab"
+ },
+ "monster/sillad": {
+  "slug": "sillad",
+  "ru": "Силлад",
+  "en": "Sillad"
+ },
+ "monster/skeleton_legionary": {
+  "slug": "skeleton-legionary",
+  "ru": "Скелет-легионер",
+  "en": "Skeleton Legionary"
+ },
+ "monster/skeleton_mage": {
+  "slug": "skeleton-mage",
+  "ru": "Скелет-маг",
+  "en": "Skeleton Mage"
+ },
+ "monster/spore_beetle": {
+  "slug": "spore-beetle",
+  "ru": "Споровый жук",
+  "en": "Spore Beetle"
+ },
+ "monster/statue_of_god": {
+  "slug": "statue-of-god",
+  "ru": "Статуя бога",
+  "en": "Statue of God"
+ },
+ "monster/steel_wolf": {
+  "slug": "steel-wolf",
+  "ru": "Стальной волк",
+  "en": "Steel Wolf"
+ },
+ "monster/stone_golem": {
+  "slug": "stone-golem",
+  "ru": "Каменный голем",
+  "en": "Stone Golem"
+ },
+ "monster/swamp_hydra": {
+  "slug": "swamp-hydra",
+  "ru": "Болотная гидра",
+  "en": "Swamp Hydra"
+ },
+ "monster/taeshik": {
+  "slug": "taeshik",
+  "ru": "Кан Тхэсик",
+  "en": "Kang Taeshik"
+ },
+ "monster/tarnak": {
+  "slug": "tarnak",
+  "ru": "Тарнак",
+  "en": "Tarnak"
+ },
+ "monster/thomas": {
+  "slug": "thomas",
+  "ru": "Томас Андре",
+  "en": "Thomas Andre"
+ },
+ "monster/tusk": {
+  "slug": "tusk",
+  "ru": "Шаман Гроктар",
+  "en": "Groctar the Shaman"
+ },
+ "monster/venom_spider": {
+  "slug": "venom-spider",
+  "ru": "Ядовитый паук",
+  "en": "Venom Spider"
+ },
+ "monster/vulcan": {
+  "slug": "vulcan",
+  "ru": "Вулкан",
+  "en": "Vulcan"
+ },
+ "monster/war_boar": {
+  "slug": "war-boar",
+  "ru": "Боевой кабан",
+  "en": "War Boar"
+ },
+ "monster/werewolf": {
+  "slug": "werewolf",
+  "ru": "Оборотень",
+  "en": "Werewolf"
+ },
+ "monster/white_ant": {
+  "slug": "white-ant",
+  "ru": "Белый муравей",
+  "en": "White Ant"
+ },
+ "monster/yeti": {
+  "slug": "yeti",
+  "ru": "Йети",
+  "en": "Yeti"
+ },
+ "monster/yogumunt": {
+  "slug": "yogumunt",
+  "ru": "Йогумунт",
+  "en": "Yogumunt"
+ },
+ "profession/alchemist": {
+  "slug": "alchemist",
+  "ru": "Алхимик",
+  "en": "Alchemist"
+ },
+ "profession/gate_seeker": {
+  "slug": "gate-seeker",
+  "ru": "Искатель врат",
+  "en": "Gate Seeker"
+ },
+ "profession/merchant": {
+  "slug": "merchant",
+  "ru": "Торговец",
+  "en": "Merchant"
+ },
+ "profession/necromancer": {
+  "slug": "necromancer",
+  "ru": "Некромант",
+  "en": "Necromancer"
+ },
+ "profession/scholar": {
+  "slug": "scholar",
+  "ru": "Учёный",
+  "en": "Scholar"
+ },
+ "skill/absolute_breaker": {
+  "slug": "absolute-breaker",
+  "ru": "Абсолютный разрушитель",
+  "en": "Absolute Breaker"
+ },
+ "skill/absolute_fortress": {
+  "slug": "absolute-fortress",
+  "ru": "Абсолютная крепость",
+  "en": "Absolute Fortress"
+ },
+ "skill/absolute_healing": {
+  "slug": "absolute-healing",
+  "ru": "Абсолютное исцеление",
+  "en": "Absolute Healing"
+ },
+ "skill/absolute_onslaught": {
+  "slug": "absolute-onslaught",
+  "ru": "Абсолютный натиск",
+  "en": "Absolute Onslaught"
+ },
+ "skill/absolute_shot": {
+  "slug": "absolute-shot",
+  "ru": "Абсолютный выстрел",
+  "en": "Absolute Shot"
+ },
+ "skill/absolute_zero": {
+  "slug": "absolute-zero",
+  "ru": "Абсолютный ноль",
+  "en": "Absolute Zero"
+ },
+ "skill/aggro_control": {
+  "slug": "aggro-control",
+  "ru": "Управление агрессией",
+  "en": "Aggro Control"
+ },
+ "skill/ally_protector": {
+  "slug": "ally-protector",
+  "ru": "Защитник союзников",
+  "en": "Ally Protector"
+ },
+ "skill/analyze": {
+  "slug": "analyze",
+  "ru": "Анализ",
+  "en": "Analyze"
+ },
+ "skill/arcane_cataclysm": {
+  "slug": "arcane-cataclysm",
+  "ru": "Арканный катаклизм",
+  "en": "Arcane Cataclysm"
+ },
+ "skill/arcane_dash": {
+  "slug": "arcane-dash",
+  "ru": "Магический рывок",
+  "en": "Arcane Dash"
+ },
+ "skill/arcane_insight": {
+  "slug": "arcane-insight",
+  "ru": "Магическая проницательность",
+  "en": "Arcane Insight"
+ },
+ "skill/arcane_nova": {
+  "slug": "arcane-nova",
+  "ru": "Чародейская вспышка",
+  "en": "Arcane Nova"
+ },
+ "skill/arcane_specialization": {
+  "slug": "arcane-specialization",
+  "ru": "Арканная специализация",
+  "en": "Arcane Specialization"
+ },
+ "skill/arcane_trap": {
+  "slug": "arcane-trap",
+  "ru": "Магическая ловушка",
+  "en": "Arcane Trap"
+ },
+ "skill/arcane_volley": {
+  "slug": "arcane-volley",
+  "ru": "Магический залп",
+  "en": "Arcane Volley"
+ },
+ "skill/arcane_ward": {
+  "slug": "arcane-ward",
+  "ru": "Магический барьер (пассивный)",
+  "en": "Arcane Ward"
+ },
+ "skill/archer_mark": {
+  "slug": "archer-mark",
+  "ru": "Метка лучника",
+  "en": "Archer's Mark"
+ },
+ "skill/armor_piercing": {
+  "slug": "armor-piercing",
+  "ru": "Пробивание защиты",
+  "en": "Armor Piercing"
+ },
+ "skill/arrow_master": {
+  "slug": "arrow-master",
+  "ru": "Мастер стрел",
+  "en": "Arrow Master"
+ },
+ "skill/arrow_rain": {
+  "slug": "arrow-rain",
+  "ru": "Дождь стрел",
+  "en": "Arrow Rain"
+ },
+ "skill/backstabber": {
+  "slug": "backstabber",
+  "ru": "Охотник за спиной",
+  "en": "Backstabber"
+ },
+ "skill/battle_frenzy": {
+  "slug": "battle-frenzy",
+  "ru": "Боевой экстаз",
+  "en": "Battle Frenzy"
+ },
+ "skill/battle_onslaught": {
+  "slug": "battle-onslaught",
+  "ru": "Боевой натиск",
+  "en": "Battle Onslaught"
+ },
+ "skill/battle_rhythm": {
+  "slug": "battle-rhythm",
+  "ru": "Боевой ритм",
+  "en": "Battle Rhythm"
+ },
+ "skill/blade_dance": {
+  "slug": "blade-dance",
+  "ru": "Танец клинков",
+  "en": "Blade Dance"
+ },
+ "skill/blessed_vitality": {
+  "slug": "blessed-vitality",
+  "ru": "Благословенная живучесть",
+  "en": "Blessed Vitality"
+ },
+ "skill/bloodlust": {
+  "slug": "bloodlust",
+  "ru": "Жажда крови",
+  "en": "Bloodlust"
+ },
+ "skill/bloodthirst": {
+  "slug": "bloodthirst",
+  "ru": "Кровавый азарт",
+  "en": "Bloodthirst"
+ },
+ "skill/brew": {
+  "slug": "brew",
+  "ru": "Варка",
+  "en": "Brew"
+ },
+ "skill/bribe": {
+  "slug": "bribe",
+  "ru": "Подкуп",
+  "en": "Bribe"
+ },
+ "skill/celestial_dome": {
+  "slug": "celestial-dome",
+  "ru": "Небесный купол",
+  "en": "Celestial Dome"
+ },
+ "skill/chain_lightning": {
+  "slug": "chain-lightning",
+  "ru": "Цепная молния",
+  "en": "Chain Lightning"
+ },
+ "skill/chains_of_darkness": {
+  "slug": "chains-of-darkness",
+  "ru": "Цепи тьмы",
+  "en": "Chains of Darkness"
+ },
+ "skill/cleaving_wave": {
+  "slug": "cleaving-wave",
+  "ru": "Рассекающая волна",
+  "en": "Cleaving Wave"
+ },
+ "skill/coin_barrage": {
+  "slug": "coin-barrage",
+  "ru": "Монетный шквал",
+  "en": "Coin Barrage"
+ },
+ "skill/combat_mastery": {
+  "slug": "combat-mastery",
+  "ru": "Боевое мастерство",
+  "en": "Combat Mastery"
+ },
+ "skill/combo_attack": {
+  "slug": "combo-attack",
+  "ru": "Комбинированная атака",
+  "en": "Combo Attack"
+ },
+ "skill/counter_master": {
+  "slug": "counter-master",
+  "ru": "Мастер контратак",
+  "en": "Counter Master"
+ },
+ "skill/counterstrike": {
+  "slug": "counterstrike",
+  "ru": "Контрудар",
+  "en": "Counterstrike"
+ },
+ "skill/crushing_blow": {
+  "slug": "crushing-blow",
+  "ru": "Крушительный удар",
+  "en": "Crushing Blow"
+ },
+ "skill/crushing_force": {
+  "slug": "crushing-force",
+  "ru": "Сокрушительная сила",
+  "en": "Crushing Force"
+ },
+ "skill/crushing_shield": {
+  "slug": "crushing-shield",
+  "ru": "Сокрушительный щит",
+  "en": "Crushing Shield"
+ },
+ "skill/crushing_strike": {
+  "slug": "crushing-strike",
+  "ru": "Сокрушающий удар",
+  "en": "Crushing Strike"
+ },
+ "skill/dash": {
+  "slug": "dash",
+  "ru": "Рывок",
+  "en": "Dash"
+ },
+ "skill/deadly_lunge": {
+  "slug": "deadly-lunge",
+  "ru": "Смертельный выпад",
+  "en": "Deadly Lunge"
+ },
+ "skill/deadly_precision": {
+  "slug": "deadly-precision",
+  "ru": "Смертельная точность",
+  "en": "Deadly Precision"
+ },
+ "skill/deadly_shot": {
+  "slug": "deadly-shot",
+  "ru": "Смертельный выстрел",
+  "en": "Deadly Shot"
+ },
+ "skill/death_mark": {
+  "slug": "death-mark",
+  "ru": "Метка смерти",
+  "en": "Death Mark"
+ },
+ "skill/defense_master": {
+  "slug": "defense-master",
+  "ru": "Мастер защиты",
+  "en": "Defense Master"
+ },
+ "skill/defensive_dome": {
+  "slug": "defensive-dome",
+  "ru": "Защитный купол",
+  "en": "Defensive Dome"
+ },
+ "skill/defensive_stance": {
+  "slug": "defensive-stance",
+  "ru": "Защитная стойка",
+  "en": "Defensive Stance"
+ },
+ "skill/destruction_beam": {
+  "slug": "destruction-beam",
+  "ru": "Луч разрушения",
+  "en": "Destruction Beam"
+ },
+ "skill/distance_control": {
+  "slug": "distance-control",
+  "ru": "Контроль дистанции",
+  "en": "Distance Control"
+ },
+ "skill/divine_ascension": {
+  "slug": "divine-ascension",
+  "ru": "Божественное вознесение",
+  "en": "Divine Ascension"
+ },
+ "skill/divine_barrier": {
+  "slug": "divine-barrier",
+  "ru": "Божественный барьер",
+  "en": "Divine Barrier"
+ },
+ "skill/divine_empowerment": {
+  "slug": "divine-empowerment",
+  "ru": "Божественное усиление",
+  "en": "Divine Empowerment"
+ },
+ "skill/divine_mastery": {
+  "slug": "divine-mastery",
+  "ru": "Божественное мастерство",
+  "en": "Divine Mastery"
+ },
+ "skill/divine_reserve": {
+  "slug": "divine-reserve",
+  "ru": "Божественный запас",
+  "en": "Divine Reserve"
+ },
+ "skill/double_shot": {
+  "slug": "double-shot",
+  "ru": "Двойной выстрел",
+  "en": "Double Shot"
+ },
+ "skill/eagle_eye": {
+  "slug": "eagle-eye",
+  "ru": "Орлиный глаз",
+  "en": "Eagle Eye"
+ },
+ "skill/efficient_casting": {
+  "slug": "efficient-casting",
+  "ru": "Эффективное заклинание",
+  "en": "Efficient Casting"
+ },
+ "skill/efficient_healing": {
+  "slug": "efficient-healing",
+  "ru": "Экономное лечение",
+  "en": "Efficient Healing"
+ },
+ "skill/elemental_mastery": {
+  "slug": "elemental-mastery",
+  "ru": "Стихийное мастерство",
+  "en": "Elemental Mastery"
+ },
+ "skill/elixir_of_might": {
+  "slug": "elixir-of-might",
+  "ru": "Эликсир мощи",
+  "en": "Elixir of Might"
+ },
+ "skill/elusive_shadow": {
+  "slug": "elusive-shadow",
+  "ru": "Неуловимая тень",
+  "en": "Elusive Shadow"
+ },
+ "skill/empowered_elements": {
+  "slug": "empowered-elements",
+  "ru": "Усиленная магия",
+  "en": "Empowered Elements"
+ },
+ "skill/executing_strike": {
+  "slug": "executing-strike",
+  "ru": "Казнящий удар",
+  "en": "Executing Strike"
+ },
+ "skill/execution": {
+  "slug": "execution",
+  "ru": "Казнь",
+  "en": "Execution"
+ },
+ "skill/exploit_weakness": {
+  "slug": "exploit-weakness",
+  "ru": "Слабое место",
+  "en": "Exploit Weakness"
+ },
+ "skill/explosive_arrow": {
+  "slug": "explosive-arrow",
+  "ru": "Взрывная стрела",
+  "en": "Explosive Arrow"
+ },
+ "skill/false_trail": {
+  "slug": "false-trail",
+  "ru": "Ложный след",
+  "en": "False Trail"
+ },
+ "skill/fire_wave": {
+  "slug": "fire-wave",
+  "ru": "Огненная волна",
+  "en": "Fire Wave"
+ },
+ "skill/fireball": {
+  "slug": "fireball",
+  "ru": "Огненный шар",
+  "en": "Fireball"
+ },
+ "skill/frontline_warden": {
+  "slug": "frontline-warden",
+  "ru": "Страж передовой",
+  "en": "Frontline Warden"
+ },
+ "skill/frost_arrow": {
+  "slug": "frost-arrow",
+  "ru": "Ледяная стрела",
+  "en": "Frost Arrow"
+ },
+ "skill/gate_sense": {
+  "slug": "gate-sense",
+  "ru": "Чутьё врат",
+  "en": "Gate Sense"
+ },
+ "skill/gold_rush": {
+  "slug": "gold-rush",
+  "ru": "Золотая лихорадка",
+  "en": "Gold Rush"
+ },
+ "skill/golden_aegis": {
+  "slug": "golden-aegis",
+  "ru": "Золотая эгида",
+  "en": "Golden Aegis"
+ },
+ "skill/golden_rain": {
+  "slug": "golden-rain",
+  "ru": "Золотой дождь",
+  "en": "Golden Rain"
+ },
+ "skill/grapple": {
+  "slug": "grapple",
+  "ru": "Крюк-кошка",
+  "en": "Grapple"
+ },
+ "skill/gravity_well": {
+  "slug": "gravity-well",
+  "ru": "Гравитационная яма",
+  "en": "Gravity Well"
+ },
+ "skill/guard_breaker": {
+  "slug": "guard-breaker",
+  "ru": "Разрушитель защиты",
+  "en": "Guard Breaker"
+ },
+ "skill/hardened_skin": {
+  "slug": "hardened-skin",
+  "ru": "Железная кожа",
+  "en": "Iron Skin"
+ },
+ "skill/healing_wave": {
+  "slug": "healing-wave",
+  "ru": "Исцеляющая волна",
+  "en": "Healing Wave"
+ },
+ "skill/hold_aggression": {
+  "slug": "hold-aggression",
+  "ru": "Удержание агрессии",
+  "en": "Hold Aggression"
+ },
+ "skill/holy_bolt": {
+  "slug": "holy-bolt",
+  "ru": "Святой снаряд",
+  "en": "Holy Bolt"
+ },
+ "skill/holy_nova": {
+  "slug": "holy-nova",
+  "ru": "Святая нова",
+  "en": "Holy Nova"
+ },
+ "skill/holy_protection": {
+  "slug": "holy-protection",
+  "ru": "Святая защита",
+  "en": "Holy Protection"
+ },
+ "skill/hunter_instinct": {
+  "slug": "hunter-instinct",
+  "ru": "Охотничий инстинкт",
+  "en": "Hunter's Instinct"
+ },
+ "skill/hunters_arsenal": {
+  "slug": "hunters-arsenal",
+  "ru": "Арсенал охотника",
+  "en": "Hunter's Arsenal"
+ },
+ "skill/hunters_mark": {
+  "slug": "hunters-mark",
+  "ru": "Метка охотника",
+  "en": "Hunter's Mark"
+ },
+ "skill/hunters_rain": {
+  "slug": "hunters-rain",
+  "ru": "Ливень стрел",
+  "en": "Hunter's Downpour"
+ },
+ "skill/hunters_trap": {
+  "slug": "hunters-trap",
+  "ru": "Капкан охотника",
+  "en": "Hunter's Trap"
+ },
+ "skill/ice_burst": {
+  "slug": "ice-burst",
+  "ru": "Ледяной взрыв",
+  "en": "Ice Burst"
+ },
+ "skill/ice_spear": {
+  "slug": "ice-spear",
+  "ru": "Ледяное копьё",
+  "en": "Ice Spear"
+ },
+ "skill/intercept": {
+  "slug": "intercept",
+  "ru": "Перехват удара",
+  "en": "Intercept"
+ },
+ "skill/iron_charge": {
+  "slug": "iron-charge",
+  "ru": "Железный натиск",
+  "en": "Iron Charge"
+ },
+ "skill/iron_wall": {
+  "slug": "iron-wall",
+  "ru": "Железная стена",
+  "en": "Iron Wall"
+ },
+ "skill/judgment_beam": {
+  "slug": "judgment-beam",
+  "ru": "Луч правосудия",
+  "en": "Judgment Beam"
+ },
+ "skill/last_illusion": {
+  "slug": "last-illusion",
+  "ru": "Последняя иллюзия",
+  "en": "Last Illusion"
+ },
+ "skill/last_stand": {
+  "slug": "last-stand",
+  "ru": "Последний рубеж",
+  "en": "Last Stand"
+ },
+ "skill/legendary_archer": {
+  "slug": "legendary-archer",
+  "ru": "Легендарный стрелок",
+  "en": "Legendary Archer"
+ },
+ "skill/legendary_guardian": {
+  "slug": "legendary-guardian",
+  "ru": "Легендарный страж",
+  "en": "Legendary Guardian"
+ },
+ "skill/legendary_warrior": {
+  "slug": "legendary-warrior",
+  "ru": "Легендарный воин",
+  "en": "Legendary Warrior"
+ },
+ "skill/life_link": {
+  "slug": "life-link",
+  "ru": "Связь жизни",
+  "en": "Life Link"
+ },
+ "skill/light_blessing": {
+  "slug": "light-blessing",
+  "ru": "Благословение света",
+  "en": "Light Blessing"
+ },
+ "skill/light_steps": {
+  "slug": "light-steps",
+  "ru": "Лёгкие движения",
+  "en": "Light Steps"
+ },
+ "skill/lightning_shot": {
+  "slug": "lightning-shot",
+  "ru": "Молниеносный выстрел",
+  "en": "Lightning Shot"
+ },
+ "skill/magic_barrier": {
+  "slug": "magic-barrier",
+  "ru": "Магический барьер",
+  "en": "Magic Barrier"
+ },
+ "skill/magic_concentration": {
+  "slug": "magic-concentration",
+  "ru": "Магическая концентрация",
+  "en": "Magic Concentration"
+ },
+ "skill/magic_focus": {
+  "slug": "magic-focus",
+  "ru": "Магическая концентрация",
+  "en": "Magic Focus"
+ },
+ "skill/magic_missile": {
+  "slug": "magic-missile",
+  "ru": "Магический снаряд",
+  "en": "Magic Missile"
+ },
+ "skill/mana_overload": {
+  "slug": "mana-overload",
+  "ru": "Перегрузка маны",
+  "en": "Mana Overload"
+ },
+ "skill/mana_reserve": {
+  "slug": "mana-reserve",
+  "ru": "Магический резерв",
+  "en": "Mana Reserve"
+ },
+ "skill/marksman": {
+  "slug": "marksman",
+  "ru": "Меткий стрелок",
+  "en": "Marksman"
+ },
+ "skill/meteor_shower": {
+  "slug": "meteor-shower",
+  "ru": "Метеоритный дождь",
+  "en": "Meteor Shower"
+ },
+ "skill/mind_blast": {
+  "slug": "mind-blast",
+  "ru": "Удар разума",
+  "en": "Mind Blast"
+ },
+ "skill/pathfinder": {
+  "slug": "pathfinder",
+  "ru": "Следопыт",
+  "en": "Pathfinder"
+ },
+ "skill/phantom_leap": {
+  "slug": "phantom-leap",
+  "ru": "Призрачный прыжок",
+  "en": "Phantom Leap"
+ },
+ "skill/phantom_pack": {
+  "slug": "phantom-pack",
+  "ru": "Призрачная стая",
+  "en": "Phantom Pack"
+ },
+ "skill/piercing_arrow": {
+  "slug": "piercing-arrow",
+  "ru": "Пронзающая стрела",
+  "en": "Piercing Arrow"
+ },
+ "skill/piercing_tip": {
+  "slug": "piercing-tip",
+  "ru": "Пронзающий наконечник",
+  "en": "Piercing Tip"
+ },
+ "skill/plague_cloud": {
+  "slug": "plague-cloud",
+  "ru": "Чумное облако",
+  "en": "Plague Cloud"
+ },
+ "skill/poison_arrow": {
+  "slug": "poison-arrow",
+  "ru": "Отравленная стрела",
+  "en": "Poison Arrow"
+ },
+ "skill/power_strike": {
+  "slug": "power-strike",
+  "ru": "Мощный удар",
+  "en": "Power Strike"
+ },
+ "skill/precise_shot": {
+  "slug": "precise-shot",
+  "ru": "Точный выстрел",
+  "en": "Precise Shot"
+ },
+ "skill/precise_strike": {
+  "slug": "precise-strike",
+  "ru": "Точный удар",
+  "en": "Precise Strike"
+ },
+ "skill/predator_instinct": {
+  "slug": "predator-instinct",
+  "ru": "Инстинкт хищника",
+  "en": "Predator Instinct"
+ },
+ "skill/protective_aura": {
+  "slug": "protective-aura",
+  "ru": "Защитная аура",
+  "en": "Protective Aura"
+ },
+ "skill/provocation": {
+  "slug": "provocation",
+  "ru": "Провокация",
+  "en": "Provocation"
+ },
+ "skill/provoking_strike": {
+  "slug": "provoking-strike",
+  "ru": "Провокационный удар",
+  "en": "Provoking Strike"
+ },
+ "skill/pure_energy": {
+  "slug": "pure-energy",
+  "ru": "Чистая энергия",
+  "en": "Pure Energy"
+ },
+ "skill/purification": {
+  "slug": "purification",
+  "ru": "Очищение",
+  "en": "Purification"
+ },
+ "skill/quick_draw": {
+  "slug": "quick-draw",
+  "ru": "Быстрое натяжение",
+  "en": "Quick Draw"
+ },
+ "skill/quick_volley": {
+  "slug": "quick-volley",
+  "ru": "Залп стрел",
+  "en": "Quick Volley"
+ },
+ "skill/quicksilver": {
+  "slug": "quicksilver",
+  "ru": "Ускорение",
+  "en": "Quicksilver"
+ },
+ "skill/rain_of_light": {
+  "slug": "rain-of-light",
+  "ru": "Дождь света",
+  "en": "Rain of Light"
+ },
+ "skill/rapid_reload": {
+  "slug": "rapid-reload",
+  "ru": "Быстрая перезарядка",
+  "en": "Rapid Reload"
+ },
+ "skill/relentless_assault": {
+  "slug": "relentless-assault",
+  "ru": "Неудержимый натиск",
+  "en": "Relentless Assault"
+ },
+ "skill/rending_slash": {
+  "slug": "rending-slash",
+  "ru": "Рассекающий удар",
+  "en": "Rending Slash"
+ },
+ "skill/restoration_power": {
+  "slug": "restoration-power",
+  "ru": "Сила восстановления",
+  "en": "Restoration Power"
+ },
+ "skill/resurrection": {
+  "slug": "resurrection",
+  "ru": "Воскрешение",
+  "en": "Resurrection"
+ },
+ "skill/retreat_shot": {
+  "slug": "retreat-shot",
+  "ru": "Отступающий выстрел",
+  "en": "Retreat Shot"
+ },
+ "skill/rulers_hand": {
+  "slug": "rulers-hand",
+  "ru": "Длань правителя",
+  "en": "Ruler's Hand"
+ },
+ "skill/sanctuary": {
+  "slug": "sanctuary",
+  "ru": "Святилище",
+  "en": "Sanctuary"
+ },
+ "skill/shadow_agility": {
+  "slug": "shadow-agility",
+  "ru": "Ловкость тени",
+  "en": "Shadow Agility"
+ },
+ "skill/shadow_burst": {
+  "slug": "shadow-burst",
+  "ru": "Взрыв теней",
+  "en": "Shadow Burst"
+ },
+ "skill/shadow_daggers": {
+  "slug": "shadow-daggers",
+  "ru": "Теневые кинжалы",
+  "en": "Shadow Daggers"
+ },
+ "skill/shadow_dash": {
+  "slug": "shadow-dash",
+  "ru": "Теневой рывок",
+  "en": "Shadow Dash"
+ },
+ "skill/shadow_exchange": {
+  "slug": "shadow-exchange",
+  "ru": "Обмен с тенью",
+  "en": "Shadow Exchange"
+ },
+ "skill/shadow_recovery": {
+  "slug": "shadow-recovery",
+  "ru": "Теневое восстановление",
+  "en": "Shadow Recovery"
+ },
+ "skill/shadow_step": {
+  "slug": "shadow-step",
+  "ru": "Теневой рывок за спину",
+  "en": "Shadow Step"
+ },
+ "skill/shadow_veil": {
+  "slug": "shadow-veil",
+  "ru": "Покров тени",
+  "en": "Shadow Veil"
+ },
+ "skill/shattering_arrow": {
+  "slug": "shattering-arrow",
+  "ru": "Разрывная стрела",
+  "en": "Shattering Arrow"
+ },
+ "skill/shield_bash": {
+  "slug": "shield-bash",
+  "ru": "Удар щитом",
+  "en": "Shield Bash"
+ },
+ "skill/source_of_life": {
+  "slug": "source-of-life",
+  "ru": "Источник жизни",
+  "en": "Source of Life"
+ },
+ "skill/source_of_magic": {
+  "slug": "source-of-magic",
+  "ru": "Источник магии",
+  "en": "Source of Magic"
+ },
+ "skill/steadfast_defender": {
+  "slug": "steadfast-defender",
+  "ru": "Несгибаемый защитник",
+  "en": "Steadfast Defender"
+ },
+ "skill/steadiness": {
+  "slug": "steadiness",
+  "ru": "Устойчивость",
+  "en": "Steadiness"
+ },
+ "skill/stealth": {
+  "slug": "stealth",
+  "ru": "Скрытность",
+  "en": "Stealth"
+ },
+ "skill/strike_series": {
+  "slug": "strike-series",
+  "ru": "Серия ударов",
+  "en": "Strike Series"
+ },
+ "skill/study": {
+  "slug": "study",
+  "ru": "Изучение",
+  "en": "Study"
+ },
+ "skill/sturdy_build": {
+  "slug": "sturdy-build",
+  "ru": "Крепкое телосложение",
+  "en": "Sturdy Build"
+ },
+ "skill/survival_instinct": {
+  "slug": "survival-instinct",
+  "ru": "Инстинкт выживания",
+  "en": "Survival Instinct"
+ },
+ "skill/swift_rush": {
+  "slug": "swift-rush",
+  "ru": "Стремительный рывок",
+  "en": "Swift Rush"
+ },
+ "skill/tenacity": {
+  "slug": "tenacity",
+  "ru": "Стойкость",
+  "en": "Tenacity"
+ },
+ "skill/thousand_cuts": {
+  "slug": "thousand-cuts",
+  "ru": "Тысяча порезов",
+  "en": "Thousand Cuts"
+ },
+ "skill/toxic_flask": {
+  "slug": "toxic-flask",
+  "ru": "Ядовитая колба",
+  "en": "Toxic Flask"
+ },
+ "skill/unbreakable_guard": {
+  "slug": "unbreakable-guard",
+  "ru": "Несокрушимая защита",
+  "en": "Unbreakable Guard"
+ },
+ "skill/unwavering_defender": {
+  "slug": "unwavering-defender",
+  "ru": "Непоколебимый защитник",
+  "en": "Unwavering Defender"
+ },
+ "skill/unyielding_will": {
+  "slug": "unyielding-will",
+  "ru": "Несокрушимая воля",
+  "en": "Unyielding Will"
+ },
+ "skill/venom_fang": {
+  "slug": "venom-fang",
+  "ru": "Ядовитый клык",
+  "en": "Venom Fang"
+ },
+ "skill/veteran_fighter": {
+  "slug": "veteran-fighter",
+  "ru": "Опытный боец",
+  "en": "Veteran Fighter"
+ },
+ "skill/volatile_flask": {
+  "slug": "volatile-flask",
+  "ru": "Взрывная колба",
+  "en": "Volatile Flask"
+ },
+ "skill/war_quake": {
+  "slug": "war-quake",
+  "ru": "Землетрясение",
+  "en": "Earthshaker"
+ },
+ "skill/weapon_mastery": {
+  "slug": "weapon-mastery",
+  "ru": "Мастерство оружия",
+  "en": "Weapon Mastery"
+ },
+ "skill/whirling_cut": {
+  "slug": "whirling-cut",
+  "ru": "Вихревой разрез",
+  "en": "Whirling Cut"
+ },
+ "talents/archer": {
+  "slug": "archer",
+  "ru": "Лучник",
+  "en": "Archer"
+ },
+ "talents/assassin": {
+  "slug": "assassin",
+  "ru": "Ассасин",
+  "en": "Assassin"
+ },
+ "talents/healer": {
+  "slug": "healer",
+  "ru": "Целитель",
+  "en": "Healer"
+ },
+ "talents/mage": {
+  "slug": "mage",
+  "ru": "Маг",
+  "en": "Mage"
+ },
+ "talents/tank": {
+  "slug": "tank",
+  "ru": "Танк",
+  "en": "Tank"
+ },
+ "talents/universal": {
+  "slug": "universal",
+  "ru": "Охотник",
+  "en": "Hunter"
+ },
+ "talents/warrior": {
+  "slug": "warrior",
+  "ru": "Воин",
+  "en": "Warrior"
+ }
+}

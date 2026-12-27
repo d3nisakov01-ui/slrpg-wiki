@@ -1,0 +1,17 @@
+---
+import Filters from '~/components/Filters.astro';
+import Tile from '~/components/Tile.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import { byName, monsters, RANK_ORDER } from '~/lib/data';
+import { monsterMeta, monsterRanks } from '~/lib/entity';
+import { ARCHETYPE, pick, RANK, type Lang } from '~/lib/i18n';
+import { url } from '~/lib/site';
+interface Props { lang: Lang; bosses: boolean }
+const { lang, bosses } = Astro.props; const t = pick(lang);
+const rows = byName(lang, monsters).filter((m) => !bosses || m.kind === 'boss'); const used = [...new Set(rows.map((m) => m.archetype))];
+---
+<Wiki lang={lang} path={bosses ? 'bosses' : 'bestiary'} title={bosses ? t('Боссы', 'Bosses') : t('Бестиарий', 'Bestiary')} description={bosses ? t('Боссы врат, Башни и кампании: фазы, атаки с предупреждением и добыча.', 'Gate, Tower and campaign bosses: phases, telegraphed attacks and drops.') : t('Все монстры и боссы мода с атаками, местами обитания и добычей.', 'Every monster and boss with attacks, locations and drops.')} group="bestiary" wide related={[{ path: 'guide/monsters', label: t('Как читать атаки монстров', "How to read monsters' attacks") }, { path: 'gates', label: t('Врата', 'Gates') }]}>
+  <p>{bosses ? <>{t('Показаны только боссы.', 'Only bosses are shown.')} <a href={url(lang, 'bestiary')}>{t('Открыть весь бестиарий', 'Open the full bestiary')}</a></> : <a href={url(lang, 'bosses')}>{t('Показать только боссов', 'Show bosses only')}</a>}</p>
+  <Filters lang={lang} target="beasts" selects={[...(bosses ? [] : [{ key: 'kind', label: t('Кто', 'Kind'), options: [{ value: 'boss', label: t('Боссы', 'Bosses') }, { value: 'monster', label: t('Монстры', 'Monsters') }] }]), { key: 'rank', label: t('Ранг врат', 'Gate rank'), options: RANK_ORDER.map((r) => ({ value: r, label: RANK[r]! })) }, { key: 'archetype', label: t('Вид', 'Type'), options: used.map((a) => ({ value: a, label: ARCHETYPE[a]?.[lang] ?? a })) }]} />
+  <ul class="grid big" id="beasts">{rows.map((m) => { const r = monsterRanks(m); return <Tile lang={lang} path={`bestiary/${m.slug}`} label={m.names[lang]} meta={[monsterMeta(lang, m), r.length ? `${t('врата', 'gates')} ${r.map((x) => RANK[x]).join(', ')}` : ''].filter(Boolean).join(', ')} icon={m.image} size={280} data={{ name: `${m.names.ru} ${m.names.en}`.toLowerCase(), kind: m.kind, rank: r.join(' '), archetype: m.archetype }} />; })}</ul>
+</Wiki>

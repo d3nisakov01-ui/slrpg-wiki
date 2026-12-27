@@ -1,0 +1,18 @@
+---
+import { asset, projectName, url } from '~/lib/site';
+const abs = (p: string) => new URL(p, Astro.site).href;
+---
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>{projectName} Wiki</title><meta name="description" content="Solo Leveling RPG wiki for Minecraft. Вики мода Solo Leveling RPG." /><meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href={abs(url('en'))} /><link rel="alternate" hreflang="ru" href={abs(url('ru'))} /><link rel="alternate" hreflang="en" href={abs(url('en'))} /><link rel="icon" href={asset('favicon.svg')} type="image/svg+xml" />
+    <script is:inline define:vars={{ ru: url('ru'), en: url('en') }}>
+      // Язык выбирается только здесь, на входе. Прямые ссылки никуда не перенаправляются.
+      var saved = null; try { saved = localStorage.getItem('slrpg-lang'); } catch (e) {}
+      var lang = saved === 'ru' || saved === 'en' ? saved : (navigator.languages || [navigator.language || 'en']).some(function (l, i) { return i === 0 && /^ru\b/i.test(l); }) ? 'ru' : 'en';
+      location.replace((lang === 'ru' ? ru : en) + location.hash);
+    </script>
+    <style>body { background: #08070d; color: #faf9fc; font: 18px/1.6 'Segoe UI', sans-serif; padding: 40px; } a { color: #d7a1fa; }</style>
+  </head>
+  <body><h1>{projectName}</h1><p><a href={url('ru')} lang="ru">Русская вики</a></p><p><a href={url('en')}>English wiki</a></p></body>
+</html>

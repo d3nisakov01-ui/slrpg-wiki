@@ -1,0 +1,4411 @@
+[
+ {
+  "kind": "talents",
+  "id": "universal",
+  "slug": "universal",
+  "names": {
+   "ru": "Охотник",
+   "en": "Hunter"
+  },
+  "icon": null,
+  "color": "#4FC3F7",
+  "total": 1070,
+  "branches": [
+   {
+    "id": "survival",
+    "names": {
+     "ru": "Выживание",
+     "en": "Survival"
+    },
+    "total": 69,
+    "notable": [
+     {
+      "id": "universal/survival/battle_hardened",
+      "names": {
+       "ru": "Закалённый боем",
+       "en": "Battle Hardened"
+      },
+      "desc": {
+       "ru": "Держать удар и наносить его - одно ремесло.",
+       "en": "Taking hits and dealing them are the same craft."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4% Максимальное здоровье",
+        "en": "+4% Max Health"
+       },
+       {
+        "ru": "+4% Урон при атаке",
+        "en": "+4% Attack Damage"
+       }
+      ],
+      "level": 20,
+      "points": 10
+     },
+     {
+      "id": "universal/survival/colossus",
+      "names": {
+       "ru": "Тело колосса",
+       "en": "Colossus' Body"
+      },
+      "desc": {
+       "ru": "Сложен как крепость - и так же нетороплив.",
+       "en": "Built like a fortress - and just as slow."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+12% Максимальное здоровье",
+        "en": "+12% Max Health"
+       },
+       {
+        "ru": "+4 Броня",
+        "en": "+4 Armor"
+       },
+       {
+        "ru": "-5% Скорость",
+        "en": "-5% Speed"
+       },
+       {
+        "ru": "Несломленный: смертельный удар оставляет 10% здоровья и даёт барьер в 20% от макс. здоровья (раз в 3 мин)",
+        "en": "Unbroken: a lethal blow leaves you at 10% health with a barrier of 20% max health (once per 3 min)"
+       }
+      ],
+      "level": 40,
+      "points": 15
+     },
+     {
+      "id": "universal/survival/second_wind",
+      "names": {
+       "ru": "Второе дыхание",
+       "en": "Second Wind"
+      },
+      "desc": {
+       "ru": "Раны затягиваются, пока вы продолжаете бой.",
+       "en": "Wounds close while you keep fighting."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+25% Восстановление здоровья",
+        "en": "+25% Health Regeneration"
+       },
+       {
+        "ru": "+3% Максимальное здоровье",
+        "en": "+3% Max Health"
+       }
+      ],
+      "level": 15,
+      "points": 8
+     },
+     {
+      "id": "universal/survival/survival_mastery",
+      "names": {
+       "ru": "Мастерство выживания",
+       "en": "Survival Mastery"
+      },
+      "desc": {
+       "ru": "Каждый ранг: вас чуть труднее убить.",
+       "en": "Each rank: a little harder to kill."
+      },
+      "type": "mastery",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+1% Максимальное здоровье",
+        "en": "+1% Max Health"
+       },
+       {
+        "ru": "+0.5 Броня",
+        "en": "+0.5 Armor"
+       }
+      ],
+      "level": 50,
+      "points": 20
+     },
+     {
+      "id": "universal/survival/tempered_fighter",
+      "names": {
+       "ru": "Закалённый боец",
+       "en": "Tempered Fighter"
+      },
+      "desc": {
+       "ru": "Каждый шрам помогает выдержать следующий удар.",
+       "en": "Every scar makes the next blow easier to bear."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+5% Максимальное здоровье",
+        "en": "+5% Max Health"
+       },
+       {
+        "ru": "+3 Сила",
+        "en": "+3 Strength"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "universal/survival/unyielding",
+      "names": {
+       "ru": "Несгибаемый",
+       "en": "Unyielding"
+      },
+      "desc": {
+       "ru": "Ничто не сдвинет вас с выбранного места.",
+       "en": "Nothing moves you from the spot you choose."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3 Броня",
+        "en": "+3 Armor"
+       },
+       {
+        "ru": "+1.5 Твёрдость брони",
+        "en": "+1.5 Armor Toughness"
+       },
+       {
+        "ru": "+10% Сопротивление к отбрасыванию",
+        "en": "+10% Knockback Resistance"
+       },
+       {
+        "ru": "-3% получаемого физического урона",
+        "en": "-3% physical damage taken"
+       }
+      ],
+      "level": 15,
+      "points": 8
+     }
+    ]
+   },
+   {
+    "id": "offense",
+    "names": {
+     "ru": "Атака",
+     "en": "Offense"
+    },
+    "total": 69,
+    "notable": [
+     {
+      "id": "universal/offense/berserk_blood",
+      "names": {
+       "ru": "Кровь берсерка",
+       "en": "Berserk Blood"
+      },
+      "desc": {
+       "ru": "Боль становится силой. Осторожность - для слабых.",
+       "en": "Pain becomes power. Caution is for the weak."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+15% Урон при атаке",
+        "en": "+15% Attack Damage"
+       },
+       {
+        "ru": "+10% Урон крита",
+        "en": "+10% Critical Damage"
+       },
+       {
+        "ru": "-10% Максимальное здоровье",
+        "en": "-10% Max Health"
+       },
+       {
+        "ru": "Кровавое неистовство: до +30% урона по мере потери здоровья (полностью при 30%)",
+        "en": "Blood Frenzy: up to +30% damage as your health falls (full at 30%)"
+       }
+      ],
+      "level": 40,
+      "points": 15
+     },
+     {
+      "id": "universal/offense/destruction_master",
+      "names": {
+       "ru": "Мастер разрушения",
+       "en": "Master of Destruction"
+      },
+      "desc": {
+       "ru": "Охотник, знающий, куда бить, чтобы сломать что угодно.",
+       "en": "A hunter who knows where to strike to break anything."
+      },
+      "type": "notable",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+6% Урон при атаке",
+        "en": "+6% Attack Damage"
+       }
+      ],
+      "level": 10,
+      "points": 5
+     },
+     {
+      "id": "universal/offense/killing_intent",
+      "names": {
+       "ru": "Жажда убийства",
+       "en": "Killing Intent"
+      },
+      "desc": {
+       "ru": "Вы видите слабое место раньше, чем враг.",
+       "en": "You see the weak spot before the enemy does."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Шанс крита",
+        "en": "+3% Critical Chance"
+       },
+       {
+        "ru": "+15% Урон крита",
+        "en": "+15% Critical Damage"
+       },
+       {
+        "ru": "+8% урона по целям ниже 35% здоровья",
+        "en": "+8% damage to targets below 35% health"
+       }
+      ],
+      "level": 15,
+      "points": 8
+     },
+     {
+      "id": "universal/offense/offense_mastery",
+      "names": {
+       "ru": "Мастерство атаки",
+       "en": "Offense Mastery"
+      },
+      "desc": {
+       "ru": "Каждый ранг: чуть смертоноснее.",
+       "en": "Each rank: a little deadlier."
+      },
+      "type": "mastery",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+1% Урон при атаке",
+        "en": "+1% Attack Damage"
+       },
+       {
+        "ru": "+2% Урон крита",
+        "en": "+2% Critical Damage"
+       }
+      ],
+      "level": 50,
+      "points": 20
+     },
+     {
+      "id": "universal/offense/relentless_assault",
+      "names": {
+       "ru": "Неумолимый натиск",
+       "en": "Relentless Assault"
+      },
+      "desc": {
+       "ru": "Бейте снова, пока враг не опомнился.",
+       "en": "Strike again before they recover."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% Скорость атаки",
+        "en": "+6% Attack Speed"
+       },
+       {
+        "ru": "+3% Урон при атаке",
+        "en": "+3% Attack Damage"
+       }
+      ],
+      "level": 15,
+      "points": 8
+     },
+     {
+      "id": "universal/offense/spellblade",
+      "names": {
+       "ru": "Клинок чар",
+       "en": "Spellblade"
+      },
+      "desc": {
+       "ru": "Сталь и мана бьют как одно целое.",
+       "en": "Steel and mana strike as one."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4% Урон при атаке",
+        "en": "+4% Attack Damage"
+       },
+       {
+        "ru": "+5% урона навыков",
+        "en": "+5% skill damage"
+       }
+      ],
+      "level": 20,
+      "points": 10
+     }
+    ]
+   },
+   {
+    "id": "mastery",
+    "names": {
+     "ru": "Мастерство",
+     "en": "Mastery"
+    },
+    "total": 69,
+    "notable": [
+     {
+      "id": "universal/mastery/arcane_mastery",
+      "names": {
+       "ru": "Тайное мастерство",
+       "en": "Arcane Mastery"
+      },
+      "desc": {
+       "ru": "Каждый ранг: чуть больше силы в каждом навыке.",
+       "en": "Each rank: a little more power in every skill."
+      },
+      "type": "mastery",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+1% урона навыков",
+        "en": "+1% skill damage"
+       },
+       {
+        "ru": "+2% Макс. мана",
+        "en": "+2% Max Mana"
+       }
+      ],
+      "level": 50,
+      "points": 20
+     },
+     {
+      "id": "universal/mastery/archmage_path",
+      "names": {
+       "ru": "Путь архимага",
+       "en": "Archmage's Path"
+      },
+      "desc": {
+       "ru": "Всё ваше уходит в заклинание - даже то, что держит вас в живых.",
+       "en": "All of you flows into the spell - even what keeps you alive."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+12% урона навыков",
+        "en": "+12% skill damage"
+       },
+       {
+        "ru": "+10% Магический урон",
+        "en": "+10% Magic Damage"
+       },
+       {
+        "ru": "-8% Максимальное здоровье",
+        "en": "-8% Max Health"
+       },
+       {
+        "ru": "Всплеск маны: +15% урона, пока маны 80% и больше",
+        "en": "Arcane Surge: +15% damage while mana is at 80% or more"
+       }
+      ],
+      "level": 40,
+      "points": 15
+     },
+     {
+      "id": "universal/mastery/endless_reservoir",
+      "names": {
+       "ru": "Бездонный резерв",
+       "en": "Endless Reservoir"
+      },
+      "desc": {
+       "ru": "Мана возвращается так же быстро, как тратится.",
+       "en": "Mana returns as fast as you spend it."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+25% Восстановление маны",
+        "en": "+25% Mana Regeneration"
+       },
+       {
+        "ru": "+5% Макс. мана",
+        "en": "+5% Max Mana"
+       },
+       {
+        "ru": "2% нанесённого урона восполняет ману",
+        "en": "2% of damage dealt restores mana"
+       }
+      ],
+      "level": 15,
+      "points": 8
+     },
+     {
+      "id": "universal/mastery/flow_of_time",
+      "names": {
+       "ru": "Течение времени",
+       "en": "Flow of Time"
+      },
+      "desc": {
+       "ru": "Система быстрее возвращает ваши навыки.",
+       "en": "The System hurries your skills back."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "-5% перезарядки навыков",
+        "en": "-5% skill cooldowns"
+       }
+      ],
+      "level": 15,
+      "points": 8
+     },
+     {
+      "id": "universal/mastery/spell_weaver",
+      "names": {
+       "ru": "Плетущий чары",
+       "en": "Spell Weaver"
+      },
+      "desc": {
+       "ru": "Навыки откликаются на волю без лишних усилий.",
+       "en": "Skills answer your will with less effort."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+8% Макс. мана",
+        "en": "+8% Max Mana"
+       },
+       {
+        "ru": "+5% урона навыков",
+        "en": "+5% skill damage"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "universal/mastery/wandering_sage",
+      "names": {
+       "ru": "Странствующий мудрец",
+       "en": "Wandering Sage"
+      },
+      "desc": {
+       "ru": "Мудрость собирают в дороге.",
+       "en": "Wisdom is gathered on the road."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+5% Макс. мана",
+        "en": "+5% Max Mana"
+       },
+       {
+        "ru": "+3% Скорость",
+        "en": "+3% Speed"
+       },
+       {
+        "ru": "-2% перезарядки навыков",
+        "en": "-2% skill cooldowns"
+       }
+      ],
+      "level": 20,
+      "points": 10
+     }
+    ]
+   },
+   {
+    "id": "mobility",
+    "names": {
+     "ru": "Мобильность",
+     "en": "Mobility"
+    },
+    "total": 69,
+    "notable": [
+     {
+      "id": "universal/mobility/hunter_instinct",
+      "names": {
+       "ru": "Чутьё охотника",
+       "en": "Hunter's Instinct"
+      },
+      "desc": {
+       "ru": "Вы чувствуете врата раньше, чем видите их.",
+       "en": "You feel the gate before you see it."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6 Восприятие",
+        "en": "+6 Perception"
+       },
+       {
+        "ru": "+2% Шанс крита",
+        "en": "+2% Critical Chance"
+       }
+      ],
+      "level": 15,
+      "points": 8
+     },
+     {
+      "id": "universal/mobility/hunter_reflexes",
+      "names": {
+       "ru": "Охотничьи рефлексы",
+       "en": "Hunter's Reflexes"
+      },
+      "desc": {
+       "ru": "Вы двигаетесь раньше, чем думаете.",
+       "en": "You move before you think."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4 Ловкость",
+        "en": "+4 Agility"
+       },
+       {
+        "ru": "+3% Скорость",
+        "en": "+3% Speed"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "universal/mobility/mobility_mastery",
+      "names": {
+       "ru": "Мастерство движения",
+       "en": "Mobility Mastery"
+      },
+      "desc": {
+       "ru": "Каждый ранг: чуть быстрее.",
+       "en": "Each rank: a little faster."
+      },
+      "type": "mastery",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+1% Скорость",
+        "en": "+1% Speed"
+       },
+       {
+        "ru": "+1% Скорость атаки",
+        "en": "+1% Attack Speed"
+       }
+      ],
+      "level": 50,
+      "points": 20
+     },
+     {
+      "id": "universal/mobility/shadow_step",
+      "names": {
+       "ru": "Теневой шаг",
+       "en": "Shadow Step"
+      },
+      "desc": {
+       "ru": "Только что был здесь - и уже нет.",
+       "en": "Here, then gone."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+5% Скорость",
+        "en": "+5% Speed"
+       },
+       {
+        "ru": "+3% Скорость атаки",
+        "en": "+3% Attack Speed"
+       },
+       {
+        "ru": "2% шанс уклониться от атаки",
+        "en": "2% chance to evade an attack"
+       }
+      ],
+      "level": 15,
+      "points": 8
+     },
+     {
+      "id": "universal/mobility/survivor_pace",
+      "names": {
+       "ru": "Темп выжившего",
+       "en": "Survivor's Pace"
+      },
+      "desc": {
+       "ru": "Пока движетесь - живёте.",
+       "en": "Keep moving and you keep breathing."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Скорость",
+        "en": "+3% Speed"
+       },
+       {
+        "ru": "+15% Восстановление здоровья",
+        "en": "+15% Health Regeneration"
+       }
+      ],
+      "level": 20,
+      "points": 10
+     },
+     {
+      "id": "universal/mobility/wind_walker",
+      "names": {
+       "ru": "Идущий с ветром",
+       "en": "Wind Walker"
+      },
+      "desc": {
+       "ru": "Броня только мешает.",
+       "en": "Armor only slows you down."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+10% Скорость",
+        "en": "+10% Speed"
+       },
+       {
+        "ru": "+6% Скорость атаки",
+        "en": "+6% Attack Speed"
+       },
+       {
+        "ru": "-4 Броня",
+        "en": "-4 Armor"
+       },
+       {
+        "ru": "6% шанс уклониться от атаки",
+        "en": "6% chance to evade an attack"
+       },
+       {
+        "ru": "-15% расхода выносливости на уклонения и кувырки",
+        "en": "-15% stamina cost of dodges and rolls"
+       }
+      ],
+      "level": 40,
+      "points": 15
+     }
+    ]
+   },
+   {
+    "id": "frontier",
+    "names": {
+     "ru": "Рубеж",
+     "en": "Frontier"
+    },
+    "total": 794,
+    "notable": [
+     {
+      "id": "universal/frontier/arcane_fortress",
+      "names": {
+       "ru": "Магическая крепость",
+       "en": "Arcane Fortress"
+      },
+      "desc": {
+       "ru": "Замок, который отвечает заклинанием.",
+       "en": "A castle that casts back."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3 Броня",
+        "en": "+3 Armor"
+       },
+       {
+        "ru": "+5% Магический урон",
+        "en": "+5% Magic Damage"
+       },
+       {
+        "ru": "+4% Макс. мана",
+        "en": "+4% Max Mana"
+       }
+      ],
+      "level": 45,
+      "points": 20
+     },
+     {
+      "id": "universal/frontier/blood_arena",
+      "names": {
+       "ru": "Кровавая арена",
+       "en": "Blood Arena"
+      },
+      "desc": {
+       "ru": "Песок красный не просто так.",
+       "en": "The sand is red for a reason."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4% Урон при атаке",
+        "en": "+4% Attack Damage"
+       },
+       {
+        "ru": "+10% Урон крита",
+        "en": "+10% Critical Damage"
+       },
+       {
+        "ru": "+2% Скорость атаки",
+        "en": "+2% Attack Speed"
+       }
+      ],
+      "level": 45,
+      "points": 20
+     },
+     {
+      "id": "universal/frontier/duelists_ring",
+      "names": {
+       "ru": "Круг дуэлянтов",
+       "en": "Duelists' Ring"
+      },
+      "desc": {
+       "ru": "Входят двое, учится один.",
+       "en": "Two enter, one learns."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+2% Шанс крита",
+        "en": "+2% Critical Chance"
+       },
+       {
+        "ru": "+3% Скорость атаки",
+        "en": "+3% Attack Speed"
+       }
+      ],
+      "level": 35,
+      "points": 12
+     },
+     {
+      "id": "universal/frontier/focus_agi_1",
+      "names": {
+       "ru": "Средоточие: Ловкость",
+       "en": "Focus: Agility"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Ловкость",
+        "en": "+6 Agility"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_agi_2",
+      "names": {
+       "ru": "Средоточие: Ловкость",
+       "en": "Focus: Agility"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Ловкость",
+        "en": "+6 Agility"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_agi_3",
+      "names": {
+       "ru": "Средоточие: Ловкость",
+       "en": "Focus: Agility"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Ловкость",
+        "en": "+6 Agility"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_armor_1",
+      "names": {
+       "ru": "Средоточие: Броня",
+       "en": "Focus: Plating"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+2 Броня",
+        "en": "+2 Armor"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_cc_1",
+      "names": {
+       "ru": "Средоточие: Точность",
+       "en": "Focus: Precision"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+1% Шанс крита",
+        "en": "+1% Critical Chance"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_cc_2",
+      "names": {
+       "ru": "Средоточие: Точность",
+       "en": "Focus: Precision"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+1% Шанс крита",
+        "en": "+1% Critical Chance"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_dmg_1",
+      "names": {
+       "ru": "Средоточие: Мощь",
+       "en": "Focus: Force"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+2% Урон при атаке",
+        "en": "+2% Attack Damage"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_hreg_1",
+      "names": {
+       "ru": "Средоточие: Восстановление",
+       "en": "Focus: Regrowth"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6% Восстановление здоровья",
+        "en": "+6% Health Regeneration"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_hreg_2",
+      "names": {
+       "ru": "Средоточие: Восстановление",
+       "en": "Focus: Regrowth"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6% Восстановление здоровья",
+        "en": "+6% Health Regeneration"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_hreg_3",
+      "names": {
+       "ru": "Средоточие: Восстановление",
+       "en": "Focus: Regrowth"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6% Восстановление здоровья",
+        "en": "+6% Health Regeneration"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_int_1",
+      "names": {
+       "ru": "Средоточие: Интеллект",
+       "en": "Focus: Intellect"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Интеллект",
+        "en": "+6 Intelligence"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_int_2",
+      "names": {
+       "ru": "Средоточие: Интеллект",
+       "en": "Focus: Intellect"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Интеллект",
+        "en": "+6 Intelligence"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_int_3",
+      "names": {
+       "ru": "Средоточие: Интеллект",
+       "en": "Focus: Intellect"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Интеллект",
+        "en": "+6 Intelligence"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_mana_1",
+      "names": {
+       "ru": "Средоточие: Запас маны",
+       "en": "Focus: Mana Well"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+4% Макс. мана",
+        "en": "+4% Max Mana"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_mreg_1",
+      "names": {
+       "ru": "Средоточие: Прилив маны",
+       "en": "Focus: Mana Tide"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6% Восстановление маны",
+        "en": "+6% Mana Regeneration"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_per_1",
+      "names": {
+       "ru": "Средоточие: Восприятие",
+       "en": "Focus: Perception"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Восприятие",
+        "en": "+6 Perception"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_per_2",
+      "names": {
+       "ru": "Средоточие: Восприятие",
+       "en": "Focus: Perception"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Восприятие",
+        "en": "+6 Perception"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_per_3",
+      "names": {
+       "ru": "Средоточие: Восприятие",
+       "en": "Focus: Perception"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Восприятие",
+        "en": "+6 Perception"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_str_1",
+      "names": {
+       "ru": "Средоточие: Сила",
+       "en": "Focus: Strength"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Сила",
+        "en": "+6 Strength"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_str_2",
+      "names": {
+       "ru": "Средоточие: Сила",
+       "en": "Focus: Strength"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Сила",
+        "en": "+6 Strength"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_str_3",
+      "names": {
+       "ru": "Средоточие: Сила",
+       "en": "Focus: Strength"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Сила",
+        "en": "+6 Strength"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_vit_1",
+      "names": {
+       "ru": "Средоточие: Выносливость",
+       "en": "Focus: Endurance"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Выносливость",
+        "en": "+6 Vitality"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_vit_2",
+      "names": {
+       "ru": "Средоточие: Выносливость",
+       "en": "Focus: Endurance"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Выносливость",
+        "en": "+6 Vitality"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/focus_vit_3",
+      "names": {
+       "ru": "Средоточие: Выносливость",
+       "en": "Focus: Endurance"
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+6 Выносливость",
+        "en": "+6 Vitality"
+       }
+      ]
+     },
+     {
+      "id": "universal/frontier/forbidden_tome",
+      "names": {
+       "ru": "Запретный том",
+       "en": "Forbidden Tome"
+      },
+      "desc": {
+       "ru": "Прочтите - и вы уже другой.",
+       "en": "Read it and you are changed."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+5% урона навыков",
+        "en": "+5% skill damage"
+       },
+       {
+        "ru": "-2% перезарядки навыков",
+        "en": "-2% skill cooldowns"
+       },
+       {
+        "ru": "+4% Макс. мана",
+        "en": "+4% Max Mana"
+       }
+      ],
+      "level": 45,
+      "points": 20
+     },
+     {
+      "id": "universal/frontier/gate_of_life",
+      "names": {
+       "ru": "Врата жизни",
+       "en": "Gate of Life"
+      },
+      "desc": {
+       "ru": "Зелены даже в самых глубоких вратах.",
+       "en": "Green even in the deepest gate."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+15% Восстановление здоровья",
+        "en": "+15% Health Regeneration"
+       },
+       {
+        "ru": "+3 Интеллект",
+        "en": "+3 Intelligence"
+       }
+      ],
+      "level": 25
+     },
+     {
+      "id": "universal/frontier/gate_of_mana",
+      "names": {
+       "ru": "Врата маны",
+       "en": "Gate of Mana"
+      },
+      "desc": {
+       "ru": "Воздух гудит от силы.",
+       "en": "The air hums with power."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+5% Макс. мана",
+        "en": "+5% Max Mana"
+       },
+       {
+        "ru": "+3 Интеллект",
+        "en": "+3 Intelligence"
+       }
+      ],
+      "level": 25
+     },
+     {
+      "id": "universal/frontier/gate_of_shadows",
+      "names": {
+       "ru": "Врата теней",
+       "en": "Gate of Shadows"
+      },
+      "desc": {
+       "ru": "Мало кто видит, кто сквозь них проходит.",
+       "en": "Few see who passes through."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+2% Шанс крита",
+        "en": "+2% Critical Chance"
+       },
+       {
+        "ru": "+3 Ловкость",
+        "en": "+3 Agility"
+       }
+      ],
+      "level": 25
+     },
+     {
+      "id": "universal/frontier/gate_of_steel",
+      "names": {
+       "ru": "Врата стали",
+       "en": "Gate of Steel"
+      },
+      "desc": {
+       "ru": "Здесь начинается путь воинов.",
+       "en": "The road to the warriors begins here."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Урон при атаке",
+        "en": "+3% Attack Damage"
+       },
+       {
+        "ru": "+3 Сила",
+        "en": "+3 Strength"
+       }
+      ],
+      "level": 25
+     },
+     {
+      "id": "universal/frontier/gate_of_stone",
+      "names": {
+       "ru": "Врата камня",
+       "en": "Gate of Stone"
+      },
+      "desc": {
+       "ru": "Построены, чтобы стоять вечно.",
+       "en": "Built to stand for ever."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+2 Броня",
+        "en": "+2 Armor"
+       },
+       {
+        "ru": "+3 Выносливость",
+        "en": "+3 Vitality"
+       }
+      ],
+      "level": 25
+     },
+     {
+      "id": "universal/frontier/gate_of_the_hunt",
+      "names": {
+       "ru": "Врата охоты",
+       "en": "Gate of the Hunt"
+      },
+      "desc": {
+       "ru": "Отсюда следы ведут во все стороны.",
+       "en": "Tracks lead everywhere from here."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3 Восприятие",
+        "en": "+3 Perception"
+       },
+       {
+        "ru": "+2% Скорость",
+        "en": "+2% Speed"
+       }
+      ],
+      "level": 25
+     },
+     {
+      "id": "universal/frontier/healing_grove",
+      "names": {
+       "ru": "Целебная роща",
+       "en": "Healing Grove"
+      },
+      "desc": {
+       "ru": "Травы для раненых, укрытие для охотника.",
+       "en": "Herbs for the wounded, cover for the hunter."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+10% Восстановление здоровья",
+        "en": "+10% Health Regeneration"
+       },
+       {
+        "ru": "+3 Восприятие",
+        "en": "+3 Perception"
+       }
+      ],
+      "level": 25
+     },
+     {
+      "id": "universal/frontier/hunters_camp",
+      "names": {
+       "ru": "Лагерь охотников",
+       "en": "Hunters' Camp"
+      },
+      "desc": {
+       "ru": "Истории у костра, клинки под рукой.",
+       "en": "Stories by the fire, blades by the hand."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3 Восприятие",
+        "en": "+3 Perception"
+       },
+       {
+        "ru": "+3 Сила",
+        "en": "+3 Strength"
+       }
+      ],
+      "level": 25
+     },
+     {
+      "id": "universal/frontier/mana_bastion",
+      "names": {
+       "ru": "Бастион маны",
+       "en": "Mana Bastion"
+      },
+      "desc": {
+       "ru": "Стены, сотканные из маны.",
+       "en": "Walls woven from mana."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4% Макс. мана",
+        "en": "+4% Max Mana"
+       },
+       {
+        "ru": "+2 Броня",
+        "en": "+2 Armor"
+       }
+      ],
+      "level": 25
+     },
+     {
+      "id": "universal/frontier/monster_hunter",
+      "names": {
+       "ru": "Охотник на чудовищ",
+       "en": "Monster Hunter"
+      },
+      "desc": {
+       "ru": "Чем крупнее добыча, тем лучше охота.",
+       "en": "Bigger prey, better hunt."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4% Урон при атаке",
+        "en": "+4% Attack Damage"
+       },
+       {
+        "ru": "+2% Шанс крита",
+        "en": "+2% Critical Chance"
+       },
+       {
+        "ru": "+2% Скорость",
+        "en": "+2% Speed"
+       }
+      ],
+      "level": 45,
+      "points": 20
+     },
+     {
+      "id": "universal/frontier/moonlit_glade",
+      "names": {
+       "ru": "Лунная поляна",
+       "en": "Moonlit Glade"
+      },
+      "desc": {
+       "ru": "Тихие шаги в серебряном свете.",
+       "en": "Quiet steps under silver light."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Скорость",
+        "en": "+3% Speed"
+       },
+       {
+        "ru": "+12% Восстановление маны",
+        "en": "+12% Mana Regeneration"
+       }
+      ],
+      "level": 35,
+      "points": 12
+     },
+     {
+      "id": "universal/frontier/old_battlefield",
+      "names": {
+       "ru": "Старое поле боя",
+       "en": "Old Battlefield"
+      },
+      "desc": {
+       "ru": "Земля всё ещё помнит битву.",
+       "en": "The ground still remembers the fight."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Урон при атаке",
+        "en": "+3% Attack Damage"
+       },
+       {
+        "ru": "+1% Шанс крита",
+        "en": "+1% Critical Chance"
+       }
+      ],
+      "level": 25
+     },
+     {
+      "id": "universal/frontier/pilgrims_rest",
+      "names": {
+       "ru": "Привал паломника",
+       "en": "Pilgrim's Rest"
+      },
+      "desc": {
+       "ru": "Хорошо отдохнёшь - далеко уйдёшь.",
+       "en": "Rest well, walk far."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4% Максимальное здоровье",
+        "en": "+4% Max Health"
+       },
+       {
+        "ru": "+15% Восстановление здоровья",
+        "en": "+15% Health Regeneration"
+       },
+       {
+        "ru": "+10% Восстановление маны",
+        "en": "+10% Mana Regeneration"
+       }
+      ],
+      "level": 45,
+      "points": 20
+     },
+     {
+      "id": "universal/frontier/runic_wall",
+      "names": {
+       "ru": "Рунная стена",
+       "en": "Runic Wall"
+      },
+      "desc": {
+       "ru": "На каждом камне - оберег.",
+       "en": "Every stone carries a ward."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+1 Твёрдость брони",
+        "en": "+1 Armor Toughness"
+       },
+       {
+        "ru": "+4% Макс. мана",
+        "en": "+4% Max Mana"
+       }
+      ],
+      "level": 35,
+      "points": 12
+     },
+     {
+      "id": "universal/frontier/sanctuary",
+      "names": {
+       "ru": "Святилище",
+       "en": "Sanctuary"
+      },
+      "desc": {
+       "ru": "Ни одно чудовище не перейдёт эту черту.",
+       "en": "No monster crosses this line."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Максимальное здоровье",
+        "en": "+3% Max Health"
+       },
+       {
+        "ru": "+12% Восстановление здоровья",
+        "en": "+12% Health Regeneration"
+       }
+      ],
+      "level": 35,
+      "points": 12
+     },
+     {
+      "id": "universal/frontier/shadow_library",
+      "names": {
+       "ru": "Теневая библиотека",
+       "en": "Shadow Library"
+      },
+      "desc": {
+       "ru": "Книги, которые никто не должен читать.",
+       "en": "Books no one is supposed to read."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3 Ловкость",
+        "en": "+3 Agility"
+       },
+       {
+        "ru": "+3 Интеллект",
+        "en": "+3 Intelligence"
+       }
+      ],
+      "level": 25
+     },
+     {
+      "id": "universal/frontier/silent_archive",
+      "names": {
+       "ru": "Безмолвный архив",
+       "en": "Silent Archive"
+      },
+      "desc": {
+       "ru": "У каждой тайны своя полка.",
+       "en": "Every secret has a shelf."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% урона навыков",
+        "en": "+3% skill damage"
+       },
+       {
+        "ru": "-2% стоимости навыков",
+        "en": "-2% skill mana cost"
+       }
+      ],
+      "level": 35,
+      "points": 12
+     },
+     {
+      "id": "universal/frontier/starlight",
+      "names": {
+       "ru": "Звёздный свет",
+       "en": "Starlight"
+      },
+      "desc": {
+       "ru": "Свет издалека указывает путь.",
+       "en": "Guided by light from far away."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4 Восприятие",
+        "en": "+4 Perception"
+       },
+       {
+        "ru": "+3% Сила навыков",
+        "en": "+3% Skill Power"
+       },
+       {
+        "ru": "+2% Скорость",
+        "en": "+2% Speed"
+       }
+      ],
+      "level": 45,
+      "points": 20
+     },
+     {
+      "id": "universal/frontier/trophy_hall",
+      "names": {
+       "ru": "Зал трофеев",
+       "en": "Trophy Hall"
+      },
+      "desc": {
+       "ru": "Каждая голова на стене - урок.",
+       "en": "Every head on the wall was a lesson."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Урон при атаке",
+        "en": "+3% Attack Damage"
+       },
+       {
+        "ru": "+3 Восприятие",
+        "en": "+3 Perception"
+       }
+      ],
+      "level": 35,
+      "points": 12
+     },
+     {
+      "id": "universal/frontier/wayshrine",
+      "names": {
+       "ru": "Придорожный алтарь",
+       "en": "Wayshrine"
+      },
+      "desc": {
+       "ru": "Место, где можно перевести дух.",
+       "en": "A place to catch your breath."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3 Выносливость",
+        "en": "+3 Vitality"
+       },
+       {
+        "ru": "+10% Восстановление здоровья",
+        "en": "+10% Health Regeneration"
+       }
+      ],
+      "level": 25
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "talents",
+  "id": "warrior",
+  "slug": "warrior",
+  "names": {
+   "ru": "Воин",
+   "en": "Warrior"
+  },
+  "icon": null,
+  "color": "#E57373",
+  "total": 129,
+  "branches": [
+   {
+    "id": "core",
+    "names": {
+     "ru": "Основа",
+     "en": "Core"
+    },
+    "total": 7,
+    "notable": [
+     {
+      "id": "warrior/core/heart",
+      "names": {
+       "ru": "Сердце воина",
+       "en": "Warrior's Heart"
+      },
+      "desc": {
+       "ru": "Боец, которого Система выбрала первым.",
+       "en": "The fighter the System chose first."
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+5 Сила",
+        "en": "+5 Strength"
+       },
+       {
+        "ru": "+2% Максимальное здоровье",
+        "en": "+2% Max Health"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "berserker",
+    "names": {
+     "ru": "Берсерк",
+     "en": "Berserker"
+    },
+    "total": 42,
+    "notable": [
+     {
+      "id": "warrior/berserker/blood_frenzy",
+      "names": {
+       "ru": "Кровавое неистовство",
+       "en": "Blood Frenzy"
+      },
+      "desc": {
+       "ru": "Бой питает вас.",
+       "en": "The fight feeds you."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% Урон при атаке",
+        "en": "+6% Attack Damage"
+       },
+       {
+        "ru": "+4% Скорость атаки",
+        "en": "+4% Attack Speed"
+       },
+       {
+        "ru": "+3 Сила",
+        "en": "+3 Strength"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     },
+     {
+      "id": "warrior/berserker/bloodlust",
+      "names": {
+       "ru": "Кровожадность",
+       "en": "Bloodlust"
+      },
+      "desc": {
+       "ru": "Каждый удар зовёт следующий.",
+       "en": "Each blow calls for the next."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+5% Урон при атаке",
+        "en": "+5% Attack Damage"
+       },
+       {
+        "ru": "+3% Скорость атаки",
+        "en": "+3% Attack Speed"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "warrior/berserker/rampage",
+      "names": {
+       "ru": "Буйство",
+       "en": "Rampage"
+      },
+      "desc": {
+       "ru": "Ничто не стоит между вами и боссом.",
+       "en": "Nothing stands between you and the boss."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+15% Урон крита",
+        "en": "+15% Critical Damage"
+       },
+       {
+        "ru": "+5 Сила",
+        "en": "+5 Strength"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "warrior/berserker/reckless_duelist",
+      "names": {
+       "ru": "Безрассудный дуэлянт",
+       "en": "Reckless Duelist"
+      },
+      "desc": {
+       "ru": "Ярость с глазом фехтовальщика.",
+       "en": "Fury with a fencer's eye."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4% Урон при атаке",
+        "en": "+4% Attack Damage"
+       },
+       {
+        "ru": "+2% Шанс крита",
+        "en": "+2% Critical Chance"
+       }
+      ],
+      "level": 20
+     },
+     {
+      "id": "warrior/berserker/unchained_fury",
+      "names": {
+       "ru": "Неудержимая ярость",
+       "en": "Unchained Fury"
+      },
+      "desc": {
+       "ru": "Отбросьте щит.",
+       "en": "Throw the shield away."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+15% Урон при атаке",
+        "en": "+15% Attack Damage"
+       },
+       {
+        "ru": "+8% Скорость атаки",
+        "en": "+8% Attack Speed"
+       },
+       {
+        "ru": "-6 Броня",
+        "en": "-6 Armor"
+       },
+       {
+        "ru": "Кровавое неистовство: до +20% урона по мере потери здоровья (полностью при 30%)",
+        "en": "Blood Frenzy: up to +20% damage as your health falls (full at 30%)"
+       },
+       {
+        "ru": "3% нанесённого урона лечит вас",
+        "en": "3% of damage dealt heals you"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     }
+    ]
+   },
+   {
+    "id": "gladiator",
+    "names": {
+     "ru": "Гладиатор",
+     "en": "Gladiator"
+    },
+    "total": 47,
+    "notable": [
+     {
+      "id": "warrior/gladiator/arena_champion",
+      "names": {
+       "ru": "Чемпион арены",
+       "en": "Champion of the Arena"
+      },
+      "desc": {
+       "ru": "Толпа хочет крови - вашей или чужой.",
+       "en": "The crowd wants blood - yours or theirs."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+5% Шанс крита",
+        "en": "+5% Critical Chance"
+       },
+       {
+        "ru": "+25% Урон крита",
+        "en": "+25% Critical Damage"
+       },
+       {
+        "ru": "-8% Максимальное здоровье",
+        "en": "-8% Max Health"
+       },
+       {
+        "ru": "+20% урона по целям ниже 35% здоровья",
+        "en": "+20% damage to targets below 35% health"
+       },
+       {
+        "ru": "Натиск: каждое убийство даёт +5% урона на 6 с (до 3 зарядов)",
+        "en": "Momentum: each kill gives +5% damage for 6 s (up to 3 stacks)"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     },
+     {
+      "id": "warrior/gladiator/arena_veteran",
+      "names": {
+       "ru": "Ветеран арены",
+       "en": "Arena Veteran"
+      },
+      "desc": {
+       "ru": "Сотня поединков научила, куда бить.",
+       "en": "A hundred duels taught you where to cut."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+2% Шанс крита",
+        "en": "+2% Critical Chance"
+       },
+       {
+        "ru": "+4 Ловкость",
+        "en": "+4 Agility"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "warrior/gladiator/crowd_favourite",
+      "names": {
+       "ru": "Любимец толпы",
+       "en": "Crowd Favourite"
+      },
+      "desc": {
+       "ru": "Каждое движение - зрелище, каждое зрелище - победа.",
+       "en": "Every move a show, every show a kill."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Шанс крита",
+        "en": "+3% Critical Chance"
+       },
+       {
+        "ru": "+4 Ловкость",
+        "en": "+4 Agility"
+       },
+       {
+        "ru": "+4 Восприятие",
+        "en": "+4 Perception"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     },
+     {
+      "id": "warrior/gladiator/executioner_eye",
+      "names": {
+       "ru": "Глаз палача",
+       "en": "Executioner's Eye"
+      },
+      "desc": {
+       "ru": "Одного взгляда хватает, чтобы знать исход.",
+       "en": "One look and you know how it ends."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Шанс крита",
+        "en": "+3% Critical Chance"
+       },
+       {
+        "ru": "+10% Урон крита",
+        "en": "+10% Critical Damage"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "warrior/gladiator/tactician",
+      "names": {
+       "ru": "Тактик",
+       "en": "Tactician"
+      },
+      "desc": {
+       "ru": "Выиграйте поединок до его начала.",
+       "en": "Win the duel before it starts."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+2% Шанс крита",
+        "en": "+2% Critical Chance"
+       },
+       {
+        "ru": "+4% урона навыков",
+        "en": "+4% skill damage"
+       }
+      ],
+      "level": 20
+     }
+    ]
+   },
+   {
+    "id": "warlord",
+    "names": {
+     "ru": "Полководец",
+     "en": "Warlord"
+    },
+    "total": 33,
+    "notable": [
+     {
+      "id": "warrior/warlord/commanders_presence",
+      "names": {
+       "ru": "Присутствие командира",
+       "en": "Commander's Presence"
+      },
+      "desc": {
+       "ru": "Где стоите вы - держится строй.",
+       "en": "Where you stand, the line holds."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% урона навыков",
+        "en": "+6% skill damage"
+       },
+       {
+        "ru": "+5% Максимальное здоровье",
+        "en": "+5% Max Health"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     },
+     {
+      "id": "warrior/warlord/iron_command",
+      "names": {
+       "ru": "Железная воля",
+       "en": "Iron Command"
+      },
+      "desc": {
+       "ru": "Вы держите строй, чтобы держали другие.",
+       "en": "You hold the line so others can."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% Максимальное здоровье",
+        "en": "+6% Max Health"
+       },
+       {
+        "ru": "+3 Броня",
+        "en": "+3 Armor"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "warrior/warlord/war_discipline",
+      "names": {
+       "ru": "Военная дисциплина",
+       "en": "War Discipline"
+      },
+      "desc": {
+       "ru": "Порядок выигрывает больше битв, чем ярость.",
+       "en": "Order wins more battles than rage."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% урона навыков",
+        "en": "+6% skill damage"
+       },
+       {
+        "ru": "-3% перезарядки навыков",
+        "en": "-3% skill cooldowns"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "warrior/warlord/warlord_banner",
+      "names": {
+       "ru": "Знамя полководца",
+       "en": "Warlord's Banner"
+      },
+      "desc": {
+       "ru": "Командование изматывает сильнее боя.",
+       "en": "Command spends you faster than battle."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+12% урона навыков",
+        "en": "+12% skill damage"
+       },
+       {
+        "ru": "-8% перезарядки навыков",
+        "en": "-8% skill cooldowns"
+       },
+       {
+        "ru": "-10% Макс. мана",
+        "en": "-10% Max Mana"
+       },
+       {
+        "ru": "Стойкость: -10% получаемого урона, пока здоровья 50% и больше",
+        "en": "Stalwart: -10% damage taken while health is at 50% or more"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "talents",
+  "id": "assassin",
+  "slug": "assassin",
+  "names": {
+   "ru": "Ассасин",
+   "en": "Assassin"
+  },
+  "icon": null,
+  "color": "#9575CD",
+  "total": 129,
+  "branches": [
+   {
+    "id": "core",
+    "names": {
+     "ru": "Основа",
+     "en": "Core"
+    },
+    "total": 7,
+    "notable": [
+     {
+      "id": "assassin/core/heart",
+      "names": {
+       "ru": "Метка ассасина",
+       "en": "Assassin's Mark"
+      },
+      "desc": {
+       "ru": "Невидимый, неслышимый, неизбежный.",
+       "en": "Unseen, unheard, unavoidable."
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+5 Ловкость",
+        "en": "+5 Agility"
+       },
+       {
+        "ru": "+1% Шанс крита",
+        "en": "+1% Critical Chance"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "shadowblade",
+    "names": {
+     "ru": "Клинок тени",
+     "en": "Shadowblade"
+    },
+    "total": 42,
+    "notable": [
+     {
+      "id": "assassin/shadowblade/backstabber",
+      "names": {
+       "ru": "Удар в спину",
+       "en": "Backstabber"
+      },
+      "desc": {
+       "ru": "Второй клинок они не видят никогда.",
+       "en": "They never see the second blade."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+25% Урон крита",
+        "en": "+25% Critical Damage"
+       },
+       {
+        "ru": "Удар в спину: +10% урона со спины цели",
+        "en": "Backstab: +10% damage from behind the target"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "assassin/shadowblade/death_shadow",
+      "names": {
+       "ru": "Тень смерти",
+       "en": "Death's Shadow"
+      },
+      "desc": {
+       "ru": "Вы живёте в мгновении между двумя ударами сердца.",
+       "en": "You live in the moment between two heartbeats."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+6% Шанс крита",
+        "en": "+6% Critical Chance"
+       },
+       {
+        "ru": "+30% Урон крита",
+        "en": "+30% Critical Damage"
+       },
+       {
+        "ru": "-10% Максимальное здоровье",
+        "en": "-10% Max Health"
+       },
+       {
+        "ru": "Удар в спину: +40% урона со спины цели",
+        "en": "Backstab: +40% damage from behind the target"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     },
+     {
+      "id": "assassin/shadowblade/poisoned_blade",
+      "names": {
+       "ru": "Отравленный клинок",
+       "en": "Poisoned Blade"
+      },
+      "desc": {
+       "ru": "Хватит царапины.",
+       "en": "A scratch is enough."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Урон при атаке",
+        "en": "+3% Attack Damage"
+       },
+       {
+        "ru": "+4% урона навыков",
+        "en": "+4% skill damage"
+       }
+      ],
+      "level": 20
+     },
+     {
+      "id": "assassin/shadowblade/silent_edge",
+      "names": {
+       "ru": "Безмолвный клинок",
+       "en": "Silent Edge"
+      },
+      "desc": {
+       "ru": "Порез приходит раньше звука.",
+       "en": "The cut comes before the sound."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Шанс крита",
+        "en": "+3% Critical Chance"
+       },
+       {
+        "ru": "+3% Урон при атаке",
+        "en": "+3% Attack Damage"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "assassin/shadowblade/vital_strike",
+      "names": {
+       "ru": "Удар в уязвимое место",
+       "en": "Vital Strike"
+      },
+      "desc": {
+       "ru": "Один разрез - там, где нужно.",
+       "en": "One cut where it matters."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Шанс крита",
+        "en": "+3% Critical Chance"
+       },
+       {
+        "ru": "+15% Урон крита",
+        "en": "+15% Critical Damage"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     }
+    ]
+   },
+   {
+    "id": "venom",
+    "names": {
+     "ru": "Яд",
+     "en": "Venom"
+    },
+    "total": 47,
+    "notable": [
+     {
+      "id": "assassin/venom/lingering_poison",
+      "names": {
+       "ru": "Стойкий яд",
+       "en": "Lingering Poison"
+      },
+      "desc": {
+       "ru": "Яд действует, пока вы готовите следующий.",
+       "en": "The poison works while you prepare the next."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "-6% перезарядки навыков",
+        "en": "-6% skill cooldowns"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "assassin/venom/neurotoxin",
+      "names": {
+       "ru": "Нейротоксин",
+       "en": "Neurotoxin"
+      },
+      "desc": {
+       "ru": "Они перестают двигаться раньше, чем дышать.",
+       "en": "They stop moving before they stop breathing."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% урона навыков",
+        "en": "+6% skill damage"
+       },
+       {
+        "ru": "-3% стоимости навыков",
+        "en": "-3% skill mana cost"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     },
+     {
+      "id": "assassin/venom/plague_master",
+      "names": {
+       "ru": "Повелитель чумы",
+       "en": "Plague Master"
+      },
+      "desc": {
+       "ru": "Пары достаются и вам.",
+       "en": "The fumes reach you too."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+14% урона навыков",
+        "en": "+14% skill damage"
+       },
+       {
+        "ru": "-5% стоимости навыков",
+        "en": "-5% skill mana cost"
+       },
+       {
+        "ru": "-8% Максимальное здоровье",
+        "en": "-8% Max Health"
+       },
+       {
+        "ru": "12% шанс отравить",
+        "en": "12% chance to poison"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     },
+     {
+      "id": "assassin/venom/smoke_veil",
+      "names": {
+       "ru": "Дымовая завеса",
+       "en": "Smoke Veil"
+      },
+      "desc": {
+       "ru": "Исчезните - и вернитесь.",
+       "en": "Vanish, then return."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4% Скорость",
+        "en": "+4% Speed"
+       },
+       {
+        "ru": "-3% перезарядки навыков",
+        "en": "-3% skill cooldowns"
+       }
+      ],
+      "level": 20
+     },
+     {
+      "id": "assassin/venom/toxic_craft",
+      "names": {
+       "ru": "Ядовитое ремесло",
+       "en": "Toxic Craft"
+      },
+      "desc": {
+       "ru": "Каждый клинок несёт подарок.",
+       "en": "Every blade carries a gift."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% урона навыков",
+        "en": "+6% skill damage"
+       },
+       {
+        "ru": "+4 Ловкость",
+        "en": "+4 Agility"
+       }
+      ],
+      "points": 3
+     }
+    ]
+   },
+   {
+    "id": "phantom",
+    "names": {
+     "ru": "Фантом",
+     "en": "Phantom"
+    },
+    "total": 33,
+    "notable": [
+     {
+      "id": "assassin/phantom/afterimage",
+      "names": {
+       "ru": "Остаточный образ",
+       "en": "Afterimage"
+      },
+      "desc": {
+       "ru": "Они бьют туда, где вы были.",
+       "en": "They strike where you were."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+5% Скорость",
+        "en": "+5% Speed"
+       },
+       {
+        "ru": "+4% Скорость атаки",
+        "en": "+4% Attack Speed"
+       },
+       {
+        "ru": "+3 Ловкость",
+        "en": "+3 Agility"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     },
+     {
+      "id": "assassin/phantom/blur",
+      "names": {
+       "ru": "Размытие",
+       "en": "Blur"
+      },
+      "desc": {
+       "ru": "Слишком быстрый, чтобы быть целью.",
+       "en": "Too fast to be a target."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% Скорость атаки",
+        "en": "+6% Attack Speed"
+       },
+       {
+        "ru": "+2% Шанс крита",
+        "en": "+2% Critical Chance"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "assassin/phantom/living_shadow",
+      "names": {
+       "ru": "Живая тень",
+       "en": "Living Shadow"
+      },
+      "desc": {
+       "ru": "Станьте тенью - такой же хрупкой.",
+       "en": "Become the shadow - and as fragile."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+12% Скорость",
+        "en": "+12% Speed"
+       },
+       {
+        "ru": "+10% Скорость атаки",
+        "en": "+10% Attack Speed"
+       },
+       {
+        "ru": "-5 Броня",
+        "en": "-5 Armor"
+       },
+       {
+        "ru": "Первый удар: +50% урона по монстрам с полным здоровьем",
+        "en": "Opening Strike: +50% damage to monsters at full health"
+       },
+       {
+        "ru": "Уклонение от удара: +15% скорости атаки на 2 с",
+        "en": "An evaded hit: +15% attack speed for 2 s"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     },
+     {
+      "id": "assassin/phantom/phantom_step",
+      "names": {
+       "ru": "Шаг фантома",
+       "en": "Phantom Step"
+      },
+      "desc": {
+       "ru": "Ваша тень отстаёт от вас.",
+       "en": "Your shadow lags behind you."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+5% Скорость",
+        "en": "+5% Speed"
+       },
+       {
+        "ru": "+4 Ловкость",
+        "en": "+4 Agility"
+       }
+      ],
+      "points": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "talents",
+  "id": "mage",
+  "slug": "mage",
+  "names": {
+   "ru": "Маг",
+   "en": "Mage"
+  },
+  "icon": null,
+  "color": "#4FC3F7",
+  "total": 129,
+  "branches": [
+   {
+    "id": "core",
+    "names": {
+     "ru": "Основа",
+     "en": "Core"
+    },
+    "total": 7,
+    "notable": [
+     {
+      "id": "mage/core/heart",
+      "names": {
+       "ru": "Искра мага",
+       "en": "Mage's Spark"
+      },
+      "desc": {
+       "ru": "Мана откликается на ваш зов.",
+       "en": "Mana answers your call."
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+5 Интеллект",
+        "en": "+5 Intelligence"
+       },
+       {
+        "ru": "+5% Макс. мана",
+        "en": "+5% Max Mana"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pyromancer",
+    "names": {
+     "ru": "Пиромант",
+     "en": "Pyromancer"
+    },
+    "total": 42,
+    "notable": [
+     {
+      "id": "mage/pyromancer/elemental_balance",
+      "names": {
+       "ru": "Баланс стихий",
+       "en": "Elemental Balance"
+      },
+      "desc": {
+       "ru": "Огонь и лёд - каждый в своё время.",
+       "en": "Fire and ice, each in its time."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% Магический урон",
+        "en": "+6% Magic Damage"
+       },
+       {
+        "ru": "-2% перезарядки навыков",
+        "en": "-2% skill cooldowns"
+       }
+      ],
+      "level": 20
+     },
+     {
+      "id": "mage/pyromancer/firestorm",
+      "names": {
+       "ru": "Огненный шторм",
+       "en": "Firestorm"
+      },
+      "desc": {
+       "ru": "Загорается само небо.",
+       "en": "The sky itself catches fire."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+10% Магический урон",
+        "en": "+10% Magic Damage"
+       },
+       {
+        "ru": "+4% урона навыков",
+        "en": "+4% skill damage"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     },
+     {
+      "id": "mage/pyromancer/heart_of_flame",
+      "names": {
+       "ru": "Сердце пламени",
+       "en": "Heart of Flame"
+      },
+      "desc": {
+       "ru": "Огонь сжигает и своего хранителя.",
+       "en": "The fire burns its keeper too."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+25% Магический урон",
+        "en": "+25% Magic Damage"
+       },
+       {
+        "ru": "+8% урона навыков",
+        "en": "+8% skill damage"
+       },
+       {
+        "ru": "-10% Максимальное здоровье",
+        "en": "-10% Max Health"
+       },
+       {
+        "ru": "12% шанс поджечь цель",
+        "en": "12% chance to set the target on fire"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     },
+     {
+      "id": "mage/pyromancer/inferno",
+      "names": {
+       "ru": "Пекло",
+       "en": "Inferno"
+      },
+      "desc": {
+       "ru": "Пусть всё горит.",
+       "en": "Let it all burn."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+12% Магический урон",
+        "en": "+12% Magic Damage"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "mage/pyromancer/kindling",
+      "names": {
+       "ru": "Растопка",
+       "en": "Kindling"
+      },
+      "desc": {
+       "ru": "Хватит одной искры.",
+       "en": "A spark is all it takes."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+8% Магический урон",
+        "en": "+8% Magic Damage"
+       },
+       {
+        "ru": "+3% урона навыков",
+        "en": "+3% skill damage"
+       }
+      ],
+      "points": 3
+     }
+    ]
+   },
+   {
+    "id": "frost",
+    "names": {
+     "ru": "Лёд",
+     "en": "Frost"
+    },
+    "total": 47,
+    "notable": [
+     {
+      "id": "mage/frost/cold_focus",
+      "names": {
+       "ru": "Холодный разум",
+       "en": "Cold Focus"
+      },
+      "desc": {
+       "ru": "Спокойный разум колдует быстрее.",
+       "en": "A calm mind casts faster."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "-4% перезарядки навыков",
+        "en": "-4% skill cooldowns"
+       },
+       {
+        "ru": "+4% Макс. мана",
+        "en": "+4% Max Mana"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "mage/frost/crystal_mind",
+      "names": {
+       "ru": "Кристальный разум",
+       "en": "Crystal Mind"
+      },
+      "desc": {
+       "ru": "Ясно, холодно, точно.",
+       "en": "Clear, cold, precise."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+8% Макс. мана",
+        "en": "+8% Max Mana"
+       },
+       {
+        "ru": "-3% перезарядки навыков",
+        "en": "-3% skill cooldowns"
+       }
+      ],
+      "level": 20
+     },
+     {
+      "id": "mage/frost/eternal_winter",
+      "names": {
+       "ru": "Вечная зима",
+       "en": "Eternal Winter"
+      },
+      "desc": {
+       "ru": "Медленно и бесконечно, как холод.",
+       "en": "Slow and endless, like the cold."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "-10% перезарядки навыков",
+        "en": "-10% skill cooldowns"
+       },
+       {
+        "ru": "+2 Твёрдость брони",
+        "en": "+2 Armor Toughness"
+       },
+       {
+        "ru": "-8% Магический урон",
+        "en": "-8% Magic Damage"
+       },
+       {
+        "ru": "12% шанс заморозить и замедлить",
+        "en": "12% chance to freeze and slow"
+       },
+       {
+        "ru": "+15% урона по оглушённым, замедленным и замороженным",
+        "en": "+15% damage to stunned, slowed or frozen enemies"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     },
+     {
+      "id": "mage/frost/glacial_armor",
+      "names": {
+       "ru": "Ледяной доспех",
+       "en": "Glacial Armor"
+      },
+      "desc": {
+       "ru": "Лёд помнит каждый остановленный удар.",
+       "en": "Ice remembers every blow it stopped."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3 Броня",
+        "en": "+3 Armor"
+       },
+       {
+        "ru": "+5% Максимальное здоровье",
+        "en": "+5% Max Health"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "mage/frost/permafrost",
+      "names": {
+       "ru": "Вечная мерзлота",
+       "en": "Permafrost"
+      },
+      "desc": {
+       "ru": "Холод, который не уходит.",
+       "en": "Cold that never leaves."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "-4% перезарядки навыков",
+        "en": "-4% skill cooldowns"
+       },
+       {
+        "ru": "+1 Твёрдость брони",
+        "en": "+1 Armor Toughness"
+       },
+       {
+        "ru": "+4 Интеллект",
+        "en": "+4 Intelligence"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     }
+    ]
+   },
+   {
+    "id": "arcanist",
+    "names": {
+     "ru": "Арканист",
+     "en": "Arcanist"
+    },
+    "total": 33,
+    "notable": [
+     {
+      "id": "mage/arcanist/arcane_insight",
+      "names": {
+       "ru": "Тайное прозрение",
+       "en": "Arcane Insight"
+      },
+      "desc": {
+       "ru": "Вы видите нити маны.",
+       "en": "You see the threads of mana."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+10% Макс. мана",
+        "en": "+10% Max Mana"
+       },
+       {
+        "ru": "+20% Восстановление маны",
+        "en": "+20% Mana Regeneration"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "mage/arcanist/ley_lines",
+      "names": {
+       "ru": "Линии силы",
+       "en": "Ley Lines"
+      },
+      "desc": {
+       "ru": "Вы черпаете ману из самого мира.",
+       "en": "You draw mana from the world itself."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+10% Макс. мана",
+        "en": "+10% Max Mana"
+       },
+       {
+        "ru": "-4% стоимости навыков",
+        "en": "-4% skill mana cost"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     },
+     {
+      "id": "mage/arcanist/overflowing_mana",
+      "names": {
+       "ru": "Переполненная мана",
+       "en": "Overflowing Mana"
+      },
+      "desc": {
+       "ru": "Столько маны, что она давит.",
+       "en": "So much mana it weighs on you."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+25% Макс. мана",
+        "en": "+25% Max Mana"
+       },
+       {
+        "ru": "+30% Восстановление маны",
+        "en": "+30% Mana Regeneration"
+       },
+       {
+        "ru": "-6% Скорость",
+        "en": "-6% Speed"
+       },
+       {
+        "ru": "Всплеск маны: +15% урона, пока маны 80% и больше",
+        "en": "Arcane Surge: +15% damage while mana is at 80% or more"
+       },
+       {
+        "ru": "10% получаемого урона поглощает мана",
+        "en": "10% of damage taken is paid with mana"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     },
+     {
+      "id": "mage/arcanist/spell_echo",
+      "names": {
+       "ru": "Эхо заклинаний",
+       "en": "Spell Echo"
+      },
+      "desc": {
+       "ru": "Каждое заклинание оставляет след для следующего.",
+       "en": "Each spell leaves a trace to build on."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% урона навыков",
+        "en": "+6% skill damage"
+       },
+       {
+        "ru": "-4% стоимости навыков",
+        "en": "-4% skill mana cost"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "talents",
+  "id": "tank",
+  "slug": "tank",
+  "names": {
+   "ru": "Танк",
+   "en": "Tank"
+  },
+  "icon": null,
+  "color": "#90A4AE",
+  "total": 129,
+  "branches": [
+   {
+    "id": "core",
+    "names": {
+     "ru": "Основа",
+     "en": "Core"
+    },
+    "total": 7,
+    "notable": [
+     {
+      "id": "tank/core/heart",
+      "names": {
+       "ru": "Оплот танка",
+       "en": "Tank's Bulwark"
+      },
+      "desc": {
+       "ru": "Стойте впереди. Всегда.",
+       "en": "Stand in front. Always."
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+5 Выносливость",
+        "en": "+5 Vitality"
+       },
+       {
+        "ru": "+3 Броня",
+        "en": "+3 Armor"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bulwark",
+    "names": {
+     "ru": "Бастион",
+     "en": "Bulwark"
+    },
+    "total": 42,
+    "notable": [
+     {
+      "id": "tank/bulwark/fortress",
+      "names": {
+       "ru": "Крепость",
+       "en": "Fortress"
+      },
+      "desc": {
+       "ru": "Попробуйте взять её осадой.",
+       "en": "Siege it if you can."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+2 Твёрдость брони",
+        "en": "+2 Armor Toughness"
+       },
+       {
+        "ru": "+15% Сопротивление к отбрасыванию",
+        "en": "+15% Knockback Resistance"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "tank/bulwark/immovable",
+      "names": {
+       "ru": "Недвижимый",
+       "en": "Immovable"
+      },
+      "desc": {
+       "ru": "Вы не двигаетесь. Бой движется вокруг вас.",
+       "en": "You do not move. The battle moves around you."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+8 Броня",
+        "en": "+8 Armor"
+       },
+       {
+        "ru": "+3 Твёрдость брони",
+        "en": "+3 Armor Toughness"
+       },
+       {
+        "ru": "+30% Сопротивление к отбрасыванию",
+        "en": "+30% Knockback Resistance"
+       },
+       {
+        "ru": "-10% Скорость",
+        "en": "-10% Speed"
+       },
+       {
+        "ru": "Стойкость: -15% получаемого урона, пока здоровья 50% и больше",
+        "en": "Stalwart: -15% damage taken while health is at 50% or more"
+       },
+       {
+        "ru": "8% шанс блокировать половину удара",
+        "en": "8% chance to block half of a hit"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     },
+     {
+      "id": "tank/bulwark/iron_mountain",
+      "names": {
+       "ru": "Железная гора",
+       "en": "Iron Mountain"
+      },
+      "desc": {
+       "ru": "Попробуйте взобраться.",
+       "en": "Climb it if you can."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3 Броня",
+        "en": "+3 Armor"
+       },
+       {
+        "ru": "+5% Максимальное здоровье",
+        "en": "+5% Max Health"
+       }
+      ],
+      "level": 20
+     },
+     {
+      "id": "tank/bulwark/rampart",
+      "names": {
+       "ru": "Вал",
+       "en": "Rampart"
+      },
+      "desc": {
+       "ru": "Ещё одна стена за стеной.",
+       "en": "One more wall behind the wall."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4 Броня",
+        "en": "+4 Armor"
+       },
+       {
+        "ru": "+1 Твёрдость брони",
+        "en": "+1 Armor Toughness"
+       },
+       {
+        "ru": "+10% Сопротивление к отбрасыванию",
+        "en": "+10% Knockback Resistance"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     },
+     {
+      "id": "tank/bulwark/shield_wall",
+      "names": {
+       "ru": "Стена щитов",
+       "en": "Shield Wall"
+      },
+      "desc": {
+       "ru": "Стена, которая ходит.",
+       "en": "A wall that walks."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4 Броня",
+        "en": "+4 Armor"
+       },
+       {
+        "ru": "+1 Твёрдость брони",
+        "en": "+1 Armor Toughness"
+       }
+      ],
+      "points": 3
+     }
+    ]
+   },
+   {
+    "id": "juggernaut",
+    "names": {
+     "ru": "Джаггернаут",
+     "en": "Juggernaut"
+    },
+    "total": 47,
+    "notable": [
+     {
+      "id": "tank/juggernaut/avalanche",
+      "names": {
+       "ru": "Лавина",
+       "en": "Avalanche"
+      },
+      "desc": {
+       "ru": "Начав движение, не остановится.",
+       "en": "Once moving, never stopping."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% Урон при атаке",
+        "en": "+6% Attack Damage"
+       },
+       {
+        "ru": "+6% Максимальное здоровье",
+        "en": "+6% Max Health"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     },
+     {
+      "id": "tank/juggernaut/crushing_weight",
+      "names": {
+       "ru": "Сокрушающий вес",
+       "en": "Crushing Weight"
+      },
+      "desc": {
+       "ru": "Ваш доспех - тоже оружие.",
+       "en": "Your armor is a weapon too."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+5% Урон при атаке",
+        "en": "+5% Attack Damage"
+       },
+       {
+        "ru": "+4 Выносливость",
+        "en": "+4 Vitality"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "tank/juggernaut/enduring_might",
+      "names": {
+       "ru": "Стойкая мощь",
+       "en": "Enduring Might"
+      },
+      "desc": {
+       "ru": "Силён сегодня, сильнее завтра.",
+       "en": "Strong today, stronger tomorrow."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4% Урон при атаке",
+        "en": "+4% Attack Damage"
+       },
+       {
+        "ru": "+20% Восстановление здоровья",
+        "en": "+20% Health Regeneration"
+       }
+      ],
+      "level": 20
+     },
+     {
+      "id": "tank/juggernaut/heavy_frame",
+      "names": {
+       "ru": "Тяжёлый остов",
+       "en": "Heavy Frame"
+      },
+      "desc": {
+       "ru": "Больше тела, которое нужно сломать.",
+       "en": "More body to break."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% Максимальное здоровье",
+        "en": "+6% Max Health"
+       },
+       {
+        "ru": "+3 Сила",
+        "en": "+3 Strength"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "tank/juggernaut/unstoppable_force",
+      "names": {
+       "ru": "Неудержимая сила",
+       "en": "Unstoppable Force"
+      },
+      "desc": {
+       "ru": "Медленный замах, который не остановить.",
+       "en": "Slow to swing, impossible to stop."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+15% Максимальное здоровье",
+        "en": "+15% Max Health"
+       },
+       {
+        "ru": "+8% Урон при атаке",
+        "en": "+8% Attack Damage"
+       },
+       {
+        "ru": "-8% Скорость атаки",
+        "en": "-8% Attack Speed"
+       },
+       {
+        "ru": "Отражает 25% полученного урона в ближнем бою",
+        "en": "Reflects 25% of melee damage taken"
+       },
+       {
+        "ru": "-8% урона от боссов",
+        "en": "-8% damage from bosses"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     }
+    ]
+   },
+   {
+    "id": "guardian",
+    "names": {
+     "ru": "Страж",
+     "en": "Guardian"
+    },
+    "total": 33,
+    "notable": [
+     {
+      "id": "tank/guardian/last_bastion",
+      "names": {
+       "ru": "Последний рубеж",
+       "en": "Last Bastion"
+      },
+      "desc": {
+       "ru": "Если падёте вы - падут все.",
+       "en": "If you fall, everyone falls."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+8% Максимальное здоровье",
+        "en": "+8% Max Health"
+       },
+       {
+        "ru": "+3 Выносливость",
+        "en": "+3 Vitality"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "tank/guardian/steadfast",
+      "names": {
+       "ru": "Стойкость духа",
+       "en": "Steadfast"
+      },
+      "desc": {
+       "ru": "Вы восстанавливаетесь, пока держите удар.",
+       "en": "You heal while you hold."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+30% Восстановление здоровья",
+        "en": "+30% Health Regeneration"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "tank/guardian/undying_guardian",
+      "names": {
+       "ru": "Бессмертный страж",
+       "en": "Undying Guardian"
+      },
+      "desc": {
+       "ru": "Вы перестаёте отвечать ударом - и перестаёте падать.",
+       "en": "You stop hitting back - and stop falling."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+60% Восстановление здоровья",
+        "en": "+60% Health Regeneration"
+       },
+       {
+        "ru": "+10% Максимальное здоровье",
+        "en": "+10% Max Health"
+       },
+       {
+        "ru": "-10% Урон при атаке",
+        "en": "-10% Attack Damage"
+       },
+       {
+        "ru": "Несломленный: смертельный удар оставляет 10% здоровья и даёт барьер в 30% от макс. здоровья (раз в 3 мин)",
+        "en": "Unbroken: a lethal blow leaves you at 10% health with a barrier of 30% max health (once per 3 min)"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     },
+     {
+      "id": "tank/guardian/vigil",
+      "names": {
+       "ru": "Бдение",
+       "en": "Vigil"
+      },
+      "desc": {
+       "ru": "Вы на страже, пока другие отдыхают.",
+       "en": "You watch while others rest."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+30% Восстановление здоровья",
+        "en": "+30% Health Regeneration"
+       },
+       {
+        "ru": "+4% Максимальное здоровье",
+        "en": "+4% Max Health"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "talents",
+  "id": "healer",
+  "slug": "healer",
+  "names": {
+   "ru": "Целитель",
+   "en": "Healer"
+  },
+  "icon": null,
+  "color": "#81C784",
+  "total": 129,
+  "branches": [
+   {
+    "id": "core",
+    "names": {
+     "ru": "Основа",
+     "en": "Core"
+    },
+    "total": 7,
+    "notable": [
+     {
+      "id": "healer/core/heart",
+      "names": {
+       "ru": "Благодать целителя",
+       "en": "Healer's Grace"
+      },
+      "desc": {
+       "ru": "Жизнь течёт через ваши руки.",
+       "en": "Life flows through your hands."
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+5 Интеллект",
+        "en": "+5 Intelligence"
+       },
+       {
+        "ru": "+20% Восстановление здоровья",
+        "en": "+20% Health Regeneration"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "light",
+    "names": {
+     "ru": "Свет",
+     "en": "Light"
+    },
+    "total": 42,
+    "notable": [
+     {
+      "id": "healer/light/avatar_of_light",
+      "names": {
+       "ru": "Аватар света",
+       "en": "Avatar of Light"
+      },
+      "desc": {
+       "ru": "Станьте светом - и забудьте о теле.",
+       "en": "Become the light, forget the body."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+12% Сила навыков",
+        "en": "+12% Skill Power"
+       },
+       {
+        "ru": "+10% Магический урон",
+        "en": "+10% Magic Damage"
+       },
+       {
+        "ru": "-8% Максимальное здоровье",
+        "en": "-8% Max Health"
+       },
+       {
+        "ru": "12% шанс святого огня (x2 против нежити)",
+        "en": "12% chance of holy fire (x2 vs undead)"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     },
+     {
+      "id": "healer/light/dawn",
+      "names": {
+       "ru": "Рассвет",
+       "en": "Dawn"
+      },
+      "desc": {
+       "ru": "Свет, который исцеляет.",
+       "en": "Light that heals."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Сила навыков",
+        "en": "+3% Skill Power"
+       },
+       {
+        "ru": "+20% Восстановление здоровья",
+        "en": "+20% Health Regeneration"
+       }
+      ],
+      "level": 20
+     },
+     {
+      "id": "healer/light/holy_fervor",
+      "names": {
+       "ru": "Святое рвение",
+       "en": "Holy Fervor"
+      },
+      "desc": {
+       "ru": "Свет тоже обжигает.",
+       "en": "Light also burns."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+8% Магический урон",
+        "en": "+8% Magic Damage"
+       },
+       {
+        "ru": "+4% урона навыков",
+        "en": "+4% skill damage"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "healer/light/radiance",
+      "names": {
+       "ru": "Сияние",
+       "en": "Radiance"
+      },
+      "desc": {
+       "ru": "Ваши навыки сияют ярче.",
+       "en": "Your skills shine brighter."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+5% Сила навыков",
+        "en": "+5% Skill Power"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "healer/light/sunburst",
+      "names": {
+       "ru": "Солнечная вспышка",
+       "en": "Sunburst"
+      },
+      "desc": {
+       "ru": "Полдень в самых тёмных вратах.",
+       "en": "Noon in the darkest gate."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4% Сила навыков",
+        "en": "+4% Skill Power"
+       },
+       {
+        "ru": "+6% Магический урон",
+        "en": "+6% Magic Damage"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     }
+    ]
+   },
+   {
+    "id": "life",
+    "names": {
+     "ru": "Жизнь",
+     "en": "Life"
+    },
+    "total": 47,
+    "notable": [
+     {
+      "id": "healer/life/evergreen",
+      "names": {
+       "ru": "Вечнозелёный",
+       "en": "Evergreen"
+      },
+      "desc": {
+       "ru": "Жизнь, которая не увядает.",
+       "en": "Life that does not fade."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+30% Восстановление здоровья",
+        "en": "+30% Health Regeneration"
+       },
+       {
+        "ru": "+5% Максимальное здоровье",
+        "en": "+5% Max Health"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     },
+     {
+      "id": "healer/life/lifebloom",
+      "names": {
+       "ru": "Цветение жизни",
+       "en": "Lifebloom"
+      },
+      "desc": {
+       "ru": "Каждый вдох исцеляет.",
+       "en": "Every breath heals."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+25% Восстановление здоровья",
+        "en": "+25% Health Regeneration"
+       },
+       {
+        "ru": "+4% Максимальное здоровье",
+        "en": "+4% Max Health"
+       },
+       {
+        "ru": "Обновление: +8% получаемого лечения",
+        "en": "Renewal: +8% healing received"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "healer/life/serenity",
+      "names": {
+       "ru": "Безмятежность",
+       "en": "Serenity"
+      },
+      "desc": {
+       "ru": "Тихая вода глубока.",
+       "en": "Calm water runs deep."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+20% Восстановление маны",
+        "en": "+20% Mana Regeneration"
+       },
+       {
+        "ru": "-2% перезарядки навыков",
+        "en": "-2% skill cooldowns"
+       }
+      ],
+      "level": 20
+     },
+     {
+      "id": "healer/life/verdant_vigor",
+      "names": {
+       "ru": "Зелёная сила",
+       "en": "Verdant Vigor"
+      },
+      "desc": {
+       "ru": "Корни уходят глубоко.",
+       "en": "Roots run deep."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6 Выносливость",
+        "en": "+6 Vitality"
+       },
+       {
+        "ru": "+5% Максимальное здоровье",
+        "en": "+5% Max Health"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "healer/life/wellspring",
+      "names": {
+       "ru": "Источник жизни",
+       "en": "Wellspring"
+      },
+      "desc": {
+       "ru": "Источник не сражается.",
+       "en": "A spring does not fight."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+60% Восстановление здоровья",
+        "en": "+60% Health Regeneration"
+       },
+       {
+        "ru": "+20% Восстановление маны",
+        "en": "+20% Mana Regeneration"
+       },
+       {
+        "ru": "-10% Урон при атаке",
+        "en": "-10% Attack Damage"
+       },
+       {
+        "ru": "Обновление: +25% получаемого лечения",
+        "en": "Renewal: +25% healing received"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     }
+    ]
+   },
+   {
+    "id": "oracle",
+    "names": {
+     "ru": "Оракул",
+     "en": "Oracle"
+    },
+    "total": 33,
+    "notable": [
+     {
+      "id": "healer/oracle/clarity",
+      "names": {
+       "ru": "Ясность",
+       "en": "Clarity"
+      },
+      "desc": {
+       "ru": "Ничего лишнего, ничего упущенного.",
+       "en": "Nothing wasted, nothing missed."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "-5% стоимости навыков",
+        "en": "-5% skill mana cost"
+       },
+       {
+        "ru": "+10% Макс. мана",
+        "en": "+10% Max Mana"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "healer/oracle/foresight",
+      "names": {
+       "ru": "Предвидение",
+       "en": "Foresight"
+      },
+      "desc": {
+       "ru": "Вы колдуете раньше, чем это понадобится.",
+       "en": "You cast before you need to."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "-4% перезарядки навыков",
+        "en": "-4% skill cooldowns"
+       },
+       {
+        "ru": "+4 Восприятие",
+        "en": "+4 Perception"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "healer/oracle/prophecy",
+      "names": {
+       "ru": "Пророчество",
+       "en": "Prophecy"
+      },
+      "desc": {
+       "ru": "Вы уже знаете, чем это кончится.",
+       "en": "You already know how this ends."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "-4% перезарядки навыков",
+        "en": "-4% skill cooldowns"
+       },
+       {
+        "ru": "-3% стоимости навыков",
+        "en": "-3% skill mana cost"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     },
+     {
+      "id": "healer/oracle/timeless_sight",
+      "names": {
+       "ru": "Вневременной взор",
+       "en": "Timeless Sight"
+      },
+      "desc": {
+       "ru": "Вы видите все мгновения сразу - и стареете с каждым.",
+       "en": "You see every moment at once - and age with each."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "-10% перезарядки навыков",
+        "en": "-10% skill cooldowns"
+       },
+       {
+        "ru": "-8% стоимости навыков",
+        "en": "-8% skill mana cost"
+       },
+       {
+        "ru": "-10% Максимальное здоровье",
+        "en": "-10% Max Health"
+       },
+       {
+        "ru": "10% шанс при ударе восстановить 4% маны",
+        "en": "10% chance on a hit to restore 4% mana"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "talents",
+  "id": "archer",
+  "slug": "archer",
+  "names": {
+   "ru": "Лучник",
+   "en": "Archer"
+  },
+  "icon": null,
+  "color": "#FFB74D",
+  "total": 129,
+  "branches": [
+   {
+    "id": "core",
+    "names": {
+     "ru": "Основа",
+     "en": "Core"
+    },
+    "total": 7,
+    "notable": [
+     {
+      "id": "archer/core/heart",
+      "names": {
+       "ru": "Глаз лучника",
+       "en": "Archer's Eye"
+      },
+      "desc": {
+       "ru": "Расстояние - ваша броня.",
+       "en": "Distance is your armor."
+      },
+      "type": "notable",
+      "cost": 1,
+      "effects": [
+       {
+        "ru": "+5 Восприятие",
+        "en": "+5 Perception"
+       },
+       {
+        "ru": "+3 Ловкость",
+        "en": "+3 Agility"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sharpshooter",
+    "names": {
+     "ru": "Снайпер",
+     "en": "Sharpshooter"
+    },
+    "total": 42,
+    "notable": [
+     {
+      "id": "archer/sharpshooter/deadeye",
+      "names": {
+       "ru": "Меткий глаз",
+       "en": "Deadeye"
+      },
+      "desc": {
+       "ru": "Куда вы смотрите, туда и летит стрела.",
+       "en": "Where you look, the arrow lands."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+25% Урон крита",
+        "en": "+25% Critical Damage"
+       },
+       {
+        "ru": "Снайпер: +10% урона снарядами с 12 блоков и дальше",
+        "en": "Sharpshooter: +10% projectile damage from 12 blocks or farther"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "archer/sharpshooter/headshot",
+      "names": {
+       "ru": "Выстрел в голову",
+       "en": "Headshot"
+      },
+      "desc": {
+       "ru": "Цельтесь в глаза.",
+       "en": "Aim for the eyes."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Шанс крита",
+        "en": "+3% Critical Chance"
+       },
+       {
+        "ru": "+15% Урон крита",
+        "en": "+15% Critical Damage"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     },
+     {
+      "id": "archer/sharpshooter/hunters_mark",
+      "names": {
+       "ru": "Метка охотника",
+       "en": "Hunter's Mark"
+      },
+      "desc": {
+       "ru": "Помеченная добыча не уйдёт.",
+       "en": "Marked prey never escapes."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+2% Шанс крита",
+        "en": "+2% Critical Chance"
+       },
+       {
+        "ru": "+3% Скорость",
+        "en": "+3% Speed"
+       }
+      ],
+      "level": 20
+     },
+     {
+      "id": "archer/sharpshooter/one_shot",
+      "names": {
+       "ru": "Один выстрел",
+       "en": "One Shot"
+      },
+      "desc": {
+       "ru": "Зачем стрелять дважды?",
+       "en": "Why shoot twice?"
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+6% Шанс крита",
+        "en": "+6% Critical Chance"
+       },
+       {
+        "ru": "+35% Урон крита",
+        "en": "+35% Critical Damage"
+       },
+       {
+        "ru": "-10% Скорость атаки",
+        "en": "-10% Attack Speed"
+       },
+       {
+        "ru": "Снайпер: +30% урона снарядами с 12 блоков и дальше",
+        "en": "Sharpshooter: +30% projectile damage from 12 blocks or farther"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     },
+     {
+      "id": "archer/sharpshooter/steady_aim",
+      "names": {
+       "ru": "Твёрдая рука",
+       "en": "Steady Aim"
+      },
+      "desc": {
+       "ru": "Выдох. Выстрел.",
+       "en": "Breathe out. Release."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+3% Шанс крита",
+        "en": "+3% Critical Chance"
+       },
+       {
+        "ru": "+5 Восприятие",
+        "en": "+5 Perception"
+       }
+      ],
+      "points": 3
+     }
+    ]
+   },
+   {
+    "id": "ranger",
+    "names": {
+     "ru": "Следопыт",
+     "en": "Ranger"
+    },
+    "total": 47,
+    "notable": [
+     {
+      "id": "archer/ranger/gale_arrows",
+      "names": {
+       "ru": "Стрелы урагана",
+       "en": "Gale Arrows"
+      },
+      "desc": {
+       "ru": "Стрелы летят на ветре.",
+       "en": "Arrows ride the wind."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+4% Скорость атаки",
+        "en": "+4% Attack Speed"
+       },
+       {
+        "ru": "+4% урона навыков",
+        "en": "+4% skill damage"
+       }
+      ],
+      "level": 20
+     },
+     {
+      "id": "archer/ranger/pathfinder",
+      "names": {
+       "ru": "Прокладывающий путь",
+       "en": "Pathfinder"
+      },
+      "desc": {
+       "ru": "От вас не скрыта ни одна тропа.",
+       "en": "No trail is hidden from you."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+5% Скорость",
+        "en": "+5% Speed"
+       },
+       {
+        "ru": "+4 Восприятие",
+        "en": "+4 Perception"
+       },
+       {
+        "ru": "+3% Скорость атаки",
+        "en": "+3% Attack Speed"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     },
+     {
+      "id": "archer/ranger/trailblazer",
+      "names": {
+       "ru": "Первопроходец",
+       "en": "Trailblazer"
+      },
+      "desc": {
+       "ru": "Вы знаете каждую тропу.",
+       "en": "You know every path."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+5% Скорость",
+        "en": "+5% Speed"
+       },
+       {
+        "ru": "+4 Ловкость",
+        "en": "+4 Agility"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "archer/ranger/volley",
+      "names": {
+       "ru": "Залп",
+       "en": "Volley"
+      },
+      "desc": {
+       "ru": "Пусть падают дождём.",
+       "en": "Rain them down."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% Скорость атаки",
+        "en": "+6% Attack Speed"
+       },
+       {
+        "ru": "+3% Урон при атаке",
+        "en": "+3% Attack Damage"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "archer/ranger/wild_hunt",
+      "names": {
+       "ru": "Дикая охота",
+       "en": "Wild Hunt"
+      },
+      "desc": {
+       "ru": "Охота не прекращается.",
+       "en": "The hunt never stops."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+10% Скорость",
+        "en": "+10% Speed"
+       },
+       {
+        "ru": "+10% Скорость атаки",
+        "en": "+10% Attack Speed"
+       },
+       {
+        "ru": "-6% Максимальное здоровье",
+        "en": "-6% Max Health"
+       },
+       {
+        "ru": "Натиск: каждое убийство даёт +5% урона на 6 с (до 3 зарядов)",
+        "en": "Momentum: each kill gives +5% damage for 6 s (up to 3 stacks)"
+       },
+       {
+        "ru": "-15% расхода выносливости на уклонения и кувырки",
+        "en": "-15% stamina cost of dodges and rolls"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     }
+    ]
+   },
+   {
+    "id": "stormbow",
+    "names": {
+     "ru": "Грозовой лук",
+     "en": "Stormbow"
+    },
+    "total": 33,
+    "notable": [
+     {
+      "id": "archer/stormbow/charged_arrows",
+      "names": {
+       "ru": "Заряженные стрелы",
+       "en": "Charged Arrows"
+      },
+      "desc": {
+       "ru": "Каждая стрела гудит от маны.",
+       "en": "Every arrow hums with mana."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% урона навыков",
+        "en": "+6% skill damage"
+       },
+       {
+        "ru": "-3% перезарядки навыков",
+        "en": "-3% skill cooldowns"
+       }
+      ],
+      "points": 3
+     },
+     {
+      "id": "archer/stormbow/storm_quiver",
+      "names": {
+       "ru": "Колчан бури",
+       "en": "Storm Quiver"
+      },
+      "desc": {
+       "ru": "Колчан, который не пустеет.",
+       "en": "A quiver that never empties."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "-5% стоимости навыков",
+        "en": "-5% skill mana cost"
+       },
+       {
+        "ru": "+8% Макс. мана",
+        "en": "+8% Max Mana"
+       }
+      ],
+      "level": 25,
+      "points": 8
+     },
+     {
+      "id": "archer/stormbow/tempest",
+      "names": {
+       "ru": "Буря",
+       "en": "Tempest"
+      },
+      "desc": {
+       "ru": "Оседлайте бурю - и не носите того, во что она ударит.",
+       "en": "Ride the storm, wear nothing it can strike."
+      },
+      "type": "keystone",
+      "cost": 3,
+      "effects": [
+       {
+        "ru": "+15% урона навыков",
+        "en": "+15% skill damage"
+       },
+       {
+        "ru": "-8% перезарядки навыков",
+        "en": "-8% skill cooldowns"
+       },
+       {
+        "ru": "-6 Броня",
+        "en": "-6 Armor"
+       },
+       {
+        "ru": "12% шанс удара током с переходом на соседнего врага",
+        "en": "12% chance of a shock that arcs to another enemy"
+       }
+      ],
+      "level": 50,
+      "points": 16
+     },
+     {
+      "id": "archer/stormbow/thunderhead",
+      "names": {
+       "ru": "Грозовая туча",
+       "en": "Thunderhead"
+      },
+      "desc": {
+       "ru": "Буря отвечает на звон тетивы.",
+       "en": "The storm answers your bowstring."
+      },
+      "type": "notable",
+      "cost": 2,
+      "effects": [
+       {
+        "ru": "+6% урона навыков",
+        "en": "+6% skill damage"
+       },
+       {
+        "ru": "+6% Магический урон",
+        "en": "+6% Magic Damage"
+       }
+      ],
+      "level": 35,
+      "points": 14
+     }
+    ]
+   }
+  ]
+ }
+]

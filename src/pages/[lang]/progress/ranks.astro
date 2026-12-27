@@ -1,0 +1,12 @@
+---
+import Wiki from '~/layouts/Wiki.astro';
+import { ranks } from '~/lib/data';
+import { langPaths, pick, type Lang } from '~/lib/i18n';
+import { url } from '~/lib/site';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+---
+<Wiki lang={lang} path="progress/ranks" title={t('Ранги охотника', 'Hunter ranks')} description={t('Ранги от E до S: с какого уровня открываются и какие монстры им соответствуют.', 'Ranks from E to S: unlock levels and matching monsters.')} group="progress" related={[{ path: 'guide/progression', label: t('Уровни и статы', 'Levels & stats') }, { path: 'gates', label: t('Врата', 'Gates') }]} keywords="грейд, уровень, rank, grade">
+  <div class="table"><table><thead><tr><th>{t('Ранг', 'Rank')}</th><th class="n">{t('С уровня', 'From level')}</th><th class="n">{t('Уровни монстров', 'Monster levels')}</th></tr></thead><tbody>{ranks.map((r) => <tr><th scope="row"><span class="badge" style={`--c:${r.color}`}>{r.names[lang]}</span></th><td class="n">{r.level}</td><td class="n">{r.monsterMin}–{r.monsterMax}</td></tr>)}</tbody></table></div>
+  <p>{t('Ранг выдаёт проверка в Ассоциации охотников. Войти можно во врата любого ранга, но монстры в них будут уровня врат.', 'The Hunters Association test grants the rank. You may enter a gate of any rank, but its monsters keep the gate level.')} <a href={url(lang, 'gates')}>{t('Все врата по рангам', 'All gates by rank')}</a></p>
+</Wiki>

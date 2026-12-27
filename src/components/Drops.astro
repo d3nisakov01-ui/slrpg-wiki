@@ -1,0 +1,12 @@
+---
+import type { Drop } from '~/lib/data';
+import { percent, pick, range, type Lang } from '~/lib/i18n';
+import Ref from './Ref.astro';
+interface Props { lang: Lang; drops: Drop[] }
+const { lang, drops } = Astro.props; const t = pick(lang);
+const seen = new Map<string, Drop>();
+for (const d of drops) { const k = `${d.item}|${d.name.en}|${d.min}|${d.max}`; const p = seen.get(k); if (!p || (d.chance ?? 0) > (p.chance ?? 0)) seen.set(k, d); }
+const rows = [...seen.values()].sort((a, b) => (b.chance ?? 0) - (a.chance ?? 0));
+const NOTE: Record<string, string> = { looting: t('Добыча (чары) повышает шанс', 'Looting raises the chance'), 'one-of-set': t('выпадает один предмет из набора', 'one item of the set drops') };
+---
+<div class="table"><table><thead><tr><th>{t('Предмет', 'Item')}</th><th class="n">{t('Сколько', 'Amount')}</th><th class="n">{t('Шанс', 'Chance')}</th></tr></thead><tbody>{rows.map((d) => <tr><td><Ref lang={lang} id={d.item && `item/${d.item}`} label={d.name[lang]} />{d.note && NOTE[d.note] && <small>{NOTE[d.note]}</small>}</td><td class="n">{range(lang, d)}</td><td class="n">{d.chance === null ? '—' : percent(lang, d.chance)}</td></tr>)}</tbody></table></div>

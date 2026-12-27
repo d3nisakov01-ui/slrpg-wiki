@@ -1,0 +1,68 @@
+[
+ {
+  "id": "e",
+  "names": {
+   "ru": "Ранг E",
+   "en": "E-Rank"
+  },
+  "level": 1,
+  "color": "#B0B0B0",
+  "monsterMin": 1,
+  "monsterMax": 9
+ },
+ {
+  "id": "d",
+  "names": {
+   "ru": "Ранг D",
+   "en": "D-Rank"
+  },
+  "level": 10,
+  "color": "#6FD06F",
+  "monsterMin": 10,
+  "monsterMax": 24
+ },
+ {
+  "id": "c",
+  "names": {
+   "ru": "Ранг C",
+   "en": "C-Rank"
+  },
+  "level": 25,
+  "color": "#4FC3F7",
+  "monsterMin": 25,
+  "monsterMax": 39
+ },
+ {
+  "id": "b",
+  "names": {
+   "ru": "Ранг B",
+   "en": "B-Rank"
+  },
+  "level": 40,
+  "color": "#B388FF",
+  "monsterMin": 40,
+  "monsterMax": 59
+ },
+ {
+  "id": "a",
+  "names": {
+   "ru": "Ранг A",
+   "en": "A-Rank"
+  },
+  "level": 60,
+  "color": "#FFB74D",
+  "monsterMin": 60,
+  "monsterMax": 79
+ },
+ {
+  "id": "s",
+  "names": {
+   "ru": "Ранг S",
+   "en": "S-Rank"
+  },
+  "level": 80,
+  "color": "#FF5252",
+  "monsterMin": 80,
+  "monsterMax": 99
+ }
+]
