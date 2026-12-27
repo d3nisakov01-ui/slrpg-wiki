@@ -5,8 +5,8 @@
   "siteOrigin": "https://d3nisakov01-ui.github.io",
   "basePath": "/slrpg-wiki",
   "curseForge": "https://www.curseforge.com/minecraft/mc-mods/solo-leveling-rpg",
-  "discordInvite": null,
-  "telegramChannel": null,
-  "telegramBot": null,
+  "discordInvite": "https://discord.gg/TGUCMmJYTz",
+  "telegramChannel": "https://t.me/slrpg_news",
+  "telegramBot": "https://t.me/slrpg_help_bot",
   "youtube": null
 }
