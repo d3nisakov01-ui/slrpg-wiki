@@ -1,4 +1,6 @@
 ---
+import Art from '~/components/Art.astro';
+import { updateArt } from '~/lib/art';
 import Glyph from '~/components/Glyph.astro';
 import Wiki from '~/layouts/Wiki.astro';
 import { relatedOf } from '~/lib/entity';
@@ -8,13 +10,15 @@ import { updates } from '~/lib/updates';
 export const getStaticPaths = () => LANGS.flatMap((lang) => updates.map((u) => ({ params: { lang, id: u.id }, props: { u } })));
 const lang = Astro.params.lang as Lang; const t = pick(lang); const { u } = Astro.props as { u: (typeof updates)[number] }; const x = u.translations[lang];
 const blocks = [['upgradeNotes', t('Перед обновлением', 'Before you update')], ['added', t('Новое', 'Added')], ['changed', t('Изменено', 'Changed')], ['fixed', t('Исправлено', 'Fixed')], ['knownIssues', t('Известные проблемы', 'Known issues')]] as const;
-const shown = blocks.filter(([k]) => x[k].length); const title = u.version ? `${u.version}: ${x.title}` : x.title;
+const picture = updateArt(u.id); const shown = blocks.filter(([k]) => x[k].length); const title = u.version ? `${u.version}: ${x.title}` : x.title;
 // Из разметки разрешён только **жирный**; остальное экранируется.
 const md = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`(.+?)`/g, '<code>$1</code>');
 ---
-<Wiki lang={lang} path={`updates/${u.id}`} title={title} description={x.summary} section="updates" crumbs={[{ path: 'updates', label: t('Обновления', 'Updates') }]} toc={shown.map(([k, l]) => ({ id: k, label: l }))} verified={u.version ?? undefined} sourceOnly={false} category={t('Обновление', 'Update')} related={relatedOf(lang, u.relatedWikiIds)} image={u.cover ?? undefined}>
+<Wiki lang={lang} path={`updates/${u.id}`} title={title} description={x.summary} section="updates" crumbs={[{ path: 'updates', label: t('Обновления', 'Updates') }]} toc={shown.map(([k, l]) => ({ id: k, label: l }))} verified={u.version ?? undefined} sourceOnly={false} category={t('Обновление', 'Update')} related={relatedOf(lang, u.relatedWikiIds)} image={u.cover ?? `covers/${u.id}.jpg`}>
   <p class="lead" data-release={u.id} data-hash={releaseHash(u)}>{x.summary}</p>
+  {picture && <Art class="wide-art" src={picture} alt={t('Отряд охотников на развилке двух дорог, светлой и тёмной', 'A party of hunters where a bright road and a dark road part')} widths={[480, 800, 1200, 1600]} sizes="(max-width: 959px) 94vw, 740px" first />}
   <dl class="facts"><div><dt>{t('Дата', 'Date')}</dt><dd><time datetime={u.publishedAt!}>{date(lang, u.publishedAt!)}</time></dd></div><div><dt>Minecraft</dt><dd>{u.minecraft}</dd></div><div><dt>{u.loader}</dt><dd>{u.loaderVersion ? t(`${u.loaderVersion} или новее`, `${u.loaderVersion} or newer`) : '—'}</dd></div></dl>
   {u.curseForgeFileUrl && <p class="actions"><a class="btn" href={u.curseForgeFileUrl} rel="noopener">{t('Файл на CurseForge', 'File on CurseForge')}<Glyph name="out" /></a></p>}
+  {!u.curseForgeFileUrl && (u.type === 'release' || u.type === 'hotfix') && <p class="note">{t('Файла этой версии на CurseForge пока нет. Ссылка появится здесь после публикации.', 'The file of this version is not on CurseForge yet. The link will appear here once it is published.')}</p>}
   {shown.map(([k, l]) => <section><h2 id={k}>{l}</h2><ul>{x[k].map((s) => <li set:html={md(s)} />)}</ul></section>)}
 </Wiki>

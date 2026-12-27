@@ -1,8 +1,10 @@
 ---
+import Art from '~/components/Art.astro';
+import { lostArt } from '~/lib/art';
 import Base from '~/layouts/Base.astro';
 import SearchBox from '~/components/SearchBox.astro';
 import { url } from '~/lib/site';
 ---
 <Base lang="en" path="404" title="Page not found" description="This page does not exist." compact noindex>
-  <main id="main" class="wiki no-toc" style="display:block" tabindex="-1"><article class="article" data-404><h1>Page not found</h1><p>This page does not exist. Check the address or use the search.</p><SearchBox lang="en" id="nf-search" /><p><a href={url('en', 'wiki')}>All sections</a></p><hr /><div lang="ru"><h2>Страница не найдена</h2><p>Такой страницы нет. Проверьте адрес или откройте список разделов.</p><p><a href={url('ru', 'wiki')}>Все разделы вики</a></p></div></article></main>
+  <main id="main" class="wiki no-toc" style="display:block" tabindex="-1"><article class="article" data-404><Art class="wide-art" src={lostArt} widths={[480, 800, 1200]} sizes="(max-width: 959px) 94vw, 740px" first /><h1>Page not found</h1><p>This page does not exist. Check the address or use the search.</p><SearchBox lang="en" id="nf-search" /><p><a href={url('en', 'wiki')}>All sections</a></p><hr /><div lang="ru"><h2>Страница не найдена</h2><p>Такой страницы нет. Проверьте адрес или откройте список разделов.</p><p><a href={url('ru', 'wiki')}>Все разделы вики</a></p></div></article></main>
 </Base>

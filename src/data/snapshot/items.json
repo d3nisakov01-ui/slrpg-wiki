@@ -3579,6 +3579,17 @@
   "sourceNotes": [],
   "sources": [
    {
+    "type": "gate",
+    "ref": "rank_s",
+    "name": {
+     "ru": "Награда за зачистку врат ранга S",
+     "en": "Gate clear reward, rank S"
+    },
+    "chance": 0.12,
+    "min": 1,
+    "max": 1
+   },
+   {
     "type": "box",
     "ref": "loot_box_mythic",
     "name": {
@@ -3893,7 +3904,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 900,
+    "price": 1350,
     "minRank": "c"
    },
    {
@@ -4295,7 +4306,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 60000,
+    "price": 90000,
     "minRank": "s"
    },
    {
@@ -17720,7 +17731,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 500
+    "price": 750
    }
   ]
  },
@@ -23859,7 +23870,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 500
+    "price": 750
    },
    {
     "type": "box",
@@ -24011,7 +24022,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 400
+    "price": 600
    },
    {
     "type": "box",
@@ -24335,6 +24346,72 @@
   "usedIn": [],
   "sourceNotes": [],
   "sources": [
+   {
+    "type": "gate",
+    "ref": "rank_a",
+    "name": {
+     "ru": "Награда за зачистку врат ранга A",
+     "en": "Gate clear reward, rank A"
+    },
+    "chance": 1,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "type": "gate",
+    "ref": "rank_b",
+    "name": {
+     "ru": "Награда за зачистку врат ранга B",
+     "en": "Gate clear reward, rank B"
+    },
+    "chance": 1,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "type": "gate",
+    "ref": "rank_c",
+    "name": {
+     "ru": "Награда за зачистку врат ранга C",
+     "en": "Gate clear reward, rank C"
+    },
+    "chance": 1,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "gate",
+    "ref": "rank_s",
+    "name": {
+     "ru": "Награда за зачистку врат ранга S",
+     "en": "Gate clear reward, rank S"
+    },
+    "chance": 1,
+    "min": 2,
+    "max": 4
+   },
+   {
+    "type": "gate",
+    "ref": "rank_d",
+    "name": {
+     "ru": "Награда за зачистку врат ранга D",
+     "en": "Gate clear reward, rank D"
+    },
+    "chance": 0.5,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "gate",
+    "ref": "rank_e",
+    "name": {
+     "ru": "Награда за зачистку врат ранга E",
+     "en": "Gate clear reward, rank E"
+    },
+    "chance": 0.25,
+    "min": 1,
+    "max": 1
+   },
    {
     "type": "box",
     "ref": "loot_box_legendary",
@@ -28591,7 +28668,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 1500,
+    "price": 2250,
     "minRank": "d"
    }
   ]
@@ -28880,7 +28957,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 6500,
+    "price": 9750,
     "minRank": "a",
     "rank": "a"
    },
@@ -28894,7 +28971,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 3600,
+    "price": 5400,
     "minRank": "b",
     "rank": "b"
    },
@@ -28908,7 +28985,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 1600,
+    "price": 2400,
     "minRank": "c",
     "rank": "c"
    },
@@ -28922,7 +28999,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 525,
+    "price": 790,
     "minRank": "d",
     "rank": "d"
    },
@@ -28936,7 +29013,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 180,
+    "price": 270,
     "rank": "e"
    },
    {
@@ -29046,7 +29123,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 800
+    "price": 1200
    }
   ]
  },
@@ -29297,6 +29374,50 @@
   ],
   "sourceNotes": [],
   "sources": [
+   {
+    "type": "gate",
+    "ref": "rank_b",
+    "name": {
+     "ru": "Награда за зачистку врат ранга B",
+     "en": "Gate clear reward, rank B"
+    },
+    "chance": 1,
+    "min": 4,
+    "max": 7
+   },
+   {
+    "type": "gate",
+    "ref": "rank_c",
+    "name": {
+     "ru": "Награда за зачистку врат ранга C",
+     "en": "Gate clear reward, rank C"
+    },
+    "chance": 1,
+    "min": 3,
+    "max": 6
+   },
+   {
+    "type": "gate",
+    "ref": "rank_d",
+    "name": {
+     "ru": "Награда за зачистку врат ранга D",
+     "en": "Gate clear reward, rank D"
+    },
+    "chance": 1,
+    "min": 3,
+    "max": 5
+   },
+   {
+    "type": "gate",
+    "ref": "rank_e",
+    "name": {
+     "ru": "Награда за зачистку врат ранга E",
+     "en": "Gate clear reward, rank E"
+    },
+    "chance": 1,
+    "min": 2,
+    "max": 4
+   },
    {
     "type": "box",
     "ref": "loot_box_common",
@@ -31686,7 +31807,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 2500,
+    "price": 3750,
     "minRank": "b"
    },
    {
@@ -31782,7 +31903,7 @@
     "chance": null,
     "min": 2,
     "max": 2,
-    "price": 250,
+    "price": 380,
     "minRank": "d"
    },
    {
@@ -32077,7 +32198,7 @@
     "chance": null,
     "min": 2,
     "max": 2,
-    "price": 250,
+    "price": 380,
     "minRank": "d"
    },
    {
@@ -32401,7 +32522,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 24000,
+    "price": 36000,
     "minRank": "a"
    },
    {
@@ -32553,7 +32674,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 6000,
+    "price": 9000,
     "minRank": "c"
    },
    {
@@ -32740,7 +32861,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 400
+    "price": 600
    },
    {
     "type": "chest",
@@ -33340,7 +33461,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 24000,
+    "price": 36000,
     "minRank": "a"
    },
    {
@@ -33536,7 +33657,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 6000,
+    "price": 9000,
     "minRank": "c"
    }
   ]
@@ -33676,7 +33797,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 400
+    "price": 600
    },
    {
     "type": "chest",
@@ -33829,7 +33950,7 @@
     "chance": null,
     "min": 3,
     "max": 3,
-    "price": 60
+    "price": 90
    },
    {
     "type": "shop",
@@ -33841,7 +33962,7 @@
     "chance": null,
     "min": 8,
     "max": 8,
-    "price": 150,
+    "price": 230,
     "minRank": "d"
    },
    {
@@ -34801,7 +34922,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 24000,
+    "price": 36000,
     "minRank": "a"
    }
   ]
@@ -34905,7 +35026,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 6000,
+    "price": 9000,
     "minRank": "c"
    }
   ]
@@ -35008,7 +35129,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 400
+    "price": 600
    }
   ]
  },
@@ -35132,28 +35253,6 @@
   ],
   "sources": [
    {
-    "type": "gate",
-    "ref": "rank_a",
-    "name": {
-     "ru": "Награда за зачистку врат ранга A",
-     "en": "Gate clear reward, rank A"
-    },
-    "chance": 0.2,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "gate",
-    "ref": "rank_s",
-    "name": {
-     "ru": "Награда за зачистку врат ранга S",
-     "en": "Gate clear reward, rank S"
-    },
-    "chance": 0.2,
-    "min": 1,
-    "max": 1
-   },
-   {
     "type": "shop",
     "ref": "dagger_a",
     "name": {
@@ -35163,7 +35262,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 24000,
+    "price": 36000,
     "minRank": "a"
    },
    {
@@ -35358,28 +35457,6 @@
   ],
   "sources": [
    {
-    "type": "gate",
-    "ref": "rank_b",
-    "name": {
-     "ru": "Награда за зачистку врат ранга B",
-     "en": "Gate clear reward, rank B"
-    },
-    "chance": 0.2,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "gate",
-    "ref": "rank_c",
-    "name": {
-     "ru": "Награда за зачистку врат ранга C",
-     "en": "Gate clear reward, rank C"
-    },
-    "chance": 0.2,
-    "min": 1,
-    "max": 1
-   },
-   {
     "type": "shop",
     "ref": "dagger_c",
     "name": {
@@ -35389,7 +35466,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 6000,
+    "price": 9000,
     "minRank": "c"
    },
    {
@@ -35563,28 +35640,6 @@
   ],
   "sources": [
    {
-    "type": "gate",
-    "ref": "rank_d",
-    "name": {
-     "ru": "Награда за зачистку врат ранга D",
-     "en": "Gate clear reward, rank D"
-    },
-    "chance": 0.2,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "gate",
-    "ref": "rank_e",
-    "name": {
-     "ru": "Награда за зачистку врат ранга E",
-     "en": "Gate clear reward, rank E"
-    },
-    "chance": 0.2,
-    "min": 1,
-    "max": 1
-   },
-   {
     "type": "shop",
     "ref": "dagger_e",
     "name": {
@@ -35594,7 +35649,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 300
+    "price": 450
    },
    {
     "type": "chest",
@@ -35833,7 +35888,7 @@
     "chance": null,
     "min": 4,
     "max": 4,
-    "price": 80
+    "price": 120
    },
    {
     "type": "box",
@@ -37973,6 +38028,28 @@
    },
    {
     "type": "quest",
+    "ref": "craftsman",
+    "name": {
+     "ru": "Мастер на все руки",
+     "en": "Jack of All Trades"
+    },
+    "chance": 1,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "quest",
+    "ref": "double_dungeon",
+    "name": {
+     "ru": "Двойное подземелье",
+     "en": "The Double Dungeon"
+    },
+    "chance": 1,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "quest",
     "ref": "dungeon_lords",
     "name": {
      "ru": "Повелители подземелий",
@@ -37999,6 +38076,17 @@
     "name": {
      "ru": "Фермер",
      "en": "Farmer"
+    },
+    "chance": 1,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "quest",
+    "ref": "fisherman",
+    "name": {
+     "ru": "Рыболов",
+     "en": "Fisherman"
     },
     "chance": 1,
     "min": 1,
@@ -38043,6 +38131,17 @@
     "name": {
      "ru": "Путь охотника",
      "en": "The Hunter's Path"
+    },
+    "chance": 1,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "quest",
+    "ref": "hunting_contracts",
+    "name": {
+     "ru": "Охотничьи контракты",
+     "en": "Hunting Contracts"
     },
     "chance": 1,
     "min": 1,
@@ -38240,17 +38339,6 @@
    },
    {
     "type": "quest",
-    "ref": "builder",
-    "name": {
-     "ru": "Строитель",
-     "en": "Builder"
-    },
-    "chance": 1,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "quest",
     "ref": "campaign_12",
     "name": {
      "ru": "Ради одной кровати",
@@ -38394,17 +38482,6 @@
    },
    {
     "type": "quest",
-    "ref": "farmer",
-    "name": {
-     "ru": "Фермер",
-     "en": "Farmer"
-    },
-    "chance": 1,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "quest",
     "ref": "fisherman",
     "name": {
      "ru": "Рыболов",
@@ -38420,17 +38497,6 @@
     "name": {
      "ru": "Охотник за вратами",
      "en": "Gate Hunter"
-    },
-    "chance": 1,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "quest",
-    "ref": "gate_mining",
-    "name": {
-     "ru": "Добыча во вратах",
-     "en": "Gate Mining"
     },
     "chance": 1,
     "min": 1,
@@ -38460,10 +38526,10 @@
    },
    {
     "type": "quest",
-    "ref": "hunting_contracts",
+    "ref": "miner",
     "name": {
-     "ru": "Охотничьи контракты",
-     "en": "Hunting Contracts"
+     "ru": "Шахтёр",
+     "en": "Miner"
     },
     "chance": 1,
     "min": 1,
@@ -38482,54 +38548,10 @@
    },
    {
     "type": "quest",
-    "ref": "slayer",
-    "name": {
-     "ru": "Истребитель",
-     "en": "Slayer"
-    },
-    "chance": 1,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "quest",
     "ref": "story_monarchs",
     "name": {
      "ru": "Война Монархов",
      "en": "War of the Monarchs"
-    },
-    "chance": 1,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "quest",
-    "ref": "survival",
-    "name": {
-     "ru": "Выживание",
-     "en": "Survival"
-    },
-    "chance": 1,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "quest",
-    "ref": "system_inventory",
-    "name": {
-     "ru": "Инвентарь Системы",
-     "en": "System Inventory"
-    },
-    "chance": 1,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "quest",
-    "ref": "weakest",
-    "name": {
-     "ru": "Слабейший охотник",
-     "en": "The Weakest Hunter"
     },
     "chance": 1,
     "min": 1,
@@ -38562,17 +38584,6 @@
   "sources": [
    {
     "type": "quest",
-    "ref": "blacksmith",
-    "name": {
-     "ru": "Кузнец",
-     "en": "Blacksmith"
-    },
-    "chance": 1,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "quest",
     "ref": "campaign_20",
     "name": {
      "ru": "Последний проспект",
@@ -38588,39 +38599,6 @@
     "name": {
      "ru": "Никто не узнает",
      "en": "Nobody will know"
-    },
-    "chance": 1,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "quest",
-    "ref": "craftsman",
-    "name": {
-     "ru": "Мастер на все руки",
-     "en": "Jack of All Trades"
-    },
-    "chance": 1,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "quest",
-    "ref": "fisherman",
-    "name": {
-     "ru": "Рыболов",
-     "en": "Fisherman"
-    },
-    "chance": 1,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "quest",
-    "ref": "miner",
-    "name": {
-     "ru": "Шахтёр",
-     "en": "Miner"
     },
     "chance": 1,
     "min": 1,
@@ -39950,7 +39928,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 24000,
+    "price": 36000,
     "minRank": "a"
    },
    {
@@ -40113,7 +40091,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 6000,
+    "price": 9000,
     "minRank": "c"
    },
    {
@@ -40308,7 +40286,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 400
+    "price": 600
    },
    {
     "type": "chest",
@@ -40479,6 +40457,50 @@
   ],
   "sourceNotes": [],
   "sources": [
+   {
+    "type": "gate",
+    "ref": "rank_a",
+    "name": {
+     "ru": "Награда за зачистку врат ранга A",
+     "en": "Gate clear reward, rank A"
+    },
+    "chance": 1,
+    "min": 1,
+    "max": 2
+   },
+   {
+    "type": "gate",
+    "ref": "rank_s",
+    "name": {
+     "ru": "Награда за зачистку врат ранга S",
+     "en": "Gate clear reward, rank S"
+    },
+    "chance": 1,
+    "min": 1,
+    "max": 3
+   },
+   {
+    "type": "gate",
+    "ref": "rank_b",
+    "name": {
+     "ru": "Награда за зачистку врат ранга B",
+     "en": "Gate clear reward, rank B"
+    },
+    "chance": 0.6,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "gate",
+    "ref": "rank_c",
+    "name": {
+     "ru": "Награда за зачистку врат ранга C",
+     "en": "Gate clear reward, rank C"
+    },
+    "chance": 0.35,
+    "min": 1,
+    "max": 1
+   },
    {
     "type": "box",
     "ref": "loot_box_uncommon",
@@ -42071,7 +42093,7 @@
     "chance": null,
     "min": 3,
     "max": 3,
-    "price": 60
+    "price": 90
    },
    {
     "type": "shop",
@@ -42083,7 +42105,7 @@
     "chance": null,
     "min": 8,
     "max": 8,
-    "price": 150,
+    "price": 230,
     "minRank": "d"
    },
    {
@@ -42446,7 +42468,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 350
+    "price": 530
    },
    {
     "type": "box",
@@ -42523,7 +42545,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 5000,
+    "price": 7500,
     "minRank": "c"
    }
   ]
@@ -42594,7 +42616,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 5000,
+    "price": 7500,
     "minRank": "c"
    },
    {
@@ -42793,7 +42815,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 5000,
+    "price": 7500,
     "minRank": "c"
    }
   ]
@@ -42860,7 +42882,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 5000,
+    "price": 7500,
     "minRank": "c"
    },
    {
@@ -47848,7 +47870,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 90000,
+    "price": 135000,
     "minRank": "s"
    },
    {
@@ -47986,7 +48008,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 6000,
+    "price": 9000,
     "minRank": "c"
    }
   ]
@@ -48974,7 +48996,7 @@
     "chance": null,
     "min": 2,
     "max": 2,
-    "price": 200
+    "price": 300
    },
    {
     "type": "box",
@@ -49106,7 +49128,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 2400,
+    "price": 3600,
     "minRank": "d"
    },
    {
@@ -54702,6 +54724,28 @@
   "sourceNotes": [],
   "sources": [
    {
+    "type": "gate",
+    "ref": "rank_s",
+    "name": {
+     "ru": "Награда за зачистку врат ранга S",
+     "en": "Gate clear reward, rank S"
+    },
+    "chance": 0.7,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "gate",
+    "ref": "rank_a",
+    "name": {
+     "ru": "Награда за зачистку врат ранга A",
+     "en": "Gate clear reward, rank A"
+    },
+    "chance": 0.35,
+    "min": 1,
+    "max": 1
+   },
+   {
     "type": "box",
     "ref": "loot_box_epic",
     "name": {
@@ -55484,7 +55528,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 3000,
+    "price": 4500,
     "minRank": "d"
    }
   ]
@@ -55739,7 +55783,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 12000,
+    "price": 18000,
     "minRank": "b"
    },
    {
@@ -57524,7 +57568,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 24000,
+    "price": 36000,
     "minRank": "a"
    },
    {
@@ -57683,7 +57727,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 6000,
+    "price": 9000,
     "minRank": "c"
    },
    {
@@ -57867,7 +57911,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 400
+    "price": 600
    },
    {
     "type": "chest",
@@ -58844,7 +58888,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 300
+    "price": 450
    },
    {
     "type": "box",
@@ -59180,7 +59224,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 2000,
+    "price": 3000,
     "minRank": "c"
    },
    {
@@ -59451,7 +59495,7 @@
     "chance": null,
     "min": 1,
     "max": 1,
-    "price": 8000,
+    "price": 12000,
     "minRank": "a"
    },
    {

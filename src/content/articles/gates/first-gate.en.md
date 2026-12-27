@@ -2,7 +2,7 @@
 title: 'Your first gate'
 description: 'How to find a gate you can handle, clear it and use the loot.'
 order: 1
-verified: '0.89.0'
+verified: '0.95.0'
 sourceOnly: true
 related: ['gate/kasaka_lair', 'monster/kasaka', 'item/kasaka_fang', 'guide/gates', 'page/bestiary/reading-attacks']
 synonyms: ['первые врата', 'first dungeon', 'первое подземелье']
@@ -13,6 +13,7 @@ synonyms: ['первые врата', 'first dungeon', 'первое подзе�
 - Turn on combat mode with <kbd>R</kbd> and put skills into the quick slots.
 - Take [healing potions](../items/healing-potion) and food.
 - Put a [Gate Gauge](../items/gate-gauge) into a device slot. Without it you see a question mark instead of the rank.
+- An archer needs arrows: the System Shop always has them, 16 for 25 gold.
 
 ## Find a gate
 
@@ -20,17 +21,22 @@ Gates open near hunters on their own. A [Gate Locator](../items/gate-locator) re
 
 Rank E gates suit a beginner: [Goblin Burrows](goblin-warren), [Flooded Crypt](flooded-crypt) or [Kobold Mine](kobold-mine).
 
+From level 5 on gates may have [special conditions](../guide/conditions), such as darkness or no healing. With a gauge you see them before you enter.
+
 ## Clear the rooms
 
-1. Go from room to room. Every attack draws a danger area on the floor first: step out of it or roll with <kbd>Z</kbd>.
+1. Go from room to room. Every attack draws a danger area on the floor first: step out of it or dodge with <kbd>C</kbd>.
 2. Look into side rooms, which can hold gate ore. No other blocks inside can be broken.
-3. Watch the time. A regular rank E gate gives you 30 minutes.
+3. Look at the walls. Odd masonry, a lever or growth over a doorway leads to a [hidden treasury](hidden-treasuries).
+4. Watch the time. A regular rank E gate gives you 30 minutes.
 
 If you die, you are thrown out of the gate and lose some XP. Your level never goes down.
 
 ## Beat the boss
 
-The boss waits in the last hall. After the win the gate closes, an exit appears and you get the clear reward.
+The boss waits in the last hall. After the win the gate closes, an exit appears and you get XP, gold and materials. A rank E gate also gives a weapon or armor piece of your level with a 60% chance, and higher ranks do so more often.
+
+If monsters are left after the boss dies, wait a little: they start to glow and come to you.
 
 ## Use the loot
 

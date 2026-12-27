@@ -1,19 +1,19 @@
 [
  {
+  "id": "camera",
+  "names": {
+   "ru": "Камера из-за плеча вкл / выкл",
+   "en": "Over-the-shoulder camera on / off"
+  },
+  "key": "F6"
+ },
+ {
   "id": "combat_mode",
   "names": {
    "ru": "Боевой режим",
    "en": "Combat mode"
   },
   "key": "R"
- },
- {
-  "id": "dodge",
-  "names": {
-   "ru": "Уклонение; удерживать - кувырок (режим боя, тратит выносливость)",
-   "en": "Dodge; hold to roll (combat mode, costs stamina)"
-  },
-  "key": "Z"
  },
  {
   "id": "extract",
@@ -42,8 +42,8 @@
  {
   "id": "roll",
   "names": {
-   "ru": "Боевой кувырок (режим боя, тратит выносливость)",
-   "en": "Combat roll (combat mode, costs stamina)"
+   "ru": "Уклонение (боевой режим, 50 энергии)",
+   "en": "Dodge (combat mode, 50 energy)"
   },
   "key": "C"
  },
@@ -62,6 +62,14 @@
    "en": "Shadow army"
   },
   "key": "U"
+ },
+ {
+  "id": "shoulder",
+  "names": {
+   "ru": "Камера: другое плечо",
+   "en": "Camera: other shoulder"
+  },
+  "key": "Z"
  },
  {
   "id": "skill_1",

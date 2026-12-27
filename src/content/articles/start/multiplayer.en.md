@@ -2,7 +2,7 @@
 title: 'Single player, LAN and server'
 description: 'How to play alone, with friends on a local network and on a dedicated server.'
 order: 3
-verified: '0.89.0'
+verified: '0.95.0'
 sourceOnly: true
 related: ['page/start/install', 'page/help/server-settings', 'page/help/faq']
 synonyms: ['сервер', 'lan', 'сетевая игра', 'server', 'multiplayer']
@@ -29,7 +29,11 @@ The mod adds models and screens, so players without it cannot join.
 
 ## How rewards are shared
 
-Everyone inside the same gate shares XP and gold for kills equally. Loot is shared by contribution: damage dealt, damage taken, healing and support. Healing and shields treat members of your guild as allies, so join one before you go.
+Everyone inside the same gate shares XP and gold for kills equally. Loot is shared by contribution: damage dealt, damage taken, healing and support. Healing and shields treat members of your guild as allies, so join one before you go. You can create a guild and invite others from level 1.
+
+## Playing the campaign together
+
+The invitation list shows every player on the server, no guild needed. You can invite a newcomer who has not answered the call yet to the first act, and also a hunter who has already finished it. If you closed the party window, press Join in chat again.
 
 ## Not tested yet
 

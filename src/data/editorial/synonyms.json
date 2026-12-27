@@ -28,5 +28,8 @@
   "profession/necromancer": ["тени", "армия теней", "монарх теней", "shadows", "shadow army"],
   "guide/army_guilds": ["гильдия", "гильдии", "тени", "guild", "shadow"],
   "guide/storage": ["инвентарь системы", "склад", "storage", "system inventory"],
-  "guide/economy": ["золото", "деньги", "магазин", "gold", "money", "shop"]
+  "guide/economy": ["золото", "деньги", "магазин", "gold", "money", "shop"],
+  "guide/cities": ["город", "города", "кузнец", "ремонт", "починка", "доска заданий", "нападение на город", "city", "smith", "repair", "city board"],
+  "guide/conditions": ["условия врат", "модификаторы", "темнота", "жадность", "гонка", "modifiers", "affixes", "greed", "darkness"],
+  "guide/training": ["тренировка", "манекен", "полигон", "наставник", "dummy", "training", "practice"]
 }

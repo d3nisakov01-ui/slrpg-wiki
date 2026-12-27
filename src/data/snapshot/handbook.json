@@ -189,6 +189,85 @@
   ]
  },
  {
+  "id": "cities",
+  "names": {
+   "ru": "Живые города",
+   "en": "Living Cities"
+  },
+  "blocks": [
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Города охотников",
+     "en": "Hunter cities"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "В открытом мире далеко друг от друга стоят города за стенами. Когда охотник входит в город, из домов выходят люди: горожане, стража и охотники. Ночью большинство горожан сидит дома. С ними можно поговорить правой кнопкой мыши: некоторые знают полезное.",
+     "en": "Walled cities stand in the open world, far apart. When a hunter walks in, people come out of the houses: townspeople, guards and hunters. By night most townspeople stay at home. Talk to them (right-click): some know useful things."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Кто там работает",
+     "en": "Who works there"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Торговец (у рынка) продаёт и покупает, как на аванпосте. Кузнец (у кузницы) чинит надетое и лежащее в инвентаре снаряжение за золото, по одному предмету или всё сразу, без ремнаборов. Управляющий (у ратуши) и доска рядом с ним выдают городские задания. Наставник (у поста стражи) открывает тренировочный зал.",
+     "en": "Trader (beside the market) sells and buys as in the outpost. Smith (beside the smithy) repairs worn or carried gear for gold, one piece or everything at once, without kits. Steward (beside the town hall) and the task board there give out city tasks. Mentor (beside the guard post) opens the training hall."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Городские задания",
+     "en": "City tasks"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждый город предлагает три задания в день, у каждого города они свои. Всего охотник берёт не больше трёх в день. За наградой вернитесь к доске или управляющему в тот же день либо заберите её в окне заданий.",
+     "en": "Every city offers three tasks a day, each city its own. A hunter may take three a day altogether. Come back to any board or steward that offers the task on the same day for the reward, or claim it in the quest window."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Нападения",
+     "en": "Attacks"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Иногда ночью на улицы приходят монстры: в одном городе не чаще раза в три дня и только при охотниках от 10 уровня. За полминуты об этом предупреждает колокол. Отбейте три волны и получите опыт и золото; с последней приходит вожак. Последние монстры светятся. В городе ничего не ломается, а тот, кто ушёл, ничего не теряет.",
+     "en": "Some nights monsters come into the streets, at most once in three days in one city and only for hunters of level 10 and up. A bell warns you half a minute before. Beat three waves to earn experience and gold; the last one has a leader. The last monsters glow. Nothing in the city is broken, and whoever leaves loses nothing."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Статус",
+     "en": "Standing"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Города помнят, кто им помогает. Выполненное городское задание даёт 1 очко, отбитое нападение 2. Всего шесть статусов, новые открываются на 5, 15, 35, 70 и 120 очках: за городские задания платят больше золота (до +75 %), кузнец берёт меньше (до -25 %), и один раз вы получаете подарок. Свой статус видно на доске заданий.",
+     "en": "All cities remember who helps them. A finished city task gives 1 point, a repelled attack 2. Six standings follow each other, at 5, 15, 35, 70 and 120 points: each pays more gold for city tasks (up to +75 %), makes the smith cheaper (up to -25 %) and brings a gift once. The task board shows yours."
+    }
+   }
+  ]
+ },
+ {
   "id": "combat",
   "names": {
    "ru": "Бой и навыки",
@@ -218,6 +297,62 @@
     "text": {
      "ru": "R переключает боевой режим. Навыки применяются только когда он включён: вокруг панели навыков красная рамка «БОЙ». В боевом режиме клавиши навыков (по умолчанию 1-0) применяют десять быстрых слотов активного набора и больше ничего не делают - предмет в руке не меняется, окна других модов на тех же клавишах не открываются. Выключите режим - клавиши работают как обычно. Колесо (левый Alt) показывает те же десять слотов.",
      "en": "Press R to switch combat mode. Skills can be cast only while it is on: a red COMBAT frame surrounds the skill bar. In combat mode the skill keys (1-0 by default) cast the ten quick slots of the active set and do nothing else - the held item stays and other mods' windows on the same keys do not open. Turn it off and the keys work as usual. The wheel (Left Alt) shows the same ten slots."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Серия из четырёх ударов",
+     "en": "A series of four"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждое оружие бьёт серией из четырёх ударов, четвёртый сильный. Нажмите для одного удара или удерживайте кнопку атаки, и серия пойдёт сама: заряжать больше ничего не нужно. Ещё мгновение после удара серию можно продолжить. Четыре метки под прицелом показывают, какой удар следующий.",
+     "en": "Every weapon strikes a series of four blows; the fourth is strong. Click for one blow, or hold the attack key and the series goes on by itself: nothing is charged any more. For a moment after a blow the series can be continued. Under the crosshair four marks show which blow comes."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Суперудар",
+     "en": "Super attack"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждый удар, попавший по врагу, даёт одно очко комбо, промах не даёт ничего. С 12 очками кольцо загорается: продолжайте атаковать, и после четвёртого удара суперудар вашего оружия последует сам. Очки пропадают через 5 секунд без попаданий и при смене оружия. Лучнику нужны для него три стрелы.",
+     "en": "Every blow that hits an enemy gives one combo point, a miss gives none. With 12 points the ring lights up: keep attacking and after the fourth blow the super attack of your weapon follows by itself. Points are lost after 5 seconds without a hit and when you change the weapon. An Archer needs three arrows for it."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Энергия",
+     "en": "Energy"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "У вас 100 энергии. Уклонение стоит 50, остановленный блоком удар тоже 50; если энергии меньше, ни то ни другое не защитит. После обычного уклонения и блока энергия 2 секунды восстанавливается вдвое медленнее, после идеального уклонения не замедляется. Уклонение прерывает любую атаку.",
+     "en": "You have 100 energy. A dodge costs 50 and a stopped blow costs 50; with less neither protects you. After a plain dodge or a block energy comes back at half speed for 2 seconds; after a perfect dodge it does not slow down. A dodge breaks off any attack."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Камера из-за плеча",
+     "en": "Over-the-shoulder camera"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "F6 включает и выключает её, Z меняет плечо. Прицел краснеет над врагом, до которого вы достаёте. Расстояние и плавность — в настройках мода.",
+     "en": "F6 turns it on and off, Z changes the shoulder. The crosshair turns red over an enemy you can reach. Distance and smoothness are in the settings of the mod."
     }
    },
    {
@@ -330,6 +465,113 @@
     "text": {
      "ru": "Каждые 2 секунды восстанавливается 1% максимального здоровья + 0.02 за очко живучести, вне боя вдвое быстрее; яд и иссушение останавливают это. Еда больше не единственный источник здоровья.",
      "en": "You regenerate 1% of max health + 0.02 per Vitality point every 2 seconds, twice as fast out of combat; poison and wither stop it. Food is no longer the only source of health."
+    }
+   }
+  ]
+ },
+ {
+  "id": "conditions",
+  "names": {
+   "ru": "Особые условия врат",
+   "en": "Special Gate Conditions"
+  },
+  "blocks": [
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Особые условия",
+     "en": "Special conditions"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "У многих врат есть одно или два особых условия. С измерителем они видны до входа, а внутри их видят все. Чем труднее условие, тем больше награда. Их нет у рейдов, испытаний, врат по контракту и врат охотников ниже 5 уровня.",
+     "en": "Many gates have one or two special conditions. Whoever wears a gauge reads them before entering, everybody reads them on the way in. A harder condition raises the reward. Raids, trials, contract gates and the gates of hunters below level 5 have none."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Что они делают",
+     "en": "What they do"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Темнота: Видно только на несколько шагов вперёд.",
+     "en": "Darkness: You see only a few steps ahead."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Взрывная смерть: Убитый монстр через мгновение взрывается: выйдите из красного круга.",
+     "en": "Volatile: Fallen monsters explode a moment later: step out of the red circle."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Жадность: Двойная добыча и двойное золото за зачистку, но лечение не действует.",
+     "en": "Greed: Twice the drops and gold for the clear, but nothing heals you."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Бешенство: Монстры быстрее и бьют сильнее, но здоровья у них меньше.",
+     "en": "Frenzy: Monsters are faster and hit harder, but have less health."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каменная кожа: У монстров намного больше здоровья.",
+     "en": "Stone Skin: Monsters have much more health."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Прилив маны: Мана восстанавливается вдвое быстрее, монстры бьют чуть сильнее.",
+     "en": "Mana Tide: Mana returns twice as fast; monsters hit a little harder."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Жажда крови: Монстр лечится каждым ударом, который вас ранил.",
+     "en": "Bloodthirst: A monster heals with every blow that hurts you."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Хрупкость: И охотники, и монстры получают больше урона.",
+     "en": "Glass: Hunters and monsters take more damage."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Месть: Когда монстр падает, соседние на 5 секунд приходят в ярость.",
+     "en": "Vengeance: When a monster falls, those near it go into a rage for 5 seconds."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Гонка: Закройте врата, пока идёт время, и награда вырастет в полтора раза.",
+     "en": "Race: Clear the gate before the time runs out and the reward is half as big again."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Лёгкость: Вы высоко прыгаете и мягко приземляетесь.",
+     "en": "Low Gravity: You jump high and land softly."
     }
    }
   ]
@@ -1705,6 +1947,20 @@
    {
     "type": "heading",
     "text": {
+     "ru": "Особые условия",
+     "en": "Special conditions"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "С 5 уровня почти у всех врат есть одно или два особых условия: темнота, взрывы монстров после смерти, двойная добыча без лечения и другие. За трудные условия больше награда. С Измерителем врат их видно на вкладке «Врата», без него о них скажут окно у входа и список у левого края экрана. Условия кончаются, когда падает босс. В рейдах и испытаниях их нет.",
+     "en": "From level 5 most gates have one or two special conditions: darkness, monsters that explode after death, twice the loot without healing and others. Harder conditions pay more for the clear. With a Gate Gauge you see them in the Gates tab; without one the window at the entrance and the list at the left edge of the screen tell you. They end when the boss falls. Raids and trials have none."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
      "ru": "Прорыв подземелья",
      "en": "Dungeon break"
     }
@@ -1868,6 +2124,20 @@
     "text": {
      "ru": "Белый храм, открываемый Ключом испытания. Пройдите его быстро и без смертей ради лучшей оценки, затем выберите профессию.",
      "en": "A white temple opened by a Trial Key. Clear it fast and without deaths for a better grade, then choose a profession."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Тайные сокровищницы",
+     "en": "Hidden treasuries"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "В некоторых вратах спрятан тайный проход. Ищите странную кладку, рычаг, чужой камень или заросли над проёмом и коснитесь их. За проходом хранитель стережёт сокровищницу, она откроется только после его гибели. Для зачистки врат тайник не нужен.",
+     "en": "Some gates hide a secret passage. Look for odd masonry, a lever, a stone that does not belong, or growth hanging over a doorway, and touch it. Behind it a keeper guards a treasury that opens only after its death. The secret is not needed to clear the gate."
     }
    }
   ]
@@ -2082,15 +2352,15 @@
    {
     "type": "text",
     "text": {
-     "ru": "Тонкий подвижный контур: монстр ещё целится. Короткий звук и яркая сплошная кромка: область зафиксирована, больше она не следует за вами и не растёт. Удар придёт через мгновение.",
-     "en": "A thin moving outline means the monster still aims. A short sound and a bright solid edge mean the area is fixed: from now on it neither follows you nor grows. The blow comes a moment later."
+     "ru": "Тонкий подвижный контур: монстр ещё целится. Короткий звук и ровная заливка: область зафиксирована, больше она не следует за вами и не растёт. Удар придёт через мгновение.",
+     "en": "A thin moving outline means the monster still aims. A short sound and an even fill mean the area is fixed: from now on it neither follows you nor grows. The blow comes a moment later."
     }
    },
    {
     "type": "text",
     "text": {
-     "ru": "Пока внутри стоите именно вы, кромка красно-белая. Выйдите из области или сделайте перекат в момент удара. Кто стоит на самой линии, считается внутри.",
-     "en": "While your own feet are inside, the edge turns red and white. Walk out of the area, or roll through the moment of the blow. Whoever stands on the edge line counts as inside."
+     "ru": "Пока внутри стоите именно вы, область красная. Выйдите из области или сделайте перекат в момент удара. Кто стоит на самой линии, считается внутри.",
+     "en": "While your own feet are inside, the area turns red. Walk out of the area, or roll through the moment of the blow. Whoever stands on the edge line counts as inside."
     }
    },
    {
@@ -2110,8 +2380,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Удар: сплошные дуги. Рывок: стрелки вдоль дорожки, опасен только участок, который монстр пробегает. Прыжок: кольцо, сходящееся к месту приземления. Выстрел: узкая дорожка, опасен только сам снаряд, и стены его останавливают. Бросок навесом: круг-мишень, безвредный до падения. Магия: узор из рун.",
-     "en": "Blow: solid arcs. Rush: arrows along the lane, only the stretch the monster has run through is dangerous. Pounce: a ring that closes on the landing place. Shot: a narrow lane, only the missile itself is dangerous and walls stop it. Lobbed throw: a target circle, harmless until it falls. Magic: a pattern of runes."
+     "ru": "Удар: ровная область. Рывок: стрелки вдоль дорожки, позади монстра уже безопасно. Прыжок: круг с внутренним кольцом в месте приземления и пунктир прыжка. Выстрел: узкая дорожка со стрелками, опасен только сам снаряд, и стены его останавливают. Бросок навесом: круг с внутренним кольцом, безвредный, пока снаряд не упал. Магия: двойной контур.",
+     "en": "Blow: a plain area. Rush: arrows along the lane, the stretch behind the monster is safe again. Pounce: a circle with an inner ring at the landing place and a dotted leap. Shot: a narrow lane with arrows, only the missile itself is dangerous and walls stop it. Lobbed throw: a circle with an inner ring, harmless until the missile falls. Magic: a double contour."
     }
    },
    {
@@ -2824,6 +3094,57 @@
     "text": {
      "ru": "Свободный опыт тратится на улучшения: скорость (+2 к эффективности добычи за уровень, до 10), прочность (+15% за уровень, до 10), дальность (+0,5 блока за уровень, до 4). И на зачарования: эффективность I-V, прочность I-III, удача I-III, шёлковое касание, починка. Лучшие зачарования и высокие уровни стоят больше опыта и требуют более высокого уровня инструмента (починка - 25 уровень). Потраченный опыт исчезает, уровень инструмента остаётся. Рецепт: мифриловый слиток, кристалл маны, мифриловый слиток / еловые доски, верстак, еловые доски / 3 еловые доски.",
      "en": "Spend the unspent experience on upgrades: Speed (+2 mining efficiency per level, up to 10), Durability (+15% per level, up to 10), Reach (+0.5 blocks per level, up to 4). And on enchantments: Efficiency I-V, Unbreaking I-III, Fortune I-III, Silk Touch, Mending. Better enchantments and higher levels cost more experience and need a higher tool level (Mending: level 25). Spent experience is gone, the tool level stays. Recipe: mithril ingot, mana crystal, mithril ingot / spruce planks, crafting table, spruce planks / 3 spruce planks."
+    }
+   }
+  ]
+ },
+ {
+  "id": "training",
+  "names": {
+   "ru": "Тренировочный зал",
+   "en": "Training Hall"
+  },
+  "blocks": [
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Как попасть",
+     "en": "How to get there"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Из окна Башни (кнопка справа вверху) или через наставника в городе охотников. Нужно быть пробуждённым и не в бою; выйти можно в ту же дверь, и вы вернётесь туда, откуда пришли.",
+     "en": "From the Tower window (button at the top right) or through the mentor in a hunter city. Go there awakened and out of a fight; you leave through the door you came in and return to where you were."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Манекены",
+     "en": "Dummies"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Они вашего уровня и никогда не падают. Табличка над ними показывает последний удар, урон в секунду, сумму и лучший удар. После пяти секунд тишины счёт начинается заново.",
+     "en": "They have your level and never fall. The plate above shows the last blow, damage a second, the sum and the best blow. The numbers begin anew after five quiet seconds."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Урок",
+     "en": "The lesson"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Поговорите с наставником и встаньте в круг в боевом режиме. Напарник бьёт медленно, а колокольчик подсказывает, когда действовать: сначала уклонитесь от трёх ударов, потом заблокируйте три, потом пять в темпе настоящего боя. После каждого удара видно, что было не так: рано, поздно или без уклонения. Поговорите с наставником ещё раз, чтобы перейти к следующему упражнению. Здоровья урок не отнимает.",
+     "en": "Talk to the mentor and step into the ring in combat mode. The partner strikes slowly and a bell says when to act: first dodge three blows, then block three, then five at the pace of a real fight. After every blow you read what went wrong: too early, too late or no dodge at all. Talk to the mentor again to go on to the next exercise. The lesson costs no health."
     }
    }
   ]

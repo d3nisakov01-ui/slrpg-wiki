@@ -1,7 +1,7 @@
 import type { L10n } from './i18n.ts';
 /** Правила получения, которые в моде заданы кодом, а не таблицами добычи. */
 export const SOURCE_NOTE: Record<string, L10n> = {
-  'gear-drop': { ru: 'Падает с монстров Системы как снаряжение: обычный монстр 5 %, элитный 15 %, мини-босс 50 %, босс врат всегда. Ранг подбирается под ваш уровень, в 75 % случаев предмет подходит вашему классу.', en: 'Drops from System monsters as gear: 5% from a normal monster, 15% from an elite, 50% from a mini-boss, always from a gate boss. The rank follows your level and 75% of drops fit your class.' },
+  'gear-drop': { ru: 'Падает с монстров Системы как снаряжение: обычный монстр 5 %, элитный 15 %, мини-босс 50 %, босс врат всегда. Ранг подбирается под ваш уровень, в 75 % случаев предмет подходит вашему классу. За зачистку врат ещё одна вещь: шанс от 60 % в ранге E до 100 % в ранге S.', en: 'Drops from System monsters as gear: 5% from a normal monster, 15% from an elite, 50% from a mini-boss, always from a gate boss. The rank follows your level and 75% of drops fit your class. Clearing a gate gives one more piece: from a 60% chance at rank E to 100% at rank S.' },
   'boss-accessory': { ru: 'Падает с боссов врат с шансом 10 %. Ранг украшения равен рангу врат.', en: 'Drops from gate bosses with a 10% chance. The rank of the piece equals the gate rank.' },
   monarch: { ru: 'Падает с боссов врат с шансом 4 % и встречается в сундуках руин прорыва.', en: 'Drops from gate bosses with a 4% chance and is found in breach ruin chests.' },
   trader: { ru: 'Продаёт торговец-охотник за 1 800 золота.', en: 'Sold by the hunter trader for 1,800 gold.' },

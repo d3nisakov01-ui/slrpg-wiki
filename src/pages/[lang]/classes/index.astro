@@ -1,4 +1,6 @@
 ---
+import Art from '~/components/Art.astro';
+import { classArt, classIcon } from '~/lib/art';
 import Badges from '~/components/Badges.astro';
 import Wiki from '~/layouts/Wiki.astro';
 import { classes, itemById } from '~/lib/data';
@@ -11,6 +13,7 @@ const stats = Object.keys(classes[0]!.stats);
 ---
 <Wiki lang={lang} path="classes" title={t('Классы охотника', 'Hunter classes')} description={t('Шесть классов мода: роли, оружие, начальные характеристики и навыки.', 'The six classes of the mod: roles, weapons, starting stats and skills.')} group="classes" related={[{ path: 'professions', label: t('Профессии', 'Professions') }, { path: 'skills', label: t('Каталог навыков', 'Skill catalogue') }, { path: 'talents', label: t('Деревья талантов', 'Talent trees') }]}>
   <p class="lead">{t('Класс вы выбираете после проверки в Ассоциации охотников. У каждого по 25 навыков, последний открывается на 100 уровне.', 'You choose a class after the test at the Hunters Association. Each has 25 skills, the last one opens at level 100.')}</p>
+  <ul class="heroes">{classes.map((c, i) => <li><a href={url(lang, `classes/${c.slug}`)}><Art src={classArt(c.slug)} widths={[280, 420, 640]} sizes="(max-width: 767px) 46vw, 260px" first={i < 2} /><span><Art src={classIcon(c.slug)} widths={[48, 96]} sizes="40px" />{c.names[lang]}</span></a></li>)}</ul>
   {classes.map((c) => <section><h2 id={c.slug}><a href={url(lang, `classes/${c.slug}`)}>{c.names[lang]}</a></h2><p>{(noteFor('class', c.id, lang)?.frontmatter as { summary?: string } | undefined)?.summary ?? c.desc[lang]}</p><Badges lang={lang} list={[...new Set(c.weapons.map((w) => itemById(w)?.names[lang].replace(/\s*\([A-ZА-Я]\)$/, '')))].slice(0, 2)} /></section>)}
   <h2 id="stats">{t('Начальные характеристики', 'Starting stats')}</h2>
   <div class="table" tabindex="0" role="region" aria-label={t('Начальные характеристики', 'Starting stats')}><table><thead><tr><th>{t('Класс', 'Class')}</th>{stats.map((s) => <th class="n">{STAT[s]?.[lang] ?? s}</th>)}<th class="n">{t('Мана', 'Mana')}</th></tr></thead><tbody>{classes.map((c) => <tr><th scope="row"><a href={url(lang, `classes/${c.slug}`)}>{c.names[lang]}</a></th>{stats.map((s) => <td class="n">{c.stats[s]}</td>)}<td class="n">{c.mana}</td></tr>)}</tbody></table></div>

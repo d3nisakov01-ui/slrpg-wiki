@@ -1,4 +1,6 @@
 ---
+import Art from '~/components/Art.astro';
+import { classArt } from '~/lib/art';
 import Note from '~/components/Note.astro';
 import Ref from '~/components/Ref.astro';
 import Tile from '~/components/Tile.astro';
@@ -14,8 +16,8 @@ const weapons = items.filter((i) => i.classId === c.id);
 const toc = [{ id: 'play', label: t('Как играть', 'How to play') }, { id: 'stats', label: t('Характеристики', 'Stats') }, { id: 'skills', label: t('Навыки', 'Skills') }, { id: 'weapons', label: t('Оружие', 'Weapons') }];
 ---
 <Wiki lang={lang} path={`classes/${c.slug}`} title={c.names[lang]} description={cut(c.desc[lang])} group="classes" toc={toc} category={t('Класс', 'Class')} keywords={`${c.names.ru}, ${c.names.en}, ${c.id}`} related={[{ path: `talents/${c.slug}`, label: t(`Таланты: ${c.names.ru}`, `Talents: ${c.names.en}`) }, ...classes.filter((x) => x !== c).map((x) => ({ path: `classes/${x.slug}`, label: x.names[lang] }))]}>
-  <p class="lead">{c.desc[lang]}</p>
-  <Note lang={lang} kind="class" id={c.id} heading={toc[0]!.label} anchor="play" />
+  <div class="class-head"><div><p class="lead">{c.desc[lang]}</p>
+  <Note lang={lang} kind="class" id={c.id} heading={toc[0]!.label} anchor="play" /></div><Art src={classArt(c.slug)} alt={t(`${c.names.ru}: рисунок охотника этого класса`, `${c.names.en}: artwork of a hunter of this class`)} widths={[360, 560, 800]} sizes="(max-width: 767px) 70vw, 340px" first /></div>
   <h2 id="stats">{toc[1]!.label}</h2>
   <dl class="facts">{Object.entries(c.stats).map(([k, v]) => <div><dt>{STAT[k]?.[lang] ?? k}</dt><dd>{v}</dd></div>)}<div><dt>{t('Мана в начале', 'Starting mana')}</dt><dd>{c.mana}</dd></div></dl>
   <h2 id="skills">{toc[2]!.label}</h2>

@@ -1,5 +1,5 @@
 ---
-summary: "Bow shooting with draw and aim. Strong at range, weak up close."
+summary: "Bow shooting in series of four. Strong at range, weak up close."
 ---
 
 **Role.** A shooter with a hunter bow.
@@ -13,7 +13,7 @@ summary: "Bow shooting with draw and aim. Strong at range, weak up close."
 **Weaknesses**
 
 - Weak up close.
-- Needs arrows.
+- Needs arrows, three at once for the super attack. You can pick up the ones that missed.
 - Retreat Shot does not make you invulnerable.
 
-**How to start.** Put points into agility and perception. In combat mode hold attack to draw: a full shot is stronger than a quick one. Keep the space behind you free to fall back.
+**How to start.** Put points into agility and perception. In combat mode hold attack: the bow shoots a whole series and the fourth shot is the strongest. The System Shop always sells arrows. Keep the space behind you free to fall back.

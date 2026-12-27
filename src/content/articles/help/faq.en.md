@@ -2,9 +2,9 @@
 title: 'Frequently asked questions'
 description: 'Answers to the questions players ask most.'
 order: 1
-verified: '0.89.0'
+verified: '0.95.0'
 sourceOnly: true
-related: ['page/help/known-issues', 'page/help/report', 'page/start/install']
+related: ['page/help/performance', 'page/help/known-issues', 'page/help/report', 'page/start/install']
 synonyms: ['вопросы', 'проблемы', 'questions', 'problems']
 ---
 
@@ -23,6 +23,18 @@ No. You need NeoForge for Minecraft Java Edition 1.21.1.
 ## Why do my skills not work?
 
 Turn on combat mode with <kbd>R</kbd>. Skills do not work outside it. Also check that the skill is in a quick slot and that you have enough mana.
+
+## Why does my dodge not work?
+
+You need combat mode and 50 energy. The dodge key is <kbd>C</kbd>. <kbd>Z</kbd> used to dodge as well, now it changes the camera shoulder.
+
+## Where are the tabs of the System window?
+
+They open as you level up. See the list in [First awakening](../start/first-steps).
+
+## The game is slow
+
+Choose a ready settings preset: [here is how](performance).
 
 ## Why do I see a question mark instead of the gate rank?
 
@@ -50,7 +62,7 @@ Photon and Complementary were checked. Others may work, but the developer has no
 
 ## Where can I find a hunter city?
 
-Cities appear in unexplored land. With cheats or operator rights, use `/locate structure slrpg:hunter_city`.
+Cities appear in unexplored land. With cheats or operator rights, use `/locate structure slrpg:hunter_city`. The [Living Cities](../guide/cities) page tells you what to do there.
 
 ## Is the mod officially connected to Solo Leveling?
 

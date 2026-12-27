@@ -2,7 +2,7 @@
 title: 'Installing the mod'
 description: 'What to download, which version to choose and how to check that the mod works.'
 order: 1
-verified: '0.89.0'
+verified: '0.95.0'
 sourceOnly: true
 related: ['page/start/first-steps', 'page/start/multiplayer', 'page/start/controls', 'page/help/faq']
 synonyms: ['как установить мод', 'how to install']
@@ -12,7 +12,7 @@ synonyms: ['как установить мод', 'how to install']
 
 - Minecraft Java Edition **1.21.1**.
 - **NeoForge 21.1.267** or newer from the 21.1 branch.
-- The mod file from CurseForge.
+- The mod file from CurseForge. It takes about 250 MB, almost all of it sound and music.
 
 GeckoLib and Player Animation Library are already inside the mod file, so you do not install them separately. Fabric, Forge and Bedrock Edition are not supported.
 

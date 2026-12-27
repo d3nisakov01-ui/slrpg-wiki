@@ -68,8 +68,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -130,15 +130,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -150,15 +150,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -225,8 +281,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -287,15 +343,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -307,15 +363,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -382,8 +494,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -444,15 +556,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -464,15 +576,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -539,8 +707,8 @@
    }
   },
   "timeLimit": 45,
-  "xp": 3372,
-  "gold": 11250,
+  "xp": 5269,
+  "gold": 7500,
   "rewards": [
    {
     "rolls": {
@@ -601,15 +769,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -621,15 +789,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -696,8 +901,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -758,15 +963,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -778,15 +983,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -853,8 +1114,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -915,15 +1176,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -935,15 +1196,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -1010,8 +1327,8 @@
    }
   },
   "timeLimit": 40,
-  "xp": 3000,
-  "gold": 5250,
+  "xp": 4688,
+  "gold": 3500,
   "rewards": [
    {
     "rolls": {
@@ -1072,15 +1389,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -1092,15 +1409,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "gear_shard",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 4,
+      "max": 7
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.6,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.6,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -1159,8 +1513,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -1221,15 +1575,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -1241,15 +1595,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -1324,8 +1734,8 @@
    }
   },
   "timeLimit": 35,
-  "xp": 2532,
-  "gold": 2250,
+  "xp": 3956,
+  "gold": 1500,
   "rewards": [
    {
     "rolls": {
@@ -1386,15 +1796,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 3,
+      "max": 6
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -1453,8 +1900,8 @@
    }
   },
   "timeLimit": 45,
-  "xp": 3372,
-  "gold": 11250,
+  "xp": 5269,
+  "gold": 7500,
   "rewards": [
    {
     "rolls": {
@@ -1515,15 +1962,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -1535,15 +1982,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -1610,8 +2094,8 @@
    }
   },
   "timeLimit": 45,
-  "xp": 3372,
-  "gold": 11250,
+  "xp": 5269,
+  "gold": 7500,
   "rewards": [
    {
     "rolls": {
@@ -1672,15 +2156,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -1692,15 +2176,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -1767,8 +2288,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -1829,15 +2350,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -1849,15 +2370,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -1924,8 +2501,8 @@
    }
   },
   "timeLimit": 35,
-  "xp": 2532,
-  "gold": 2250,
+  "xp": 3956,
+  "gold": 1500,
   "rewards": [
    {
     "rolls": {
@@ -1986,15 +2563,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 3,
+      "max": 6
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -2069,8 +2683,8 @@
    }
   },
   "timeLimit": 30,
-  "xp": 1452,
-  "gold": 300,
+  "xp": 2269,
+  "gold": 200,
   "rewards": [
    {
     "rolls": {
@@ -2131,15 +2745,33 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_e",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (E)",
-       "en": "Hunter's Dagger (E)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.25,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 0.25,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
      }
     ]
    }
@@ -2214,8 +2846,8 @@
    }
   },
   "timeLimit": 40,
-  "xp": 3000,
-  "gold": 5250,
+  "xp": 4688,
+  "gold": 3500,
   "rewards": [
    {
     "rolls": {
@@ -2276,15 +2908,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -2296,15 +2928,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "gear_shard",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 4,
+      "max": 7
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.6,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.6,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -2371,8 +3040,8 @@
    }
   },
   "timeLimit": 40,
-  "xp": 3000,
-  "gold": 5250,
+  "xp": 4688,
+  "gold": 3500,
   "rewards": [
    {
     "rolls": {
@@ -2433,15 +3102,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -2453,15 +3122,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "gear_shard",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 4,
+      "max": 7
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.6,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.6,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -2528,8 +3234,8 @@
    }
   },
   "timeLimit": 30,
-  "xp": 2088,
-  "gold": 900,
+  "xp": 3263,
+  "gold": 600,
   "rewards": [
    {
     "rolls": {
@@ -2590,15 +3296,33 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_e",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (E)",
-       "en": "Hunter's Dagger (E)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 3,
+      "max": 5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.5,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 0.5,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
      }
     ]
    }
@@ -2665,8 +3389,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -2727,15 +3451,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -2747,15 +3471,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -2830,8 +3610,8 @@
    }
   },
   "timeLimit": 30,
-  "xp": 1452,
-  "gold": 300,
+  "xp": 2269,
+  "gold": 200,
   "rewards": [
    {
     "rolls": {
@@ -2892,15 +3672,33 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_e",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (E)",
-       "en": "Hunter's Dagger (E)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.25,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 0.25,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
      }
     ]
    }
@@ -2990,8 +3788,8 @@
    }
   },
   "timeLimit": 70,
-  "xp": 5064,
-  "gold": 16875,
+  "xp": 7913,
+  "gold": 11250,
   "rewards": [
    {
     "rolls": {
@@ -3052,15 +3850,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -3072,15 +3870,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -3154,8 +3989,8 @@
    }
   },
   "timeLimit": 80,
-  "xp": 5532,
-  "gold": 45000,
+  "xp": 8644,
+  "gold": 30000,
   "rewards": [
    {
     "rolls": {
@@ -3216,15 +4051,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -3236,15 +4071,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -3334,8 +4225,8 @@
    }
   },
   "timeLimit": 50,
-  "xp": 3132,
-  "gold": 1350,
+  "xp": 4894,
+  "gold": 900,
   "rewards": [
    {
     "rolls": {
@@ -3396,15 +4287,33 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_e",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (E)",
-       "en": "Hunter's Dagger (E)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 3,
+      "max": 5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.5,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 0.5,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
      }
     ]
    }
@@ -3494,8 +4403,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 4500,
-  "gold": 7875,
+  "xp": 7031,
+  "gold": 5250,
   "rewards": [
    {
     "rolls": {
@@ -3556,15 +4465,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -3576,15 +4485,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "gear_shard",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 4,
+      "max": 7
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.6,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.6,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -3682,8 +4628,8 @@
    }
   },
   "timeLimit": 55,
-  "xp": 3780,
-  "gold": 3375,
+  "xp": 5906,
+  "gold": 2250,
   "rewards": [
    {
     "rolls": {
@@ -3744,15 +4690,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 3,
+      "max": 6
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -3819,8 +4802,8 @@
    }
   },
   "timeLimit": 45,
-  "xp": 3372,
-  "gold": 11250,
+  "xp": 5269,
+  "gold": 7500,
   "rewards": [
    {
     "rolls": {
@@ -3881,15 +4864,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -3901,15 +4884,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -3976,8 +4996,8 @@
    }
   },
   "timeLimit": 35,
-  "xp": 2532,
-  "gold": 2250,
+  "xp": 3956,
+  "gold": 1500,
   "rewards": [
    {
     "rolls": {
@@ -4038,15 +5058,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 3,
+      "max": 6
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -4121,8 +5178,8 @@
    }
   },
   "timeLimit": 45,
-  "xp": 3372,
-  "gold": 11250,
+  "xp": 5269,
+  "gold": 7500,
   "rewards": [
    {
     "rolls": {
@@ -4183,15 +5240,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -4203,15 +5260,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -4278,8 +5372,8 @@
    }
   },
   "timeLimit": 40,
-  "xp": 3000,
-  "gold": 5250,
+  "xp": 4688,
+  "gold": 3500,
   "rewards": [
    {
     "rolls": {
@@ -4340,15 +5434,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -4360,15 +5454,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "gear_shard",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 4,
+      "max": 7
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.6,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.6,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -4435,8 +5566,8 @@
    }
   },
   "timeLimit": 30,
-  "xp": 2088,
-  "gold": 900,
+  "xp": 3263,
+  "gold": 600,
   "rewards": [
    {
     "rolls": {
@@ -4497,15 +5628,33 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_e",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (E)",
-       "en": "Hunter's Dagger (E)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 3,
+      "max": 5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.5,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 0.5,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
      }
     ]
    }
@@ -4564,8 +5713,8 @@
    }
   },
   "timeLimit": 45,
-  "xp": 3372,
-  "gold": 11250,
+  "xp": 5269,
+  "gold": 7500,
   "rewards": [
    {
     "rolls": {
@@ -4626,15 +5775,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -4646,15 +5795,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -4721,8 +5907,8 @@
    }
   },
   "timeLimit": 40,
-  "xp": 3000,
-  "gold": 5250,
+  "xp": 4688,
+  "gold": 3500,
   "rewards": [
    {
     "rolls": {
@@ -4783,15 +5969,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -4803,15 +5989,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "gear_shard",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 4,
+      "max": 7
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.6,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.6,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -4870,8 +6093,8 @@
    }
   },
   "timeLimit": 30,
-  "xp": 1452,
-  "gold": 300,
+  "xp": 2269,
+  "gold": 200,
   "rewards": [
    {
     "rolls": {
@@ -4932,15 +6155,33 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_e",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (E)",
-       "en": "Hunter's Dagger (E)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.25,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 0.25,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
      }
     ]
    }
@@ -5007,8 +6248,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -5069,15 +6310,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -5089,15 +6330,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -5164,8 +6461,8 @@
    }
   },
   "timeLimit": 45,
-  "xp": 3372,
-  "gold": 11250,
+  "xp": 5269,
+  "gold": 7500,
   "rewards": [
    {
     "rolls": {
@@ -5226,15 +6523,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -5246,15 +6543,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -5321,8 +6655,8 @@
    }
   },
   "timeLimit": 45,
-  "xp": 3372,
-  "gold": 11250,
+  "xp": 5269,
+  "gold": 7500,
   "rewards": [
    {
     "rolls": {
@@ -5383,15 +6717,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -5403,15 +6737,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -5486,8 +6857,8 @@
    }
   },
   "timeLimit": 45,
-  "xp": 3372,
-  "gold": 11250,
+  "xp": 5269,
+  "gold": 7500,
   "rewards": [
    {
     "rolls": {
@@ -5548,15 +6919,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -5568,15 +6939,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -5651,8 +7059,8 @@
    }
   },
   "timeLimit": 35,
-  "xp": 2532,
-  "gold": 2250,
+  "xp": 3956,
+  "gold": 1500,
   "rewards": [
    {
     "rolls": {
@@ -5713,15 +7121,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 3,
+      "max": 6
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -5788,8 +7233,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -5850,15 +7295,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -5870,15 +7315,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -5953,8 +7454,8 @@
    }
   },
   "timeLimit": 40,
-  "xp": 2772,
-  "gold": 22500,
+  "xp": 4331,
+  "gold": 15000,
   "rewards": [
    {
     "rolls": {
@@ -6015,15 +7516,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -6035,15 +7536,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -6110,8 +7667,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -6172,15 +7729,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -6192,15 +7749,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -6275,8 +7888,8 @@
    }
   },
   "timeLimit": 40,
-  "xp": 3000,
-  "gold": 5250,
+  "xp": 4688,
+  "gold": 3500,
   "rewards": [
    {
     "rolls": {
@@ -6337,15 +7950,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -6357,15 +7970,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "gear_shard",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 4,
+      "max": 7
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.6,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.6,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -6432,8 +8082,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -6494,15 +8144,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -6514,15 +8164,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -6597,8 +8303,8 @@
    }
   },
   "timeLimit": 30,
-  "xp": 2088,
-  "gold": 900,
+  "xp": 3263,
+  "gold": 600,
   "rewards": [
    {
     "rolls": {
@@ -6659,15 +8365,33 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_e",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (E)",
-       "en": "Hunter's Dagger (E)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 3,
+      "max": 5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.5,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 0.5,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
      }
     ]
    }
@@ -6734,8 +8458,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -6796,15 +8520,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -6816,15 +8540,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -6899,8 +8679,8 @@
    }
   },
   "timeLimit": 30,
-  "xp": 2088,
-  "gold": 900,
+  "xp": 3263,
+  "gold": 600,
   "rewards": [
    {
     "rolls": {
@@ -6961,15 +8741,33 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_e",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (E)",
-       "en": "Hunter's Dagger (E)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 3,
+      "max": 5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.5,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 0.5,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
      }
     ]
    }
@@ -7044,8 +8842,8 @@
    }
   },
   "timeLimit": 35,
-  "xp": 2532,
-  "gold": 2250,
+  "xp": 3956,
+  "gold": 1500,
   "rewards": [
    {
     "rolls": {
@@ -7106,15 +8904,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "gear_shard",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.2,
+      "chance": 1,
+      "min": 3,
+      "max": 6
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.2
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -7181,8 +9016,8 @@
    }
   },
   "timeLimit": 40,
-  "xp": 3000,
-  "gold": 5250,
+  "xp": 4688,
+  "gold": 3500,
   "rewards": [
    {
     "rolls": {
@@ -7243,15 +9078,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -7263,15 +9098,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "gear_shard",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 4,
+      "max": 7
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.6,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.6,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -7338,8 +9210,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -7400,15 +9272,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -7420,15 +9292,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -7495,8 +9423,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -7557,15 +9485,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -7577,15 +9505,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -7652,8 +9636,8 @@
    }
   },
   "timeLimit": 20,
-  "xp": 2112,
-  "gold": 1875,
+  "xp": 3300,
+  "gold": 1250,
   "rewards": []
  },
  {
@@ -7717,8 +9701,8 @@
    }
   },
   "timeLimit": 40,
-  "xp": 3000,
-  "gold": 5250,
+  "xp": 4688,
+  "gold": 3500,
   "rewards": [
    {
     "rolls": {
@@ -7779,15 +9763,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_c",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (C)",
-       "en": "Hunter's Dagger (C)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -7799,15 +9783,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "gear_shard",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 4,
+      "max": 7
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.6,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.6,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -7874,8 +9895,8 @@
    }
   },
   "timeLimit": 45,
-  "xp": 3372,
-  "gold": 11250,
+  "xp": 5269,
+  "gold": 7500,
   "rewards": [
    {
     "rolls": {
@@ -7936,15 +9957,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -7956,15 +9977,52 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
      }
     ]
    }
@@ -8031,8 +10089,8 @@
    }
   },
   "timeLimit": 60,
-  "xp": 3696,
-  "gold": 30000,
+  "xp": 5775,
+  "gold": 20000,
   "rewards": [
    {
     "rolls": {
@@ -8093,15 +10151,15 @@
     "chance": 1,
     "entries": [
      {
-      "item": "hunter_dagger_a",
+      "item": "redistribution_stone",
       "name": {
-       "ru": "Кинжал охотника (A)",
-       "en": "Hunter's Dagger (A)"
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
       },
-      "chance": 0.2,
+      "chance": 0.05,
       "min": 1,
       "max": 1,
-      "weightShare": 0.2
+      "weightShare": 0.05
      }
     ]
    },
@@ -8113,15 +10171,71 @@
     "chance": 1,
     "entries": [
      {
-      "item": "redistribution_stone",
+      "item": "enhancement_stone",
       "name": {
-       "ru": "Камень перераспределения",
-       "en": "Stone of Redistribution"
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
       },
-      "chance": 0.05,
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
       "min": 1,
-      "max": 1,
-      "weightShare": 0.05
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.7,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.7,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.12,
+    "entries": [
+     {
+      "item": "abyss_crystal",
+      "name": {
+       "ru": "Кристалл бездны",
+       "en": "Abyss Crystal"
+      },
+      "chance": 0.12,
+      "min": 1,
+      "max": 1
      }
     ]
    }

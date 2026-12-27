@@ -3325,10 +3325,10 @@
      },
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      }
     ],
     "requires": [
@@ -4422,10 +4422,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -5186,10 +5186,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -5931,10 +5931,10 @@
      },
      {
       "text": {
-       "ru": "5%: Бокс: Легендарный",
-       "en": "5%: Legendary Box"
+       "ru": "5%: Бокс: Эпический",
+       "en": "5%: Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      }
     ],
     "requires": []
@@ -6112,10 +6112,10 @@
      },
      {
       "text": {
-       "ru": "5%: Бокс: Легендарный",
-       "en": "5%: Legendary Box"
+       "ru": "5%: Бокс: Эпический",
+       "en": "5%: Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      }
     ],
     "requires": []
@@ -6839,8 +6839,8 @@
      }
     ],
     "hint": {
-     "ru": "Открой вход кнопкой внизу или самим ключом. Можно позвать согильдийцев: каждый тратит свой ключ.",
-     "en": "Open the place with the button below or with the key itself. Guild mates can be invited; everyone uses an own key."
+     "ru": "Открой вход кнопкой внизу или самим ключом. Можно позвать других игроков: каждый тратит свой ключ.",
+     "en": "Open the place with the button below or with the key itself. Other players can be invited; everyone uses an own key."
     },
     "rewards": [
      {
@@ -10487,8 +10487,8 @@
      }
     ],
     "hint": {
-     "ru": "В боевом режиме удерживай клавишу уклонения, чтобы сделать перекат. Перекат прямо перед ударом спасает.",
-     "en": "In combat mode hold the dodge key to roll. A roll just before the blow saves you."
+     "ru": "В боевом режиме нажми клавишу уклонения. Уклонение прямо перед ударом спасает.",
+     "en": "In combat mode press the dodge key. A dodge just before the blow saves you."
     },
     "rewards": [
      {
@@ -11120,10 +11120,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -14212,10 +14212,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -14360,10 +14360,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -14513,10 +14513,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Мифический",
-       "en": "Mythic Box"
+       "ru": "Бокс: Легендарный",
+       "en": "Legendary Box"
       },
-      "item": "loot_box_mythic"
+      "item": "loot_box_legendary"
      },
      {
       "text": {
@@ -14820,10 +14820,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -17139,10 +17139,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -17383,10 +17383,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -17588,10 +17588,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Мифический",
-       "en": "Mythic Box"
+       "ru": "Бокс: Легендарный",
+       "en": "Legendary Box"
       },
-      "item": "loot_box_mythic"
+      "item": "loot_box_legendary"
      },
      {
       "text": {
@@ -18810,10 +18810,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -19153,10 +19153,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -23805,10 +23805,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      }
     ],
     "requires": [
@@ -25207,10 +25207,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -25360,10 +25360,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -27573,10 +27573,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Мифический",
-       "en": "Mythic Box"
+       "ru": "Бокс: Легендарный",
+       "en": "Legendary Box"
       },
-      "item": "loot_box_mythic"
+      "item": "loot_box_legendary"
      },
      {
       "text": {
@@ -28850,10 +28850,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -29021,10 +29021,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Мифический",
-       "en": "Mythic Box"
+       "ru": "Бокс: Легендарный",
+       "en": "Legendary Box"
       },
-      "item": "loot_box_mythic"
+      "item": "loot_box_legendary"
      },
      {
       "text": {
@@ -29323,10 +29323,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -30657,10 +30657,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -32928,10 +32928,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -33909,10 +33909,10 @@
      },
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -33923,17 +33923,17 @@
      },
      {
       "text": {
-       "ru": "25%: Бокс: Легендарный",
-       "en": "25%: Legendary Box"
+       "ru": "25%: Бокс: Эпический",
+       "en": "25%: Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
-       "ru": "5%: Бокс: Мифический",
-       "en": "5%: Mythic Box"
+       "ru": "5%: Бокс: Легендарный",
+       "en": "5%: Legendary Box"
       },
-      "item": "loot_box_mythic"
+      "item": "loot_box_legendary"
      },
      {
       "text": {
@@ -34169,10 +34169,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -34793,10 +34793,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -35873,10 +35873,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -36355,10 +36355,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {
@@ -37265,10 +37265,10 @@
     "rewards": [
      {
       "text": {
-       "ru": "Бокс: Легендарный",
-       "en": "Legendary Box"
+       "ru": "Бокс: Эпический",
+       "en": "Epic Box"
       },
-      "item": "loot_box_legendary"
+      "item": "loot_box_epic"
      },
      {
       "text": {

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "0.94.0",
+  "status": "published",
+  "type": "release",
+  "version": "0.94.0",
+  "publishedAt": "2026-12-27T12:00:00Z",
+  "minecraft": "1.21.1",
+  "loader": "NeoForge",
+  "loaderVersion": "21.1.267",
+  "curseForgeFileUrl": "https://www.curseforge.com/minecraft/mc-mods/solo-leveling-rpg/files/10650346",
+  "cover": null,
+  "relatedWikiIds": [
+    "page/combat/combo-and-super",
+    "page/gates/hidden-treasuries",
+    "guide/conditions",
+    "guide/cities",
+    "guide/training",
+    "page/help/performance"
+  ],
+  "translations": {
+    "ru": {
+      "title": "Живые города и новые подземелья",
+      "summary": "Новая боёвка с суперударами, живые города, перестроенные врата с тайными сокровищницами, тренировочный зал и больше двух тысяч своих звуков. Здесь собраны изменения версий с 0.91 по 0.94.",
+      "added": [
+        "**Суперудары.** Попадайте по врагам, копите 12 очков комбо, и после четвёртого удара последует суперудар вашего класса.",
+        "**Живые города.** По улицам ходят жители, стража и охотники. Торговец, кузнец, управляющий и наставник работают на своих местах.",
+        "**Городские задания.** Три задания в день на доске, в каждом городе свои.",
+        "**Нападения на города.** С 10 уровня ночью на город могут напасть монстры. Отбейте три волны и получите награду.",
+        "**Статус в городах.** Шесть ступеней: выше плата за задания, дешевле починка и разовые подарки.",
+        "**Особые условия врат.** Одиннадцать условий, среди них «Темнота», «Жадность» и «Гонка». Чем труднее условие, тем больше награда.",
+        "**Тайные сокровищницы.** Во вратах может быть скрытый проход, а за ним один из двенадцати хранителей и сундук.",
+        "**Тренировочный зал.** Манекены показывают урон в секунду, наставник учит уклоняться и блокировать.",
+        "**Звук и музыка.** Больше двух тысяч своих звуков, темы боссов и атмосфера каждого места.",
+        "**Камера из-за плеча.** `F6` включает и выключает её, `Z` меняет плечо.",
+        "**Настройки производительности.** Четыре готовых набора за кнопкой с шестерёнкой в окне Системы.",
+        "Кузнец в городе чинит снаряжение за золото, одну вещь или всё сразу."
+      ],
+      "changed": [
+        "Все 48 обычных врат перестроены: двенадцать стилей, высокие потолки и неровный пол.",
+        "Каждое оружие бьёт серией из четырёх ударов. Удерживайте кнопку, и серия пойдёт сама, заряжать удар не нужно.",
+        "Уклонение и остановленный блоком удар стоят по 50 энергии из 100. Отдельный платный рывок убран, уклонение теперь только на `C`.",
+        "За зачистку врат почти всегда выпадает оружие или броня вашего уровня: от 60 % в ранге E до 100 % в ранге S.",
+        "Опыта за зачистку в 1,5 раза больше, золота на треть меньше. Добавились осколки, камни заточки и другие материалы.",
+        "Цены в магазине Системы выросли в 1,5 раза. Торговая гильдия и цены продажи прежние.",
+        "Обычные монстры крепче и бьют сильнее, опыта за них немного больше.",
+        "Эпические, легендарные и мифические вещи выпадают намного реже.",
+        "Многие задания дают ящик на ступень ниже: эпический вместо легендарного или легендарный вместо мифического.",
+        "Вкладки окна Системы открываются по одной с ростом уровня.",
+        "Почти всё оружие и вещи в руках собраны из кубиков, как предметы Minecraft. Руды мода стали объёмными.",
+        "Навык «Рывок» поднимает на уступ высотой до одного блока."
+      ],
+      "fixed": [
+        "Акт III: стена больше не закрывает дорогу к Касаке.",
+        "Последние монстры во вратах светятся и сами приходят к вам. Пропавшие больше не мешают зачистке.",
+        "После вылета игры первые врата не закрываются сразу при входе."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Перед обновлением** сделайте копию мира. Одна и та же версия нужна серверу и всем игрокам.",
+        "На CurseForge эта версия отмечена как альфа. Приложение предложит её, только если в нём разрешены альфа-версии.",
+        "Файл занимает около 250 МБ вместо 88 МБ, почти всё добавил звук.",
+        "Врата, которые уже были открыты в старом мире, сохранят прежний вид.",
+        "Владельцам серверов: редкость вещей и сила монстров задаются новыми настройками, старые значения больше не действуют."
+      ]
+    },
+    "en": {
+      "title": "Living cities and new dungeons",
+      "summary": "New combat with super attacks, living cities, rebuilt gates with hidden treasuries, a training hall and more than two thousand sounds of its own. This entry covers versions 0.91 to 0.94.",
+      "added": [
+        "**Super attacks.** Land your blows, collect 12 combo points, and the super attack of your class follows the fourth blow.",
+        "**Living cities.** Townspeople, guards and hunters walk the streets. A trader, a smith, a steward and a mentor each have their place.",
+        "**City tasks.** Three tasks a day on the board, different in every city.",
+        "**City attacks.** From level 10 monsters may attack a city at night. Beat three waves to earn a reward.",
+        "**City standing.** Six steps: better pay for tasks, cheaper repairs and one-time gifts.",
+        "**Special gate conditions.** Eleven conditions such as Darkness, Greed and Race. Harder ones pay more.",
+        "**Hidden treasuries.** A gate may hide a secret passage with one of twelve keepers and a chest behind it.",
+        "**Training hall.** Dummies show your damage per second, and a mentor teaches you to dodge and block.",
+        "**Sound and music.** More than two thousand sounds, boss themes and an atmosphere for every place.",
+        "**Over-the-shoulder camera.** `F6` turns it on and off, `Z` changes the shoulder.",
+        "**Performance settings.** Four ready presets behind the gear button in the System window.",
+        "The city smith repairs your gear for gold, one piece or everything at once."
+      ],
+      "changed": [
+        "All 48 ordinary gates are rebuilt: twelve styles, high ceilings and uneven floors.",
+        "Every weapon strikes a series of four blows. Hold the button and the series goes on by itself, with nothing to charge.",
+        "A dodge and a blow stopped by a block cost 50 of 100 energy each. The separate paid dash is gone, and the only dodge key is now `C`.",
+        "Clearing a gate nearly always gives a weapon or armor piece of your level: from 60% at rank E to 100% at rank S.",
+        "A clear gives 1.5 times more XP and a third less gold. Shards, enhancement stones and other materials were added.",
+        "System Shop prices are 1.5 times higher. The Trade Guild and selling prices are the same.",
+        "Ordinary monsters are tougher, hit harder and give a little more XP.",
+        "Epic, legendary and mythic gear drops far less often.",
+        "Many quests give a box one step lower: epic instead of legendary, or legendary instead of mythic.",
+        "Tabs of the System window open one by one as you level up.",
+        "Almost all weapons and held items are built from cubes, like Minecraft items. The ores of the mod are now 3D.",
+        "The Dash skill carries you up a ledge of up to one block."
+      ],
+      "fixed": [
+        "Act III: a wall no longer blocks the way to Kasaka.",
+        "The last monsters in a gate glow and come to you. Lost ones no longer keep a gate from being cleared.",
+        "After a crash the first gates no longer close as soon as you enter."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Before updating** copy your world. The server and every player need the same version.",
+        "CurseForge lists this version as an alpha. The app offers it only if alpha versions are allowed.",
+        "The file takes about 250 MB instead of 88 MB, almost all of it sound.",
+        "Gates that were already open in an old world keep their previous look.",
+        "For server owners: gear rarity and monster strength use new settings, and the old values no longer apply."
+      ]
+    }
+  }
+}

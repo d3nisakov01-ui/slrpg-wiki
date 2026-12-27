@@ -30,26 +30,6 @@
   "section": "archer"
  },
  {
-  "id": "archer.comboFinisherDamage",
-  "names": {
-   "ru": "Урон завершающего выстрела комбо",
-   "en": "Combo finisher damage"
-  },
-  "default": 1.15,
-  "range": "1.0 ~ 2.0",
-  "section": "archer"
- },
- {
-  "id": "archer.comboWindowSeconds",
-  "names": {
-   "ru": "Окно комбо-стрельбы",
-   "en": "Shooting combo window"
-  },
-  "default": 1.2,
-  "range": "0.2 ~ 5.0",
-  "section": "archer"
- },
- {
   "id": "archer.cooldownMultiplier",
   "names": {
    "ru": "Перезарядка умений лучника",
@@ -90,16 +70,6 @@
   "section": "archer"
  },
  {
-  "id": "archer.fullShotDamage",
-  "names": {
-   "ru": "Урон полного натяжения",
-   "en": "Full draw damage"
-  },
-  "default": 1.15,
-  "range": "1.0 ~ 2.0",
-  "section": "archer"
- },
- {
   "id": "archer.manaMultiplier",
   "names": {
    "ru": "Стоимость маны лучника",
@@ -137,16 +107,6 @@
   },
   "default": 1,
   "range": "0.0 ~ 3.0",
-  "section": "archer"
- },
- {
-  "id": "archer.quickShotDamage",
-  "names": {
-   "ru": "Урон быстрого выстрела",
-   "en": "Quick shot damage"
-  },
-  "default": 0.75,
-  "range": "0.1 ~ 1.0",
   "section": "archer"
  },
  {
@@ -256,6 +216,16 @@
   "section": "cities"
  },
  {
+  "id": "cities.cityAttackChance",
+  "names": {
+   "ru": "Шанс нападения на город за ночь",
+   "en": "Chance of an attack on a city per night"
+  },
+  "default": 0.35,
+  "range": "0.0 ~ 1.0",
+  "section": "cities"
+ },
+ {
   "id": "cities.cityChestShare",
   "names": {
    "ru": "Доля домов с сундуком",
@@ -286,6 +256,15 @@
   "section": "cities"
  },
  {
+  "id": "cities.cityLife",
+  "names": {
+   "ru": "Жизнь в городах охотников",
+   "en": "Life in hunter cities"
+  },
+  "default": true,
+  "section": "cities"
+ },
+ {
   "id": "cities.cityLootShares",
   "names": {
    "ru": "Пределы ценности находок в городе",
@@ -312,6 +291,16 @@
   },
   "default": 2,
   "range": "0 ~ 48",
+  "section": "cities"
+ },
+ {
+  "id": "cities.cityPeopleCap",
+  "names": {
+   "ru": "Жителей во всех городах вместе",
+   "en": "People in all cities together"
+  },
+  "default": 48,
+  "range": "0 ~ 200",
   "section": "cities"
  },
  {
@@ -374,6 +363,16 @@
   "section": "dungeons"
  },
  {
+  "id": "dungeons.busyMspt",
+  "names": {
+   "ru": "Время тика, с которого подземелья строятся медленнее, мс",
+   "en": "Tick time from which dungeons are built more slowly, ms"
+  },
+  "default": 30,
+  "range": "5 ~ 100",
+  "section": "dungeons"
+ },
+ {
   "id": "dungeons.maxConcurrentBuilds",
   "names": {
    "ru": "Подземелий строится одновременно",
@@ -404,6 +403,25 @@
   "section": "dungeons"
  },
  {
+  "id": "dungeons.secretRewardShare",
+  "names": {
+   "ru": "Ценность тайной сокровищницы",
+   "en": "Worth of a hidden treasury"
+  },
+  "default": 0.22,
+  "range": "0.0 ~ 2.0",
+  "section": "dungeons"
+ },
+ {
+  "id": "dungeons.secretRoomChance",
+  "names": {
+   "ru": "Шанс тайной сокровищницы, от E до S",
+   "en": "Chance of a hidden treasury, E to S"
+  },
+  "default": "[0.15, 0.2, 0.25, 0.3, 0.35, 0.4]",
+  "section": "dungeons"
+ },
+ {
   "id": "dungeons.spawnBudgetMicros",
   "names": {
    "ru": "Время на появление монстров в комнатах за тик (мкс)",
@@ -418,6 +436,19 @@
   "names": {
    "ru": "gates.dungeonBreaks",
    "en": "gates.dungeonBreaks"
+  },
+  "default": true,
+  "section": "gates"
+ },
+ {
+  "id": "gates.gateConditions",
+  "names": {
+   "ru": "Особые условия врат",
+   "en": "Special conditions of gates"
+  },
+  "hint": {
+   "ru": "Новые врата получают одно или два случайных свойства, которые меняют бой и награду.",
+   "en": "New gates get one or two random properties that change the fight and the reward."
   },
   "default": true,
   "section": "gates"
@@ -549,12 +580,12 @@
   "section": "loot"
  },
  {
-  "id": "loot.dailyBoxRarityWeights",
+  "id": "loot.dailyBoxRarityChances",
   "names": {
    "ru": "Ежедневная коробка: веса редкости вложенной коробки",
    "en": "Daily box: weights of the inner box rarity"
   },
-  "default": "[55.0, 26.0, 12.0, 5.5, 1.5]",
+  "default": "[62.0, 25.0, 9.5, 3.0, 0.5]",
   "section": "loot"
  },
  {
@@ -655,6 +686,16 @@
   "section": "monsters"
  },
  {
+  "id": "monsters.combatRegenSlowTicks",
+  "names": {
+   "ru": "Медленная энергия после уклонения и блока (тики)",
+   "en": "Slow energy after a dodge or block (ticks)"
+  },
+  "default": 40,
+  "range": "0 ~ 200",
+  "section": "monsters"
+ },
+ {
   "id": "monsters.gearDropChance",
   "names": {
    "ru": "Шанс снаряжения: обычный монстр",
@@ -702,6 +743,15 @@
   },
   "default": 0.5,
   "range": "0.0 ~ 1.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.gearRarityWeights",
+  "names": {
+   "ru": "Веса редкости снаряжения",
+   "en": "Gear rarity weights"
+  },
+  "default": "[70.0, 21.0, 7.0, 1.6, 0.35, 0.05]",
   "section": "monsters"
  },
  {
@@ -763,26 +813,6 @@
   "section": "monsters"
  },
  {
-  "id": "monsters.monsterDefence",
-  "names": {
-   "ru": "Защита монстров",
-   "en": "Monster defence"
-  },
-  "default": 1.6,
-  "range": "0.1 ~ 20.0",
-  "section": "monsters"
- },
- {
-  "id": "monsters.monsterForce",
-  "names": {
-   "ru": "Сила атак монстров",
-   "en": "Monster attack force"
-  },
-  "default": 2,
-  "range": "0.1 ~ 20.0",
-  "section": "monsters"
- },
- {
   "id": "monsters.monsterHealthGrowth",
   "names": {
    "ru": "Здоровье монстра за уровень",
@@ -793,12 +823,52 @@
   "section": "monsters"
  },
  {
+  "id": "monsters.monsterKnockback",
+  "names": {
+   "ru": "Отбрасывание монстров",
+   "en": "Monster knockback"
+  },
+  "default": 0.5,
+  "range": "0.0 ~ 2.0",
+  "section": "monsters"
+ },
+ {
   "id": "monsters.monsterRarityWeights",
   "names": {
    "ru": "Веса редкости монстров",
    "en": "Monster rarity weights"
   },
   "default": "[95.0, 4.0, 0.8, 0.17, 0.025, 0.005]",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.monsterSpeed",
+  "names": {
+   "ru": "Скорость монстров",
+   "en": "Monster speed"
+  },
+  "default": 1.12,
+  "range": "0.5 ~ 2.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.monsterStrength",
+  "names": {
+   "ru": "Сила атак монстров",
+   "en": "Monster attack force"
+  },
+  "default": 2.3,
+  "range": "0.1 ~ 20.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.monsterToughness",
+  "names": {
+   "ru": "Защита монстров",
+   "en": "Monster defence"
+  },
+  "default": 2,
+  "range": "0.1 ~ 20.0",
   "section": "monsters"
  },
  {
@@ -1060,12 +1130,30 @@
   "section": "quests"
  },
  {
-  "id": "quests.gateClearGold",
+  "id": "quests.gateClearGearChance",
   "names": {
-   "ru": "Золото за зачистку врат",
-   "en": "Gold for a cleared gate"
+   "ru": "Снаряжение за зачистку врат, от E до S",
+   "en": "Gear for a cleared gate, E to S"
   },
-  "default": 3,
+  "default": "[0.6, 0.65, 0.7, 0.8, 0.9, 1.0]",
+  "section": "quests"
+ },
+ {
+  "id": "quests.gateClearGoldByRank",
+  "names": {
+   "ru": "Золото за зачистку врат, от E до S",
+   "en": "Gold for a cleared gate, E to S"
+  },
+  "default": "[2.0, 2.0, 2.0, 2.0, 2.0, 2.0]",
+  "section": "quests"
+ },
+ {
+  "id": "quests.gateClearXp",
+  "names": {
+   "ru": "Опыт за зачистку врат",
+   "en": "Experience for a cleared gate"
+  },
+  "default": 1.5,
   "range": "0.0 ~ 100.0",
   "section": "quests"
  },
@@ -1278,6 +1366,15 @@
   "default": 1,
   "range": "0.1 ~ 5.0",
   "section": "tank"
+ },
+ {
+  "id": "tower.sectionsByLevel",
+  "names": {
+   "ru": "Разделы Системы открываются по уровням",
+   "en": "Sections of the System open by level"
+  },
+  "default": true,
+  "section": "tower"
  },
  {
   "id": "tower.towerMinLevel",

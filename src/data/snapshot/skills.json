@@ -8792,8 +8792,8 @@
   "owner": "system",
   "ownerId": null,
   "desc": {
-   "ru": "Рывок вперёд по взгляду с кратким бессмертием. Ловкость сокращает перезарядку.",
-   "en": "Burst forward along your view with a moment of invulnerability. Agility shortens the cooldown."
+   "ru": "Рывок вперёд по взгляду с кратким бессмертием. С земли поднимает на уступ не выше одного блока. Ловкость сокращает перезарядку.",
+   "en": "Burst forward along your view with a moment of invulnerability. From the ground it carries you up a ledge no higher than one block. Agility shortens the cooldown."
   },
   "unlockLevel": 1,
   "passiveSlot": false,

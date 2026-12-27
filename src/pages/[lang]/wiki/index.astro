@@ -1,11 +1,13 @@
 ---
+import Art from '~/components/Art.astro';
+import { tileFor } from '~/lib/art';
 import Wiki from '~/layouts/Wiki.astro';
 import { langPaths, pick, type Lang } from '~/lib/i18n';
 import { NAV } from '~/lib/nav';
 import { url } from '~/lib/site';
 export const getStaticPaths = langPaths;
-const lang = Astro.params.lang as Lang; const t = pick(lang);
+const lang = Astro.params.lang as Lang; const t = pick(lang); const S = '(max-width: 767px) 92vw, 400px', W = [400, 640, 960];
 ---
 <Wiki lang={lang} path="wiki" title={t('Все разделы вики', 'All wiki sections')} description={t('Содержание вики Solo Leveling RPG.', 'Contents of the Solo Leveling RPG wiki.')} wide>
-  <div class="sections">{NAV.map((g) => <section><h2><a href={url(lang, g.items[0]!.path)}>{g.label[lang]}</a></h2><p>{g.note[lang]}</p><ul>{g.items.map((i) => <li><a href={url(lang, i.path)}>{i.label[lang]}</a></li>)}</ul></section>)}<section><h2><a href={url(lang, 'updates')}>{t('Обновления', 'Updates')}</a></h2><p>{t('Архив версий мода с датами и ссылками на файлы', 'Mod version archive with dates and file links')}</p></section></div>
+  <div class="sections">{NAV.map((g) => <section><h2><a class="card" href={url(lang, g.items[0]!.path)}><Art src={tileFor(g.id)!} widths={W} sizes={S} /><span>{g.label[lang]}</span></a></h2><p>{g.note[lang]}</p><ul>{g.items.map((i) => <li><a href={url(lang, i.path)}>{i.label[lang]}</a></li>)}</ul></section>)}<section><h2><a class="card" href={url(lang, 'updates')}><Art src={tileFor('updates')!} widths={W} sizes={S} /><span>{t('Обновления', 'Updates')}</span></a></h2><p>{t('Архив версий мода с датами и ссылками на файлы', 'Mod version archive with dates and file links')}</p></section></div>
 </Wiki>

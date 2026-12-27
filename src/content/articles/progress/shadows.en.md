@@ -2,7 +2,7 @@
 title: 'Shadow army'
 description: 'How to become a necromancer, raise your first shadow and lead the army.'
 order: 1
-verified: '0.89.0'
+verified: '0.95.0'
 sourceOnly: true
 related: ['profession/necromancer', 'guide/army_guilds', 'page/professions']
 synonyms: ['армия теней', 'некромант', 'shadow army', 'arise', 'восстань']

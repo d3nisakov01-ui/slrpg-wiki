@@ -16,4 +16,4 @@ summary: "Close damage with a greatsword. An easy start and heavy hits, but no d
 - Not a single defensive skill.
 - The strongest blows need a long wind-up and can be interrupted.
 
-**How to start.** Put points into strength and vitality. Close in with Swift Rush, hit with Power Strike and roll away: you have no shields or barriers.
+**How to start.** Put points into strength and vitality. Close in with Swift Rush, hit with Power Strike and dodge away: you have no shields or barriers.

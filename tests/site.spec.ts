@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 const errors = (page: Page) => { const list: string[] = []; page.on('console', (m) => { if (m.type() === 'error') list.push(m.text()); }); page.on('pageerror', (e) => list.push(e.message)); return list; };
 const SIZES: [number, number][] = [[1586, 992], [1366, 768], [1200, 800], [1199, 800], [1024, 768], [768, 1024], [767, 900], [390, 844], [360, 800], [320, 640]];
-const PAGES = ['ru/', 'en/', 'ru/items/', 'ru/items/kasaka-fang/', 'ru/bestiary/kasaka/', 'ru/skills/absolute-breaker/', 'en/gates/kasaka-lair/', 'ru/help/server-settings/', 'ru/start/install/', 'ru/updates/0.89.0/', 'ru/talents/warrior/', 'en/classes/', 'ru/search/?q=касака', 'ru/quests/', 'en/help/faq/'];
+const PAGES = ['ru/', 'en/', 'ru/items/', 'ru/items/kasaka-fang/', 'ru/bestiary/kasaka/', 'ru/skills/absolute-breaker/', 'en/gates/kasaka-lair/', 'ru/help/server-settings/', 'ru/start/install/', 'ru/updates/0.95.0/', 'ru/updates/0.94.0/', 'ru/gates/hidden-treasuries/', 'en/combat/combo-and-super/', 'ru/guide/conditions/', 'ru/talents/warrior/', 'en/classes/', 'ru/classes/warrior/', 'ru/professions/', 'ru/professions/necromancer/', 'ru/wiki/', 'ru/gates/', 'ru/guide/cities/', 'en/help/', 'ru/updates/0.89.0/', 'ru/search/?q=касака', 'ru/quests/', 'en/help/faq/'];
 for (const [w, h] of SIZES) test(`нет горизонтальной прокрутки и ошибок ${w}x${h}`, async ({ page }) => {
   const e = errors(page); await page.setViewportSize({ width: w, height: h });
   for (const p of PAGES) { await page.goto(p); expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), p).toBeLessThanOrEqual(0); }

@@ -6,7 +6,7 @@ export type NavItem = { path: string; label: L10n };
 export type NavGroup = { id: string; label: L10n; note: L10n; items: NavItem[] };
 const l = (ru: string, en: string): L10n => ({ ru, en });
 /** Темы официального справочника мода и разделы, к которым они относятся. */
-export const GUIDE_GROUP: Record<string, string> = { basics: 'start', progression: 'start', combat: 'combat', weapons: 'combat', talents: 'combat', gates: 'gates', dungeons: 'gates', ores: 'gates', monsters: 'bestiary', world: 'progress', gear: 'items', equipment: 'items', forge: 'items', tools: 'items', storage: 'progress', economy: 'progress', army_guilds: 'progress', structures: 'progress', daily: 'progress', quest_book: 'progress' };
+export const GUIDE_GROUP: Record<string, string> = { basics: 'start', progression: 'start', combat: 'combat', weapons: 'combat', talents: 'combat', gates: 'gates', dungeons: 'gates', conditions: 'gates', cities: 'progress', training: 'combat', ores: 'gates', monsters: 'bestiary', world: 'progress', gear: 'items', equipment: 'items', forge: 'items', tools: 'items', storage: 'progress', economy: 'progress', army_guilds: 'progress', structures: 'progress', daily: 'progress', quest_book: 'progress' };
 export const guidePath = (id: string) => `guide/${id.replaceAll('_', '-')}`;
 const guides = (group: string): NavItem[] => handbook.filter((h) => GUIDE_GROUP[h.id] === group).map((h) => ({ path: guidePath(h.id), label: h.names }));
 const written = (group: string): NavItem[] => articles.filter((a) => a.section === group).map((a) => ({ path: a.path, label: a.title }));

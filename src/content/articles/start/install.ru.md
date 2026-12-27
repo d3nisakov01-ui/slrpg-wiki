@@ -2,7 +2,7 @@
 title: 'Установка мода'
 description: 'Что скачать, какую версию выбрать и как проверить, что мод работает.'
 order: 1
-verified: '0.89.0'
+verified: '0.95.0'
 sourceOnly: true
 related: ['page/start/first-steps', 'page/start/multiplayer', 'page/start/controls', 'page/help/faq']
 synonyms: ['как установить мод', 'how to install']
@@ -12,7 +12,7 @@ synonyms: ['как установить мод', 'how to install']
 
 - Minecraft Java Edition **1.21.1**.
 - **NeoForge 21.1.267** или новее из ветки 21.1.
-- Файл мода с CurseForge.
+- Файл мода с CurseForge. Он занимает около 250 МБ, почти всё это звук и музыка.
 
 GeckoLib и Player Animation Library уже лежат внутри файла мода. Отдельно их ставить не нужно. Fabric, Forge и Bedrock Edition не поддерживаются.
 

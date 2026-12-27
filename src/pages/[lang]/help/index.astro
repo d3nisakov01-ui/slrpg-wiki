@@ -1,4 +1,6 @@
 ---
+import Art from '~/components/Art.astro';
+import { iconFor } from '~/lib/art';
 import Wiki from '~/layouts/Wiki.astro';
 import { langPaths, pick, type Lang } from '~/lib/i18n';
 import { links, url } from '~/lib/site';
@@ -7,7 +9,7 @@ const lang = Astro.params.lang as Lang; const t = pick(lang);
 const rows = [['help/faq', t('Частые вопросы', 'FAQ'), t('Установка, потеря прогресса, совместимость, сервер', 'Installation, lost progress, compatibility, servers')], ['help/known-issues', t('Известные ошибки', 'Known issues'), t('Что уже известно разработчику и как это обойти', 'What the developer already knows and how to work around it')], ['help/report', t('Сообщить об ошибке', 'Report a bug'), t('Готовый шаблон сообщения', 'A ready message template')], ['help/suggest', t('Предложить идею', 'Suggest an idea'), t('Как описать идею, чтобы её рассмотрели', 'How to describe an idea so it gets considered')], ['help/server-settings', t('Настройки сервера', 'Server settings'), t('Все параметры баланса и мира', 'All balance and world settings')]] as const;
 ---
 <Wiki lang={lang} path="help" title={t('Помощь', 'Help')} description={t('Ответы на вопросы, известные ошибки и связь с разработчиком.', 'Answers, known issues and ways to reach the developer.')} group="help" keywords="помощь, поддержка, support, help">
-  <ul class="grid">{rows.map(([p, l, n]) => <li><a class="tile" href={url(lang, p)}><span><b>{l}</b><small>{n}</small></span></a></li>)}</ul>
+  <ul class="grid">{rows.map(([p, l, n]) => <li><a class="tile" href={url(lang, p)}><Art src={iconFor({ 'help/known-issues': 'support', 'help/report': 'bug', 'help/suggest': 'idea', 'help/server-settings': 'download' }[p as string] ?? 'wiki')} widths={[48, 96]} sizes="48px" /><span><b>{l}</b><small>{n}</small></span></a></li>)}</ul>
   <h2 id="community">{t('Сообщество', 'Community')}</h2>
   <ul><li><a href={links.curseForge} rel="noopener">CurseForge</a>: {t('файлы мода и комментарии', 'mod files and comments')}</li>{links.discord && <li><a href={links.discord} rel="noopener">Discord</a></li>}{links.telegram && <li><a href={links.telegram} rel="noopener">Telegram</a></li>}{links.telegramBot && <li><a href={links.telegramBot} rel="noopener">{t('Бот поддержки в Telegram', 'Telegram support bot')}</a></li>}</ul>
 </Wiki>

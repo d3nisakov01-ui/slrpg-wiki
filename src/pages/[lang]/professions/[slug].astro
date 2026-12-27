@@ -1,4 +1,6 @@
 ---
+import Art from '~/components/Art.astro';
+import { professionArt } from '~/lib/art';
 import Badges from '~/components/Badges.astro';
 import Ref from '~/components/Ref.astro';
 import Wiki from '~/layouts/Wiki.astro';
@@ -12,6 +14,7 @@ const skills = p.skills.map((s) => skillById(s)!).sort((a, b) => a.unlockLevel -
 <Wiki lang={lang} path={`professions/${p.slug}`} title={p.names[lang]} description={cut(p.desc[lang])} group="classes" crumbs={[{ path: 'professions', label: t('Профессии', 'Professions') }]} category={t('Профессия', 'Profession')} keywords={`${p.names.ru}, ${p.names.en}, ${p.id}`} related={professions.filter((x) => x !== p).map((x) => ({ path: `professions/${x.slug}`, label: x.names[lang] }))}>
   <Badges lang={lang} rank={p.minGrade} list={[t(`Доступна с ранга ${RANK[p.minGrade]}`, `Available from rank ${RANK[p.minGrade]}`)]} />
   <p class="lead">{p.desc[lang]}</p>
+  <Art class="wide-art" src={professionArt(p.slug)} alt={t(`Рабочее место: ${p.names.ru}`, `Workplace: ${p.names.en}`)} widths={[480, 800, 1200]} sizes="(max-width: 959px) 94vw, 740px" first />
   <h2>{t('Навыки', 'Skills')}</h2>
   <div class="table"><table><thead><tr><th class="n">{t('Уровень', 'Level')}</th><th>{t('Навык', 'Skill')}</th><th>{t('Вид', 'Type')}</th><th class="n">{t('Перезарядка', 'Cooldown')}</th></tr></thead><tbody>{skills.map((s) => <tr><td class="n">{s.unlockLevel}</td><td><Ref lang={lang} id={`skill/${s.id}`} /><small>{s.desc[lang]}</small></td><td>{SKILL_TYPE[s.type]![lang]}</td><td class="n">{s.levels[0]?.cooldown ? `${num(lang, s.levels[0].cooldown)} ${t('с', 's')}` : '—'}</td></tr>)}</tbody></table></div>
 </Wiki>

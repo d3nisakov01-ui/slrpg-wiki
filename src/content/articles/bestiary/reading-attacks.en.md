@@ -2,9 +2,9 @@
 title: 'How to dodge attacks'
 description: 'What the marks on the floor mean and when to press dodge.'
 order: 1
-verified: '0.89.0'
+verified: '0.95.0'
 sourceOnly: true
-related: ['guide/monsters', 'guide/combat', 'page/bosses']
+related: ['guide/monsters', 'page/combat/combo-and-super', 'guide/training', 'page/bosses']
 synonyms: ['уклонение', 'перекат', 'dodge', 'roll', 'telegraph']
 ---
 
@@ -18,7 +18,9 @@ Touching a monster does not hurt. Only the announced attack does.
 
 ## When to press
 
-Tap <kbd>Z</kbd> to dodge, hold it to roll. A dodge interrupts your own attack, so you do not have to finish the swing. Boss damage lands a quarter of a second after the mark, so a late roll can still save you.
+Press <kbd>C</kbd> in combat mode. A dodge interrupts your own attack, so you do not have to finish the swing. Boss damage lands a quarter of a second after the mark, so a late dodge can still save you.
+
+Every dodge costs 50 of your 100 energy. You cannot do more than two in a row, so walk out of a large area when you can. More about energy: [combos and super attacks](../combat/combo-and-super).
 
 ## How to read the attack table
 

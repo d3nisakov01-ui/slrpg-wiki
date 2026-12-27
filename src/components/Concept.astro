@@ -1,0 +1,8 @@
+---
+import { conceptFor } from '~/lib/art';
+import { pick, type Lang } from '~/lib/i18n';
+import Art from './Art.astro';
+interface Props { lang: Lang; path: string }
+const { lang, path } = Astro.props; const c = conceptFor(path); const t = pick(lang);
+---
+{c && <figure class="concept"><Art src={c.src} alt={c.alt[lang]} widths={[480, 800, 1200]} sizes="(max-width: 959px) 94vw, 740px" /><figcaption>{t('Рисунок по мотивам мода. В игре выглядит иначе.', 'Artwork inspired by the mod. The game looks different.')}</figcaption></figure>}

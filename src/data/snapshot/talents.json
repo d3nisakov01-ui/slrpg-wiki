@@ -691,8 +691,8 @@
         "en": "6% chance to evade an attack"
        },
        {
-        "ru": "-15% расхода выносливости на уклонения и кувырки",
-        "en": "-15% stamina cost of dodges and rolls"
+        "ru": "-15% расхода энергии на уклонения",
+        "en": "-15% energy cost of dodges"
        }
       ],
       "level": 40,
@@ -4280,8 +4280,8 @@
         "en": "Momentum: each kill gives +5% damage for 6 s (up to 3 stacks)"
        },
        {
-        "ru": "-15% расхода выносливости на уклонения и кувырки",
-        "en": "-15% stamina cost of dodges and rolls"
+        "ru": "-15% расхода энергии на уклонения",
+        "en": "-15% energy cost of dodges"
        }
       ],
       "level": 50,

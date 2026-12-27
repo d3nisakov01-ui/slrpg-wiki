@@ -323,8 +323,8 @@
   },
   "icon": null,
   "desc": {
-   "ru": "+5% скорости передвижения. В боевом режиме стреляет из лука: удерживайте атаку для натяжения (быстрый, обычный, полный выстрел), использование — прицеливание. Точный выстрел, затем Залп стрел (5), Пронзающая стрела (10) и далее до Абсолютного выстрела (100); силён на расстоянии, слаб вблизи. Оружие: охотничий лук и стрелы.",
-   "en": "+5% movement speed. Shoots a bow in combat mode: hold attack to draw (quick, standard, full), use to aim. Precise Shot, then Quick Volley (5), Piercing Arrow (10) and on up to Absolute Shot (100); strong at range, weak up close. Weapon: hunter bow and arrows."
+   "ru": "+5% скорости передвижения. В боевом режиме стреляет из лука: каждая атака — выстрел, удерживайте кнопку, чтобы выпустить серию из четырёх; использование — прицеливание. Точный выстрел, затем Залп стрел (5), Пронзающая стрела (10) и далее до Абсолютного выстрела (100); силён на расстоянии, слаб вблизи. Оружие: охотничий лук и стрелы.",
+   "en": "+5% movement speed. Shoots a bow in combat mode: every attack is a shot, hold the key for the whole series of four; use to aim. Precise Shot, then Quick Volley (5), Piercing Arrow (10) and on up to Absolute Shot (100); strong at range, weak up close. Weapon: hunter bow and arrows."
   },
   "color": "#FFB74D",
   "mana": 30,

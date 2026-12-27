@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "0.95.0",
+  "status": "published",
+  "type": "release",
+  "version": "0.95.0",
+  "publishedAt": "2026-12-27T15:30:00Z",
+  "minecraft": "1.21.1",
+  "loader": "NeoForge",
+  "loaderVersion": "21.1.267",
+  "curseForgeFileUrl": null,
+  "cover": null,
+  "relatedWikiIds": [
+    "class/archer",
+    "page/gates/first-gate",
+    "page/start/multiplayer",
+    "page/progress/levelling",
+    "page/help/server-settings"
+  ],
+  "translations": {
+    "ru": {
+      "title": "Врата, стрелы и совместная игра",
+      "summary": "Тропинки во вратах больше не возвращают ко входу, стрелы можно подбирать, а гильдия и приглашения доступны с 1 уровня.",
+      "added": [
+        "Стрелу, которая не нанесла урона, можно подобрать с земли.",
+        "В магазине Системы всегда есть стрелы: 16 за 25 золота и 64 за 90 золота.",
+        "В первый акт можно пригласить новичка, который ещё не принял вызов, и того, кто этот акт уже прошёл.",
+        "Новые настройки сервера: `monsterSpeed` и `monsterKnockback`."
+      ],
+      "changed": [
+        "Обычные монстры двигаются на 12 % быстрее. Скорость боссов прежняя.",
+        "Удары и навыки отталкивают монстров вдвое слабее.",
+        "Создать гильдию и приглашать в неё можно с 1 уровня.",
+        "В списке приглашения видны все игроки на сервере, а не только члены гильдии."
+      ],
+      "fixed": [
+        "Тропинки и углубления в полу больше не возвращают вас к началу подземелья.",
+        "Монстры появляются только там, где помещаются целиком: не в стенах и не за пределами комнат.",
+        "Монстра, который оказался за стеной, врата сами возвращают внутрь.",
+        "Стрелы видны дальше и не исчезают на полпути.",
+        "Сюжетные бои не убирают стрелы, которые уже упали.",
+        "Кнопка «Присоединиться» в чате снова открывает окно группы."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Перед обновлением** сделайте копию мира. Одна и та же версия нужна серверу и всем игрокам."
+      ]
+    },
+    "en": {
+      "title": "Gates, arrows and playing together",
+      "summary": "Paths in gates no longer send you back to the entrance, arrows can be picked up, and guilds and invitations are open from level 1.",
+      "added": [
+        "An arrow that dealt no damage can be picked up from the ground.",
+        "The System Shop always sells arrows: 16 for 25 gold and 64 for 90 gold.",
+        "You can invite to the first act a newcomer who has not answered the call yet, and a hunter who has already finished it.",
+        "New server settings: `monsterSpeed` and `monsterKnockback`."
+      ],
+      "changed": [
+        "Ordinary monsters move 12% faster. Bosses keep their speed.",
+        "Blows and skills push monsters half as far.",
+        "You can create a guild and invite others from level 1.",
+        "The invitation list shows every player on the server, not only guild members."
+      ],
+      "fixed": [
+        "Paths and hollows in the floor no longer send you back to the start of the dungeon.",
+        "Monsters appear only where their whole body fits: not in walls and not outside the rooms.",
+        "A monster that ends up behind a wall is brought back inside by the gate.",
+        "Arrows are seen from farther away and no longer vanish in mid-flight.",
+        "Story fights no longer remove arrows that have already landed.",
+        "The Join button in chat opens the party window again."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Before updating** copy your world. The server and every player need the same version."
+      ]
+    }
+  }
+}
