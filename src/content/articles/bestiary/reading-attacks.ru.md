@@ -2,7 +2,7 @@
 title: 'Как уклоняться от атак'
 description: 'Что означают метки на полу и когда нажимать уклонение.'
 order: 1
-verified: '0.95.0'
+verified: '0.97.0'
 sourceOnly: true
 related: ['guide/monsters', 'page/combat/combo-and-super', 'guide/training', 'page/bosses']
 synonyms: ['уклонение', 'перекат', 'dodge', 'roll', 'telegraph']

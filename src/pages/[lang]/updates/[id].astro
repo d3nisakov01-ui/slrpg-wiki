@@ -10,6 +10,8 @@ import { updates } from '~/lib/updates';
 export const getStaticPaths = () => LANGS.flatMap((lang) => updates.map((u) => ({ params: { lang, id: u.id }, props: { u } })));
 const lang = Astro.params.lang as Lang; const t = pick(lang); const { u } = Astro.props as { u: (typeof updates)[number] }; const x = u.translations[lang];
 const blocks = [['upgradeNotes', t('Перед обновлением', 'Before you update')], ['added', t('Новое', 'Added')], ['changed', t('Изменено', 'Changed')], ['fixed', t('Исправлено', 'Fixed')], ['knownIssues', t('Известные проблемы', 'Known issues')]] as const;
+// Ближайший более новый выпуск с файлом: выпуск без своего файла вошёл в него.
+const later = updates.slice(0, updates.indexOf(u)).findLast((r) => r.version && r.curseForgeFileUrl);
 const picture = updateArt(u.id); const shown = blocks.filter(([k]) => x[k].length); const title = u.version ? `${u.version}: ${x.title}` : x.title;
 // Из разметки разрешён только **жирный**; остальное экранируется.
 const md = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`(.+?)`/g, '<code>$1</code>');
@@ -19,6 +21,6 @@ const md = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').rep
   {picture && <Art class="wide-art" src={picture} alt={t('Отряд охотников на развилке двух дорог, светлой и тёмной', 'A party of hunters where a bright road and a dark road part')} widths={[480, 800, 1200, 1600]} sizes="(max-width: 959px) 94vw, 740px" first />}
   <dl class="facts"><div><dt>{t('Дата', 'Date')}</dt><dd><time datetime={u.publishedAt!}>{date(lang, u.publishedAt!)}</time></dd></div><div><dt>Minecraft</dt><dd>{u.minecraft}</dd></div><div><dt>{u.loader}</dt><dd>{u.loaderVersion ? t(`${u.loaderVersion} или новее`, `${u.loaderVersion} or newer`) : '—'}</dd></div></dl>
   {u.curseForgeFileUrl && <p class="actions"><a class="btn" href={u.curseForgeFileUrl} rel="noopener">{t('Файл на CurseForge', 'File on CurseForge')}<Glyph name="out" /></a></p>}
-  {!u.curseForgeFileUrl && (u.type === 'release' || u.type === 'hotfix') && <p class="note">{t('Файла этой версии на CurseForge пока нет. Ссылка появится здесь после публикации.', 'The file of this version is not on CurseForge yet. The link will appear here once it is published.')}</p>}
+  {!u.curseForgeFileUrl && (u.type === 'release' || u.type === 'hotfix') && <p class="note">{later ? t(`Отдельного файла этой версии на CurseForge нет: её изменения вошли в ${later.version}.`, `This version has no file of its own on CurseForge: its changes are part of ${later.version}.`) : t('Файла этой версии на CurseForge пока нет. Ссылка появится здесь после публикации.', 'The file of this version is not on CurseForge yet. The link will appear here once it is published.')}</p>}
   {shown.map(([k, l]) => <section><h2 id={k}>{l}</h2><ul>{x[k].map((s) => <li set:html={md(s)} />)}</ul></section>)}
 </Wiki>

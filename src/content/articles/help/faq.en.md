@@ -2,7 +2,7 @@
 title: 'Frequently asked questions'
 description: 'Answers to the questions players ask most.'
 order: 1
-verified: '0.95.0'
+verified: '0.97.0'
 sourceOnly: true
 related: ['page/help/performance', 'page/help/known-issues', 'page/help/report', 'page/start/install']
 synonyms: ['вопросы', 'проблемы', 'questions', 'problems']
@@ -35,6 +35,10 @@ They open as you level up. See the list in [First awakening](../start/first-step
 ## The game is slow
 
 Choose a ready settings preset: [here is how](performance).
+
+## I fell and cannot move
+
+You took a lethal blow, but a teammate is near and can lift you. If you do not want to wait, hold crouch. More: [Rescue and partners](../start/rescue-and-partners).
 
 ## Why do I see a question mark instead of the gate rank?
 

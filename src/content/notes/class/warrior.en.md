@@ -10,6 +10,7 @@ summary: "Close damage with a greatsword. An easy start and heavy hits, but no d
 - A dash to the enemy from level 5.
 - Skills that pierce armor.
 - The greatsword reaches one block further than usual.
+- A titan behind you repeats your blows 3 blocks farther. See [class moves](../combat/class-moves).
 
 **Weaknesses**
 

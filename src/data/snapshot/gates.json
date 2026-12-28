@@ -1462,6 +1462,180 @@
  },
  {
   "kind": "gate",
+  "id": "beast_den",
+  "slug": "beast-den",
+  "names": {
+   "ru": "Звериное логово",
+   "en": "Beast Den"
+  },
+  "icon": null,
+  "type": "normal",
+  "rank": "c",
+  "levels": {
+   "min": 25,
+   "max": 39
+  },
+  "rooms": {
+   "min": 4,
+   "max": 6
+  },
+  "roomSize": {
+   "min": 11,
+   "max": 15
+  },
+  "mobsPerRoom": {
+   "min": 8,
+   "max": 12
+  },
+  "mobs": [
+   {
+    "monster": "werewolf",
+    "name": {
+     "ru": "Оборотень",
+     "en": "Werewolf"
+    },
+    "share": 0.3333
+   },
+   {
+    "monster": "war_boar",
+    "name": {
+     "ru": "Боевой кабан",
+     "en": "War Boar"
+    },
+    "share": 0.4444
+   },
+   {
+    "monster": "bear",
+    "name": {
+     "ru": "Ледяной медведь",
+     "en": "Frost Bear"
+    },
+    "share": 0.2222
+   }
+  ],
+  "boss": {
+   "monster": "werewolf",
+   "name": {
+    "ru": "Вожак стаи",
+    "en": "Alpha of the Pack"
+   }
+  },
+  "timeLimit": 35,
+  "xp": 3169,
+  "gold": 1200,
+  "rewards": [
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_stone",
+      "name": {
+       "ru": "Магический камень (C)",
+       "en": "Magic Stone (C)"
+      },
+      "rank": "c",
+      "chance": 1,
+      "min": 4,
+      "max": 8
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 2
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "mana_potion",
+      "name": {
+       "ru": "Зелье маны",
+       "en": "Mana Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     },
+     {
+      "item": "healing_potion",
+      "name": {
+       "ru": "Зелье лечения",
+       "en": "Healing Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "gear_shard",
+      "name": {
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
+      },
+      "chance": 1,
+      "min": 3,
+      "max": 6
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "gate",
   "id": "beru_lair",
   "slug": "beru-lair",
   "names": {
@@ -2616,6 +2790,161 @@
  },
  {
   "kind": "gate",
+  "id": "drowned_grotto",
+  "slug": "drowned-grotto",
+  "names": {
+   "ru": "Затопленный грот",
+   "en": "Drowned Grotto"
+  },
+  "icon": null,
+  "type": "normal",
+  "rank": "d",
+  "levels": {
+   "min": 10,
+   "max": 24
+  },
+  "rooms": {
+   "min": 4,
+   "max": 6
+  },
+  "roomSize": {
+   "min": 9,
+   "max": 15
+  },
+  "mobsPerRoom": {
+   "min": 7,
+   "max": 10
+  },
+  "mobs": [
+   {
+    "monster": "cave_crab",
+    "name": {
+     "ru": "Пещерный краб",
+     "en": "Cave Crab"
+    },
+    "share": 0.4545
+   },
+   {
+    "monster": "giant_leech",
+    "name": {
+     "ru": "Гигантская пиявка",
+     "en": "Giant Leech"
+    },
+    "share": 0.2727
+   },
+   {
+    "monster": "lizardman",
+    "name": {
+     "ru": "Ящер-воин",
+     "en": "Lizardman Warrior"
+    },
+    "share": 0.2727
+   }
+  ],
+  "boss": {
+   "monster": "cave_crab",
+   "name": {
+    "ru": "Панцирный владыка",
+    "en": "Shellback Tyrant"
+   }
+  },
+  "timeLimit": 30,
+  "xp": 2606,
+  "gold": 480,
+  "rewards": [
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_stone",
+      "name": {
+       "ru": "Магический камень (D)",
+       "en": "Magic Stone (D)"
+      },
+      "rank": "d",
+      "chance": 1,
+      "min": 3,
+      "max": 6
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 2
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "mana_potion",
+      "name": {
+       "ru": "Зелье маны",
+       "en": "Mana Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     },
+     {
+      "item": "healing_potion",
+      "name": {
+       "ru": "Зелье лечения",
+       "en": "Healing Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "gear_shard",
+      "name": {
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
+      },
+      "chance": 1,
+      "min": 3,
+      "max": 5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.5,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "gate",
   "id": "flooded_crypt",
   "slug": "flooded-crypt",
   "names": {
@@ -3330,6 +3659,200 @@
  },
  {
   "kind": "gate",
+  "id": "gargoyle_chapel",
+  "slug": "gargoyle-chapel",
+  "names": {
+   "ru": "Часовня горгулий",
+   "en": "Gargoyle Chapel"
+  },
+  "icon": null,
+  "type": "normal",
+  "rank": "b",
+  "levels": {
+   "min": 40,
+   "max": 59
+  },
+  "rooms": {
+   "min": 5,
+   "max": 7
+  },
+  "roomSize": {
+   "min": 11,
+   "max": 17
+  },
+  "mobsPerRoom": {
+   "min": 9,
+   "max": 13
+  },
+  "mobs": [
+   {
+    "monster": "gargoyle",
+    "name": {
+     "ru": "Горгулья",
+     "en": "Gargoyle"
+    },
+    "share": 0.4444
+   },
+   {
+    "monster": "skeleton_mage",
+    "name": {
+     "ru": "Скелет-маг",
+     "en": "Skeleton Mage"
+    },
+    "share": 0.3333
+   },
+   {
+    "monster": "dark_elf",
+    "name": {
+     "ru": "Тёмный эльф-клинок",
+     "en": "Dark Elf Blade"
+    },
+    "share": 0.2222
+   }
+  ],
+  "boss": {
+   "monster": "gargoyle",
+   "name": {
+    "ru": "Каменный епископ",
+    "en": "Stone Bishop"
+   }
+  },
+  "timeLimit": 40,
+  "xp": 3750,
+  "gold": 2800,
+  "rewards": [
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_stone",
+      "name": {
+       "ru": "Магический камень (B)",
+       "en": "Magic Stone (B)"
+      },
+      "rank": "b",
+      "chance": 1,
+      "min": 5,
+      "max": 10
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 2
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "mana_potion",
+      "name": {
+       "ru": "Зелье маны",
+       "en": "Mana Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     },
+     {
+      "item": "healing_potion",
+      "name": {
+       "ru": "Зелье лечения",
+       "en": "Healing Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "redistribution_stone",
+      "name": {
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
+      },
+      "chance": 0.05,
+      "min": 1,
+      "max": 1,
+      "weightShare": 0.05
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "gear_shard",
+      "name": {
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
+      },
+      "chance": 1,
+      "min": 4,
+      "max": 7
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.6,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.6,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "gate",
   "id": "gate_giant_lair",
   "slug": "gate-giant-lair",
   "names": {
@@ -3697,6 +4220,188 @@
        "en": "Enhancement Stone"
       },
       "chance": 0.25,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "gate",
+  "id": "golem_forge",
+  "slug": "golem-forge",
+  "names": {
+   "ru": "Кузница големов",
+   "en": "Golem Forge"
+  },
+  "icon": null,
+  "type": "normal",
+  "rank": "c",
+  "levels": {
+   "min": 25,
+   "max": 39
+  },
+  "rooms": {
+   "min": 7,
+   "max": 9
+  },
+  "roomSize": {
+   "min": 11,
+   "max": 17
+  },
+  "mobsPerRoom": {
+   "min": 8,
+   "max": 12
+  },
+  "mobs": [
+   {
+    "monster": "stone_golem",
+    "name": {
+     "ru": "Каменный голем",
+     "en": "Stone Golem"
+    },
+    "share": 0.25
+   },
+   {
+    "monster": "fire_imp",
+    "name": {
+     "ru": "Огненный бес",
+     "en": "Fire Imp"
+    },
+    "share": 0.3333
+   },
+   {
+    "monster": "infected_miner",
+    "name": {
+     "ru": "Заражённый рудокоп",
+     "en": "Infected Miner"
+    },
+    "share": 0.25
+   },
+   {
+    "monster": "obsidian_sentinel",
+    "name": {
+     "ru": "Обсидиановый страж",
+     "en": "Obsidian Sentinel"
+    },
+    "share": 0.1667
+   }
+  ],
+  "boss": {
+   "monster": "giant_stone_golem",
+   "name": {
+    "ru": "Большой каменный голем",
+    "en": "Giant Stone Golem"
+   }
+  },
+  "timeLimit": 35,
+  "xp": 3956,
+  "gold": 1500,
+  "rewards": [
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_stone",
+      "name": {
+       "ru": "Магический камень (C)",
+       "en": "Magic Stone (C)"
+      },
+      "rank": "c",
+      "chance": 1,
+      "min": 4,
+      "max": 8
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 2
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "mana_potion",
+      "name": {
+       "ru": "Зелье маны",
+       "en": "Mana Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     },
+     {
+      "item": "healing_potion",
+      "name": {
+       "ru": "Зелье лечения",
+       "en": "Healing Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "gear_shard",
+      "name": {
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
+      },
+      "chance": 1,
+      "min": 3,
+      "max": 6
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.35,
       "min": 1,
       "max": 1
      }
@@ -4143,6 +4848,215 @@
  },
  {
   "kind": "gate",
+  "id": "grand_frost_palace",
+  "slug": "grand-frost-palace",
+  "names": {
+   "ru": "Дворец вечного льда",
+   "en": "Palace of Eternal Ice"
+  },
+  "icon": null,
+  "type": "grand",
+  "rank": "b",
+  "levels": {
+   "min": 40,
+   "max": 59
+  },
+  "rooms": {
+   "min": 16,
+   "max": 22
+  },
+  "roomSize": {
+   "min": 11,
+   "max": 15
+  },
+  "mobsPerRoom": {
+   "min": 6,
+   "max": 9
+  },
+  "mobs": [
+   {
+    "monster": "ice_elf",
+    "name": {
+     "ru": "Ледяной эльф-воин",
+     "en": "Ice Elf Warrior"
+    },
+    "share": 0.3636
+   },
+   {
+    "monster": "frost_wraith",
+    "name": {
+     "ru": "Ледяной призрак",
+     "en": "Frost Wraith"
+    },
+    "share": 0.2727
+   },
+   {
+    "monster": "frost_harpy",
+    "name": {
+     "ru": "Ледяная гарпия",
+     "en": "Frost Harpy"
+    },
+    "share": 0.2727
+   },
+   {
+    "monster": "yeti",
+    "name": {
+     "ru": "Йети",
+     "en": "Yeti"
+    },
+    "share": 0.0909
+   }
+  ],
+  "boss": {
+   "monster": "frost_colossus",
+   "name": {
+    "ru": "Ледяной колосс",
+    "en": "Frost Colossus"
+   }
+  },
+  "miniboss": {
+   "monster": "yeti",
+   "name": {
+    "ru": "Йети",
+    "en": "Yeti"
+   }
+  },
+  "timeLimit": 60,
+  "xp": 7031,
+  "gold": 5250,
+  "rewards": [
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_stone",
+      "name": {
+       "ru": "Магический камень (B)",
+       "en": "Magic Stone (B)"
+      },
+      "rank": "b",
+      "chance": 1,
+      "min": 5,
+      "max": 10
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 2
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "mana_potion",
+      "name": {
+       "ru": "Зелье маны",
+       "en": "Mana Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     },
+     {
+      "item": "healing_potion",
+      "name": {
+       "ru": "Зелье лечения",
+       "en": "Healing Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "redistribution_stone",
+      "name": {
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
+      },
+      "chance": 0.05,
+      "min": 1,
+      "max": 1,
+      "weightShare": 0.05
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "gear_shard",
+      "name": {
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
+      },
+      "chance": 1,
+      "min": 4,
+      "max": 7
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.6,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.6,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "gate",
   "id": "grand_goblin_fortress",
   "slug": "grand-goblin-fortress",
   "names": {
@@ -4529,6 +5443,223 @@
        "en": "Magic Essence"
       },
       "chance": 0.6,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "gate",
+  "id": "grand_sunken_city",
+  "slug": "grand-sunken-city",
+  "names": {
+   "ru": "Затонувший город",
+   "en": "Sunken City"
+  },
+  "icon": null,
+  "type": "grand",
+  "rank": "a",
+  "levels": {
+   "min": 60,
+   "max": 79
+  },
+  "rooms": {
+   "min": 16,
+   "max": 22
+  },
+  "roomSize": {
+   "min": 11,
+   "max": 15
+  },
+  "mobsPerRoom": {
+   "min": 6,
+   "max": 9
+  },
+  "mobs": [
+   {
+    "monster": "naga",
+    "name": {
+     "ru": "Нага",
+     "en": "Naga"
+    },
+    "share": 0.2143
+   },
+   {
+    "monster": "lizardman",
+    "name": {
+     "ru": "Ящер-воин",
+     "en": "Lizardman Warrior"
+    },
+    "share": 0.2857
+   },
+   {
+    "monster": "cave_crab",
+    "name": {
+     "ru": "Пещерный краб",
+     "en": "Cave Crab"
+    },
+    "share": 0.2143
+   },
+   {
+    "monster": "giant_leech",
+    "name": {
+     "ru": "Гигантская пиявка",
+     "en": "Giant Leech"
+    },
+    "share": 0.1429
+   },
+   {
+    "monster": "bog_toad",
+    "name": {
+     "ru": "Болотная жаба",
+     "en": "Bog Toad"
+    },
+    "share": 0.1429
+   }
+  ],
+  "boss": {
+   "monster": "naga_chief",
+   "name": {
+    "ru": "Вождь нагов",
+    "en": "Naga Chief"
+   }
+  },
+  "miniboss": {
+   "monster": "naga",
+   "name": {
+    "ru": "Нага",
+    "en": "Naga"
+   }
+  },
+  "timeLimit": 70,
+  "xp": 7913,
+  "gold": 11250,
+  "rewards": [
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_stone",
+      "name": {
+       "ru": "Магический камень (A)",
+       "en": "Magic Stone (A)"
+      },
+      "rank": "a",
+      "chance": 1,
+      "min": 6,
+      "max": 12
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 2
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "mana_potion",
+      "name": {
+       "ru": "Зелье маны",
+       "en": "Mana Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     },
+     {
+      "item": "healing_potion",
+      "name": {
+       "ru": "Зелье лечения",
+       "en": "Healing Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "redistribution_stone",
+      "name": {
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
+      },
+      "chance": 0.05,
+      "min": 1,
+      "max": 1,
+      "weightShare": 0.05
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.35,
       "min": 1,
       "max": 1
      }
@@ -4928,6 +6059,161 @@
        "en": "Star Dust"
       },
       "chance": 0.35,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "gate",
+  "id": "hunter_graveyard",
+  "slug": "hunter-graveyard",
+  "names": {
+   "ru": "Кладбище охотников",
+   "en": "Hunters' Graveyard"
+  },
+  "icon": null,
+  "type": "normal",
+  "rank": "d",
+  "levels": {
+   "min": 10,
+   "max": 24
+  },
+  "rooms": {
+   "min": 4,
+   "max": 6
+  },
+  "roomSize": {
+   "min": 9,
+   "max": 15
+  },
+  "mobsPerRoom": {
+   "min": 7,
+   "max": 10
+  },
+  "mobs": [
+   {
+    "monster": "ghoul",
+    "name": {
+     "ru": "Гуль",
+     "en": "Ghoul"
+    },
+    "share": 0.4545
+   },
+   {
+    "monster": "bone_hound",
+    "name": {
+     "ru": "Костяная гончая",
+     "en": "Bone Hound"
+    },
+    "share": 0.2727
+   },
+   {
+    "monster": "bone_archer",
+    "name": {
+     "ru": "Костяной лучник",
+     "en": "Bone Archer"
+    },
+    "share": 0.2727
+   }
+  ],
+  "boss": {
+   "monster": "ghoul",
+   "name": {
+    "ru": "Могильщик",
+    "en": "Gravedigger"
+   }
+  },
+  "timeLimit": 30,
+  "xp": 2606,
+  "gold": 480,
+  "rewards": [
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_stone",
+      "name": {
+       "ru": "Магический камень (D)",
+       "en": "Magic Stone (D)"
+      },
+      "rank": "d",
+      "chance": 1,
+      "min": 3,
+      "max": 6
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 2
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "mana_potion",
+      "name": {
+       "ru": "Зелье маны",
+       "en": "Mana Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     },
+     {
+      "item": "healing_potion",
+      "name": {
+       "ru": "Зелье лечения",
+       "en": "Healing Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "gear_shard",
+      "name": {
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
+      },
+      "chance": 1,
+      "min": 3,
+      "max": 5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.5,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 0.5,
       "min": 1,
       "max": 1
      }
@@ -6596,6 +7882,200 @@
  },
  {
   "kind": "gate",
+  "id": "mirror_palace",
+  "slug": "mirror-palace",
+  "names": {
+   "ru": "Зеркальный дворец",
+   "en": "Mirror Palace"
+  },
+  "icon": null,
+  "type": "normal",
+  "rank": "a",
+  "levels": {
+   "min": 60,
+   "max": 79
+  },
+  "rooms": {
+   "min": 7,
+   "max": 9
+  },
+  "roomSize": {
+   "min": 11,
+   "max": 17
+  },
+  "mobsPerRoom": {
+   "min": 10,
+   "max": 14
+  },
+  "mobs": [
+   {
+    "monster": "dark_elf",
+    "name": {
+     "ru": "Тёмный эльф-клинок",
+     "en": "Dark Elf Blade"
+    },
+    "share": 0.4
+   },
+   {
+    "monster": "abyss_eye",
+    "name": {
+     "ru": "Око бездны",
+     "en": "Abyss Eye"
+    },
+    "share": 0.3
+   },
+   {
+    "monster": "ice_elf",
+    "name": {
+     "ru": "Ледяной эльф-воин",
+     "en": "Ice Elf Warrior"
+    },
+    "share": 0.3
+   }
+  ],
+  "boss": {
+   "monster": "dark_elf",
+   "name": {
+    "ru": "Королева зеркал",
+    "en": "Queen of Mirrors"
+   }
+  },
+  "timeLimit": 45,
+  "xp": 5269,
+  "gold": 7500,
+  "rewards": [
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_stone",
+      "name": {
+       "ru": "Магический камень (A)",
+       "en": "Magic Stone (A)"
+      },
+      "rank": "a",
+      "chance": 1,
+      "min": 6,
+      "max": 12
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 2
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "mana_potion",
+      "name": {
+       "ru": "Зелье маны",
+       "en": "Mana Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     },
+     {
+      "item": "healing_potion",
+      "name": {
+       "ru": "Зелье лечения",
+       "en": "Healing Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "redistribution_stone",
+      "name": {
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
+      },
+      "chance": 0.05,
+      "min": 1,
+      "max": 1,
+      "weightShare": 0.05
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 3
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.35,
+    "entries": [
+     {
+      "item": "star_dust",
+      "name": {
+       "ru": "Звёздная пыль",
+       "en": "Star Dust"
+      },
+      "chance": 0.35,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "gate",
   "id": "naga_chief_lair",
   "slug": "naga-chief-lair",
   "names": {
@@ -6983,6 +8463,161 @@
        "en": "Star Dust"
       },
       "chance": 0.35,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "gate",
+  "id": "old_sewers",
+  "slug": "old-sewers",
+  "names": {
+   "ru": "Старые стоки",
+   "en": "Old Sewers"
+  },
+  "icon": null,
+  "type": "normal",
+  "rank": "e",
+  "levels": {
+   "min": 1,
+   "max": 9
+  },
+  "rooms": {
+   "min": 4,
+   "max": 6
+  },
+  "roomSize": {
+   "min": 9,
+   "max": 15
+  },
+  "mobsPerRoom": {
+   "min": 6,
+   "max": 9
+  },
+  "mobs": [
+   {
+    "monster": "giant_rat",
+    "name": {
+     "ru": "Гигантская крыса",
+     "en": "Giant Rat"
+    },
+    "share": 0.5455
+   },
+   {
+    "monster": "giant_leech",
+    "name": {
+     "ru": "Гигантская пиявка",
+     "en": "Giant Leech"
+    },
+    "share": 0.2727
+   },
+   {
+    "monster": "ghoul",
+    "name": {
+     "ru": "Гуль",
+     "en": "Ghoul"
+    },
+    "share": 0.1818
+   }
+  ],
+  "boss": {
+   "monster": "giant_rat",
+   "name": {
+    "ru": "Крысиный король",
+    "en": "Rat King"
+   }
+  },
+  "timeLimit": 30,
+  "xp": 1819,
+  "gold": 160,
+  "rewards": [
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_stone",
+      "name": {
+       "ru": "Магический камень (E)",
+       "en": "Magic Stone (E)"
+      },
+      "rank": "e",
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 2
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "mana_potion",
+      "name": {
+       "ru": "Зелье маны",
+       "en": "Mana Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     },
+     {
+      "item": "healing_potion",
+      "name": {
+       "ru": "Зелье лечения",
+       "en": "Healing Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "gear_shard",
+      "name": {
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
+      },
+      "chance": 1,
+      "min": 2,
+      "max": 4
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.25,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 0.25,
       "min": 1,
       "max": 1
      }
@@ -10021,6 +11656,200 @@
        "en": "Star Dust"
       },
       "chance": 0.35,
+      "min": 1,
+      "max": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "gate",
+  "id": "witch_forest",
+  "slug": "witch-forest",
+  "names": {
+   "ru": "Ведьмин лес",
+   "en": "Witch Forest"
+  },
+  "icon": null,
+  "type": "normal",
+  "rank": "b",
+  "levels": {
+   "min": 40,
+   "max": 59
+  },
+  "rooms": {
+   "min": 7,
+   "max": 9
+  },
+  "roomSize": {
+   "min": 11,
+   "max": 17
+  },
+  "mobsPerRoom": {
+   "min": 9,
+   "max": 13
+  },
+  "mobs": [
+   {
+    "monster": "bog_witch",
+    "name": {
+     "ru": "Болотная ведьма",
+     "en": "Bog Witch"
+    },
+    "share": 0.4
+   },
+   {
+    "monster": "werewolf",
+    "name": {
+     "ru": "Оборотень",
+     "en": "Werewolf"
+    },
+    "share": 0.3
+   },
+   {
+    "monster": "venom_spider",
+    "name": {
+     "ru": "Ядовитый паук",
+     "en": "Venom Spider"
+    },
+    "share": 0.3
+   }
+  ],
+  "boss": {
+   "monster": "bog_witch",
+   "name": {
+    "ru": "Матушка Осока",
+    "en": "Mother Sedge"
+   }
+  },
+  "timeLimit": 40,
+  "xp": 4688,
+  "gold": 3500,
+  "rewards": [
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "magic_stone",
+      "name": {
+       "ru": "Магический камень (B)",
+       "en": "Magic Stone (B)"
+      },
+      "rank": "b",
+      "chance": 1,
+      "min": 5,
+      "max": 10
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 2
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "mana_potion",
+      "name": {
+       "ru": "Зелье маны",
+       "en": "Mana Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     },
+     {
+      "item": "healing_potion",
+      "name": {
+       "ru": "Зелье лечения",
+       "en": "Healing Potion"
+      },
+      "chance": 0.5,
+      "min": 1,
+      "max": 2,
+      "weightShare": 0.5
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "redistribution_stone",
+      "name": {
+       "ru": "Камень перераспределения",
+       "en": "Stone of Redistribution"
+      },
+      "chance": 0.05,
+      "min": 1,
+      "max": 1,
+      "weightShare": 0.05
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "gear_shard",
+      "name": {
+       "ru": "Осколок снаряжения",
+       "en": "Gear Shard"
+      },
+      "chance": 1,
+      "min": 4,
+      "max": 7
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 1,
+    "entries": [
+     {
+      "item": "enhancement_stone",
+      "name": {
+       "ru": "Камень заточки",
+       "en": "Enhancement Stone"
+      },
+      "chance": 1,
+      "min": 1,
+      "max": 2
+     }
+    ]
+   },
+   {
+    "rolls": {
+     "min": 1,
+     "max": 1
+    },
+    "chance": 0.6,
+    "entries": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "chance": 0.6,
       "min": 1,
       "max": 1
      }

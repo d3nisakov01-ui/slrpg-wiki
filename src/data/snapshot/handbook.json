@@ -65,6 +65,34 @@
    {
     "type": "heading",
     "text": {
+     "ru": "Напарник",
+     "en": "Partner"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Во вкладке «Гильдия» откройте страницу «Напарник» и предложите охотнику ходить вместе. Вы видите здоровье друг друга, считаетесь союзниками даже без гильдии и можете вступать в группу друг друга у врат. Каждые закрытые вместе врата укрепляют связь: 5 врат дают прыжок к напарнику раз за врата (клавиша '), 15 - сильное спасение, 30 - титул.",
+     "en": "In the Guild tab open the Partner page and offer a hunter to go together. You see each other's health, are allies even without a guild and may join each other's group at a gate. Every gate closed together makes the bond stronger: 5 gates give a jump to the partner once per gate (the ' key), 15 a stronger lift, 30 a title."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Спасение товарища",
+     "en": "Fallen teammates"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "В группе охотник не погибает сразу, а падает на 20 секунд. Присядьте рядом, чтобы поднять его: Целитель делает это вдвое быстрее, напарник - на треть. Удары врагов отбрасывают работу назад. Каждое следующее падение подряд ждёт меньше, а после двух помогает только Воскрешение. Если в группе никто не стоит, упавшие погибают.",
+     "en": "In a group a hunter does not die at once but falls for 20 seconds. Crouch beside them to lift them: a Healer does it twice as fast, a partner by a third. Blows set the work back. Every further fall in a row waits less, and after two of them only Resurrection helps. If nobody of the group stands, the fallen die."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
      "ru": "Группы во вратах",
      "en": "Groups in gates"
     }

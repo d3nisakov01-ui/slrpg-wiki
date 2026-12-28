@@ -6,13 +6,13 @@ import Ref from '~/components/Ref.astro';
 import Wiki from '~/layouts/Wiki.astro';
 import { gates, items, monsterById, type Gate } from '~/lib/data';
 import { cut, gateMeta } from '~/lib/entity';
-import { clearGearChance, secretOf } from '~/lib/keepers';
+import { clearGearChance, lordOf, secretOf } from '~/lib/keepers';
 import { url } from '~/lib/site';
 import { GATE_TYPE, LANGS, num, percent, pick, range, type Lang } from '~/lib/i18n';
 export const getStaticPaths = () => LANGS.flatMap((lang) => gates.map((g) => ({ params: { lang, slug: g.slug }, props: { g } })));
 const lang = Astro.params.lang as Lang; const t = pick(lang); const { g } = Astro.props as { g: Gate };
 const boss = monsterById(g.boss.monster); const crystal = items.find((i) => i.id === `mana_crystal_${g.rank}`);
-const secret = secretOf(g), gear = clearGearChance(g);
+const lord = lordOf(g), secret = secretOf(g), gear = clearGearChance(g);
 const near = gates.filter((x) => x !== g && x.rank === g.rank).slice(0, 5);
 const toc = [{ id: 'monsters', label: t('Монстры', 'Monsters') }, { id: 'boss', label: t('Босс', 'Boss') }, ...(g.rewards.length ? [{ id: 'rewards', label: t('Награды', 'Rewards') }] : []), ...(secret ? [{ id: 'secret', label: t('Тайная сокровищница', 'Hidden treasury') }] : [])];
 ---
@@ -24,7 +24,8 @@ const toc = [{ id: 'monsters', label: t('Монстры', 'Monsters') }, { id: '
   <div class="table"><table><thead><tr><th>{t('Монстр', 'Monster')}</th><th class="n">{t('Доля', 'Share')}</th></tr></thead><tbody>{g.mobs.map((m) => <tr><td><Ref lang={lang} id={m.monster && `monster/${m.monster}`} label={m.name[lang]} /></td><td class="n">{percent(lang, m.share)}</td></tr>)}</tbody></table></div>
   <h2 id="boss">{t('Босс', 'Boss')}</h2>
   <p><Ref lang={lang} id={g.boss.monster && `monster/${g.boss.monster}`} label={g.boss.name[lang]} />{g.miniboss && <> · {t('мини-босс', 'mini-boss')}: <Ref lang={lang} id={g.miniboss.monster && `monster/${g.miniboss.monster}`} label={g.miniboss.name[lang]} /></>}</p>
-  <p>{t('Атаки, фазы и личная добыча описаны на странице босса.', 'Attacks, phases and personal drops are on the boss page.')}</p>
+  {lord ? <><p>{t('Крупный монстр вида', 'A larger monster of the kind')} <Ref lang={lang} id={`monster/${g.boss.monster}`} icon={false} />{t('. На половине здоровья босс ревёт, зовёт трёх монстров и дальше атакует чаще.', '. At half health the boss roars, calls three monsters and then attacks more often.')}{lord.trait && ` ${lord.trait[lang]}`}</p>
+  <div class="table"><table><thead><tr><th>{t('Атака', 'Attack')}</th><th class="n">{t('Замах', 'Wind-up')}</th><th>{t('Как уйти', 'How to avoid it')}</th></tr></thead><tbody>{lord.moves.map((m) => <tr><td>{m[lang]}</td><td class="n">{num(lang, m.windup, 1)} {t('с', 's')}</td><td>{m.how[lang]}</td></tr>)}</tbody></table></div></> : <p>{t('Атаки, фазы и личная добыча описаны на странице босса.', 'Attacks, phases and personal drops are on the boss page.')}</p>}
   {g.rewards.length > 0 && <><h2 id="rewards">{t('Награды за зачистку', 'Clear rewards')}</h2><Drops lang={lang} drops={g.rewards.flatMap((r) => r.entries)} />
   <p>{t('Шанс указан за одну попытку выпадения. Кроме этого списка, монстры врат роняют кристаллы маны, останки и ядра', 'The chance is per roll. On top of this list, gate monsters drop mana crystals, remains and cores')}{crystal && <> (<Ref lang={lang} id={`item/${crystal.id}`} icon={false} />)</>}{t(', а босс всегда роняет снаряжение около вашего уровня.', ', and the boss always drops gear close to your level.')}</p></>}
   {gear && <p>{t('Оружие или броня вашего уровня за зачистку', 'A weapon or armor piece of your level for the clear')}: {percent(lang, gear)}.</p>}

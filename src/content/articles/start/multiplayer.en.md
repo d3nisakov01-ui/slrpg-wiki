@@ -2,9 +2,9 @@
 title: 'Single player, LAN and server'
 description: 'How to play alone, with friends on a local network and on a dedicated server.'
 order: 3
-verified: '0.95.0'
+verified: '0.97.0'
 sourceOnly: true
-related: ['page/start/install', 'page/help/server-settings', 'page/help/faq']
+related: ['page/start/rescue-and-partners', 'page/start/install', 'page/help/server-settings', 'page/help/faq']
 synonyms: ['сервер', 'lan', 'сетевая игра', 'server', 'multiplayer']
 ---
 
@@ -29,7 +29,13 @@ The mod adds models and screens, so players without it cannot join.
 
 ## How rewards are shared
 
-Everyone inside the same gate shares XP and gold for kills equally. Loot is shared by contribution: damage dealt, damage taken, healing and support. Healing and shields treat members of your guild as allies, so join one before you go. You can create a guild and invite others from level 1.
+Everyone inside the same gate shares XP and gold for kills equally. Loot is shared by contribution: damage dealt, damage taken, healing and support. Healing and shields treat members of your guild and your [partner](rescue-and-partners#partner) as allies, so set this up before you go. You can create a guild and invite others from level 1.
+
+A Healer can bring a wounded friend back to a safe place, but only if the friend agrees: [how to allow it](../combat/class-moves#healer-power-over-time).
+
+## If a teammate falls
+
+In a group a lethal blow is not the end: you have 20 seconds to [lift the fallen hunter](rescue-and-partners).
 
 ## Playing the campaign together
 

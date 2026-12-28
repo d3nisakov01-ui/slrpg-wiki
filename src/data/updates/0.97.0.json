@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "0.97.0",
+  "status": "published",
+  "type": "release",
+  "version": "0.97.0",
+  "publishedAt": "2026-12-28T10:30:00Z",
+  "minecraft": "1.21.1",
+  "loader": "NeoForge",
+  "loaderVersion": "21.1.267",
+  "curseForgeFileUrl": "https://www.curseforge.com/minecraft/mc-mods/solo-leveling-rpg/files/10675414",
+  "cover": null,
+  "relatedWikiIds": [
+    "page/gates/ten-dungeons",
+    "page/start/rescue-and-partners",
+    "page/gates",
+    "page/gates/first-gate",
+    "page/help/server-settings"
+  ],
+  "translations": {
+    "ru": {
+      "title": "Плечом к плечу",
+      "summary": "Десять новых подземелий, перестроенные старые, спасение упавших товарищей и напарники.",
+      "added": [
+        "**Десять новых подземелий** со своими монстрами и боссами: от «Старых стоков» ранга E до «Зеркального дворца» и «Затонувшего города» ранга A.",
+        "**Спасение товарища:** в группе охотник не погибает сразу, а падает и 20 секунд ждёт помощи. Присядьте рядом, чтобы поднять его.",
+        "**Напарники** видят здоровье друг друга и быстрее поднимают. После 5 врат вместе можно прыгнуть к напарнику, после 30 открывается титул «Неразлучные».",
+        "В обычных комнатах врат иногда стоит сундук с припасами, в тупиках вдвое чаще.",
+        "В главном меню появились кнопки Discord и вики мода.",
+        "Падение, время ожидания и шанс сундука меняются в настройках сервера."
+      ],
+      "changed": [
+        "**Старые подземелья построены заново:** залы разной формы, высокие своды, мосты, галереи и статуи. Уже открытые врата останутся прежними.",
+        "**Здания в мире перестроены:** Ассоциация охотников, Торговая гильдия, руины, лагеря, башни. Новый вид появится на ещё не открытых землях.",
+        "Тайные сокровищницы стали просторнее."
+      ],
+      "fixed": [
+        "Лианы и фонари во вратах больше не осыпаются, и светящиеся ягоды не валяются на полу.",
+        "Монстры больше не появляются внутри стен и предметов.",
+        "По лестнице на балкон в больших залах снова можно подняться."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Перед обновлением** сделайте копию мира. Одна и та же версия нужна серверу и всем игрокам."
+      ]
+    },
+    "en": {
+      "title": "Side by Side",
+      "summary": "Ten new dungeons, the old ones rebuilt, rescue of fallen teammates and partners.",
+      "added": [
+        "**Ten new dungeons** with their own monsters and bosses: from the rank E Old Sewers to the rank A Mirror Palace and Sunken City.",
+        "**Rescue of a teammate:** in a group a hunter does not die at once but falls and waits 20 seconds for help. Crouch beside them to lift them.",
+        "**Partners** see each other's health and lift each other faster. After 5 gates together you can jump to your partner, after 30 you get the title \"Inseparable\".",
+        "Ordinary gate rooms sometimes hold a chest with supplies, dead ends twice as often.",
+        "The main menu has buttons for Discord and the mod's wiki.",
+        "Falling, the waiting time and the chest chance can be changed in the server settings."
+      ],
+      "changed": [
+        "**The old dungeons have been rebuilt:** halls of different shapes, high vaults, bridges, galleries and statues. Gates that are already open stay as they are.",
+        "**Buildings in the world have been rebuilt:** the Hunter Association, the Trade Guild, ruins, camps and towers. The new look appears in land you have not explored yet.",
+        "Hidden treasuries are roomier."
+      ],
+      "fixed": [
+        "Vines and lanterns in gates no longer break off, so glow berries do not litter the floor.",
+        "Monsters no longer appear inside walls and scenery.",
+        "The stairs to the balcony in large halls can be climbed again."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Before updating** copy your world. The server and every player need the same version."
+      ]
+    }
+  }
+}

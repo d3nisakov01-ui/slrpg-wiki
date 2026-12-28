@@ -160,6 +160,15 @@
   "section": "archer"
  },
  {
+  "id": "archer.skyHunter",
+  "names": {
+   "ru": "Небесный охотник",
+   "en": "Sky Hunter"
+  },
+  "default": true,
+  "section": "archer"
+ },
+ {
   "id": "archer.spreadMultiplier",
   "names": {
    "ru": "Разброс стрел",
@@ -177,6 +186,73 @@
   },
   "default": 1,
   "range": "0.25 ~ 2.0",
+  "section": "assassin"
+ },
+ {
+  "id": "assassin.shadowPursuit.cooldownTicks",
+  "names": {
+   "ru": "Восстановление, тики",
+   "en": "Recovery, ticks"
+  },
+  "default": 24,
+  "range": "0 ~ 1200",
+  "section": "assassin"
+ },
+ {
+  "id": "assassin.shadowPursuit.enabled",
+  "names": {
+   "ru": "Теневое преследование",
+   "en": "Shadow Pursuit"
+  },
+  "default": true,
+  "section": "assassin"
+ },
+ {
+  "id": "assassin.shadowPursuit.energy",
+  "names": {
+   "ru": "Расход энергии",
+   "en": "Energy cost"
+  },
+  "default": 25,
+  "range": "0 ~ 100",
+  "section": "assassin"
+ },
+ {
+  "id": "assassin.shadowPursuit.nextTarget",
+  "names": {
+   "ru": "Захватывать следующего врага после смерти цели",
+   "en": "Lock the next enemy after a death"
+  },
+  "default": true,
+  "section": "assassin"
+ },
+ {
+  "id": "assassin.shadowPursuit.nextTargetRadius",
+  "names": {
+   "ru": "Радиус поиска следующего врага",
+   "en": "Search radius of the next enemy"
+  },
+  "default": 12,
+  "range": "2.0 ~ 24.0",
+  "section": "assassin"
+ },
+ {
+  "id": "assassin.shadowPursuit.players",
+  "names": {
+   "ru": "Преследовать и игроков (PvP)",
+   "en": "Also after players (PvP)"
+  },
+  "default": false,
+  "section": "assassin"
+ },
+ {
+  "id": "assassin.shadowPursuit.range",
+  "names": {
+   "ru": "Дистанция сверх досягаемости удара",
+   "en": "Distance beyond the reach of the blow"
+  },
+  "default": 3,
+  "range": "0.5 ~ 8.0",
   "section": "assassin"
  },
  {
@@ -373,6 +449,16 @@
   "section": "dungeons"
  },
  {
+  "id": "dungeons.gateChestChance",
+  "names": {
+   "ru": "Шанс сундука в комнате врат",
+   "en": "Chance of a chest in a gate room"
+  },
+  "default": 0.25,
+  "range": "0.0 ~ 1.0",
+  "section": "dungeons"
+ },
+ {
   "id": "dungeons.maxConcurrentBuilds",
   "names": {
    "ru": "Подземелий строится одновременно",
@@ -513,6 +599,45 @@
   "section": "gates"
  },
  {
+  "id": "healer.timeRewind",
+  "names": {
+   "ru": "Власть над временем",
+   "en": "Power over Time"
+  },
+  "default": true,
+  "section": "healer"
+ },
+ {
+  "id": "healer.timeRewindCooldown",
+  "names": {
+   "ru": "Власть над временем: восстановление (тики)",
+   "en": "Power over Time: recovery (ticks)"
+  },
+  "default": 400,
+  "range": "0 ~ 12000",
+  "section": "healer"
+ },
+ {
+  "id": "healer.timeRewindEnergy",
+  "names": {
+   "ru": "Власть над временем: энергия",
+   "en": "Power over Time: energy"
+  },
+  "default": 50,
+  "range": "0 ~ 100",
+  "section": "healer"
+ },
+ {
+  "id": "healer.timeRewindRange",
+  "names": {
+   "ru": "Власть над временем: дальность (блоки)",
+   "en": "Power over Time: reach (blocks)"
+  },
+  "default": 15,
+  "range": "1.0 ~ 48.0",
+  "section": "healer"
+ },
+ {
   "id": "landmarks.landmarkBuildBudgetMicros",
   "names": {
    "ru": "Время строительства за тик (микросекунды)",
@@ -636,6 +761,15 @@
   "default": 0.002,
   "range": "0.0 ~ 1.0",
   "section": "loot"
+ },
+ {
+  "id": "mage.runeContour",
+  "names": {
+   "ru": "Рунический контур",
+   "en": "Rune Contour"
+  },
+  "default": true,
+  "section": "mage"
  },
  {
   "id": "monsters.bossDefence",
@@ -1188,6 +1322,45 @@
   "section": "quests"
  },
  {
+  "id": "rescue.enabled",
+  "names": {
+   "ru": "Товарищи могут поднять упавшего",
+   "en": "Teammates can lift a fallen hunter"
+  },
+  "default": true,
+  "section": "rescue"
+ },
+ {
+  "id": "rescue.fallsInARow",
+  "names": {
+   "ru": "Сколько раз подряд можно поднять",
+   "en": "Lifts in a row"
+  },
+  "default": 2,
+  "range": "1 ~ 20",
+  "section": "rescue"
+ },
+ {
+  "id": "rescue.health",
+  "names": {
+   "ru": "Здоровье после спасения (доля)",
+   "en": "Health after the lift (share)"
+  },
+  "default": 0.3,
+  "range": "0.05 ~ 1.0",
+  "section": "rescue"
+ },
+ {
+  "id": "rescue.seconds",
+  "names": {
+   "ru": "Сколько секунд ждать помощи",
+   "en": "Seconds to wait for help"
+  },
+  "default": 20,
+  "range": "5 ~ 120",
+  "section": "rescue"
+ },
+ {
   "id": "shadows.bossExtractionChance",
   "names": {
    "ru": "Шанс восстания босса",
@@ -1285,6 +1458,15 @@
   },
   "default": 1,
   "range": "0.1 ~ 5.0",
+  "section": "tank"
+ },
+ {
+  "id": "tank.livingBastion",
+  "names": {
+   "ru": "Живой бастион",
+   "en": "Living Bastion"
+  },
+  "default": true,
   "section": "tank"
  },
  {
@@ -1620,6 +1802,64 @@
   },
   "default": 1,
   "range": "0.1 ~ 5.0",
+  "section": "warrior"
+ },
+ {
+  "id": "warrior.titan.cooldownTicks",
+  "names": {
+   "ru": "Перезарядка, тики",
+   "en": "Cooldown, ticks"
+  },
+  "default": 600,
+  "range": "20 ~ 12000",
+  "section": "warrior"
+ },
+ {
+  "id": "warrior.titan.durationTicks",
+  "names": {
+   "ru": "Длительность, тики",
+   "en": "Duration, ticks"
+  },
+  "default": 200,
+  "range": "20 ~ 2400",
+  "section": "warrior"
+ },
+ {
+  "id": "warrior.titan.echoDamage",
+  "names": {
+   "ru": "Урон повторённого удара, доля",
+   "en": "Damage of a repeated blow, share"
+  },
+  "default": 0.35,
+  "range": "0.0 ~ 2.0",
+  "section": "warrior"
+ },
+ {
+  "id": "warrior.titan.echoReach",
+  "names": {
+   "ru": "Добавочная дальность повтора",
+   "en": "Extra reach of a repeated blow"
+  },
+  "default": 3,
+  "range": "0.0 ~ 8.0",
+  "section": "warrior"
+ },
+ {
+  "id": "warrior.titan.enabled",
+  "names": {
+   "ru": "Пробуждение титана",
+   "en": "Titan's Awakening"
+  },
+  "default": true,
+  "section": "warrior"
+ },
+ {
+  "id": "warrior.titan.trainingDummies",
+  "names": {
+   "ru": "Манекены заряжают ярость",
+   "en": "Training dummies fill the rage"
+  },
+  "default": false,
   "section": "warrior"
  },
  {

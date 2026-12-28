@@ -670,5 +670,21 @@
    "en": "+2 Armor"
   },
   "color": "#81c784"
+ },
+ {
+  "id": "inseparable",
+  "names": {
+   "ru": "Неразлучные",
+   "en": "Inseparable"
+  },
+  "desc": {
+   "ru": "Закрыто 30 врат плечом к плечу с напарником.",
+   "en": "Closed 30 gates side by side with a partner."
+  },
+  "bonus": {
+   "ru": "+5 Максимальное здоровье",
+   "en": "+5 Max Health"
+  },
+  "color": "#7fd8ff"
  }
 ]

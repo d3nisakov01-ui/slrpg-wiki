@@ -2,7 +2,7 @@
 title: 'Your first gate'
 description: 'How to find a gate you can handle, clear it and use the loot.'
 order: 1
-verified: '0.95.0'
+verified: '0.97.0'
 sourceOnly: true
 related: ['gate/kasaka_lair', 'monster/kasaka', 'item/kasaka_fang', 'guide/gates', 'page/bestiary/reading-attacks']
 synonyms: ['первые врата', 'first dungeon', 'первое подземелье']
@@ -19,18 +19,18 @@ synonyms: ['первые врата', 'first dungeon', 'первое подзе�
 
 Gates open near hunters on their own. A [Gate Locator](../items/gate-locator) reports the coordinates and shows an arrow. You can open your own gate with a [Gate Key](../items/gate-key).
 
-Rank E gates suit a beginner: [Goblin Burrows](goblin-warren), [Flooded Crypt](flooded-crypt) or [Kobold Mine](kobold-mine).
+Rank E gates suit a beginner: [Goblin Burrows](goblin-warren), [Flooded Crypt](flooded-crypt), [Kobold Mine](kobold-mine) or [Old Sewers](old-sewers).
 
 From level 5 on gates may have [special conditions](../guide/conditions), such as darkness or no healing. With a gauge you see them before you enter.
 
 ## Clear the rooms
 
 1. Go from room to room. Every attack draws a danger area on the floor first: step out of it or dodge with <kbd>C</kbd>.
-2. Look into side rooms, which can hold gate ore. No other blocks inside can be broken.
+2. Look into side rooms and dead ends, which can hold gate ore and [chests with supplies](ten-dungeons#chests-in-rooms). No other blocks inside can be broken.
 3. Look at the walls. Odd masonry, a lever or growth over a doorway leads to a [hidden treasury](hidden-treasuries).
 4. Watch the time. A regular rank E gate gives you 30 minutes.
 
-If you die, you are thrown out of the gate and lose some XP. Your level never goes down.
+If you die, you are thrown out of the gate and lose some XP. Your level never goes down. In a group a teammate can [lift you](../start/rescue-and-partners) before that.
 
 ## Beat the boss
 

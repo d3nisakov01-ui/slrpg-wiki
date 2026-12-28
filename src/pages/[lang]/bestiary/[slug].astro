@@ -11,7 +11,7 @@ import { asset, url } from '~/lib/site';
 export const getStaticPaths = () => LANGS.flatMap((lang) => monsters.map((m) => ({ params: { lang, slug: m.slug }, props: { m } })));
 const lang = Astro.params.lang as Lang; const t = pick(lang); const { m } = Astro.props as { m: Monster };
 const boss = m.kind === 'boss'; const sec = t('с', 's');
-const ROLE: Record<string, string> = { boss: t('босс', 'boss'), miniboss: t('мини-босс', 'mini-boss'), mob: t('монстр', 'monster') };
+const ROLE: Record<string, string> = { boss: t('босс', 'boss'), miniboss: t('мини-босс', 'mini-boss'), monster: t('монстр', 'monster') };
 const gates = m.gates.map((g) => ({ role: g.role, gate: gateById(g.gate)! })).filter((g) => g.gate);
 const floors = tower.filter((f) => f.boss === m.id).map((f) => f.floor).concat(m.towerFloors).filter((v, i, a) => a.indexOf(v) === i);
 // Подсказки считаются из чисел мода, а не придумываются.
@@ -42,7 +42,7 @@ const same = monsters.filter((x) => x !== m && x.gates.some((g) => m.gates.some(
   <Note lang={lang} kind="monster" id={m.id} heading={t('Советы вики', 'Wiki tips')} anchor="tips" />
   <h2 id="where">{t('Где встретить', 'Where to find')}</h2>
   {gates.length + floors.length + m.landmarks.length === 0 && <p>{boss ? t('Этот босс не живёт в обычных вратах: он встречается в кампании.', 'This boss does not live in regular gates: it appears in the campaign.') : t('Этот монстр не привязан к вратам и встречается в событиях или кампании.', 'This monster is not tied to gates and appears in events or the campaign.')} <a href={url(lang, 'quests')}>{t('Задания', 'Quests')}</a></p>}
-  {gates.length > 0 && <ul>{gates.map(({ gate, role }) => <li><a href={url(lang, `gates/${gate.slug}`)}>{gate.names[lang]}</a> ({ROLE[role] ?? role}). {gateMeta(lang, gate)}</li>)}</ul>}
+  {gates.length > 0 && <ul>{gates.map(({ gate, role }) => <li><a href={url(lang, `gates/${gate.slug}`)}>{gate.names[lang]}</a> ({ROLE[role] ?? role}{role === 'boss' && gate.boss.name.en !== m.names.en && `: ${gate.boss.name[lang]}`}). {gateMeta(lang, gate)}</li>)}</ul>}
   {m.landmarks.length > 0 && <p>{t('Достопримечательности', 'Landmarks')}: {m.landmarks.map((id, i) => <>{i > 0 && ', '}<a href={url(lang, `landmarks/${landmarkById(id)!.slug}`)}>{landmarkById(id)!.names[lang]}</a></>)}</p>}
   {floors.length > 0 && <p><a href={url(lang, 'progress/tower')}>{t('Башня', 'The Tower')}</a>: {t('этажи', 'floors')} {floors.join(', ')}</p>}
   <h2 id="drops">{t('Добыча', 'Drops')}</h2>

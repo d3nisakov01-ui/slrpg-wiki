@@ -8,6 +8,14 @@
   "key": "F6"
  },
  {
+  "id": "class_move",
+  "names": {
+   "ru": "Приём класса: титан, время (боевой режим)",
+   "en": "Class move: titan, time (combat mode)"
+  },
+  "key": "`"
+ },
+ {
   "id": "combat_mode",
   "names": {
    "ru": "Боевой режим",
@@ -22,6 +30,14 @@
    "en": "Extract shadow"
   },
   "key": "B"
+ },
+ {
+  "id": "partner_jump",
+  "names": {
+   "ru": "Прыжок к напарнику (раз за врата)",
+   "en": "Jump to the partner (once per gate)"
+  },
+  "key": "'"
  },
  {
   "id": "quest_book",

@@ -2,9 +2,9 @@
 title: 'Combos and super attacks'
 description: 'How to strike in a series, collect combo points and keep enough energy.'
 order: 1
-verified: '0.95.0'
+verified: '0.97.0'
 sourceOnly: true
-related: ['guide/combat', 'guide/training', 'page/bestiary/reading-attacks', 'page/classes']
+related: ['page/combat/class-moves', 'guide/combat', 'guide/training', 'page/bestiary/reading-attacks', 'page/classes']
 synonyms: ['комбо', 'суперудар', 'ульта', 'энергия', 'выносливость', 'combo', 'super attack', 'ultimate', 'stamina', 'energy']
 ---
 
@@ -30,6 +30,8 @@ Points are lost after 5 seconds without a hit and when you change the weapon.
 | [Tank](../classes/tank) | Moving Fortress | A shield shove and a blow all around |
 | [Healer](../classes/healer) | Circle of Renewal | One bolt of light from a distance |
 | [Archer](../classes/archer) | Heavenly Mark | Three shots, needs three arrows |
+
+Besides the super attack every class has [a move of its own](class-moves).
 
 ## Energy
 

@@ -10,6 +10,7 @@ summary: "Fast dagger damage, poison and backstabs. Fragile and has to get very 
 - More speed and critical chance.
 - False Trail distracts normal monsters.
 - You can hold a dagger in each hand.
+- Shadow Pursuit carries you to a locked target. See [class moves](../combat/class-moves).
 
 **Weaknesses**
 

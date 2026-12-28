@@ -364,6 +364,11 @@
   "ru": "Деревня ледяных эльфов",
   "en": "Ice Elf Village"
  },
+ "gate/beast_den": {
+  "slug": "beast-den",
+  "ru": "Звериное логово",
+  "en": "Beast Den"
+ },
  "gate/beru_lair": {
   "slug": "beru-lair",
   "ru": "Гнездо муравьиной королевы",
@@ -394,6 +399,11 @@
   "ru": "Шахта после паука",
   "en": "The Mine behind the Spider"
  },
+ "gate/drowned_grotto": {
+  "slug": "drowned-grotto",
+  "ru": "Затопленный грот",
+  "en": "Drowned Grotto"
+ },
  "gate/flooded_crypt": {
   "slug": "flooded-crypt",
   "ru": "Затопленный склеп",
@@ -414,6 +424,11 @@
   "ru": "Грибная пещера",
   "en": "Fungal Cavern"
  },
+ "gate/gargoyle_chapel": {
+  "slug": "gargoyle-chapel",
+  "ru": "Часовня горгулий",
+  "en": "Gargoyle Chapel"
+ },
  "gate/gate_giant_lair": {
   "slug": "gate-giant-lair",
   "ru": "Площадь прорыва",
@@ -423,6 +438,11 @@
   "slug": "goblin-warren",
   "ru": "Гоблинские норы",
   "en": "Goblin Warren"
+ },
+ "gate/golem_forge": {
+  "slug": "golem-forge",
+  "ru": "Кузница големов",
+  "en": "Golem Forge"
  },
  "gate/grand_ancient_temple": {
   "slug": "grand-ancient-temple",
@@ -434,6 +454,11 @@
   "ru": "Муравейник",
   "en": "Ant Nest"
  },
+ "gate/grand_frost_palace": {
+  "slug": "grand-frost-palace",
+  "ru": "Дворец вечного льда",
+  "en": "Palace of Eternal Ice"
+ },
  "gate/grand_goblin_fortress": {
   "slug": "grand-goblin-fortress",
   "ru": "Крепость гоблинов",
@@ -444,6 +469,11 @@
   "ru": "Заброшенная лаборатория",
   "en": "Abandoned Laboratory"
  },
+ "gate/grand_sunken_city": {
+  "slug": "grand-sunken-city",
+  "ru": "Затонувший город",
+  "en": "Sunken City"
+ },
  "gate/grand_undead_citadel": {
   "slug": "grand-undead-citadel",
   "ru": "Цитадель нежити",
@@ -453,6 +483,11 @@
   "slug": "greed-lair",
   "ru": "Бездна Грида",
   "en": "Greed's Abyss"
+ },
+ "gate/hunter_graveyard": {
+  "slug": "hunter-graveyard",
+  "ru": "Кладбище охотников",
+  "en": "Hunters' Graveyard"
  },
  "gate/igris_lair": {
   "slug": "igris-lair",
@@ -499,6 +534,11 @@
   "ru": "Семьдесят пятый этаж",
   "en": "The Seventy-Fifth Floor"
  },
+ "gate/mirror_palace": {
+  "slug": "mirror-palace",
+  "ru": "Зеркальный дворец",
+  "en": "Mirror Palace"
+ },
  "gate/naga_chief_lair": {
   "slug": "naga-chief-lair",
   "ru": "Затопленная галерея",
@@ -508,6 +548,11 @@
   "slug": "nether-vault",
   "ru": "Огненное хранилище",
   "en": "Infernal Vault"
+ },
+ "gate/old_sewers": {
+  "slug": "old-sewers",
+  "ru": "Старые стоки",
+  "en": "Old Sewers"
  },
  "gate/orc_stronghold": {
   "slug": "orc-stronghold",
@@ -588,6 +633,11 @@
   "slug": "vulcan-lair",
   "ru": "Врата Замка демонов",
   "en": "Gate of the Demon Castle"
+ },
+ "gate/witch_forest": {
+  "slug": "witch-forest",
+  "ru": "Ведьмин лес",
+  "en": "Witch Forest"
  },
  "gate/yogumunt_lair": {
   "slug": "yogumunt-lair",

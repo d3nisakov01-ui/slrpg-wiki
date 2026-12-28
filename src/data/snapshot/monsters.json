@@ -54,6 +54,10 @@
     "role": "monster"
    },
    {
+    "gate": "mirror_palace",
+    "role": "monster"
+   },
+   {
     "gate": "yogumunt_lair",
     "role": "monster"
    }
@@ -1765,6 +1769,10 @@
     "role": "monster"
    },
    {
+    "gate": "beast_den",
+    "role": "monster"
+   },
+   {
     "gate": "frost_hollow",
     "role": "monster"
    },
@@ -2050,6 +2058,10 @@
   ],
   "gates": [
    {
+    "gate": "grand_sunken_city",
+    "role": "monster"
+   },
+   {
     "gate": "swamp_ruins",
     "role": "monster"
    }
@@ -2140,6 +2152,14 @@
   "gates": [
    {
     "gate": "swamp_ruins",
+    "role": "monster"
+   },
+   {
+    "gate": "witch_forest",
+    "role": "boss"
+   },
+   {
+    "gate": "witch_forest",
     "role": "monster"
    }
   ],
@@ -2249,6 +2269,10 @@
     "role": "monster"
    },
    {
+    "gate": "hunter_graveyard",
+    "role": "monster"
+   },
+   {
     "gate": "igris_lair",
     "role": "monster"
    },
@@ -2320,6 +2344,10 @@
   "gates": [
    {
     "gate": "bone_halls",
+    "role": "monster"
+   },
+   {
+    "gate": "hunter_graveyard",
     "role": "monster"
    },
    {
@@ -2579,7 +2607,19 @@
   ],
   "gates": [
    {
+    "gate": "drowned_grotto",
+    "role": "boss"
+   },
+   {
+    "gate": "drowned_grotto",
+    "role": "monster"
+   },
+   {
     "gate": "flooded_crypt",
+    "role": "monster"
+   },
+   {
+    "gate": "grand_sunken_city",
     "role": "monster"
    },
    {
@@ -4005,6 +4045,18 @@
     "role": "monster"
    },
    {
+    "gate": "gargoyle_chapel",
+    "role": "monster"
+   },
+   {
+    "gate": "mirror_palace",
+    "role": "boss"
+   },
+   {
+    "gate": "mirror_palace",
+    "role": "monster"
+   },
+   {
     "gate": "taeshik_lair",
     "role": "monster"
    },
@@ -4753,6 +4805,10 @@
     "role": "monster"
    },
    {
+    "gate": "golem_forge",
+    "role": "monster"
+   },
+   {
     "gate": "infernal_pit",
     "role": "monster"
    },
@@ -5069,6 +5125,10 @@
    {
     "gate": "frost_hollow",
     "role": "boss"
+   },
+   {
+    "gate": "grand_frost_palace",
+    "role": "boss"
    }
   ],
   "landmarks": [],
@@ -5160,6 +5220,10 @@
    },
    {
     "gate": "frozen_keep",
+    "role": "monster"
+   },
+   {
+    "gate": "grand_frost_palace",
     "role": "monster"
    },
    {
@@ -5261,6 +5325,10 @@
    },
    {
     "gate": "frozen_keep",
+    "role": "monster"
+   },
+   {
+    "gate": "grand_frost_palace",
     "role": "monster"
    },
    {
@@ -5515,6 +5583,14 @@
   "gates": [
    {
     "gate": "architect_lair",
+    "role": "monster"
+   },
+   {
+    "gate": "gargoyle_chapel",
+    "role": "boss"
+   },
+   {
+    "gate": "gargoyle_chapel",
     "role": "monster"
    },
    {
@@ -5869,6 +5945,18 @@
     "role": "monster"
    },
    {
+    "gate": "hunter_graveyard",
+    "role": "boss"
+   },
+   {
+    "gate": "hunter_graveyard",
+    "role": "monster"
+   },
+   {
+    "gate": "old_sewers",
+    "role": "monster"
+   },
+   {
     "gate": "sunken_barracks",
     "role": "monster"
    }
@@ -5962,7 +6050,19 @@
   ],
   "gates": [
    {
+    "gate": "drowned_grotto",
+    "role": "monster"
+   },
+   {
     "gate": "flooded_crypt",
+    "role": "monster"
+   },
+   {
+    "gate": "grand_sunken_city",
+    "role": "monster"
+   },
+   {
+    "gate": "old_sewers",
     "role": "monster"
    }
   ],
@@ -6136,6 +6236,14 @@
    },
    {
     "gate": "grand_goblin_fortress",
+    "role": "monster"
+   },
+   {
+    "gate": "old_sewers",
+    "role": "boss"
+   },
+   {
+    "gate": "old_sewers",
     "role": "monster"
    }
   ],
@@ -6316,7 +6424,12 @@
     "blows": 1
    }
   ],
-  "gates": [],
+  "gates": [
+   {
+    "gate": "golem_forge",
+    "role": "boss"
+   }
+  ],
   "landmarks": [],
   "towerFloors": [],
   "drops": []
@@ -7046,7 +7159,15 @@
     "role": "monster"
    },
    {
+    "gate": "grand_frost_palace",
+    "role": "monster"
+   },
+   {
     "gate": "kim_chul_lair",
+    "role": "monster"
+   },
+   {
+    "gate": "mirror_palace",
     "role": "monster"
    },
    {
@@ -7377,6 +7498,10 @@
   "gates": [
    {
     "gate": "fungal_cavern",
+    "role": "monster"
+   },
+   {
+    "gate": "golem_forge",
     "role": "monster"
    },
    {
@@ -9209,6 +9334,14 @@
   ],
   "gates": [
    {
+    "gate": "drowned_grotto",
+    "role": "monster"
+   },
+   {
+    "gate": "grand_sunken_city",
+    "role": "monster"
+   },
+   {
     "gate": "naga_chief_lair",
     "role": "monster"
    },
@@ -9795,6 +9928,14 @@
   ],
   "gates": [
    {
+    "gate": "grand_sunken_city",
+    "role": "miniboss"
+   },
+   {
+    "gate": "grand_sunken_city",
+    "role": "monster"
+   },
+   {
     "gate": "naga_chief_lair",
     "role": "monster"
    },
@@ -10026,6 +10167,10 @@
   ],
   "gates": [
    {
+    "gate": "grand_sunken_city",
+    "role": "boss"
+   },
+   {
     "gate": "naga_chief_lair",
     "role": "boss"
    }
@@ -10080,6 +10225,10 @@
   "gates": [
    {
     "gate": "architect_lair",
+    "role": "monster"
+   },
+   {
+    "gate": "golem_forge",
     "role": "monster"
    },
    {
@@ -11587,6 +11736,10 @@
     "role": "monster"
    },
    {
+    "gate": "gargoyle_chapel",
+    "role": "monster"
+   },
+   {
     "gate": "grand_undead_citadel",
     "role": "monster"
    },
@@ -12080,6 +12233,10 @@
    },
    {
     "gate": "crystal_cavern",
+    "role": "monster"
+   },
+   {
+    "gate": "golem_forge",
     "role": "monster"
    },
    {
@@ -13296,6 +13453,10 @@
    {
     "gate": "spider_nest",
     "role": "monster"
+   },
+   {
+    "gate": "witch_forest",
+    "role": "monster"
    }
   ],
   "landmarks": [
@@ -13622,6 +13783,10 @@
   ],
   "gates": [
    {
+    "gate": "beast_den",
+    "role": "monster"
+   },
+   {
     "gate": "grand_goblin_fortress",
     "role": "monster"
    },
@@ -13719,11 +13884,23 @@
   ],
   "gates": [
    {
+    "gate": "beast_den",
+    "role": "boss"
+   },
+   {
+    "gate": "beast_den",
+    "role": "monster"
+   },
+   {
     "gate": "orc_stronghold",
     "role": "monster"
    },
    {
     "gate": "rakan_lair",
+    "role": "monster"
+   },
+   {
+    "gate": "witch_forest",
     "role": "monster"
    }
   ],
@@ -13889,6 +14066,14 @@
   "gates": [
    {
     "gate": "frost_hollow",
+    "role": "monster"
+   },
+   {
+    "gate": "grand_frost_palace",
+    "role": "miniboss"
+   },
+   {
+    "gate": "grand_frost_palace",
     "role": "monster"
    },
    {

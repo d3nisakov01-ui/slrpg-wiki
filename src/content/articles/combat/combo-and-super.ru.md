@@ -2,9 +2,9 @@
 title: 'Серия ударов и суперудар'
 description: 'Как бить серией, копить очки комбо и не остаться без энергии.'
 order: 1
-verified: '0.95.0'
+verified: '0.97.0'
 sourceOnly: true
-related: ['guide/combat', 'guide/training', 'page/bestiary/reading-attacks', 'page/classes']
+related: ['page/combat/class-moves', 'guide/combat', 'guide/training', 'page/bestiary/reading-attacks', 'page/classes']
 synonyms: ['комбо', 'суперудар', 'ульта', 'энергия', 'выносливость', 'combo', 'super attack', 'ultimate', 'stamina', 'energy']
 ---
 
@@ -30,6 +30,8 @@ synonyms: ['комбо', 'суперудар', 'ульта', 'энергия', '
 | [Танк](../classes/tank) | Крепость в движении | Толчок щитом и удар по кругу |
 | [Целитель](../classes/healer) | Круг обновления | Один заряд света издалека |
 | [Лучник](../classes/archer) | Небесная метка | Три выстрела, нужны три стрелы |
+
+Кроме суперудара у каждого класса есть [свой приём](class-moves).
 
 ## Энергия
 

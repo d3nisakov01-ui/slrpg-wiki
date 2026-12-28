@@ -2,7 +2,7 @@
 title: 'First awakening'
 description: 'The way from a new world to your first class: what to press and where to go.'
 order: 2
-verified: '0.95.0'
+verified: '0.97.0'
 sourceOnly: true
 related: ['page/gates/first-gate', 'page/classes', 'page/start/controls', 'guide/basics']
 synonyms: ['начало', 'awakening', 'пробуждение', 'новичок', 'beginner']

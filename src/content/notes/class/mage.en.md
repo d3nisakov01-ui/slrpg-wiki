@@ -10,6 +10,7 @@ summary: "Fire, ice and lightning spells from afar. Strong against groups but de
 - Area skills: Fireball, Chain Lightning, Ice Burst.
 - Ice slows enemies.
 - A barrier from level 15.
+- Rune Contour lets plain hits strike several enemies at once. See [class moves](../combat/class-moves).
 
 **Weaknesses**
 

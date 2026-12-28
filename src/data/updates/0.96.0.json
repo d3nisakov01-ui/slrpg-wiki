@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "0.96.0",
+  "status": "published",
+  "type": "release",
+  "version": "0.96.0",
+  "publishedAt": "2026-12-28T06:00:00Z",
+  "minecraft": "1.21.1",
+  "loader": "NeoForge",
+  "loaderVersion": "21.1.267",
+  "curseForgeFileUrl": null,
+  "cover": null,
+  "relatedWikiIds": [
+    "page/combat/class-moves",
+    "page/combat/combo-and-super",
+    "page/skills",
+    "page/classes",
+    "page/help/server-settings"
+  ],
+  "translations": {
+    "ru": {
+      "title": "Приёмы классов и новые навыки",
+      "summary": "У каждого из шести классов появился свой боевой приём, а все 90 активных навыков переработаны.",
+      "added": [
+        "**Воин** призывает титана, который повторяет его удары. **Ассасин** настигает захваченную цель одним ударом.",
+        "**Танк** вовремя поднятым щитом закрывает союзников. **Целитель** возвращает здоровье, потерянное за последние 3 секунды.",
+        "**Лучник** взлетает и стреляет с высоты. **Маг** замыкает три руны в треугольник, который бьёт врагов внутри.",
+        "Новая клавиша «Приём класса» (по умолчанию `Ё`): ей пользуются Воин и Целитель.",
+        "Каждый приём можно выключить в настройках сервера."
+      ],
+      "changed": [
+        "У всех 90 активных навыков новые эффекты, у многих выросли область и длительность. Изученные навыки, их уровни и ячейки сохраняются.",
+        "Большие взрывы и волны задевают больше врагов, но у края бьют слабее.",
+        "**Ассасин:** «Танец клинков» и «Взрыв теней» бьют шире, «Призрачная стая» держится вдвое дольше при прежнем общем уроне.",
+        "**Воин:** «Рассекающая волна» стала вчетверо шире, «Вихревой разрез» и «Землетрясение» охватывают больше места.",
+        "**Танк:** «Защитная стойка» длится 8 секунд вместо 4, «Железная стена» 7 вместо 5, «Непоколебимый защитник» движется вместе с вами.",
+        "**Лучник:** «Взрывная стрела» и «Ливень стрел» накрывают большую площадь, от ливня можно спрятаться под крышей.",
+        "**Маг:** «Огненный шар» и «Огненная волна» вдвое шире, «Магический барьер» и «Гравитационная яма» держатся дольше.",
+        "**Целитель:** «Исцеляющая волна», «Святилище» и «Небесный купол» достают дальше, «Святилище» лечит больше."
+      ],
+      "fixed": [
+        "Звуки лучей, куполов и полей больше не пропадают после нескольких переходов между мирами."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Перед обновлением** сделайте копию мира. Одна и та же версия нужна серверу и всем игрокам."
+      ]
+    },
+    "en": {
+      "title": "Class moves and reworked skills",
+      "summary": "Each of the six classes now has a combat move of its own, and all 90 active skills have been reworked.",
+      "added": [
+        "The **Warrior** calls a titan that repeats every blow. The **Assassin** reaches a locked target in one strike.",
+        "The **Tank** covers allies with a well-timed shield. The **Healer** gives back health lost in the last 3 seconds.",
+        "The **Archer** leaps up and shoots from above. The **Mage** joins three runes into a triangle that strikes the enemies inside.",
+        "A new \"Class move\" key, the one under Esc by default, for the Warrior and the Healer.",
+        "Every move can be turned off in the server settings."
+      ],
+      "changed": [
+        "All 90 active skills have new effects, and many reach farther and last longer. Learned skills, their levels and slots are kept.",
+        "Large blasts and waves reach more enemies but are weaker at the edge.",
+        "**Assassin:** Blade Dance and Shadow Burst strike wider, Phantom Pack lasts twice as long for the same total damage.",
+        "**Warrior:** Cleaving Wave is four times as wide, Whirling Cut and Earthshaker cover more ground.",
+        "**Tank:** Defensive Stance lasts 8 seconds instead of 4, Iron Wall 7 instead of 5, Unwavering Defender moves with you.",
+        "**Archer:** Explosive Arrow and Hunter's Downpour cover a larger area, and a roof gives shelter from the downpour.",
+        "**Mage:** Fireball and Fire Wave are twice as wide, Magic Barrier and Gravity Well last longer.",
+        "**Healer:** Healing Wave, Sanctuary and Celestial Dome reach farther, and Sanctuary heals more."
+      ],
+      "fixed": [
+        "Sounds of beams, domes and fields no longer go missing after several trips between worlds."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Before updating** copy your world. The server and every player need the same version."
+      ]
+    }
+  }
+}

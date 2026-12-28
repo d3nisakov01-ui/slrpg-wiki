@@ -10,6 +10,7 @@ summary: "Heals and shields the guild, and holy light hits the undead especially
 - Area healing from level 10.
 - A barrier and removal of harmful effects.
 - Holy damage is stronger against the undead.
+- Power over Time gives back health lost a moment ago. See [class moves](../combat/class-moves).
 
 **Weaknesses**
 

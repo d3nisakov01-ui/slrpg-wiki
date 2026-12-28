@@ -2,7 +2,7 @@
 title: 'Частые вопросы'
 description: 'Ответы на вопросы, которые задают чаще всего.'
 order: 1
-verified: '0.95.0'
+verified: '0.97.0'
 sourceOnly: true
 related: ['page/help/performance', 'page/help/known-issues', 'page/help/report', 'page/start/install']
 synonyms: ['вопросы', 'проблемы', 'questions', 'problems']
@@ -35,6 +35,10 @@ synonyms: ['вопросы', 'проблемы', 'questions', 'problems']
 ## Игра тормозит
 
 Выберите готовый набор настроек: [как это сделать](performance).
+
+## Я упал и не могу двигаться
+
+Вы получили смертельный удар, но рядом есть товарищ, и он может вас поднять. Чтобы не ждать, удерживайте приседание. Подробнее: [«Спасение товарища и напарники»](../start/rescue-and-partners).
 
 ## Почему вместо ранга врат виден знак вопроса
 

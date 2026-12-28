@@ -10,6 +10,7 @@ summary: "Holds monsters and protects the guild. Very tough but deals little dam
 - Provocation makes monsters attack you.
 - Shield Bash interrupts normal monsters.
 - Intercept covers an ally.
+- Living Bastion covers the allies behind you. See [class moves](../combat/class-moves).
 
 **Weaknesses**
 
