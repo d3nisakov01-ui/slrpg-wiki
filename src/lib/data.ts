@@ -50,7 +50,8 @@ export const chapters = as<Chapter[]>(chaptersJson);
 export const talents = as<TalentTree[]>(talentsJson);
 export const titles = as<{ id: string; names: L10n; desc: L10n; bonus: L10n; color: string }[]>(titlesJson);
 export const landmarks = as<Landmark[]>(landmarksJson);
-export const handbook = as<Handbook[]>(handbookJson);
+/** Глава «Приёмы классов» короче статьи вики combat/class-moves и повторяет её, поэтому своей страницы у главы нет. */
+export const handbook = as<Handbook[]>(handbookJson).filter((h) => h.id !== 'class_moves');
 export const tower = as<{ floor: number; rank: string; mobs: number; level: number; boss: string | null; bossLevel: number | null }[]>(towerJson);
 export const keys = as<{ id: string; names: L10n; key: string }[]>(keysJson);
 export const config = as<{ id: string; names: L10n; hint?: L10n; default: string | number | boolean; range?: string; section: string }[]>(configJson);

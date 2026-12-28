@@ -1,5 +1,5 @@
 ---
-summary: "Holds monsters and protects the guild. Very tough but deals little damage."
+summary: "Holds monsters and protects allies. Very tough but deals little damage."
 ---
 
 **Role.** The group protector with a war hammer.
@@ -15,6 +15,6 @@ summary: "Holds monsters and protects the guild. Very tough but deals little dam
 **Weaknesses**
 
 - Little damage, so solo fights take longer.
-- Some skills only help in a guild.
+- Some skills only help when guild members or your partner are near.
 
 **How to start.** Put points into vitality. Enter the room first, use Defensive Stance and gather monsters with Provocation.

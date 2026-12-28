@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "version": "0.97.0",
+ "version": "0.97.1",
  "minecraft": "1.21.1",
  "loader": "NeoForge",
  "released": "2026-12-28",
- "curseforgeFile": 10675414
+ "curseforgeFile": null
 }

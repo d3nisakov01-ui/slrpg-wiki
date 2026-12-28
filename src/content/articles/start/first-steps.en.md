@@ -2,7 +2,7 @@
 title: 'First awakening'
 description: 'The way from a new world to your first class: what to press and where to go.'
 order: 2
-verified: '0.97.0'
+verified: '0.97.1'
 sourceOnly: true
 related: ['page/gates/first-gate', 'page/classes', 'page/start/controls', 'guide/basics']
 synonyms: ['начало', 'awakening', 'пробуждение', 'новичок', 'beginner']
@@ -30,7 +30,7 @@ Tabs open one by one, so you do not have to learn everything at once:
 | 10 | Class and the [Tower](../progress/tower) |
 | 12 | Ranking |
 
-The Army tab appears with your first [shadow](../progress/shadows). A server owner can open every tab at once.
+The Army tab appears with your first [shadow](../progress/shadows) or with the Necromancer profession. A server owner can open every tab at once.
 
 ## Spend your first points
 

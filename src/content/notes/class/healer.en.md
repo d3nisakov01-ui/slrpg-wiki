@@ -1,5 +1,5 @@
 ---
-summary: "Heals and shields the guild, and holy light hits the undead especially hard."
+summary: "Heals and shields allies, and holy light hits the undead especially hard."
 ---
 
 **Role.** Group support with a scepter.
@@ -14,7 +14,7 @@ summary: "Heals and shields the guild, and holy light hits the undead especially
 
 **Weaknesses**
 
-- Only members of your guild count as allies.
+- Only guild members and your partner count as allies.
 - Lower damage than the fighting classes.
 
-**How to start.** Put points into intelligence. Join a guild before you go, or your skills will not reach your friends. Alone, choose gates with undead.
+**How to start.** Put points into intelligence. Before you go, join the same guild as your friends or become [partners](../start/rescue-and-partners#partner), or your skills will not reach them. Alone, choose gates with undead.

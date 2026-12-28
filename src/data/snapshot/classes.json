@@ -9,8 +9,8 @@
   },
   "icon": null,
   "desc": {
-   "ru": "+2 к урону, +4 к здоровью. Мощный удар, затем Стремительный рывок (5), Рассекающий удар (10), Серия ударов (15) и далее до Абсолютного разрушителя (100); пробивание брони, без защитных умений. Оружие: двуручный меч.",
-   "en": "+2 attack damage, +4 health. Power Strike, then Swift Rush (5), Rending Slash (10), Strike Series (15) and on up to Absolute Breaker (100); armor penetration, no defence skills. Weapon: greatsword."
+   "ru": "+2 к урону, +4 к здоровью. Мощный удар, затем Стремительный рывок (5), Рассекающий удар (10), Серия ударов (15) и далее до Абсолютного разрушителя (100); пробивание брони, без защитных умений. Приём класса: Пробуждение титана. Оружие: двуручный меч.",
+   "en": "+2 attack damage, +4 health. Power Strike, then Swift Rush (5), Rending Slash (10), Strike Series (15) and on up to Absolute Breaker (100); armor penetration, no defence skills. Class move: Titan's Awakening. Weapon: greatsword."
   },
   "color": "#E57373",
   "mana": 20,
@@ -75,8 +75,8 @@
   },
   "icon": null,
   "desc": {
-   "ru": "+10% скорости, +5% шанса крита. Быстрый теневой убийца: 15 навыков от Теневого рывка (1) до Казни (100) и 10 пассивок в слотах пассивок. Оружие: кинжал.",
-   "en": "+10% speed, +5% critical chance. A fast shadow killer: 15 skills from Shadow Dash (1) to Execution (100) and 10 passives worn in passive slots. Weapon: dagger."
+   "ru": "+10% скорости, +5% шанса крита. Быстрый теневой убийца: 15 навыков от Теневого рывка (1) до Казни (100) и 10 пассивок в слотах пассивок. Приём класса: Теневое преследование. Оружие: кинжал.",
+   "en": "+10% speed, +5% critical chance. A fast shadow killer: 15 skills from Shadow Dash (1) to Execution (100) and 10 passives worn in passive slots. Class move: Shadow Pursuit. Weapon: dagger."
   },
   "color": "#9575CD",
   "mana": 25,
@@ -141,8 +141,8 @@
   },
   "icon": null,
   "desc": {
-   "ru": "+40 маны, +15% силы навыков. Дальнобойный заклинатель: 15 заклинаний от Магического снаряда (1) до Арканного катаклизма (100) и 10 пассивок в слотах пассивок. Оружие: посох.",
-   "en": "+40 mana, +15% skill power. A ranged spellcaster: 15 spells from Magic Missile (1) to Arcane Cataclysm (100) and 10 passives worn in passive slots. Weapon: staff."
+   "ru": "+40 маны, +15% силы навыков. Дальнобойный заклинатель: 15 заклинаний от Магического снаряда (1) до Арканного катаклизма (100) и 10 пассивок в слотах пассивок. Приём класса: Рунический контур. Оружие: посох.",
+   "en": "+40 mana, +15% skill power. A ranged spellcaster: 15 spells from Magic Missile (1) to Arcane Cataclysm (100) and 10 passives worn in passive slots. Class move: Rune Contour. Weapon: staff."
   },
   "color": "#4FC3F7",
   "mana": 50,
@@ -202,8 +202,8 @@
   },
   "icon": null,
   "desc": {
-   "ru": "+10 здоровья, +4 брони, устойчивость к отбрасыванию. Защитная стойка, затем Провокация (5), Удар щитом (10), Несокрушимая защита (15) и далее до Абсолютной крепости (100); держит монстров и защищает гильдию, урона мало. Оружие: боевой молот.",
-   "en": "+10 health, +4 armor, knockback resistance. Defensive Stance, then Provocation (5), Shield Bash (10), Unbreakable Guard (15) and on up to Absolute Fortress (100); holds monsters and shields the guild, little damage. Weapon: war hammer."
+   "ru": "+10 здоровья, +4 брони, устойчивость к отбрасыванию. Защитная стойка, затем Провокация (5), Удар щитом (10), Несокрушимая защита (15) и далее до Абсолютной крепости (100); держит монстров и защищает союзников (гильдию и напарника), урона мало. Приём класса: Живой бастион. Оружие: боевой молот.",
+   "en": "+10 health, +4 armor, knockback resistance. Defensive Stance, then Provocation (5), Shield Bash (10), Unbreakable Guard (15) and on up to Absolute Fortress (100); holds monsters and shields allies (guild and partner), little damage. Class move: Living Bastion. Weapon: war hammer."
   },
   "color": "#90A4AE",
   "mana": 15,
@@ -263,8 +263,8 @@
   },
   "icon": null,
   "desc": {
-   "ru": "+1 к восстановлению маны, +20 маны. Благословение света, затем Святой снаряд (5), Исцеляющая волна (10), Божественный барьер (15) и далее до Божественного вознесения (100); союзники — ваша гильдия. Оружие: скипетр.",
-   "en": "+1 mana regeneration, +20 mana. Light Blessing, then Holy Bolt (5), Healing Wave (10), Divine Barrier (15) and on up to Divine Ascension (100); allies are your guild. Weapon: scepter."
+   "ru": "+1 к восстановлению маны, +20 маны. Благословение света, затем Святой снаряд (5), Исцеляющая волна (10), Божественный барьер (15) и далее до Божественного вознесения (100); союзники — ваша гильдия и напарник. Приём класса: Власть над временем. Оружие: скипетр.",
+   "en": "+1 mana regeneration, +20 mana. Light Blessing, then Holy Bolt (5), Healing Wave (10), Divine Barrier (15) and on up to Divine Ascension (100); allies are your guild and your partner. Class move: Power over Time. Weapon: scepter."
   },
   "color": "#81C784",
   "mana": 45,
@@ -323,8 +323,8 @@
   },
   "icon": null,
   "desc": {
-   "ru": "+5% скорости передвижения. В боевом режиме стреляет из лука: каждая атака — выстрел, удерживайте кнопку, чтобы выпустить серию из четырёх; использование — прицеливание. Точный выстрел, затем Залп стрел (5), Пронзающая стрела (10) и далее до Абсолютного выстрела (100); силён на расстоянии, слаб вблизи. Оружие: охотничий лук и стрелы.",
-   "en": "+5% movement speed. Shoots a bow in combat mode: every attack is a shot, hold the key for the whole series of four; use to aim. Precise Shot, then Quick Volley (5), Piercing Arrow (10) and on up to Absolute Shot (100); strong at range, weak up close. Weapon: hunter bow and arrows."
+   "ru": "+5% скорости передвижения. В боевом режиме стреляет из лука: каждая атака — выстрел, удерживайте кнопку, чтобы выпустить серию из четырёх; использование — прицеливание. Точный выстрел, затем Залп стрел (5), Пронзающая стрела (10) и далее до Абсолютного выстрела (100); силён на расстоянии, слаб вблизи. Приём класса: Небесный охотник. Оружие: охотничий лук и стрелы.",
+   "en": "+5% movement speed. Shoots a bow in combat mode: every attack is a shot, hold the key for the whole series of four; use to aim. Precise Shot, then Quick Volley (5), Piercing Arrow (10) and on up to Absolute Shot (100); strong at range, weak up close. Class move: Sky Hunter. Weapon: hunter bow and arrows."
   },
   "color": "#FFB74D",
   "mana": 30,

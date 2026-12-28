@@ -18,7 +18,7 @@ const related = NAV.find((g) => g.id === group)!.items.filter((i) => i.path !== 
   <div class="prose">
     <Concept lang={lang} path={guidePath(h.id)} />
     {note && <div class="note"><note.Content /></div>}
-    {h.blocks.map((b, i) => b.type === 'heading' ? <h2 id={`s${i}`}>{b.text![lang]}</h2> : b.type === 'text' ? b.text![lang].split('\n').map((p) => <p>{p}</p>) : <ul class="grid">{b.refs!.map((r) => <li><Ref lang={lang} id={`${b.type === 'items' ? 'item' : 'monster'}/${r}`} label={r} /></li>)}</ul>)}
+    {h.blocks.map((b, i) => b.type === 'heading' ? <h2 id={`s${i}`}>{b.text![lang]}</h2> : b.type === 'text' ? b.text![lang].split('\n').map((p) => <p>{p}</p>) : <ul class="grid refs">{[...new Set(b.refs!)].map((r) => <li><Ref lang={lang} id={`${b.type === 'items' ? 'item' : 'monster'}/${r}`} /></li>)}</ul>)}
     <p><small>{t('Текст этой страницы взят из справочника охотника внутри мода.', 'The text of this page comes from the hunter handbook inside the mod.')}</small></p>
   </div>
 </Wiki>

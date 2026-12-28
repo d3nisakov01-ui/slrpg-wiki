@@ -2,7 +2,7 @@
 title: 'Приёмы классов'
 description: 'Как применять особый боевой приём каждого из шести классов.'
 order: 2
-verified: '0.97.0'
+verified: '0.97.1'
 sourceOnly: true
 related: ['page/combat/combo-and-super', 'page/classes', 'page/skills', 'page/start/controls', 'page/help/server-settings']
 synonyms: ['приём класса', 'приемы', 'титан', 'ярость', 'теневое преследование', 'живой бастион', 'небесный охотник', 'рунический контур', 'власть над временем', 'перемотка', 'class move', 'titan', 'rage', 'shadow pursuit', 'living bastion', 'sky hunter', 'rune contour', 'power over time', 'rewind']

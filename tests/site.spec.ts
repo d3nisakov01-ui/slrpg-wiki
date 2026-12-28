@@ -50,6 +50,9 @@ test('контраст текста не ниже 4,5', async ({ page }) => {
   }); expect(low, p).toEqual([]); }
 });
 test('без JavaScript страницы читаются', async ({ browser, baseURL }) => { const c = await browser.newContext({ javaScriptEnabled: false, baseURL }); const p = await c.newPage(); await p.goto('ru/skills/fireball/'); await expect(p.getByRole('heading', { name: 'Уровень 10' })).toBeVisible(); await p.goto('ru/items/'); expect(await p.locator('#items > li').count()).toBe(563); await expect(p.locator('.filters')).toBeHidden(); await c.close(); });
+test('в справочнике у предметов и монстров названия, а не технические имена', async ({ page }) => {
+  for (const p of ['ru/guide/gates/', 'en/guide/gates/', 'ru/guide/dungeons/', 'en/guide/world/']) { await page.goto(p); const names = await page.locator('.refs .ref').allTextContents(); expect(names.length, p).toBeGreaterThan(3); expect(names.filter((n) => !n.trim() || /_/.test(n) || /^[a-z]/.test(n)), p).toEqual([]); }
+});
 test('уровни навыка переключаются', async ({ page }) => { await page.goto('ru/skills/fireball/'); await expect(page.locator('.level-box:visible')).toHaveCount(1); await page.getByRole('radio', { name: '10' }).check({ force: true }); await expect(page.getByRole('heading', { name: 'Уровень 10' })).toBeVisible(); });
 test('шаблон сообщения дополняется страницей, но не чужим текстом', async ({ page }) => { await page.goto('ru/help/report/?page=bestiary/kasaka'); await expect(page.locator('#template')).toContainText('Страница вики: bestiary/kasaka'); await page.goto('ru/help/report/?page=<img src=x>'); await expect(page.locator('#template')).not.toContainText('Страница вики'); });
 test('404 отвечает кодом 404 и показывает язык адреса', async ({ page }) => { const r = await page.goto('ru/no-such-page/'); expect(r!.status()).toBe(404); await expect(page.locator('[data-404] > :first-child')).toContainText('Страница не найдена'); });

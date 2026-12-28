@@ -2,7 +2,7 @@
 title: 'Which class to choose'
 description: 'A short comparison of the six classes by role, difficulty and range.'
 order: 1
-verified: '0.97.0'
+verified: '0.97.1'
 sourceOnly: true
 related: ['page/classes', 'page/talents', 'page/skills']
 synonyms: ['какой класс выбрать', 'лучший класс', 'best class', 'which class']
@@ -16,7 +16,7 @@ synonyms: ['какой класс выбрать', 'лучший класс', 'b
 | [Assassin](assassin) | Damage | Close | You like speed and attacking from behind |
 | [Mage](mage) | Damage, control | Far | You prefer to keep your distance |
 | [Tank](tank) | Protecting the group | Close | You play with friends and can take the hits |
-| [Healer](healer) | Healing | Far | You play in a guild |
+| [Healer](healer) | Healing | Far | You play with friends |
 | [Archer](archer) | Damage | Far | You like aiming and falling back |
 
 ## For a first solo game

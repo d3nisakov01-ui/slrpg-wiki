@@ -2,7 +2,7 @@
 title: 'Где взять снаряжение'
 description: 'Источники оружия, брони и украшений и что делать с лишним.'
 order: 1
-verified: '0.97.0'
+verified: '0.97.1'
 sourceOnly: true
 related: ['page/gates/hidden-treasuries', 'guide/gear', 'guide/equipment', 'guide/forge', 'page/items']
 synonyms: ['где взять снаряжение', 'how to get gear', 'броня', 'шмот']

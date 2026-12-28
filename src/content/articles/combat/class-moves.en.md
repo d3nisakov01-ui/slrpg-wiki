@@ -2,7 +2,7 @@
 title: 'Class moves'
 description: 'How to use the special combat move of each of the six classes.'
 order: 2
-verified: '0.97.0'
+verified: '0.97.1'
 sourceOnly: true
 related: ['page/combat/combo-and-super', 'page/classes', 'page/skills', 'page/start/controls', 'page/help/server-settings']
 synonyms: ['приём класса', 'приемы', 'титан', 'ярость', 'теневое преследование', 'живой бастион', 'небесный охотник', 'рунический контур', 'власть над временем', 'перемотка', 'class move', 'titan', 'rage', 'shadow pursuit', 'living bastion', 'sky hunter', 'rune contour', 'power over time', 'rewind']

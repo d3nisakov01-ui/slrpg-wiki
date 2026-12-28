@@ -2,7 +2,7 @@
 title: 'If the game is slow'
 description: 'Ready presets and what to turn down first.'
 order: 2
-verified: '0.97.0'
+verified: '0.97.1'
 sourceOnly: true
 related: ['page/help/server-settings', 'page/help/faq', 'page/help/known-issues']
 synonyms: ['лаги', 'фпс', 'тормозит', 'оптимизация', 'fps', 'lag', 'performance', 'low fps']

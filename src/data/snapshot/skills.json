@@ -274,8 +274,8 @@
   "owner": "class",
   "ownerId": "tank",
   "desc": {
-   "ru": "Большая печать: вы и гильдия рядом получаете намного меньше урона на время. Не даёт неуязвимости.",
-   "en": "A great seal: you and the guild near you take much less damage for a while. Never invulnerable."
+   "ru": "Большая печать: вы и союзники рядом получаете намного меньше урона на время. Не даёт неуязвимости.",
+   "en": "A great seal: you and allies near you take much less damage for a while. Never invulnerable."
   },
   "unlockLevel": 100,
   "passiveSlot": false,
@@ -1890,8 +1890,8 @@
   "owner": "class",
   "ownerId": "mage",
   "desc": {
-   "ru": "Долгая подготовка над отмеченной областью, затем огромный арканный взрыв. Вы замедлены и уязвимы; новое заклинание, оглушение или смерть прерывают его.",
-   "en": "A long preparation over a marked area, then a huge arcane blast. You are slowed and exposed; casting again, a stun or death interrupts it."
+   "ru": "Долгая подготовка над отмеченной областью, затем огромный арканный взрыв, к краю слабее. Вы замедлены и уязвимы; новое заклинание, оглушение или смерть прерывают его.",
+   "en": "A long preparation over a marked area, then a huge arcane blast, weaker towards the edge. You are slowed and exposed; casting again, a stun or death interrupts it."
   },
   "unlockLevel": 100,
   "passiveSlot": false,
@@ -2920,8 +2920,8 @@
   "owner": "class",
   "ownerId": "mage",
   "desc": {
-   "ru": "Установите руну под ногами. Когда враг подходит близко, она взрывается: урон и замедление.",
-   "en": "Place a rune at your feet. When an enemy comes near, it bursts: damage and slowness."
+   "ru": "Установите руну под ногами. Когда враг подходит близко, она взрывается: урон и замедление. К краю слабее.",
+   "en": "Place a rune at your feet. When an enemy comes near, it bursts: damage and slowness. Weaker towards the edge."
   },
   "unlockLevel": 40,
   "passiveSlot": false,
@@ -4962,8 +4962,8 @@
   "owner": "class",
   "ownerId": "assassin",
   "desc": {
-   "ru": "Серия вращательных ударов по всем врагам вокруг.",
-   "en": "A series of spinning cuts that hit every enemy around you."
+   "ru": "Серия вращательных ударов по всем врагам вокруг. К краю слабее.",
+   "en": "A series of spinning cuts that hit every enemy around you. Weaker towards the edge."
   },
   "unlockLevel": 30,
   "passiveSlot": false,
@@ -6658,8 +6658,8 @@
   "owner": "class",
   "ownerId": "assassin",
   "desc": {
-   "ru": "Теневые цепи связывают ближайших врагов вокруг точки: монстры обездвижены, элита сильно замедлена, боссы замедлены.",
-   "en": "Shadow chains bind the nearest enemies around the target point: monsters are held, elites slowed hard, bosses slowed."
+   "ru": "Теневые цепи связывают ближайших врагов вокруг точки: монстры обездвижены, а затем замедлены, элита сильно замедлена, боссы замедлены.",
+   "en": "Shadow chains bind the nearest enemies around the target point: monsters are held and then slowed, elites slowed hard, bosses slowed."
   },
   "unlockLevel": 70,
   "passiveSlot": false,
@@ -6880,8 +6880,8 @@
   "owner": "class",
   "ownerId": "warrior",
   "desc": {
-   "ru": "Физическая волна бежит по земле; каждый враг на пути получает один удар, стены её останавливают.",
-   "en": "A physical wave runs along the ground; each enemy on its way is struck once, walls stop it."
+   "ru": "Широкая физическая волна бежит по земле и поднимается по ступеням; каждый враг на пути получает один удар, стена останавливает только ту часть, что в неё упёрлась.",
+   "en": "A wide physical wave runs along the ground and up steps; each enemy on its way is struck once, a wall stops only the part that met it."
   },
   "unlockLevel": 40,
   "passiveSlot": false,
@@ -8388,8 +8388,8 @@
   "owner": "class",
   "ownerId": "tank",
   "desc": {
-   "ru": "Тяжёлый толчок перед собой: урон и отбрасывание (боссы не сдвигаются).",
-   "en": "A heavy push in front: damage and a shove (bosses are not moved)."
+   "ru": "Тяжёлый толчок перед собой: урон и отбрасывание (боссы не сдвигаются). К краю слабее.",
+   "en": "A heavy push in front: damage and a shove (bosses are not moved). Weaker towards the edge."
   },
   "unlockLevel": 40,
   "passiveSlot": false,
@@ -9964,8 +9964,8 @@
   "owner": "class",
   "ownerId": "tank",
   "desc": {
-   "ru": "Купол вокруг вас: гильдия внутри получает меньше урона.",
-   "en": "A dome around you: the guild inside takes less damage."
+   "ru": "Купол вокруг вас: союзники внутри получают меньше урона.",
+   "en": "A dome around you: allies inside take less damage."
   },
   "unlockLevel": 45,
   "passiveSlot": false,
@@ -13576,8 +13576,8 @@
   "owner": "class",
   "ownerId": "archer",
   "desc": {
-   "ru": "Один раз взрывается там, где остановилась; блоки не разрушает.",
-   "en": "Bursts once where it stops; never breaks blocks."
+   "ru": "Один раз взрывается там, где остановилась; блоки не разрушает. К краю слабее.",
+   "en": "Bursts once where it stops; never breaks blocks. Weaker towards the edge."
   },
   "unlockLevel": 15,
   "passiveSlot": false,
@@ -14504,8 +14504,8 @@
   "owner": "class",
   "ownerId": "tank",
   "desc": {
-   "ru": "Пассивное: немного защиты, пока рядом союзник по гильдии.",
-   "en": "Passive: a little defence while a guild ally stands near."
+   "ru": "Пассивное: немного защиты, пока рядом союзник.",
+   "en": "Passive: a little defence while an ally stands near."
   },
   "unlockLevel": 70,
   "passiveSlot": true,
@@ -14518,8 +14518,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Получаемый урон -0.5%, пока союзник по гильдии в пределах 8 бл.",
-      "en": "Damage taken -0.5% while a guild ally is within 8 blocks"
+      "ru": "Получаемый урон -0.5%, пока союзник в пределах 8 бл.",
+      "en": "Damage taken -0.5% while an ally is within 8 blocks"
      }
     ]
    },
@@ -14530,8 +14530,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Получаемый урон -1%, пока союзник по гильдии в пределах 8 бл.",
-      "en": "Damage taken -1% while a guild ally is within 8 blocks"
+      "ru": "Получаемый урон -1%, пока союзник в пределах 8 бл.",
+      "en": "Damage taken -1% while an ally is within 8 blocks"
      }
     ]
    },
@@ -14542,8 +14542,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Получаемый урон -1.5%, пока союзник по гильдии в пределах 8 бл.",
-      "en": "Damage taken -1.5% while a guild ally is within 8 blocks"
+      "ru": "Получаемый урон -1.5%, пока союзник в пределах 8 бл.",
+      "en": "Damage taken -1.5% while an ally is within 8 blocks"
      }
     ]
    },
@@ -14554,8 +14554,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Получаемый урон -2%, пока союзник по гильдии в пределах 8 бл.",
-      "en": "Damage taken -2% while a guild ally is within 8 blocks"
+      "ru": "Получаемый урон -2%, пока союзник в пределах 8 бл.",
+      "en": "Damage taken -2% while an ally is within 8 blocks"
      }
     ]
    },
@@ -14566,8 +14566,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Получаемый урон -2.5%, пока союзник по гильдии в пределах 8 бл.",
-      "en": "Damage taken -2.5% while a guild ally is within 8 blocks"
+      "ru": "Получаемый урон -2.5%, пока союзник в пределах 8 бл.",
+      "en": "Damage taken -2.5% while an ally is within 8 blocks"
      }
     ]
    },
@@ -14578,8 +14578,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Получаемый урон -3%, пока союзник по гильдии в пределах 8 бл.",
-      "en": "Damage taken -3% while a guild ally is within 8 blocks"
+      "ru": "Получаемый урон -3%, пока союзник в пределах 8 бл.",
+      "en": "Damage taken -3% while an ally is within 8 blocks"
      }
     ]
    },
@@ -14590,8 +14590,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Получаемый урон -3.5%, пока союзник по гильдии в пределах 8 бл.",
-      "en": "Damage taken -3.5% while a guild ally is within 8 blocks"
+      "ru": "Получаемый урон -3.5%, пока союзник в пределах 8 бл.",
+      "en": "Damage taken -3.5% while an ally is within 8 blocks"
      }
     ]
    },
@@ -14602,8 +14602,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Получаемый урон -4%, пока союзник по гильдии в пределах 8 бл.",
-      "en": "Damage taken -4% while a guild ally is within 8 blocks"
+      "ru": "Получаемый урон -4%, пока союзник в пределах 8 бл.",
+      "en": "Damage taken -4% while an ally is within 8 blocks"
      }
     ]
    },
@@ -14614,8 +14614,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Получаемый урон -4.5%, пока союзник по гильдии в пределах 8 бл.",
-      "en": "Damage taken -4.5% while a guild ally is within 8 blocks"
+      "ru": "Получаемый урон -4.5%, пока союзник в пределах 8 бл.",
+      "en": "Damage taken -4.5% while an ally is within 8 blocks"
      }
     ]
    },
@@ -14626,8 +14626,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Получаемый урон -5%, пока союзник по гильдии в пределах 8 бл.",
-      "en": "Damage taken -5% while a guild ally is within 8 blocks"
+      "ru": "Получаемый урон -5%, пока союзник в пределах 8 бл.",
+      "en": "Damage taken -5% while an ally is within 8 blocks"
      }
     ]
    }
@@ -15898,8 +15898,8 @@
   "owner": "class",
   "ownerId": "mage",
   "desc": {
-   "ru": "Разлом несколько секунд притягивает врагов к центру, затем взрывается. Элита сопротивляется, боссы не сдвигаются.",
-   "en": "A rift pulls enemies to its centre for a few seconds, then bursts. Elites resist, bosses are not moved."
+   "ru": "Разлом несколько секунд притягивает врагов к центру, затем взрывается. Элита сопротивляется, боссы не сдвигаются. К краю слабее.",
+   "en": "A rift pulls enemies to its centre for a few seconds, then bursts. Elites resist, bosses are not moved. Weaker towards the edge."
   },
   "unlockLevel": 50,
   "passiveSlot": false,
@@ -18072,8 +18072,8 @@
   "owner": "class",
   "ownerId": "archer",
   "desc": {
-   "ru": "Стрела в небо, затем на отмеченную область падают волны стрел.",
-   "en": "An arrow into the sky, then waves of arrows fall on the marked area."
+   "ru": "Стрела в небо, затем на отмеченную область падают волны стрел. Крыша от них укрывает.",
+   "en": "An arrow into the sky, then waves of arrows fall on the marked area. A roof keeps them off."
   },
   "unlockLevel": 35,
   "passiveSlot": false,
@@ -18516,8 +18516,8 @@
   "owner": "class",
   "ownerId": "mage",
   "desc": {
-   "ru": "Ледяная волна вокруг вас: урон и замедление; позже обычные монстры ненадолго замерзают.",
-   "en": "A ring of ice around you: damage and slowness; later ordinary monsters freeze for a moment."
+   "ru": "Ледяная волна вокруг вас: урон и замедление; позже обычные монстры ненадолго замерзают. К краю слабее.",
+   "en": "A ring of ice around you: damage and slowness; later ordinary monsters freeze for a moment. Weaker towards the edge."
   },
   "unlockLevel": 30,
   "passiveSlot": false,
@@ -19004,8 +19004,8 @@
   "owner": "class",
   "ownerId": "tank",
   "desc": {
-   "ru": "Прикройте союзника по гильдии: часть каждого удара монстра по нему приходится на вас.",
-   "en": "Shield a guild ally: part of every monster blow on them hits you instead."
+   "ru": "Прикройте союзника: часть каждого удара монстра по нему приходится на вас.",
+   "en": "Shield an ally: part of every monster blow on them hits you instead."
   },
   "unlockLevel": 20,
   "passiveSlot": false,
@@ -25130,8 +25130,8 @@
   "owner": "class",
   "ownerId": "healer",
   "desc": {
-   "ru": "Пассивная: союзники по гильдии рядом с вами получают меньше урона.",
-   "en": "Passive: guild allies near you take less damage."
+   "ru": "Пассивная: союзники рядом с вами получают меньше урона.",
+   "en": "Passive: allies near you take less damage."
   },
   "unlockLevel": 70,
   "passiveSlot": true,
@@ -25144,8 +25144,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Союзники по гильдии в 8 бл. получают на 2% меньше урона",
-      "en": "Guild allies within 8 blocks take −2% damage"
+      "ru": "Союзники в 8 бл. получают на 2% меньше урона",
+      "en": "Allies within 8 blocks take −2% damage"
      },
      {
       "ru": "Все снижения урона целителя вместе: не более 35%",
@@ -25160,8 +25160,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Союзники по гильдии в 8 бл. получают на 2.5% меньше урона",
-      "en": "Guild allies within 8 blocks take −2.5% damage"
+      "ru": "Союзники в 8 бл. получают на 2.5% меньше урона",
+      "en": "Allies within 8 blocks take −2.5% damage"
      },
      {
       "ru": "Все снижения урона целителя вместе: не более 35%",
@@ -25176,8 +25176,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Союзники по гильдии в 8.5 бл. получают на 3% меньше урона",
-      "en": "Guild allies within 8.5 blocks take −3% damage"
+      "ru": "Союзники в 8.5 бл. получают на 3% меньше урона",
+      "en": "Allies within 8.5 blocks take −3% damage"
      },
      {
       "ru": "Все снижения урона целителя вместе: не более 35%",
@@ -25192,8 +25192,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Союзники по гильдии в 9 бл. получают на 3% меньше урона",
-      "en": "Guild allies within 9 blocks take −3% damage"
+      "ru": "Союзники в 9 бл. получают на 3% меньше урона",
+      "en": "Allies within 9 blocks take −3% damage"
      },
      {
       "ru": "Все снижения урона целителя вместе: не более 35%",
@@ -25208,8 +25208,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Союзники по гильдии в 9.5 бл. получают на 3.5% меньше урона",
-      "en": "Guild allies within 9.5 blocks take −3.5% damage"
+      "ru": "Союзники в 9.5 бл. получают на 3.5% меньше урона",
+      "en": "Allies within 9.5 blocks take −3.5% damage"
      },
      {
       "ru": "Все снижения урона целителя вместе: не более 35%",
@@ -25224,8 +25224,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Союзники по гильдии в 10 бл. получают на 4% меньше урона",
-      "en": "Guild allies within 10 blocks take −4% damage"
+      "ru": "Союзники в 10 бл. получают на 4% меньше урона",
+      "en": "Allies within 10 blocks take −4% damage"
      },
      {
       "ru": "Все снижения урона целителя вместе: не более 35%",
@@ -25240,8 +25240,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Союзники по гильдии в 11 бл. получают на 4.5% меньше урона",
-      "en": "Guild allies within 11 blocks take −4.5% damage"
+      "ru": "Союзники в 11 бл. получают на 4.5% меньше урона",
+      "en": "Allies within 11 blocks take −4.5% damage"
      },
      {
       "ru": "Все снижения урона целителя вместе: не более 35%",
@@ -25256,8 +25256,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Союзники по гильдии в 11 бл. получают на 5% меньше урона",
-      "en": "Guild allies within 11 blocks take −5% damage"
+      "ru": "Союзники в 11 бл. получают на 5% меньше урона",
+      "en": "Allies within 11 blocks take −5% damage"
      },
      {
       "ru": "Все снижения урона целителя вместе: не более 35%",
@@ -25272,8 +25272,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Союзники по гильдии в 12 бл. получают на 5.5% меньше урона",
-      "en": "Guild allies within 12 blocks take −5.5% damage"
+      "ru": "Союзники в 12 бл. получают на 5.5% меньше урона",
+      "en": "Allies within 12 blocks take −5.5% damage"
      },
      {
       "ru": "Все снижения урона целителя вместе: не более 35%",
@@ -25288,8 +25288,8 @@
     "drain": 0,
     "details": [
      {
-      "ru": "Союзники по гильдии в 12 бл. получают на 6% меньше урона",
-      "en": "Guild allies within 12 blocks take −6% damage"
+      "ru": "Союзники в 12 бл. получают на 6% меньше урона",
+      "en": "Allies within 12 blocks take −6% damage"
      },
      {
       "ru": "Все снижения урона целителя вместе: не более 35%",
@@ -27092,8 +27092,8 @@
   "owner": "class",
   "ownerId": "warrior",
   "desc": {
-   "ru": "Широкий горизонтальный разрез по всем врагам перед вами.",
-   "en": "A wide horizontal cut that strikes every enemy in front."
+   "ru": "Широкий горизонтальный разрез по всем врагам перед вами. К краю слабее.",
+   "en": "A wide horizontal cut that strikes every enemy in front. Weaker towards the edge."
   },
   "unlockLevel": 10,
   "passiveSlot": false,
@@ -27416,8 +27416,8 @@
   "owner": "class",
   "ownerId": "healer",
   "desc": {
-   "ru": "Опуститесь рядом с павшим союзником по гильдии и поднимите его после концентрации. Отход за пределы досягаемости, оглушение или другое умение прерывают её: возвращается половина маны.",
-   "en": "Kneel by a fallen guild ally and raise them after a channel. Moving out of reach, a stun or another cast breaks it: half the mana returns."
+   "ru": "Опуститесь рядом с павшим союзником и поднимите его после концентрации. Отход за пределы досягаемости, оглушение или другое умение прерывают её: возвращается половина маны.",
+   "en": "Kneel by a fallen ally and raise them after a channel. Moving out of reach, a stun or another cast breaks it: half the mana returns."
   },
   "unlockLevel": 50,
   "passiveSlot": false,
@@ -27434,8 +27434,8 @@
       "en": "Raises with 20% health after 3 s; range 8"
      },
      {
-      "ru": "Союзники по гильдии падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
-      "en": "Guild allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
+      "ru": "Союзники падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
+      "en": "Allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
      },
      {
       "ru": "Рядом с боссом концентрация на 50% дольше",
@@ -27454,8 +27454,8 @@
       "en": "Raises with 21% health after 3 s; range 8"
      },
      {
-      "ru": "Союзники по гильдии падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
-      "en": "Guild allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
+      "ru": "Союзники падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
+      "en": "Allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
      },
      {
       "ru": "Рядом с боссом концентрация на 50% дольше",
@@ -27474,8 +27474,8 @@
       "en": "Raises with 22% health after 2.9 s; range 8"
      },
      {
-      "ru": "Союзники по гильдии падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
-      "en": "Guild allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
+      "ru": "Союзники падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
+      "en": "Allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
      },
      {
       "ru": "Рядом с боссом концентрация на 50% дольше",
@@ -27494,8 +27494,8 @@
       "en": "Raises with 23% health after 2.8 s; range 8"
      },
      {
-      "ru": "Союзники по гильдии падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
-      "en": "Guild allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
+      "ru": "Союзники падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
+      "en": "Allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
      },
      {
       "ru": "Рядом с боссом концентрация на 50% дольше",
@@ -27514,8 +27514,8 @@
       "en": "Raises with 24% health after 2.7 s; range 8"
      },
      {
-      "ru": "Союзники по гильдии падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
-      "en": "Guild allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
+      "ru": "Союзники падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
+      "en": "Allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
      },
      {
       "ru": "Рядом с боссом концентрация на 50% дольше",
@@ -27534,8 +27534,8 @@
       "en": "Raises with 25% health after 2.6 s; range 8"
      },
      {
-      "ru": "Союзники по гильдии падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
-      "en": "Guild allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
+      "ru": "Союзники падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
+      "en": "Allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
      },
      {
       "ru": "Рядом с боссом концентрация на 50% дольше",
@@ -27554,8 +27554,8 @@
       "en": "Raises with 26% health after 2.5 s; range 8"
      },
      {
-      "ru": "Союзники по гильдии падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
-      "en": "Guild allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
+      "ru": "Союзники падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
+      "en": "Allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
      },
      {
       "ru": "Рядом с боссом концентрация на 50% дольше",
@@ -27574,8 +27574,8 @@
       "en": "Raises with 27% health after 2.4 s; range 8"
      },
      {
-      "ru": "Союзники по гильдии падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
-      "en": "Guild allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
+      "ru": "Союзники падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
+      "en": "Allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
      },
      {
       "ru": "Рядом с боссом концентрация на 50% дольше",
@@ -27594,8 +27594,8 @@
       "en": "Raises with 28% health after 2.2 s; range 8"
      },
      {
-      "ru": "Союзники по гильдии падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
-      "en": "Guild allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
+      "ru": "Союзники падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
+      "en": "Allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
      },
      {
       "ru": "Рядом с боссом концентрация на 50% дольше",
@@ -27614,8 +27614,8 @@
       "en": "Raises with 30% health after 2 s; range 8"
      },
      {
-      "ru": "Союзники по гильдии падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
-      "en": "Guild allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
+      "ru": "Союзники падают вместо смерти на 30 с, если целитель в 48 бл. может их поднять",
+      "en": "Allies fall instead of dying for 30 s while a Healer within 48 blocks can raise them"
      },
      {
       "ru": "Рядом с боссом концентрация на 50% дольше",
@@ -28582,8 +28582,8 @@
   "owner": "class",
   "ownerId": "assassin",
   "desc": {
-   "ru": "Вонзите кинжал в землю: теневые шипы вокруг, урон и короткое замедление.",
-   "en": "Drive the dagger into the ground: shadow spikes around you, damage and a short slow."
+   "ru": "Вонзите кинжал в землю: теневые шипы вокруг, урон и короткое замедление. К краю слабее.",
+   "en": "Drive the dagger into the ground: shadow spikes around you, damage and a short slow. Weaker towards the edge."
   },
   "unlockLevel": 50,
   "passiveSlot": false,
@@ -29492,8 +29492,8 @@
   "owner": "class",
   "ownerId": "assassin",
   "desc": {
-   "ru": "Переместитесь сквозь тень за спину захваченного или выбранного врага и ударьте. Полный бонус со спины, половина — сбоку.",
-   "en": "Step through the shadows behind the locked or aimed enemy and strike. Full bonus from behind, half from the side."
+   "ru": "Переместитесь сквозь тень за спину захваченного или выбранного врага и ударьте. Полный бонус со спины, половина — сбоку. Сразу после перехода вы ненадолго защищены.",
+   "en": "Step through the shadows behind the locked or aimed enemy and strike. Full bonus from behind, half from the side. You are protected for a moment after the step."
   },
   "unlockLevel": 35,
   "passiveSlot": false,
@@ -32608,8 +32608,8 @@
   "owner": "class",
   "ownerId": "tank",
   "desc": {
-   "ru": "Широкая волна: союзники по гильдии рядом получают меньше урона, пока остаются поблизости.",
-   "en": "A wide wave: nearby guild allies take less damage while they stay close."
+   "ru": "Широкая волна: союзники рядом получают меньше урона. Защита движется вместе с вами: она держится, пока союзник поблизости.",
+   "en": "A wide wave: allies near you take less damage. The protection moves with you: who stays close keeps it."
   },
   "unlockLevel": 80,
   "passiveSlot": false,
@@ -33678,8 +33678,8 @@
   "owner": "class",
   "ownerId": "warrior",
   "desc": {
-   "ru": "Оружие бьёт в землю: урон вокруг и короткое замедление (элиты меньше, боссы нет).",
-   "en": "The weapon strikes the ground: damage around and a short slow (elites less, bosses none)."
+   "ru": "Оружие бьёт в землю: урон вокруг и короткое замедление (элиты меньше, боссы нет). К краю слабее.",
+   "en": "The weapon strikes the ground: damage around and a short slow (elites less, bosses none). Weaker towards the edge."
   },
   "unlockLevel": 50,
   "passiveSlot": false,
@@ -34082,8 +34082,8 @@
   "owner": "class",
   "ownerId": "warrior",
   "desc": {
-   "ru": "Полный оборот с оружием: удар по всем врагам вокруг; боссы получают меньше.",
-   "en": "A full turn with the weapon: every enemy around is struck; bosses take less."
+   "ru": "Полный оборот с оружием: удар по всем врагам вокруг; боссы получают меньше. К краю слабее.",
+   "en": "A full turn with the weapon: every enemy around is struck; bosses take less. Weaker towards the edge."
   },
   "unlockLevel": 30,
   "passiveSlot": false,

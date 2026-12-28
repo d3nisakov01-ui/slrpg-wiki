@@ -2,7 +2,7 @@
 title: 'Combos and super attacks'
 description: 'How to strike in a series, collect combo points and keep enough energy.'
 order: 1
-verified: '0.97.0'
+verified: '0.97.1'
 sourceOnly: true
 related: ['page/combat/class-moves', 'guide/combat', 'guide/training', 'page/bestiary/reading-attacks', 'page/classes']
 synonyms: ['комбо', 'суперудар', 'ульта', 'энергия', 'выносливость', 'combo', 'super attack', 'ultimate', 'stamina', 'energy']

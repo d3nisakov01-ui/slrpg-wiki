@@ -2,7 +2,7 @@
 title: 'How to level up faster'
 description: 'Where XP comes from and how not to waste it.'
 order: 2
-verified: '0.97.0'
+verified: '0.97.1'
 sourceOnly: true
 related: ['guide/cities', 'guide/progression', 'page/progress/ranks', 'page/gates', 'page/progress/tower']
 synonyms: ['как быстро качаться', 'прокачка', 'leveling', 'xp', 'опыт']

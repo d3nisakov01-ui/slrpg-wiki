@@ -2,7 +2,7 @@
 title: 'Your first gate'
 description: 'How to find a gate you can handle, clear it and use the loot.'
 order: 1
-verified: '0.97.0'
+verified: '0.97.1'
 sourceOnly: true
 related: ['gate/kasaka_lair', 'monster/kasaka', 'item/kasaka_fang', 'guide/gates', 'page/bestiary/reading-attacks']
 synonyms: ['первые врата', 'first dungeon', 'первое подземелье']

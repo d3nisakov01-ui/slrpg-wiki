@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "0.97.1",
+  "status": "published",
+  "type": "release",
+  "version": "0.97.1",
+  "publishedAt": "2026-12-28T12:30:00Z",
+  "minecraft": "1.21.1",
+  "loader": "NeoForge",
+  "loaderVersion": "21.1.267",
+  "curseForgeFileUrl": null,
+  "cover": null,
+  "relatedWikiIds": [
+    "page/combat/class-moves",
+    "guide/dungeons",
+    "guide/basics",
+    "guide/gates",
+    "page/classes"
+  ],
+  "translations": {
+    "ru": {
+      "title": "Обновлённый справочник",
+      "summary": "Справочник в игре рассказывает обо всём, что появилось в последних версиях. Баланс и механики не изменились.",
+      "added": [
+        "Новая глава справочника **«Приёмы классов»**: что умеет каждый класс, какую клавишу нажать, сколько это стоит.",
+        "В главе **«Подземелья»** есть все врата, включая десять новых. Большие врата отмечены.",
+        "Добавлено про сундуки, арену босса, награду за зачистку, захват цели, кампанию и большие места в мире."
+      ],
+      "changed": [
+        "В «Первых шагах» собраны основные клавиши и уровни, на которых открываются вкладки Системы.",
+        "Подробнее описано спасение товарища: сколько оно длится, кто может помочь и как сдаться.",
+        "Уточнены описания классов и навыков: навыки поддержки действуют и на напарника, а взрывы к краю слабее."
+      ],
+      "fixed": [
+        "Исправлен интервал появления врат в справочнике: 30–60 минут вместо 20–40."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Перед обновлением** сделайте копию мира. Одна и та же версия нужна серверу и всем игрокам."
+      ]
+    },
+    "en": {
+      "title": "The Handbook, Brought Up to Date",
+      "summary": "The in-game handbook explains everything added in the latest versions. Balance and mechanics are unchanged.",
+      "added": [
+        "A new handbook chapter, **Class Moves**: what each class can do, which key to press and what it costs.",
+        "The **Dungeons** chapter lists every gate, including the ten new ones. Great gates are marked.",
+        "Added: chests, the boss's arena, the reward for a clear, target lock, the campaign and the great places of the world."
+      ],
+      "changed": [
+        "First Steps lists the main keys and the levels at which the System tabs open.",
+        "Rescuing a fallen teammate is explained in more detail: how long it takes, who can help and how to give up.",
+        "Clearer class and skill descriptions: support skills reach your partner too, and blasts are weaker towards the edge."
+      ],
+      "fixed": [
+        "The handbook now gives the right interval for gates: 30–60 minutes instead of 20–40."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Before updating** copy your world. The server and every player need the same version."
+      ]
+    }
+  }
+}

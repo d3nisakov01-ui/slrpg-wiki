@@ -2,7 +2,7 @@
 title: 'Тайные сокровищницы'
 description: 'Как найти тайный проход во вратах, победить хранителя и забрать сундук.'
 order: 2
-verified: '0.97.0'
+verified: '0.97.1'
 sourceOnly: true
 related: ['page/gates', 'guide/conditions', 'page/gates/first-gate', 'item/gate_gauge']
 synonyms: ['тайная комната', 'секрет', 'сокровищница', 'хранитель', 'сундук', 'secret room', 'treasury', 'keeper', 'hidden chest']

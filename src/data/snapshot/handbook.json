@@ -58,8 +58,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Оснуйте гильдию во вкладке «Гильдия» и приглашайте охотников по имени. Члены гильдии - союзники: не наносят урон друг другу, их теням и питомцам, а навыки поддержки (лечение, щиты, усиления) действуют на них.",
-     "en": "Found a guild in the Guild tab and invite other hunters by name. Guild members are allies: they cannot hurt each other or each other's shadows and pets, and support skills (healing, shields, buffs) affect them."
+     "ru": "Гильдию можно основать с 1 уровня, сразу после Пробуждения, во вкладке «Гильдия». Приглашайте охотников по имени. Члены гильдии - союзники: не наносят урон друг другу, их теням и питомцам, а навыки поддержки (лечение, щиты, усиления) действуют на них.",
+     "en": "From level 1, right after the Awakening, you can found a guild in the Guild tab and invite other hunters by name. Guild members are allies: they cannot hurt each other or each other's shadows and pets, and support skills (healing, shields, buffs) affect them."
     }
    },
    {
@@ -72,7 +72,7 @@
    {
     "type": "text",
     "text": {
-     "ru": "Во вкладке «Гильдия» откройте страницу «Напарник» и предложите охотнику ходить вместе. Вы видите здоровье друг друга, считаетесь союзниками даже без гильдии и можете вступать в группу друг друга у врат. Каждые закрытые вместе врата укрепляют связь: 5 врат дают прыжок к напарнику раз за врата (клавиша '), 15 - сильное спасение, 30 - титул.",
+     "ru": "Во вкладке «Гильдия» откройте страницу «Напарник» и предложите охотнику ходить вместе. Вы видите здоровье друг друга, считаетесь союзниками даже без гильдии и можете вступать в группу друг друга у врат. Каждые закрытые вместе врата укрепляют связь: 5 врат дают прыжок к напарнику раз за врата (клавиша Э), 15 - сильное спасение, 30 - титул.",
      "en": "In the Guild tab open the Partner page and offer a hunter to go together. You see each other's health, are allies even without a guild and may join each other's group at a gate. Every gate closed together makes the bond stronger: 5 gates give a jump to the partner once per gate (the ' key), 15 a stronger lift, 30 a title."
     }
    },
@@ -86,8 +86,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "В группе охотник не погибает сразу, а падает на 20 секунд. Присядьте рядом, чтобы поднять его: Целитель делает это вдвое быстрее, напарник - на треть. Удары врагов отбрасывают работу назад. Каждое следующее падение подряд ждёт меньше, а после двух помогает только Воскрешение. Если в группе никто не стоит, упавшие погибают.",
-     "en": "In a group a hunter does not die at once but falls for 20 seconds. Crouch beside them to lift them: a Healer does it twice as fast, a partner by a third. Blows set the work back. Every further fall in a row waits less, and after two of them only Resurrection helps. If nobody of the group stands, the fallen die."
+     "ru": "В группе охотник не погибает сразу, а падает на 20 секунд. Присядьте рядом на 4 секунды, чтобы поднять его: Целитель делает это вдвое быстрее, напарник - на треть. Атаковать в это время нельзя, а удары врагов отбрасывают работу назад. У поднятого 30% здоровья, от Целителя 45%. Помочь могут согильдийцы, напарник и все, кто вошёл в те же врата или место кампании; в Башне это не действует. Если не хотите ждать, удерживайте приседание, чтобы сдаться. Каждое следующее падение подряд ждёт меньше, а после двух помогает только Воскрешение. Если в группе никто не стоит, упавшие погибают.",
+     "en": "In a group a hunter does not die at once but falls for 20 seconds. Crouch beside them for 4 seconds to lift them: a Healer does it twice as fast, a partner by a third. You cannot attack meanwhile, and blows set the work back. The lifted hunter has 30% health, 45% from a Healer. Guild members, partners and everyone who entered the same gate or campaign place can help; it does not work in the Tower. If you do not want to wait, hold sneak to give up. Every further fall in a row waits less, and after two of them only Resurrection helps. If nobody of the group stands, the fallen die."
     }
    },
    {
@@ -161,29 +161,22 @@
    {
     "type": "text",
     "text": {
-     "ru": "K - окно Системы (статус, навыки, класс, задания, врата, армия, магазин, приборы, гильдия).",
-     "en": "K - System window (status, skills, class, quests, gates, army, shop, devices, guild)."
+     "ru": "Окна: K - Система, I - задания, J - навыки, U - армия теней, O - Книга заданий, P - инвентарь Системы, Y - сумка охотника.",
+     "en": "Windows: K - the System, I - quests, J - skills, U - shadow army, O - Quest Book, P - System inventory, Y - hunter's bag."
     }
    },
    {
     "type": "text",
     "text": {
-     "ru": "I - задания, J - навыки, U - армия теней.",
-     "en": "I - quests, J - skills, U - shadow army."
+     "ru": "Бой: R - боевой режим, C - уклонение, V - захват цели, G - следующая цель, Ё - приём класса, F6 - камера из-за плеча, Z - другое плечо.",
+     "en": "Fight: R - combat mode, C - dodge, V - lock a target, G - next target, ` - class move, F6 - camera behind the shoulder, Z - the other shoulder."
     }
    },
    {
     "type": "text",
     "text": {
-     "ru": "R - боевой режим: навыки работают только когда он включён (красная рамка «БОЙ» вокруг панели навыков). В боевом режиме клавиши 1-0 применяют десять быстрых слотов вместо смены слота хотбара или окон других модов. X - переключиться на следующий из трёх наборов.",
-     "en": "R - combat mode: skills work only while it is on (a red COMBAT frame around the skill bar). In combat mode the keys 1-0 cast the ten quick slots instead of switching hotbar slots or opening other mods' windows. X - switch to the next of three skill sets."
-    }
-   },
-   {
-    "type": "text",
-    "text": {
-     "ru": "Зажмите левый Alt - колесо навыков с десятью слотами активного набора: наведите и отпустите (тоже в боевом режиме).",
-     "en": "Hold Left Alt - skill wheel with the ten slots of the active set: point at a skill and release to cast (combat mode too)."
+     "ru": "Навыки работают только в боевом режиме (красная рамка «БОЙ» вокруг панели навыков): 1-0 применяют десять быстрых слотов, X переключает на следующий из трёх наборов, а если зажать левый Alt, откроется колесо с теми же десятью слотами.",
+     "en": "Skills work only in combat mode (a red COMBAT frame around the skill bar): 1-0 cast the ten quick slots, X switches to the next of three sets, holding Left Alt opens the wheel with the same ten slots."
     }
    },
    {
@@ -191,6 +184,34 @@
     "text": {
      "ru": "Все клавиши меняются в Настройки > Управление или из окна навыков.",
      "en": "All keys can be changed in Options > Controls or from the Skills window."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Вкладки Системы",
+     "en": "Tabs of the System"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Они открываются постепенно: снаряжение на 2 уровне, врата на 3, магазин на 4, таланты на 5, статистика на 6, титулы на 7, класс и башня на 10, рейтинг на 12. Статус, навыки, задания и гильдия доступны сразу, армия откроется с первой тенью или профессией Некроманта.",
+     "en": "They open one after another: devices at level 2, gates at 3, the shop at 4, talents at 5, statistics at 6, titles at 7, class and tower at 10, the ranking at 12. Status, skills, quests and the guild are there from the start; the army opens with your first shadow or the Necromancer profession."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Если игра подтормаживает",
+     "en": "If the game stutters"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Кнопка с шестерёнкой в окне Системы и в главном меню открывает настройки производительности: выберите готовый набор или отключайте эффекты по одному.",
+     "en": "The gear button in the System window and the main menu open the Performance settings: choose a ready preset or switch effects one by one."
     }
    },
    {
@@ -296,6 +317,113 @@
   ]
  },
  {
+  "id": "class_moves",
+  "names": {
+   "ru": "Приёмы классов",
+   "en": "Class Moves"
+  },
+  "blocks": [
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Приём вашего класса",
+     "en": "A move of your own"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "У каждого класса есть свой приём. Он не занимает слот навыка и доступен сразу. Боевой режим должен быть включён.",
+     "en": "Every class has one move that takes no skill slot and is there from the start. Combat mode must be on."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Ассасин: Теневое преследование",
+     "en": "Assassin: Shadow Pursuit"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Захватите цель (V) и ударьте, когда она не дальше 3 блоков за пределом досягаемости: вы окажетесь рядом, и удар попадёт. Стоит 25 энергии. Стены и ямы мешают, а сам бросок ни от чего не защищает.",
+     "en": "Lock a target (V) and attack when it is up to 3 blocks out of your reach: you dash up to it and the blow lands. Costs 25 energy. Walls and pits block the way, and the dash protects from nothing."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Воин: Пробуждение титана",
+     "en": "Warrior: Titan's Awakening"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Попадания копят ярость: каждый удар даёт 10 из 100, попавший навык 5. Через 8 секунд без попаданий она остывает. При полной ярости нажмите «Приём класса» (по умолчанию Ё): на 10 секунд за спиной встанет огромная фигура и будет повторять удары серии на 3 блока дальше за 35% урона оружия. Нужно оружие Воина в руке, отдых 30 секунд.",
+     "en": "Blows that land fill your rage: 10 of 100 each, a skill that hits gives 5. After 8 seconds without a hit it cools down. At full rage press the class move key (` by default): for 10 seconds a huge figure stands behind you and repeats the blows of your series 3 blocks farther for 35% of the weapon's damage. It needs a Warrior's weapon in hand and rests for 30 seconds."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Танк: Живой бастион",
+     "en": "Tank: Living Bastion"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Поднимите щит прямо перед ударом врага. До трёх союзников за вашей спиной 2,5 секунды получают спереди на 18% меньше урона. Не отходите дальше 2 блоков и не опускайте щит. Срабатывает раз в 6 секунд.",
+     "en": "Raise your shield just before the blow lands. Up to three allies behind your back take 18% less damage from the front for 2.5 seconds. Stay within 2 blocks and keep the shield up. Works once in 6 seconds."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Лучник: Небесный охотник",
+     "en": "Archer: Sky Hunter"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Захватите цель (V), прыгните и нажмите уклонение в воздухе: сальто, крылья из света и до трёх выстрелов с высоты. Стоит 35 энергии, стрелы тратятся как обычно, защиты в воздухе нет. Срабатывает раз в 5 секунд.",
+     "en": "Lock a target (V), jump and press the dodge key in the air: a somersault, wings of light and up to three shots from above. Costs 35 energy, arrows are spent as usual, and there is no protection in the air. Works once in 5 seconds."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Маг: Рунический контур",
+     "en": "Mage: Rune Contour"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Попадания посоха на 4 секунды оставляют на земле руны. Три руны в разных местах, не дальше 8 блоков друг от друга, замыкают треугольник и бьют до четырёх врагов внутри. Три попадания по одному врагу складываются в печать, и третье бьёт сильнее.",
+     "en": "Bolts of the staff leave runes on the ground for 4 seconds. Three runes in different places, no more than 8 blocks apart, close a triangle and strike up to four enemies inside. Three hits on one enemy make a seal instead, and the third hits harder."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Целитель: Власть над временем",
+     "en": "Healer: Power over Time"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Наведитесь на раненого союзника и нажмите «Приём класса» (по умолчанию Ё); в одиночку приём действует на вас, а в группе для этого удерживайте приседание. Возвращает 70% здоровья, потерянного за последние 3 секунды, но не больше 35% от максимума, и ставит охотника туда, где он тогда стоял. Союзника переносит, только если он разрешил это в настройках мода. Стоит 50 энергии, дальность 15 блоков, отдых 20 секунд.",
+     "en": "Look at a wounded ally and press the class move key (` by default); alone it works on yourself, in a group hold sneak for that. It gives back 70% of the health lost in the last 3 seconds, but no more than 35% of the maximum, and puts the hunter where they stood then. An ally is moved only if they allowed it in the mod settings. Costs 50 energy, reaches 15 blocks, rests for 20 seconds."
+    }
+   }
+  ]
+ },
+ {
   "id": "combat",
   "names": {
    "ru": "Бой и навыки",
@@ -386,6 +514,20 @@
    {
     "type": "heading",
     "text": {
+     "ru": "Захват цели",
+     "en": "Target lock"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "V захватывает врага под прицелом, G переходит к следующему. Некоторым приёмам классов нужна захваченная цель. Когда она погибает, захват сам переходит к другому врагу рядом.",
+     "en": "V locks on the enemy under the crosshair, G moves to the next one. Some class moves need a locked target. When it dies, the lock goes to the next enemy nearby by itself."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
      "ru": "Дальность атаки",
      "en": "Attack reach"
     }
@@ -423,6 +565,13 @@
     "text": {
      "ru": "Каждый навык показывает точные цифры в окне навыков. Физические навыки добавляют долю силы атаки (оружие, сила, свойства, Мощь); магические добавляют интеллект и умножаются на силу навыков; физические получают половину бонуса силы навыков. Оружие своего класса даёт +15%. Каждый уровень навыка добавляет 6%. Удары навыков могут быть критическими (шанс и урон крита от восприятия) и не ждут окна неуязвимости цели.",
      "en": "Every skill shows its exact numbers in the Skills window. Physical skills add a share of your attack damage (weapon, Strength, affixes, Might); magic skills add Intelligence and are multiplied by skill power; physical skills get half of the skill power bonus. A weapon of your own class adds 15%. Each skill level adds 6%. Skill hits can crit (crit chance and crit damage from Perception) and are not slowed down by the target's hit cooldown."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Взрывы и круговые удары сильнее всего в центре: полный урон идёт до половины радиуса, у самого края остаётся примерно половина.",
+     "en": "Blasts and waves are strongest in the middle: the full blow reaches half of the radius, at the very edge about half of it is left."
     }
    },
    {
@@ -477,8 +626,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Лечение и щиты растут с интеллектом и силой навыков и дают долю максимального здоровья каждого союзника, поэтому полезны на любом уровне. Щиты танка растут с максимальным здоровьем и живучестью. Мощь: +10% силы атаки за уровень.",
-     "en": "Heals and shields grow with Intelligence and skill power and also give a share of each ally's max health, so they stay useful at any level. Tank shields grow with max health and Vitality. Might: +10% attack damage per level."
+     "ru": "Союзники - это ваша гильдия и напарник. Лечение и щиты растут с интеллектом и силой навыков и дают долю максимального здоровья каждого союзника, поэтому полезны на любом уровне. Щиты танка растут с максимальным здоровьем и живучестью. Мощь: +10% силы атаки за уровень.",
+     "en": "Allies are the members of your guild and your partner. Heals and shields grow with Intelligence and skill power and also give a share of each ally's max health, so they stay useful at any level. Tank shields grow with max health and Vitality. Might: +10% attack damage per level."
     }
    },
    {
@@ -536,7 +685,7 @@
     "type": "text",
     "text": {
      "ru": "Взрывная смерть: Убитый монстр через мгновение взрывается: выйдите из красного круга.",
-     "en": "Volatile: Fallen monsters explode a moment later: step out of the red circle."
+     "en": "Volatile: A fallen monster explodes a moment later: step out of the red circle."
     }
    },
    {
@@ -687,8 +836,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Каждое подземелье строится заново: широкие залы разных форм (со срезанными углами, крестом, восьмиугольником), соединённые широкими коридорами с арками, контрфорсами или нишами склепа, с тупиковыми боковыми комнатами, комнатой-шахтой с рудой врат и восьмиугольной ареной босса в конце. В каждом походе свои любимые типы комнат - колоннады, утопленные залы, святилища на помостах, ниши в стенах, архивы с книжными полками или обрушенные залы, - поэтому двух одинаковых подземелий не бывает.",
-     "en": "Every dungeon is built anew: wide halls of many shapes (cut corners, crosses, octagons), chained by broad arched, buttressed or crypt-niched corridors, with dead-end side rooms, a mine room with gate ore and an octagonal boss arena at the end. Each run favours its own kinds of rooms - colonnades, sunken halls, raised shrines, wall niches, archives of bookshelves or collapsed halls - so no two dungeons look alike."
+     "ru": "Каждое подземелье строится заново: круглые и восьмиугольные залы, залы крестом и пещеры с неровными стенами, соединённые коридорами. В залах встречаются мосты, галереи с лестницами, статуи и алтари. Одинаковых планировок нет, и до каждой комнаты можно дойти пешком.",
+     "en": "Every dungeon is built anew: round and eight-sided halls, crosses and caves with rough walls, joined by corridors. In the halls stand bridges, galleries with stairs, statues and altars. No two layouts are alike, and every room can be reached on foot."
     }
    },
    {
@@ -696,6 +845,55 @@
     "text": {
      "ru": "Подземелье нельзя изменить: в измерении подземелий можно ломать только руду врат, нельзя ставить блоки и разливать жидкости. Взрывы и монстры не разрушают стены.",
      "en": "A dungeon cannot be changed: inside the dungeon dimension you can break nothing but gate ore, place no blocks and pour no liquids. Explosions and monsters leave the walls intact."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Сундуки",
+     "en": "Chests"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "В обычных комнатах иногда стоит сундук с припасами. В тупиках он встречается вдвое чаще, так что заглядывайте туда.",
+     "en": "Now and then a chest with supplies stands in an ordinary room. In dead ends it is twice as frequent, so look into them."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Арена босса",
+     "en": "The boss's arena"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Последняя комната - арена. Босс появится, когда в неё войдут все охотники, которые есть во вратах, и выход закроется до конца боя.",
+     "en": "The last room is the arena. The boss appears once every hunter inside the gate has entered it, and the way out stays closed until the fight is over."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Некоторые боссы на половине здоровья ревут и зовут на помощь трёх монстров.",
+     "en": "Some bosses roar at half of their health and call three monsters for help."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Большие врата",
+     "en": "Great gates"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "В больших подземельях от 16 до 22 комнат, по дороге ждёт мини-босс, а награда лучше. В списке ниже они отмечены.",
+     "en": "Great dungeons have 16 to 22 rooms, a mini-boss on the way and a better reward. They are marked in the list below."
     }
    },
    {
@@ -764,6 +962,38 @@
    {
     "type": "text",
     "text": {
+     "ru": "Старые стоки (E): Гигантская крыса, Гигантская пиявка, Гуль. Босс: Гигантская крыса.",
+     "en": "Old Sewers (E): Giant Rat, Giant Leech, Ghoul. Boss: Giant Rat."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "giant_rat",
+     "giant_leech",
+     "ghoul",
+     "giant_rat"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Затопленный грот (D): Пещерный краб, Гигантская пиявка, Ящер-воин. Босс: Пещерный краб.",
+     "en": "Drowned Grotto (D): Cave Crab, Giant Leech, Lizardman Warrior. Boss: Cave Crab."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "cave_crab",
+     "giant_leech",
+     "lizardman",
+     "cave_crab"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
      "ru": "Грибная пещера (D): Грибник, Споровый жук, Заражённый рудокоп. Босс: Грибной патриарх.",
      "en": "Fungal Cavern (D): Myconid, Spore Beetle, Infected Miner. Boss: Fungal Patriarch."
     }
@@ -780,8 +1010,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Крепость гоблинов (D): Пещерный гоблин, Гоблин-шаман, Гоблин-громила, Гигантская крыса, Боевой кабан. Босс: Вождь гоблинов.",
-     "en": "Goblin Fortress (D): Cave Goblin, Goblin Shaman, Goblin Brute, Giant Rat, War Boar. Boss: Goblin Chieftain."
+     "ru": "Крепость гоблинов (D, большое): Пещерный гоблин, Гоблин-шаман, Гоблин-громила, Гигантская крыса, Боевой кабан. Босс: Вождь гоблинов.",
+     "en": "Goblin Fortress (D, great): Cave Goblin, Goblin Shaman, Goblin Brute, Giant Rat, War Boar. Boss: Goblin Chieftain."
     }
    },
    {
@@ -793,6 +1023,22 @@
      "giant_rat",
      "war_boar",
      "goblin_chieftain"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Кладбище охотников (D): Гуль, Костяная гончая, Костяной лучник. Босс: Гуль.",
+     "en": "Hunters' Graveyard (D): Ghoul, Bone Hound, Bone Archer. Boss: Ghoul."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ghoul",
+     "bone_hound",
+     "bone_archer",
+     "ghoul"
     ]
    },
    {
@@ -848,6 +1094,22 @@
    {
     "type": "text",
     "text": {
+     "ru": "Звериное логово (C): Оборотень, Боевой кабан, Ледяной медведь. Босс: Оборотень.",
+     "en": "Beast Den (C): Werewolf, War Boar, Frost Bear. Boss: Werewolf."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "werewolf",
+     "war_boar",
+     "bear",
+     "werewolf"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
      "ru": "Костяные чертоги (C): Костяной лучник, Скелет-легионер, Костяная гончая, Скелет-маг. Босс: Хранитель склепа.",
      "en": "Bone Halls (C): Bone Archer, Skeleton Legionary, Bone Hound, Skeleton Mage. Boss: Crypt Keeper."
     }
@@ -879,8 +1141,25 @@
    {
     "type": "text",
     "text": {
-     "ru": "Цитадель нежити (C): Скелет-легионер, Скелет-маг, Костяной лучник, Гуль, Рыцарь смерти, Склеповый ползун. Босс: Игрис Кровавый.",
-     "en": "Undead Citadel (C): Skeleton Legionary, Skeleton Mage, Bone Archer, Ghoul, Death Knight, Crypt Crawler. Boss: Igris the Blood-Red."
+     "ru": "Кузница големов (C): Каменный голем, Огненный бес, Заражённый рудокоп, Обсидиановый страж. Босс: Большой каменный голем.",
+     "en": "Golem Forge (C): Stone Golem, Fire Imp, Infected Miner, Obsidian Sentinel. Boss: Giant Stone Golem."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "stone_golem",
+     "fire_imp",
+     "infected_miner",
+     "obsidian_sentinel",
+     "giant_stone_golem"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Цитадель нежити (C, большое): Скелет-легионер, Скелет-маг, Костяной лучник, Гуль, Рыцарь смерти, Склеповый ползун. Босс: Игрис Кровавый.",
+     "en": "Undead Citadel (C, great): Skeleton Legionary, Skeleton Mage, Bone Archer, Ghoul, Death Knight, Crypt Crawler. Boss: Igris the Blood-Red."
     }
    },
    {
@@ -1012,8 +1291,41 @@
    {
     "type": "text",
     "text": {
-     "ru": "Заброшенная лаборатория (B): Кристальный скорпион, Око бездны, Заражённый рудокоп, Каменный голем, Обсидиановый страж. Босс: Кристальный бегемот.",
-     "en": "Abandoned Laboratory (B): Crystal Scorpion, Abyss Eye, Infected Miner, Stone Golem, Obsidian Sentinel. Boss: Crystal Behemoth."
+     "ru": "Часовня горгулий (B): Горгулья, Скелет-маг, Тёмный эльф-клинок. Босс: Горгулья.",
+     "en": "Gargoyle Chapel (B): Gargoyle, Skeleton Mage, Dark Elf Blade. Boss: Gargoyle."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "gargoyle",
+     "skeleton_mage",
+     "dark_elf",
+     "gargoyle"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Дворец вечного льда (B, большое): Ледяной эльф-воин, Ледяной призрак, Ледяная гарпия, Йети. Босс: Ледяной колосс.",
+     "en": "Palace of Eternal Ice (B, great): Ice Elf Warrior, Frost Wraith, Frost Harpy, Yeti. Boss: Frost Colossus."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "ice_elf",
+     "frost_wraith",
+     "frost_harpy",
+     "yeti",
+     "frost_colossus"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Заброшенная лаборатория (B, большое): Кристальный скорпион, Око бездны, Заражённый рудокоп, Каменный голем, Обсидиановый страж. Босс: Кристальный бегемот.",
+     "en": "Abandoned Laboratory (B, great): Crystal Scorpion, Abyss Eye, Infected Miner, Stone Golem, Obsidian Sentinel. Boss: Crystal Behemoth."
     }
    },
    {
@@ -1110,6 +1422,22 @@
    {
     "type": "text",
     "text": {
+     "ru": "Ведьмин лес (B): Болотная ведьма, Оборотень, Ядовитый паук. Босс: Болотная ведьма.",
+     "en": "Witch Forest (B): Bog Witch, Werewolf, Venom Spider. Boss: Bog Witch."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "bog_witch",
+     "werewolf",
+     "venom_spider",
+     "bog_witch"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
      "ru": "Зал рыцарской экспедиции (A): Скелет-маг, Скелет-легионер, Рыцарь смерти. Босс: Архилич.",
      "en": "Hall of the Knights' Expedition (A): Skeleton Mage, Skeleton Legionary, Death Knight. Boss: Arch Lich."
     }
@@ -1156,8 +1484,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Древний храм (A): Горгулья, Каменный голем, Мумия, Золотой скарабей, Шакал-воин. Босс: Статуя бога.",
-     "en": "Ancient Temple (A): Gargoyle, Stone Golem, Mummy, Golden Scarab, Jackal Warrior. Boss: Statue of God."
+     "ru": "Древний храм (A, большое): Горгулья, Каменный голем, Мумия, Золотой скарабей, Шакал-воин. Босс: Статуя бога.",
+     "en": "Ancient Temple (A, great): Gargoyle, Stone Golem, Mummy, Golden Scarab, Jackal Warrior. Boss: Statue of God."
     }
    },
    {
@@ -1169,6 +1497,24 @@
      "scarab",
      "jackal_warrior",
      "statue_of_god"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Затонувший город (A, большое): Нага, Ящер-воин, Пещерный краб, Гигантская пиявка, Болотная жаба. Босс: Вождь нагов.",
+     "en": "Sunken City (A, great): Naga, Lizardman Warrior, Cave Crab, Giant Leech, Bog Toad. Boss: Naga Chief."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "naga",
+     "lizardman",
+     "cave_crab",
+     "giant_leech",
+     "bog_toad",
+     "naga_chief"
     ]
    },
    {
@@ -1231,6 +1577,22 @@
      "skeleton_mage",
      "death_knight",
      "metus"
+    ]
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Зеркальный дворец (A): Тёмный эльф-клинок, Око бездны, Ледяной эльф-воин. Босс: Тёмный эльф-клинок.",
+     "en": "Mirror Palace (A): Dark Elf Blade, Abyss Eye, Ice Elf Warrior. Boss: Dark Elf Blade."
+    }
+   },
+   {
+    "type": "mobs",
+    "refs": [
+     "dark_elf",
+     "abyss_eye",
+     "ice_elf",
+     "dark_elf"
     ]
    },
    {
@@ -1409,8 +1771,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Муравейник (S): Красный муравей, Белый муравей, Ядовитый паук. Босс: Беру, Король муравьёв.",
-     "en": "Ant Nest (S): Red Ant, White Ant, Venom Spider. Boss: Beru, the Ant King."
+     "ru": "Муравейник (S, большое): Красный муравей, Белый муравей, Ядовитый паук. Босс: Беру, Король муравьёв.",
+     "en": "Ant Nest (S, great): Red Ant, White Ant, Venom Spider. Boss: Beru, the Ant King."
     }
    },
    {
@@ -1655,8 +2017,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Во вкладке «Магазин» продаются ключи, зелья, приборы и снаряжение. Ассортимент меняется каждый день, часть требует минимальный ранг.",
-     "en": "The Shop tab sells keys, potions, devices and gear. Offers change every day; some need a minimum rank."
+     "ru": "Во вкладке «Магазин» продаются ключи, зелья, приборы и снаряжение. Стрелы есть всегда: 16 за 25 золота и 64 за 90 (без учёта скидки). Остальное меняется каждый день, часть товаров требует минимальный ранг.",
+     "en": "The Shop tab sells keys, potions, devices and gear. Arrows are always there: 16 for 25 gold, 64 for 90 (before the discount). The other offers change every day; some need a minimum rank."
     }
    },
    {
@@ -1947,8 +2309,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Врата открываются рядом с охотниками каждые 20-40 минут. По вратам не видно, насколько они опасны: на замковом камне горит знак вопроса. С Измерителем врат в слоте приборов вы увидите букву ранга, его цвет и настоящий размер арки. Войти в любые врата может кто угодно - ограничений по рангу и численности нет, но врата высокого ранга смертельно опасны.",
-     "en": "Gates open near hunters every 20-40 minutes. A gate does not show how dangerous it is: a question mark burns on its keystone. With a Gate Gauge in a device slot you see the letter of its rank, its colour and the true size of the arch. Anyone can enter any gate - there are no rank or group limits, but high-rank gates are deadly."
+     "ru": "Врата открываются рядом с охотниками каждые 30-60 минут. По вратам не видно, насколько они опасны: на замковом камне горит знак вопроса. С Измерителем врат в слоте приборов вы увидите букву ранга, его цвет и настоящий размер арки. Войти в любые врата может кто угодно - ограничений по рангу и численности нет, но врата высокого ранга смертельно опасны.",
+     "en": "Gates open near hunters every 30-60 minutes. A gate does not show how dangerous it is: a question mark burns on its keystone. With a Gate Gauge in a device slot you see the letter of its rank, its colour and the true size of the arch. Anyone can enter any gate - there are no rank or group limits, but high-rank gates are deadly."
     }
    },
    {
@@ -1968,8 +2330,22 @@
    {
     "type": "text",
     "text": {
-     "ru": "Смерть внутри выбрасывает вас из врат.",
-     "en": "Dying inside throws you out of the gate."
+     "ru": "Смерть внутри выбрасывает вас из врат. В группе охотник сначала падает, и его ещё можно поднять (глава «Тени и гильдии»).",
+     "en": "Dying inside throws you out of the gate. In a group a hunter falls first and can still be lifted (chapter Shadows & guilds)."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Награда за зачистку",
+     "en": "Reward for a clear"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Кроме золота, опыта и материалов за зачистку почти всегда выпадает оружие или броня вашего уровня, чаще всего для вашего класса: от 60% во вратах E до 100% во вратах S. Красные врата, рейды и большие подземелья могут дать вторую вещь. Если врата намного слабее вас, награда меньше.",
+     "en": "Besides gold, experience and materials a clear almost always gives a weapon or armor of your own level, mostly for your class: from 60% in E gates to 100% in S gates. Red gates, raids and great dungeons can give a second item. A gate far below your level pays less."
     }
    },
    {
@@ -2017,57 +2393,15 @@
    {
     "type": "heading",
     "text": {
-     "ru": "Известные врата",
-     "en": "Known gates"
+     "ru": "Какие врата бывают",
+     "en": "Which gates there are"
     }
    },
    {
     "type": "text",
     "text": {
-     "ru": "E: Затопленный склеп, Гоблинские норы (Вождь гоблинов).",
-     "en": "E: Flooded Crypt, Goblin Warren (Goblin Chieftain)."
-    }
-   },
-   {
-    "type": "text",
-    "text": {
-     "ru": "D: Погребённые казармы, Паучье гнездо (Мать выводка).",
-     "en": "D: Sunken Barracks, Spider Nest (Brood Mother)."
-    }
-   },
-   {
-    "type": "text",
-    "text": {
-     "ru": "C: Костяные чертоги, Крепость орков (Военачальник орков).",
-     "en": "C: Bone Halls, Orc Stronghold (Orc Warlord)."
-    }
-   },
-   {
-    "type": "text",
-    "text": {
-     "ru": "B: Ледяная цитадель, Ледяная пустошь (Ледяной колосс).",
-     "en": "B: Frozen Keep, Frozen Hollow (Frost Colossus)."
-    }
-   },
-   {
-    "type": "text",
-    "text": {
-     "ru": "A: Огненное хранилище, Адская бездна (Владыка пламени).",
-     "en": "A: Infernal Vault, Infernal Pit (Infernal Lord)."
-    }
-   },
-   {
-    "type": "text",
-    "text": {
-     "ru": "S: Трон бездны.",
-     "en": "S: Abyssal Throne."
-    }
-   },
-   {
-    "type": "text",
-    "text": {
-     "ru": "Врата кишат монстрами: в комнатах, коридорах и в свите босса.",
-     "en": "Gates are packed with monsters: rooms, corridors and the boss's own guard."
+     "ru": "Все врата с рангом, монстрами и боссом перечислены в главе «Подземелья».",
+     "en": "The Dungeons chapter lists every gate with its rank, monsters and boss."
     }
    },
    {
@@ -2830,15 +3164,29 @@
    {
     "type": "heading",
     "text": {
-     "ru": "Главы",
-     "en": "Chapters"
+     "ru": "Кампания",
+     "en": "The campaign"
     }
    },
    {
     "type": "text",
     "text": {
-     "ru": "Выживание, история Слабейшего охотника, Двойное подземелье и Монарх теней, ремесло, Кузнец (заточка и пробуждение), Путь охотника (уровни, ранги, навыки), Охотник за вратами, Бестиарий (все монстры и где они живут), Повелители подземелий (все боссы), Инвентарь Системы, Исследователь, Фермер, Шахтёр, Коллекционер трофеев (трофеи всех монстров и боссов), Истребитель, Мастер охоты (усложнённая охота на каждого монстра), Рыболов, Строитель, Инструменты и руды, Охота за головами и Добыча во вратах.",
-     "en": "Survival, the story of the Weakest Hunter, the Double Dungeon and the Shadow Monarch, crafting, the Blacksmith (forge and awakening), the Hunter's Path (levels, ranks, skills), Gate Hunter, the Bestiary (every monster and where it lives), Dungeon Lords (every boss), the System Inventory, Explorer, Farmer, Miner, Trophy Collector (every monster and boss trophy), Slayer, Master Hunter (a harder hunt for every monster), Fisherman, Builder, Tools and Ores, Bounties and Gate Mining."
+     "ru": "Во вкладке «Сюжет» идёт кампания из двадцати одного акта: каждый открывается после предыдущего и со своего уровня. Кнопка «Собраться и войти» открывает сбор отряда, туда можно позвать любого игрока на сервере. В первый акт можно пригласить и того, кто его ещё не начал, и того, кто уже прошёл. Сцены идут, пока вы сами их не пропустите (удерживайте показанную клавишу). Пролог можно пропустить, а кнопка «Вспомнить» позволит пройти его снова.",
+     "en": "The Story tab holds the campaign: twenty-one acts, each opens after the previous one and at its own level. \"Gather and enter\" opens the window of the raid group, where you can invite any player of the server. The first act may be invited to even by somebody who has not begun or has already finished it. Scenes last until you skip them (hold the key shown). The prologue can be skipped, and the button \"Remember\" lets you play it again."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Вкладки",
+     "en": "Tabs"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Сюжет, ежедневные и еженедельные задания, исследование, охота, ремёсла и быт, гильдия, испытания, достижения и дополнительные истории.",
+     "en": "Story, daily and weekly quests, exploration, hunting, crafts and life, guild, trials, achievements and side stories."
     }
    }
   ]
@@ -2962,6 +3310,27 @@
     "text": {
      "ru": "Башня мага (кристаллы маны, свитки, сферы), заброшенная шахта (ствол вниз к штольне с открытой мифриловой рудой и рудой маны), аванпост охотников (зелья, снаряжение, ключи), святилище Системы (свитки пробуждения, камни заточки, руны), разбитый караван (золото, изумруды, самоцветы), склеп (лестница вниз в погребальный зал), лагерь гоблинов (трофеи, кристаллы низких рангов), хижина алхимика (зелья, ингредиенты), остатки врат (рама закрытых врат с рудой врат в земле и кристаллами в сундуке), разрушенная кузница (камни, осколки, мифрил), сторожевая башня охотников (каменная башня со смотровой площадкой: стрелы, зелья, подзорная труба), сад статуй (кольцо каменных стражей вокруг алтаря у статуи бога: свитки, звёздная пыль, камни заточки), кости великана (полузасыпанный скелет великана: кости, ядра монстров, останки), источник маны (светящийся пруд среди аметистов и руды маны: кристаллы маны и зелья), алтарь культистов (круг из чернокамня с фонарями душ: печати демонов, кристаллы бездны, проклятые кости), заброшенная библиотека (разрушенный зал с книжными полками: книги, свитки опыта, тома мастерства).",
      "en": "Mage Tower (mana crystals, scrolls, orbs), Abandoned Mine (a shaft down to a gallery with exposed mithril and mana ore), Hunter Outpost (potions, gear, keys), System Shrine (awakening scrolls, enhancement stones, runes), Wrecked Caravan (gold, emeralds, gems), Crypt (stairs down to a burial vault), Goblin Camp (trophies, low-rank crystals), Alchemist's Hut (potions, brewing ingredients), Gate Remnant (the frame of a closed gate with gate ore in the ground and crystals in the chest), Ruined Forge (stones, shards, mithril), Hunters' Watchtower (a stone tower with a lookout on top: arrows, potions, a spyglass), Garden of Statues (a ring of stone guards around an altar under the statue of a god: scrolls, star dust, enhancement stones), Bones of a Giant (a half-buried giant skeleton: bones, monster cores and remains), Mana Spring (a glowing pool among amethyst and mana crystal ore: mana crystals and potions), Cultists' Altar (a blackstone circle with soul lanterns: demon sigils, abyss crystals, cursed bones), Abandoned Library (a ruined hall of bookshelves: books, experience scrolls, tomes of mastery)."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Большие места",
+     "en": "Great places"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Реже встречаются десять больших мест, где ждёт страж со свитой: Древнее святилище, Сокровищница древней цивилизации, Заброшенная шахта гильдии, Заброшенный замок охотников, Усадьба знатного охотника, Заброшенный военный форпост, Древний некрополь, Разрушенная башня магов, Разрушенный торговый городок и Подземная лаборатория. Стражи просыпаются, когда вы подходите, поэтому идите подготовленными.",
+     "en": "Rarer and larger are ten places with a guardian and its retinue: the Ancient Sanctuary, the Treasury of an ancient civilisation, the abandoned Guild Mine, the Hunter Castle, the Manor of a noble hunter, the Military Outpost, the Necropolis, the ruined Tower of Mages, the ruined Trade Town and the Underground Laboratory. They wake when you come close, so go in prepared."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Постройки, которые уже стоят в вашем мире, не меняются: новый вид появляется только на землях, где ещё никто не был.",
+     "en": "Buildings that already stand in your world never change: new looks appear only on land nobody has visited."
     }
    }
   ]
@@ -3336,8 +3705,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "У каждого монстра есть уровень. Чем он выше, тем больше у монстра здоровья, атаки и брони, и тем больше опыта и золота он даёт. В открытом мире (и в руинах прорывов, и в достопримечательностях) монстр не более чем на 5 уровней выше охотников рядом с ним. Все монстры стали на 30% сильнее (здоровье и атака) и дают в 1,5 раза больше опыта и в 1,2 раза больше золота.",
-     "en": "Every monster has a level. The higher it is, the more health, attack and armor the monster has, and the more experience and gold it gives. In the open world (breach ruins and landmarks too) a monster is at most 5 levels above the hunters around it. All monsters are 30% stronger (health and attack) than before and give 1.5 times the experience and 1.2 times the gold."
+     "ru": "У каждого монстра есть уровень. Чем он выше, тем больше у монстра здоровья, атаки и брони, и тем больше опыта и золота он даёт. В открытом мире (и в руинах прорывов, и в достопримечательностях) монстр не более чем на 5 уровней выше охотников рядом с ним.",
+     "en": "Every monster has a level. The higher it is, the more health, attack and armor the monster has, and the more experience and gold it gives. In the open world (breach ruins and landmarks too) a monster is at most 5 levels above the hunters around it."
     }
    },
    {

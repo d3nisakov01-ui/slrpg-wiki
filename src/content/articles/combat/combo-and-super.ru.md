@@ -2,7 +2,7 @@
 title: 'Серия ударов и суперудар'
 description: 'Как бить серией, копить очки комбо и не остаться без энергии.'
 order: 1
-verified: '0.97.0'
+verified: '0.97.1'
 sourceOnly: true
 related: ['page/combat/class-moves', 'guide/combat', 'guide/training', 'page/bestiary/reading-attacks', 'page/classes']
 synonyms: ['комбо', 'суперудар', 'ульта', 'энергия', 'выносливость', 'combo', 'super attack', 'ultimate', 'stamina', 'energy']

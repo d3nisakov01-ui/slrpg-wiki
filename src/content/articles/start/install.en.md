@@ -2,7 +2,7 @@
 title: 'Installing the mod'
 description: 'What to download, which version to choose and how to check that the mod works.'
 order: 1
-verified: '0.97.0'
+verified: '0.97.1'
 sourceOnly: true
 related: ['page/start/first-steps', 'page/start/multiplayer', 'page/start/controls', 'page/help/faq']
 synonyms: ['как установить мод', 'how to install']
