@@ -4,10 +4,13 @@ import { keys } from '~/lib/data';
 import { langPaths, pick, type Lang } from '~/lib/i18n';
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang; const t = pick(lang);
-const FIRST = ['system', 'status', 'combat_mode', 'dodge', 'skills', 'quests', 'quest_book']; const place = (id: string) => { const i = FIRST.indexOf(id); return i < 0 ? 99 : i; };
+// Разделы и порядок те же, что в меню управления игры.
+const SECTIONS = [['combat', t('Бой', 'Combat')], ['skills', t('Навыки', 'Skills')], ['allies', t('Тени и напарник', 'Shadows and partner')], ['windows', t('Окна Системы', 'System windows')], ['view', t('Камера и экран', 'Camera and screen')]] as const;
+const lost = keys.find((k) => !SECTIONS.some(([id]) => id === k.section)); if (lost) throw new Error(`Клавиша ${lost.id} без раздела`);
 const NAMES: Record<string, string> = { 'Left Alt': t('Левый Alt', 'Left Alt') };
 ---
-<Wiki lang={lang} path="start/controls" title={t('Управление', 'Controls')} description={t('Клавиши мода по умолчанию и где их поменять.', 'Default keys of the mod and where to change them.')} group="start" keywords="клавиши, кнопки, hotkeys, keybinds" related={[{ path: 'guide/combat', label: t('Бой и навыки', 'Combat and Skills') }, { path: 'start/first-steps', label: t('Первое пробуждение', 'First awakening') }]}>
-  <p>{t('Это клавиши по умолчанию. Поменять их можно в меню «Настройки», «Управление» или прямо из окна навыков.', 'These are the default keys. Change them in Options, Controls, or right from the skill window.')}</p>
-  <div class="prose"><div class="table"><table><thead><tr><th>{t('Клавиша', 'Key')}</th><th>{t('Действие', 'Action')}</th></tr></thead><tbody>{[...keys].sort((a, b) => place(a.id) - place(b.id) || a.id.localeCompare(b.id, 'en', { numeric: true })).map((k) => <tr><td>{k.key === '—' ? t('не назначена', 'not set') : <kbd>{NAMES[k.key] ?? k.key}</kbd>}</td><td>{k.names[lang]}</td></tr>)}</tbody></table></div></div>
+<Wiki lang={lang} path="start/controls" title={t('Управление', 'Controls')} description={t('Клавиши мода по умолчанию и где их поменять.', 'Default keys of the mod and where to change them.')} group="start" toc={SECTIONS.map(([id, label]) => ({ id, label }))} keywords="клавиши, кнопки, hotkeys, keybinds" related={[{ path: 'guide/combat', label: t('Бой и навыки', 'Combat and Skills') }, { path: 'start/first-steps', label: t('Первое пробуждение', 'First awakening') }]}>
+  <p>{t('Это клавиши по умолчанию. Поменять их можно в меню «Настройки», «Управление» или прямо из окна навыков. Разделы идут в том же порядке, что и в меню игры.', 'These are the default keys. Change them in Options, Controls, or right from the skill window. The sections follow the order of the game menu.')}</p>
+  {SECTIONS.map(([id, label]) => <><h2 id={id}>{label}</h2>
+  <div class="prose"><div class="table"><table><thead><tr><th>{t('Клавиша', 'Key')}</th><th>{t('Действие', 'Action')}</th></tr></thead><tbody>{keys.filter((k) => k.section === id).sort((a, b) => a.place - b.place).map((k) => <tr><td>{k.key === '—' ? t('не назначена', 'not set') : <kbd>{NAMES[k.key] ?? k.key}</kbd>}</td><td>{k.names[lang]}</td></tr>)}</tbody></table></div></div></>)}
 </Wiki>

@@ -5,31 +5,49 @@
    "ru": "Камера из-за плеча вкл / выкл",
    "en": "Over-the-shoulder camera on / off"
   },
-  "key": "F6"
+  "key": "F6",
+  "section": "view",
+  "place": 0
  },
  {
   "id": "class_move",
   "names": {
-   "ru": "Приём класса: титан, время (боевой режим)",
-   "en": "Class move: titan, time (combat mode)"
+   "ru": "Приём класса (Воин, Целитель)",
+   "en": "Class move (Warrior, Healer)"
   },
-  "key": "`"
+  "key": "`",
+  "section": "combat",
+  "place": 2
  },
  {
   "id": "combat_mode",
   "names": {
-   "ru": "Боевой режим",
-   "en": "Combat mode"
+   "ru": "Боевой режим вкл / выкл",
+   "en": "Combat mode on / off"
   },
-  "key": "R"
+  "key": "R",
+  "section": "combat",
+  "place": 0
  },
  {
   "id": "extract",
   "names": {
    "ru": "Извлечь тень",
-   "en": "Extract shadow"
+   "en": "Extract a shadow"
   },
-  "key": "B"
+  "key": "B",
+  "section": "allies",
+  "place": 2
+ },
+ {
+  "id": "hud_editor",
+  "names": {
+   "ru": "Расположение элементов экрана",
+   "en": "HUD layout"
+  },
+  "key": "—",
+  "section": "view",
+  "place": 2
  },
  {
   "id": "partner_jump",
@@ -37,7 +55,9 @@
    "ru": "Прыжок к напарнику (раз за врата)",
    "en": "Jump to the partner (once per gate)"
   },
-  "key": "'"
+  "key": "'",
+  "section": "allies",
+  "place": 3
  },
  {
   "id": "quest_book",
@@ -45,7 +65,9 @@
    "ru": "Книга заданий",
    "en": "Quest book"
   },
-  "key": "O"
+  "key": "O",
+  "section": "windows",
+  "place": 5
  },
  {
   "id": "quests",
@@ -53,23 +75,29 @@
    "ru": "Задания",
    "en": "Quests"
   },
-  "key": "I"
+  "key": "I",
+  "section": "windows",
+  "place": 4
  },
  {
   "id": "roll",
   "names": {
-   "ru": "Уклонение (боевой режим, 50 энергии)",
-   "en": "Dodge (combat mode, 50 energy)"
+   "ru": "Уклонение",
+   "en": "Dodge"
   },
-  "key": "C"
+  "key": "C",
+  "section": "combat",
+  "place": 1
  },
  {
   "id": "shadow_attack",
   "names": {
    "ru": "Тени: атаковать цель",
-   "en": "Shadows: attack target"
+   "en": "Shadows: attack the target"
   },
-  "key": "H"
+  "key": "H",
+  "section": "allies",
+  "place": 1
  },
  {
   "id": "shadows",
@@ -77,7 +105,9 @@
    "ru": "Армия теней",
    "en": "Shadow army"
   },
-  "key": "U"
+  "key": "U",
+  "section": "windows",
+  "place": 6
  },
  {
   "id": "shoulder",
@@ -85,87 +115,109 @@
    "ru": "Камера: другое плечо",
    "en": "Camera: other shoulder"
   },
-  "key": "Z"
+  "key": "Z",
+  "section": "view",
+  "place": 1
  },
  {
   "id": "skill_1",
   "names": {
-   "ru": "Навык, слот 1",
-   "en": "Skill slot 1"
+   "ru": "Навык 1",
+   "en": "Skill 1"
   },
-  "key": "1"
+  "key": "1",
+  "section": "skills",
+  "place": 0
  },
  {
   "id": "skill_10",
   "names": {
-   "ru": "Слот навыка 10",
-   "en": "Skill slot 10"
+   "ru": "Навык 10",
+   "en": "Skill 10"
   },
-  "key": "0"
+  "key": "0",
+  "section": "skills",
+  "place": 9
  },
  {
   "id": "skill_2",
   "names": {
-   "ru": "Навык, слот 2",
-   "en": "Skill slot 2"
+   "ru": "Навык 2",
+   "en": "Skill 2"
   },
-  "key": "2"
+  "key": "2",
+  "section": "skills",
+  "place": 1
  },
  {
   "id": "skill_3",
   "names": {
-   "ru": "Навык, слот 3",
-   "en": "Skill slot 3"
+   "ru": "Навык 3",
+   "en": "Skill 3"
   },
-  "key": "3"
+  "key": "3",
+  "section": "skills",
+  "place": 2
  },
  {
   "id": "skill_4",
   "names": {
-   "ru": "Навык, слот 4",
-   "en": "Skill slot 4"
+   "ru": "Навык 4",
+   "en": "Skill 4"
   },
-  "key": "4"
+  "key": "4",
+  "section": "skills",
+  "place": 3
  },
  {
   "id": "skill_5",
   "names": {
-   "ru": "Навык, слот 5",
-   "en": "Skill slot 5"
+   "ru": "Навык 5",
+   "en": "Skill 5"
   },
-  "key": "5"
+  "key": "5",
+  "section": "skills",
+  "place": 4
  },
  {
   "id": "skill_6",
   "names": {
-   "ru": "Слот навыка 6",
-   "en": "Skill slot 6"
+   "ru": "Навык 6",
+   "en": "Skill 6"
   },
-  "key": "6"
+  "key": "6",
+  "section": "skills",
+  "place": 5
  },
  {
   "id": "skill_7",
   "names": {
-   "ru": "Слот навыка 7",
-   "en": "Skill slot 7"
+   "ru": "Навык 7",
+   "en": "Skill 7"
   },
-  "key": "7"
+  "key": "7",
+  "section": "skills",
+  "place": 6
  },
  {
   "id": "skill_8",
   "names": {
-   "ru": "Слот навыка 8",
-   "en": "Skill slot 8"
+   "ru": "Навык 8",
+   "en": "Skill 8"
   },
-  "key": "8"
+  "key": "8",
+  "section": "skills",
+  "place": 7
  },
  {
   "id": "skill_9",
   "names": {
-   "ru": "Слот навыка 9",
-   "en": "Skill slot 9"
+   "ru": "Навык 9",
+   "en": "Skill 9"
   },
-  "key": "9"
+  "key": "9",
+  "section": "skills",
+  "place": 8
  },
  {
   "id": "skill_page",
@@ -173,15 +225,19 @@
    "ru": "Следующий набор навыков",
    "en": "Next skill set"
   },
-  "key": "X"
+  "key": "X",
+  "section": "skills",
+  "place": 10
  },
  {
   "id": "skill_wheel",
   "names": {
-   "ru": "Круговая панель навыков (удерживать)",
+   "ru": "Круг навыков (удерживать)",
    "en": "Skill wheel (hold)"
   },
-  "key": "Left Alt"
+  "key": "Left Alt",
+  "section": "skills",
+  "place": 11
  },
  {
   "id": "skills",
@@ -189,15 +245,19 @@
    "ru": "Навыки",
    "en": "Skills"
   },
-  "key": "J"
+  "key": "J",
+  "section": "windows",
+  "place": 1
  },
  {
   "id": "status",
   "names": {
-   "ru": "Окно статуса",
-   "en": "Status window"
+   "ru": "Статус охотника",
+   "en": "Hunter's status"
   },
-  "key": "K"
+  "key": "K",
+  "section": "windows",
+  "place": 0
  },
  {
   "id": "summon",
@@ -205,7 +265,9 @@
    "ru": "Призвать / отозвать тени",
    "en": "Summon / dismiss shadows"
   },
-  "key": "N"
+  "key": "N",
+  "section": "allies",
+  "place": 0
  },
  {
   "id": "system_storage",
@@ -213,23 +275,29 @@
    "ru": "Инвентарь Системы",
    "en": "System inventory"
   },
-  "key": "P"
+  "key": "P",
+  "section": "windows",
+  "place": 2
  },
  {
   "id": "target_lock",
   "names": {
-   "ru": "Захват цели (режим боя)",
-   "en": "Lock on target (combat mode)"
+   "ru": "Захватить цель",
+   "en": "Lock on a target"
   },
-  "key": "V"
+  "key": "V",
+  "section": "combat",
+  "place": 3
  },
  {
   "id": "target_next",
   "names": {
-   "ru": "Следующая цель (режим боя)",
-   "en": "Next target (combat mode)"
+   "ru": "Следующая цель",
+   "en": "Next target"
   },
-  "key": "G"
+  "key": "G",
+  "section": "combat",
+  "place": 4
  },
  {
   "id": "trophy_bag",
@@ -237,6 +305,8 @@
    "ru": "Сумка охотника",
    "en": "Hunter's bag"
   },
-  "key": "Y"
+  "key": "Y",
+  "section": "windows",
+  "place": 3
  }
 ]

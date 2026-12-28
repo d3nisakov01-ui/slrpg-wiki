@@ -338,6 +338,13 @@
     }
    },
    {
+    "type": "text",
+    "text": {
+     "ru": "Картинка под прицелом - индикатор приёма: тёмная с секундами, пока приём отдыхает, зелёная рамка и слово «Готов», когда его можно применить, красная, если мало энергии. Передвинуть её и изменить размер можно в расположении HUD (кнопка HUD в любом окне Системы).",
+     "en": "The picture below the crosshair is its indicator: dark with seconds while the move rests, a green frame and \"Ready\" when you can use it, red when energy is short. Move or resize it in the HUD layout (the HUD button of any System window)."
+    }
+   },
+   {
     "type": "heading",
     "text": {
      "ru": "Ассасин: Теневое преследование",
@@ -347,8 +354,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Захватите цель (V) и ударьте, когда она не дальше 3 блоков за пределом досягаемости: вы окажетесь рядом, и удар попадёт. Стоит 25 энергии. Стены и ямы мешают, а сам бросок ни от чего не защищает.",
-     "en": "Lock a target (V) and attack when it is up to 3 blocks out of your reach: you dash up to it and the blow lands. Costs 25 energy. Walls and pits block the way, and the dash protects from nothing."
+     "ru": "Захватите цель (V) и ударьте, когда она не дальше 5 блоков за пределом досягаемости: вы окажетесь рядом, и удар попадёт. Стоит 30 энергии, срабатывает раз в 2 секунды. Стены и ямы мешают, а сам бросок ни от чего не защищает.",
+     "en": "Lock a target (V) and attack when it is up to 5 blocks out of your reach: you dash up to it and the blow lands. Costs 30 energy, works once in 2 seconds. Walls and pits block the way, and the dash protects from nothing."
     }
    },
    {
@@ -375,8 +382,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Поднимите щит прямо перед ударом врага. До трёх союзников за вашей спиной 2,5 секунды получают спереди на 18% меньше урона. Не отходите дальше 2 блоков и не опускайте щит. Срабатывает раз в 6 секунд.",
-     "en": "Raise your shield just before the blow lands. Up to three allies behind your back take 18% less damage from the front for 2.5 seconds. Stay within 2 blocks and keep the shield up. Works once in 6 seconds."
+     "ru": "Поднимите щит не раньше чем за полсекунды до удара врага. Стальные стены на 2,5 секунды закроют место за вашей спиной: 6 блоков в ширину и 4,5 в глубину. Враги туда не войдут, а до трёх союзников внутри получат спереди на 18% меньше урона. Стрелы и длинные удары всё равно проходят. Не отходите дальше 2 блоков и не опускайте щит. Срабатывает раз в 6 секунд.",
+     "en": "Raise your shield no earlier than half a second before the blow lands. Steel walls close a place 6 blocks wide and 4.5 deep behind your back for 2.5 seconds: enemies cannot walk in, and up to three allies there take 18% less damage from the front. Arrows and long blows still pass. Stay within 2 blocks and keep the shield up. Works once in 6 seconds."
     }
    },
    {
@@ -389,8 +396,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Захватите цель (V), прыгните и нажмите уклонение в воздухе: сальто, крылья из света и до трёх выстрелов с высоты. Стоит 35 энергии, стрелы тратятся как обычно, защиты в воздухе нет. Срабатывает раз в 5 секунд.",
-     "en": "Lock a target (V), jump and press the dodge key in the air: a somersault, wings of light and up to three shots from above. Costs 35 energy, arrows are spent as usual, and there is no protection in the air. Works once in 5 seconds."
+     "ru": "Захватите цель (V), прыгните и нажмите уклонение в воздухе: сальто, крылья из света и до трёх выстрелов с высоты. Стоит 35 энергии, стрелы тратятся как обычно, защиты в воздухе нет. Срабатывает раз в 10 секунд.",
+     "en": "Lock a target (V), jump and press the dodge key in the air: a somersault, wings of light and up to three shots from above. Costs 35 energy, arrows are spent as usual, and there is no protection in the air. Works once in 10 seconds."
     }
    },
    {
@@ -403,8 +410,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Попадания посоха на 4 секунды оставляют на земле руны. Три руны в разных местах, не дальше 8 блоков друг от друга, замыкают треугольник и бьют до четырёх врагов внутри. Три попадания по одному врагу складываются в печать, и третье бьёт сильнее.",
-     "en": "Bolts of the staff leave runes on the ground for 4 seconds. Three runes in different places, no more than 8 blocks apart, close a triangle and strike up to four enemies inside. Three hits on one enemy make a seal instead, and the third hits harder."
+     "ru": "Попадания посоха на 4 секунды оставляют на земле руны. Три руны в разных местах, не дальше 8 блоков друг от друга, замыкают треугольник и бьют до четырёх врагов внутри. Три попадания по одному врагу складываются в печать, и третье бьёт сильнее. После треугольника или печати руны отдыхают 6 секунд.",
+     "en": "Bolts of the staff leave runes on the ground for 4 seconds. Three runes in different places, no more than 8 blocks apart, close a triangle and strike up to four enemies inside. Three hits on one enemy make a seal instead, and the third hits harder. After a triangle or a seal the runes rest for 6 seconds."
     }
    },
    {
@@ -493,8 +500,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "У вас 100 энергии. Уклонение стоит 50, остановленный блоком удар тоже 50; если энергии меньше, ни то ни другое не защитит. После обычного уклонения и блока энергия 2 секунды восстанавливается вдвое медленнее, после идеального уклонения не замедляется. Уклонение прерывает любую атаку.",
-     "en": "You have 100 energy. A dodge costs 50 and a stopped blow costs 50; with less neither protects you. After a plain dodge or a block energy comes back at half speed for 2 seconds; after a perfect dodge it does not slow down. A dodge breaks off any attack."
+     "ru": "У вас 100 энергии. Уклонение стоит 50, остановленный блоком удар тоже 50; если энергии меньше, ни то ни другое не защитит. За секунду возвращается около 23. После обычного уклонения и блока энергия 2 секунды восстанавливается вдвое медленнее, после идеального уклонения возвращается раньше и с полной скоростью. Уклонение прерывает любую атаку.",
+     "en": "You have 100 energy. A dodge costs 50 and a stopped blow costs 50; with less neither protects you. It comes back by about 23 a second. After a plain dodge or a block energy comes back at half speed for 2 seconds; after a perfect dodge it comes back sooner and at full speed. A dodge breaks off any attack."
     }
    },
    {
@@ -2730,6 +2737,27 @@
     "text": {
      "ru": "Одна атака ранит вас не больше одного раза. После неё монстр недолго отдыхает: это время для ответа.",
      "en": "One attack can wound you only once. After it the monster rests for a moment: that is the time to strike back."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Броня и сила",
+     "en": "Armor and strength"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "У каждого обычного монстра с первого уровня не меньше 8 очков брони, а с уровнем её больше. Каждое из этих 8 очков снимает около 2% любого вашего удара. Помогают навыки, пробивающие броню, и Раскол брони.",
+     "en": "Every ordinary monster has at least 8 points of armor from its first level, and more with its level. Each of these 8 points takes about 2% off any of your blows. Skills that pierce armor and Sunder help."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Боссы бьют намного сильнее обычных монстров и почти не отдыхают между атаками. Смотрите на предупреждение на полу, сначала уклоняйтесь, потом бейте.",
+     "en": "Bosses strike far harder than ordinary monsters and rest only briefly between attacks. Look at the warning on the floor, dodge first and strike after."
     }
    },
    {

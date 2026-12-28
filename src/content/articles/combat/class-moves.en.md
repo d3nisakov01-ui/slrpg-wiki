@@ -2,7 +2,7 @@
 title: 'Class moves'
 description: 'How to use the special combat move of each of the six classes.'
 order: 2
-verified: '0.97.1'
+verified: '0.98.0'
 sourceOnly: true
 related: ['page/combat/combo-and-super', 'page/classes', 'page/skills', 'page/start/controls', 'page/help/server-settings']
 synonyms: ['приём класса', 'приемы', 'титан', 'ярость', 'теневое преследование', 'живой бастион', 'небесный охотник', 'рунический контур', 'власть над временем', 'перемотка', 'class move', 'titan', 'rage', 'shadow pursuit', 'living bastion', 'sky hunter', 'rune contour', 'power over time', 'rewind']
@@ -12,22 +12,34 @@ Every class has a combat move of its own. It takes no skill slot and is yours as
 
 | Class | Move | How to use it | Cost | Recovery |
 | --- | --- | --- | --- | --- |
-| [Assassin](../classes/assassin) | Shadow Pursuit | Strike a locked target just beyond your reach | 25 energy | 1.2 s |
+| [Assassin](../classes/assassin) | Shadow Pursuit | Strike a locked target just beyond your reach | 30 energy | 2 s |
 | [Warrior](../classes/warrior) | Titan's Awakening | Build 100 rage and press "Class move" | all rage | 30 s |
 | [Tank](../classes/tank) | Living Bastion | Raise the shield just before a blow | same as a block | 6 s |
-| [Archer](../classes/archer) | Sky Hunter | Lock a target, jump, press dodge in the air | 35 energy | 5 s |
-| [Mage](../classes/mage) | Rune Contour | Hit three different places with the staff | none | 4 s |
+| [Archer](../classes/archer) | Sky Hunter | Lock a target, jump, press dodge in the air | 35 energy | 10 s |
+| [Mage](../classes/mage) | Rune Contour | Hit three different places with the staff | none | 6 s |
 | [Healer](../classes/healer) | Power over Time | Press "Class move" after a wound | 50 energy | 20 s |
 
 The "Class move" key is <kbd>`</kbd> by default. Only the Warrior and the Healer need it. <kbd>V</kbd> locks a target.
 
 The numbers on this page are the defaults. A server owner can change some of them or turn any move off.
 
+## The move indicator
+
+In combat mode the picture of your move sits below the crosshair.
+
+- **Dark, with seconds:** the move is recovering.
+- **A green frame and the word "Ready":** you can use it.
+- **A red frame:** you lack energy.
+
+For the Warrior the picture fills up with rage, for the Mage it shows how many runes already lie on the ground.
+
+Move, resize or hide the indicator in the HUD layout: every System window has a HUD button.
+
 ## Assassin: Shadow Pursuit
 
 ![An Assassin closes in on a locked monster and leaves a shadow figure behind](../../../assets/art/move-assassin.webp)
 
-Lock a target and strike while it is no more than 3 blocks beyond your reach. You close in and the blow lands.
+Lock a target and strike while it is no more than 5 blocks beyond your reach. You close in and the blow lands.
 
 - The way to the target must be free. If the move does not work, the game tells you why.
 - You are not protected on the way and hit nobody else.
@@ -50,8 +62,9 @@ Every blow of the series that lands gives 10 rage, a damaging skill gives 5. At 
 
 ![A clear shield opens in front of a Tank, lines on the ground mark the cover behind](../../../assets/art/move-tank.webp)
 
-Raise your shield no more than 0.2 seconds before a blow from the front. A cover 4 blocks wide and 3 deep opens behind you for 2.5 seconds.
+Raise your shield no more than 0.5 seconds before a blow from the front. A cover 6 blocks wide and 4.5 deep opens behind you for 2.5 seconds.
 
+- Enemies cannot walk into the cover, and those already inside are pushed out. Arrows and long blows still pass.
 - Up to three allies in the cover take 18% less damage from the front.
 - Stay within 2 blocks and keep holding a shield, or the cover is gone.
 - It does not add up with Defensive Dome: only the stronger protection counts.
@@ -74,6 +87,8 @@ Every staff hit leaves a rune on the ground for 4 seconds. Then there are two wa
 
 - **Triangle.** Three runes in different places, no more than 8 blocks from each other, close up and strike up to four enemies inside. They share half of the last hit's damage.
 - **Seal.** Three hits in a row on one enemy make the third 12% stronger.
+
+After a triangle or a seal the runes rest for 6 seconds.
 
 ## Healer: Power over Time
 

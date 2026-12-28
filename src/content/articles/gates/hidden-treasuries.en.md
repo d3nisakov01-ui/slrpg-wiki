@@ -2,7 +2,7 @@
 title: 'Hidden treasuries'
 description: 'How to find the secret passage in a gate, beat its keeper and open the chest.'
 order: 2
-verified: '0.97.1'
+verified: '0.98.0'
 sourceOnly: true
 related: ['page/gates', 'guide/conditions', 'page/gates/first-gate', 'item/gate_gauge']
 synonyms: ['тайная комната', 'секрет', 'сокровищница', 'хранитель', 'сундук', 'secret room', 'treasury', 'keeper', 'hidden chest']

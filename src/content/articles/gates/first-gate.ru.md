@@ -2,7 +2,7 @@
 title: 'Первые врата'
 description: 'Как найти врата по силам, пройти их и что делать с добычей.'
 order: 1
-verified: '0.97.1'
+verified: '0.98.0'
 sourceOnly: true
 related: ['gate/kasaka_lair', 'monster/kasaka', 'item/kasaka_fang', 'guide/gates', 'page/bestiary/reading-attacks']
 synonyms: ['первые врата', 'first dungeon', 'первое подземелье']

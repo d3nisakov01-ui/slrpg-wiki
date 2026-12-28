@@ -2,7 +2,7 @@
 title: 'Частые вопросы'
 description: 'Ответы на вопросы, которые задают чаще всего.'
 order: 1
-verified: '0.97.1'
+verified: '0.98.0'
 sourceOnly: true
 related: ['page/help/performance', 'page/help/known-issues', 'page/help/report', 'page/start/install']
 synonyms: ['вопросы', 'проблемы', 'questions', 'problems']

@@ -2,7 +2,7 @@
 title: 'Если игра тормозит'
 description: 'Готовые наборы настроек и что отключить в первую очередь.'
 order: 2
-verified: '0.97.1'
+verified: '0.98.0'
 sourceOnly: true
 related: ['page/help/server-settings', 'page/help/faq', 'page/help/known-issues']
 synonyms: ['лаги', 'фпс', 'тормозит', 'оптимизация', 'fps', 'lag', 'performance', 'low fps']

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "0.98.0",
+  "status": "published",
+  "type": "release",
+  "version": "0.98.0",
+  "publishedAt": "2026-12-28T18:00:00Z",
+  "minecraft": "1.21.1",
+  "loader": "NeoForge",
+  "loaderVersion": "21.1.267",
+  "curseForgeFileUrl": "https://www.curseforge.com/minecraft/mc-mods/solo-leveling-rpg/files/10684992",
+  "cover": null,
+  "relatedWikiIds": [
+    "page/combat/class-moves",
+    "page/combat/combo-and-super",
+    "page/bestiary/reading-attacks",
+    "page/start/controls",
+    "page/help/server-settings"
+  ],
+  "translations": {
+    "ru": {
+      "title": "Стальные стены и злые боссы",
+      "summary": "Бои стали тяжелее, а приёмы классов понятнее: теперь всегда видно, когда ваш приём готов.",
+      "added": [
+        "**Индикатор приёма** для всех шести классов. Он виден под прицелом и показывает, сколько ещё ждать, готов ли приём и хватает ли энергии.",
+        "**Броня обычных монстров:** +8 очков каждому с первого уровня. Каждое очко снимает около 2 % любого вашего удара."
+      ],
+      "changed": [
+        "**Боссы бьют вдвое сильнее** и отдыхают между атаками в 1,6 раза меньше. Предупреждение перед ударом не стало короче.",
+        "**Во вратах в 1,3 раза больше монстров**, в больших вратах тоже. Врата, открытые до обновления, останутся прежними.",
+        "**Танк, «Живой бастион»:** щит можно поднять за 0,5 секунды до удара вместо 0,2. Укрытие выросло до 6 × 4,5 блока, и враги не могут в него войти.",
+        "**Ассасин, «Теневое преследование»:** дальность 5 блоков вместо 3, цена 30 энергии вместо 25, перерыв 2 секунды вместо 1,2.",
+        "**Лучник, «Небесный охотник»:** перерыв 10 секунд вместо 5. **Маг, «Рунический контур»:** 6 секунд вместо 4.",
+        "**Энергия** восстанавливается в 1,3 раза медленнее, около 23 в секунду. После идеального уклонения она начинает возвращаться раньше: через 0,5 секунды вместо 0,75.",
+        "Клавиши мода в настройках управления разложены по пяти разделам. Ваши назначенные клавиши сохранятся."
+      ],
+      "fixed": [],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Перед обновлением** сделайте копию мира. Одна и та же версия нужна серверу и всем игрокам.",
+        "**Владельцам серверов:** сила боссов и три числа «Теневого преследования» получили новые имена настроек. Если вы меняли старые, задайте значения заново."
+      ]
+    },
+    "en": {
+      "title": "Steel Walls and Angry Bosses",
+      "summary": "Fights are harder, and class moves are easier to read: you can always see when yours is ready.",
+      "added": [
+        "**A move indicator** for all six classes. It sits below the crosshair and shows how long to wait, whether the move is ready and whether you have the energy.",
+        "**Armor for ordinary monsters:** +8 points each from level 1. Every point takes about 2% off any of your blows."
+      ],
+      "changed": [
+        "**Bosses hit twice as hard** and rest 1.6 times less between attacks. The warning before a blow is no shorter.",
+        "**Gates hold 1.3 times as many monsters**, great gates included. Gates opened before the update stay as they were.",
+        "**Tank, Living Bastion:** you can raise the shield 0.5 seconds before the blow instead of 0.2. The cover grew to 6 × 4.5 blocks, and enemies cannot walk in.",
+        "**Assassin, Shadow Pursuit:** a range of 5 blocks instead of 3, 30 energy instead of 25, a recovery of 2 seconds instead of 1.2.",
+        "**Archer, Sky Hunter:** recovers in 10 seconds instead of 5. **Mage, Rune Contour:** 6 seconds instead of 4.",
+        "**Energy** comes back 1.3 times slower, about 23 a second. After a perfect dodge it starts to come back sooner: in 0.5 seconds instead of 0.75.",
+        "The mod's keys are sorted into five sections on the controls screen. Your own key bindings are kept."
+      ],
+      "fixed": [],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Before updating** copy your world. The server and every player need the same version.",
+        "**Server owners:** boss strength and three Shadow Pursuit numbers have new setting names. If you changed the old ones, set your values again."
+      ]
+    }
+  }
+}

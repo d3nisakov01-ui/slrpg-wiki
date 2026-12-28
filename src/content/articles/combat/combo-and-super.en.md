@@ -2,7 +2,7 @@
 title: 'Combos and super attacks'
 description: 'How to strike in a series, collect combo points and keep enough energy.'
 order: 1
-verified: '0.97.1'
+verified: '0.98.0'
 sourceOnly: true
 related: ['page/combat/class-moves', 'guide/combat', 'guide/training', 'page/bestiary/reading-attacks', 'page/classes']
 synonyms: ['комбо', 'суперудар', 'ульта', 'энергия', 'выносливость', 'combo', 'super attack', 'ultimate', 'stamina', 'energy']
@@ -36,6 +36,8 @@ Besides the super attack every class has [a move of its own](class-moves).
 ## Energy
 
 You have 100 energy. A dodge costs 50 and a blow stopped by a block costs 50 too. With less energy neither protects you.
+
+Energy starts to come back 0.75 seconds after you spend it, about 23 a second. After a perfect dodge it comes back in 0.5 seconds.
 
 After a plain dodge or a block energy comes back at half speed for 2 seconds. A perfect dodge does not slow it down.
 

@@ -2,7 +2,7 @@
 title: 'Одиночная игра, LAN и сервер'
 description: 'Как играть одному, с друзьями по сети и на выделенном сервере.'
 order: 3
-verified: '0.97.1'
+verified: '0.98.0'
 sourceOnly: true
 related: ['page/start/rescue-and-partners', 'page/start/install', 'page/help/server-settings', 'page/help/faq']
 synonyms: ['сервер', 'lan', 'сетевая игра', 'server', 'multiplayer']

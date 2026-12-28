@@ -2,7 +2,7 @@
 title: 'Как быстрее расти в уровне'
 description: 'Откуда берётся опыт и как не терять его зря.'
 order: 2
-verified: '0.97.1'
+verified: '0.98.0'
 sourceOnly: true
 related: ['guide/cities', 'guide/progression', 'page/progress/ranks', 'page/gates', 'page/progress/tower']
 synonyms: ['как быстро качаться', 'прокачка', 'leveling', 'xp', 'опыт']

@@ -189,13 +189,13 @@
   "section": "assassin"
  },
  {
-  "id": "assassin.shadowPursuit.cooldownTicks",
+  "id": "assassin.shadowPursuit.distance",
   "names": {
-   "ru": "Восстановление, тики",
-   "en": "Recovery, ticks"
+   "ru": "Дистанция сверх досягаемости удара",
+   "en": "Distance beyond the reach of the blow"
   },
-  "default": 24,
-  "range": "0 ~ 1200",
+  "default": 5,
+  "range": "0.5 ~ 8.0",
   "section": "assassin"
  },
  {
@@ -208,12 +208,12 @@
   "section": "assassin"
  },
  {
-  "id": "assassin.shadowPursuit.energy",
+  "id": "assassin.shadowPursuit.energyCost",
   "names": {
    "ru": "Расход энергии",
    "en": "Energy cost"
   },
-  "default": 25,
+  "default": 30,
   "range": "0 ~ 100",
   "section": "assassin"
  },
@@ -246,13 +246,13 @@
   "section": "assassin"
  },
  {
-  "id": "assassin.shadowPursuit.range",
+  "id": "assassin.shadowPursuit.recoveryTicks",
   "names": {
-   "ru": "Дистанция сверх досягаемости удара",
-   "en": "Distance beyond the reach of the blow"
+   "ru": "Восстановление, тики",
+   "en": "Recovery, ticks"
   },
-  "default": 3,
-  "range": "0.5 ~ 8.0",
+  "default": 40,
+  "range": "0 ~ 1200",
   "section": "assassin"
  },
  {
@@ -782,16 +782,6 @@
   "section": "monsters"
  },
  {
-  "id": "monsters.bossForce",
-  "names": {
-   "ru": "Сила атак боссов",
-   "en": "Boss attack force"
-  },
-  "default": 1.6,
-  "range": "0.1 ~ 20.0",
-  "section": "monsters"
- },
- {
   "id": "monsters.bossHitDelayTicks",
   "names": {
    "ru": "Задержка перед уроном босса (тики)",
@@ -808,6 +798,16 @@
    "en": "Boss rarity weights"
   },
   "default": "[90.0, 7.0, 2.2, 0.65, 0.13, 0.02]",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.bossStrength",
+  "names": {
+   "ru": "Сила атак боссов",
+   "en": "Boss attack force"
+  },
+  "default": 3.2,
+  "range": "0.1 ~ 20.0",
   "section": "monsters"
  },
  {
@@ -983,6 +983,16 @@
   },
   "default": 1.12,
   "range": "0.5 ~ 2.0",
+  "section": "monsters"
+ },
+ {
+  "id": "monsters.monsterStartArmor",
+  "names": {
+   "ru": "Начальная броня монстров",
+   "en": "Monster starting armor"
+  },
+  "default": 8,
+  "range": "0.0 ~ 50.0",
   "section": "monsters"
  },
  {
