@@ -2,7 +2,7 @@
 title: 'Десять новых подземелий'
 description: 'Какие врата появились в версии 0.97.0, кто их сторожит и как драться с новыми боссами.'
 order: 3
-verified: '0.98.0'
+verified: '0.99.0'
 sourceOnly: true
 related: ['page/gates', 'page/gates/first-gate', 'page/gates/hidden-treasuries', 'page/bestiary/reading-attacks', 'page/help/server-settings']
 synonyms: ['новые врата', 'новые подземелья', 'крысиный король', 'матушка осока', 'королева зеркал', 'сундук в комнате', 'new gates', 'new dungeons', 'rat king', 'mother sedge', 'queen of mirrors', 'room chest']

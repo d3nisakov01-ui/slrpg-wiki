@@ -2,7 +2,7 @@
 title: 'Class moves'
 description: 'How to use the special combat move of each of the six classes.'
 order: 2
-verified: '0.98.0'
+verified: '0.99.0'
 sourceOnly: true
 related: ['page/combat/combo-and-super', 'page/classes', 'page/skills', 'page/start/controls', 'page/help/server-settings']
 synonyms: ['приём класса', 'приемы', 'титан', 'ярость', 'теневое преследование', 'живой бастион', 'небесный охотник', 'рунический контур', 'власть над временем', 'перемотка', 'class move', 'titan', 'rage', 'shadow pursuit', 'living bastion', 'sky hunter', 'rune contour', 'power over time', 'rewind']
@@ -13,7 +13,7 @@ Every class has a combat move of its own. It takes no skill slot and is yours as
 | Class | Move | How to use it | Cost | Recovery |
 | --- | --- | --- | --- | --- |
 | [Assassin](../classes/assassin) | Shadow Pursuit | Strike a locked target just beyond your reach | 30 energy | 2 s |
-| [Warrior](../classes/warrior) | Titan's Awakening | Build 100 rage and press "Class move" | all rage | 30 s |
+| [Warrior](../classes/warrior) | Titan's Awakening | Build 100 rage and press "Class move" | all rage | 75 s |
 | [Tank](../classes/tank) | Living Bastion | Raise the shield just before a blow | same as a block | 6 s |
 | [Archer](../classes/archer) | Sky Hunter | Lock a target, jump, press dodge in the air | 35 energy | 10 s |
 | [Mage](../classes/mage) | Rune Contour | Hit three different places with the staff | none | 6 s |
@@ -52,7 +52,7 @@ Lock a target and strike while it is no more than 5 blocks beyond your reach. Yo
 
 Every blow of the series that lands gives 10 rage, a damaging skill gives 5. At 100 press "Class move" and a titan stands behind you for 10 seconds.
 
-- The titan repeats the blows of your series 3 blocks farther, each for 35% of your weapon's damage.
+- The titan repeats the blows of your series 3 blocks farther, each for 42% of your weapon's damage.
 - It repeats skills and the super attack only for show.
 - After 8 seconds without a hit the rage starts to fade.
 - You need a Warrior's weapon. War hammers belong to the Tank and do not raise the titan.
@@ -60,11 +60,12 @@ Every blow of the series that lands gives 10 rage, a damaging skill gives 5. At 
 
 ## Tank: Living Bastion
 
-![A clear shield opens in front of a Tank, lines on the ground mark the cover behind](../../../assets/art/move-tank.webp)
+![A Tank stands behind a stone fortress wall with two towers](../../../assets/art/move-tank.webp)
 
-Raise your shield no more than 0.5 seconds before a blow from the front. A cover 6 blocks wide and 4.5 deep opens behind you for 2.5 seconds.
+Raise your shield no more than 0.5 seconds before a blow from the front. A stone fortress wall rises in front of you and closes a place 6 blocks wide and 4.5 deep behind your back for 2.5 seconds.
 
-- Enemies cannot walk into the cover, and those already inside are pushed out. Arrows and long blows still pass.
+- Enemies next to the walls are thrown back and stunned for 1.5 seconds, bosses for half as long. The same happens to anyone who runs into the walls later, once per bastion.
+- Enemies cannot walk into the cover. Arrows and long blows still pass.
 - Up to three allies in the cover take 18% less damage from the front.
 - Stay within 2 blocks and keep holding a shield, or the cover is gone.
 - It does not add up with Defensive Dome: only the stronger protection counts.

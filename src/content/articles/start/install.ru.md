@@ -2,7 +2,7 @@
 title: 'Установка мода'
 description: 'Что скачать, какую версию выбрать и как проверить, что мод работает.'
 order: 1
-verified: '0.98.0'
+verified: '0.99.0'
 sourceOnly: true
 related: ['page/start/first-steps', 'page/start/multiplayer', 'page/start/controls', 'page/help/faq']
 synonyms: ['как установить мод', 'how to install']

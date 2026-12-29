@@ -2,7 +2,7 @@
 title: 'Frequently asked questions'
 description: 'Answers to the questions players ask most.'
 order: 1
-verified: '0.98.0'
+verified: '0.99.0'
 sourceOnly: true
 related: ['page/help/performance', 'page/help/known-issues', 'page/help/report', 'page/start/install']
 synonyms: ['вопросы', 'проблемы', 'questions', 'problems']

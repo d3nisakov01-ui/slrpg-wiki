@@ -368,8 +368,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Попадания копят ярость: каждый удар даёт 10 из 100, попавший навык 5. Через 8 секунд без попаданий она остывает. При полной ярости нажмите «Приём класса» (по умолчанию Ё): на 10 секунд за спиной встанет огромная фигура и будет повторять удары серии на 3 блока дальше за 35% урона оружия. Нужно оружие Воина в руке, отдых 30 секунд.",
-     "en": "Blows that land fill your rage: 10 of 100 each, a skill that hits gives 5. After 8 seconds without a hit it cools down. At full rage press the class move key (` by default): for 10 seconds a huge figure stands behind you and repeats the blows of your series 3 blocks farther for 35% of the weapon's damage. It needs a Warrior's weapon in hand and rests for 30 seconds."
+     "ru": "Попадания копят ярость: каждый удар даёт 10 из 100, попавший навык 5. Через 8 секунд без попаданий она остывает. При полной ярости нажмите «Приём класса» (по умолчанию Ё): на 10 секунд за спиной встанет огромная фигура и будет повторять удары серии на 3 блока дальше за 42% урона оружия. Нужно оружие Воина в руке, отдых 75 секунд.",
+     "en": "Blows that land fill your rage: 10 of 100 each, a skill that hits gives 5. After 8 seconds without a hit it cools down. At full rage press the class move key (` by default): for 10 seconds a huge figure stands behind you and repeats the blows of your series 3 blocks farther for 42% of the weapon's damage. It needs a Warrior's weapon in hand and rests for 75 seconds."
     }
    },
    {
@@ -382,8 +382,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Поднимите щит не раньше чем за полсекунды до удара врага. Стальные стены на 2,5 секунды закроют место за вашей спиной: 6 блоков в ширину и 4,5 в глубину. Враги туда не войдут, а до трёх союзников внутри получат спереди на 18% меньше урона. Стрелы и длинные удары всё равно проходят. Не отходите дальше 2 блоков и не опускайте щит. Срабатывает раз в 6 секунд.",
-     "en": "Raise your shield no earlier than half a second before the blow lands. Steel walls close a place 6 blocks wide and 4.5 deep behind your back for 2.5 seconds: enemies cannot walk in, and up to three allies there take 18% less damage from the front. Arrows and long blows still pass. Stay within 2 blocks and keep the shield up. Works once in 6 seconds."
+     "ru": "Поднимите щит не раньше чем за полсекунды до удара врага. Перед вами вырастет каменная крепостная стена и на 2,5 секунды закроет место за вашей спиной: 6 блоков в ширину и 4,5 в глубину. Врагов у стен отбросит и оглушит на 1,5 секунды (боссов вдвое меньше), и так же каждого, кто налетит на стену позже, по одному разу. Внутрь враги не войдут, а до трёх союзников там получат спереди на 18% меньше урона. Стрелы и длинные удары всё равно проходят. Не отходите дальше 2 блоков и не опускайте щит. Срабатывает раз в 6 секунд.",
+     "en": "Raise your shield no earlier than half a second before the blow lands. A stone fortress wall rises in front of you and closes a place 6 blocks wide and 4.5 deep behind your back for 2.5 seconds. Enemies next to the walls are thrown back and stunned for 1.5 seconds (bosses for half of that), and so is whoever runs into them later, each once. Nobody walks in, and up to three allies inside take 18% less damage from the front. Arrows and long blows still pass. Stay within 2 blocks and keep the shield up. Works once in 6 seconds."
     }
    },
    {
@@ -507,6 +507,20 @@
    {
     "type": "heading",
     "text": {
+     "ru": "Чтение заклинаний",
+     "en": "Cast time"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Маг и Целитель читают большинство заклинаний от 0,3 до 0,8 секунды, время каждого показано в окне навыков. В это время вы идёте медленно, прыгаете низко и не можете бить, а полоска под прицелом показывает, сколько осталось. Уклонение, поднятый щит или оглушение прерывают заклинание, и тогда мана и перезарядка не тратятся. Барьеры, Магический рывок и приём класса мгновенные.",
+     "en": "The Mage and the Healer gather most of their spells for 0.3 to 0.8 seconds; the Skills window shows the time of each. Meanwhile you walk slowly, jump low and cannot strike; a bar under the crosshair shows how much is left. A dodge, a raised shield or a stun breaks the spell off, and then it costs no mana and no cooldown. Barriers, Arcane Dash and the class move are instant."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
      "ru": "Камера из-за плеча",
      "en": "Over-the-shoulder camera"
     }
@@ -514,8 +528,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "F6 включает и выключает её, Z меняет плечо. Прицел краснеет над врагом, до которого вы достаёте. Расстояние и плавность — в настройках мода.",
-     "en": "F6 turns it on and off, Z changes the shoulder. The crosshair turns red over an enemy you can reach. Distance and smoothness are in the settings of the mod."
+     "ru": "F6 включает и выключает её, Z меняет плечо. Она остаётся включённой во вратах, после сцен и после перезапуска, пока вы сами её не выключите. Прицел краснеет над врагом, до которого вы достаёте. Расстояние и плавность — в настройках мода.",
+     "en": "F6 turns it on and off, Z changes the shoulder. It stays on through gates, scenes and restarts until you switch it off. The crosshair turns red over an enemy you can reach. Distance and smoothness are in the settings of the mod."
     }
    },
    {
@@ -2337,6 +2351,13 @@
    {
     "type": "text",
     "text": {
+     "ru": "Враги подстраиваются под число охотников внутри. В одиночку они обычные, при двух охотниках здоровье, урон и броня всех монстров и боссов в 1,5 раза выше, при трёх в 2 раза, и каждый следующий охотник добавляет ещё половину. Когда кто-то выходит, враги снова слабеют.",
+     "en": "Enemies follow the number of hunters inside. Alone you meet them as they are; for two hunters health, damage and armor of every monster and boss are 1.5 times higher, for three 2 times, and each further hunter adds another half. When somebody leaves, they weaken again."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
      "ru": "Смерть внутри выбрасывает вас из врат. В группе охотник сначала падает, и его ещё можно поднять (глава «Тени и гильдии»).",
      "en": "Dying inside throws you out of the gate. In a group a hunter falls first and can still be lifted (chapter Shadows & guilds)."
     }
@@ -2749,8 +2770,15 @@
    {
     "type": "text",
     "text": {
-     "ru": "У каждого обычного монстра с первого уровня не меньше 8 очков брони, а с уровнем её больше. Каждое из этих 8 очков снимает около 2% любого вашего удара. Помогают навыки, пробивающие броню, и Раскол брони.",
-     "en": "Every ordinary monster has at least 8 points of armor from its first level, and more with its level. Each of these 8 points takes about 2% off any of your blows. Skills that pierce armor and Sunder help."
+     "ru": "У каждого обычного монстра с первого уровня не меньше 8 очков брони. Каждое из этих 8 очков снимает около 2% любого вашего удара. Помогают навыки, пробивающие броню, и Раскол брони.",
+     "en": "Every ordinary monster has at least 8 points of armor from its first level. Each of these 8 points takes about 2% off any of your blows. Skills that pierce armor and Sunder help."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Уровень значит много: с каждым уровнем у обычного монстра растут здоровье, урон и броня, поэтому монстр на десять уровней выше заметно опаснее. Смотрите на число над его головой, прежде чем нападать.",
+     "en": "The level counts for a lot: with every level an ordinary monster gains health, damage and armor, so one ten levels above another is a clearly harder fight. Look at the number over its head before you attack."
     }
    },
    {

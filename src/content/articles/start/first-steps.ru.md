@@ -2,7 +2,7 @@
 title: 'Первое пробуждение'
 description: 'Путь от нового мира до первого класса: что нажать и куда идти.'
 order: 2
-verified: '0.98.0'
+verified: '0.99.0'
 sourceOnly: true
 related: ['page/gates/first-gate', 'page/classes', 'page/start/controls', 'guide/basics']
 synonyms: ['начало', 'awakening', 'пробуждение', 'новичок', 'beginner']

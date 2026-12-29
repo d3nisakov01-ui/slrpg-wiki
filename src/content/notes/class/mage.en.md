@@ -14,6 +14,7 @@ summary: "Fire, ice and lightning spells from afar. Strong against groups but de
 
 **Weaknesses**
 
+- Most spells take up to 0.8 seconds [to cast](../combat/combo-and-super#cast-time), and you barely move meanwhile.
 - Almost helpless without mana.
 - The dash comes only at level 25.
 - Walls stop projectiles.

@@ -500,6 +500,7 @@
    "en": "A great sphere of light pours into the aimed ally (or you): a huge instant heal."
   },
   "unlockLevel": 80,
+  "cast": 0.8,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -1126,6 +1127,7 @@
    "en": "A wave of deep cold: monsters freeze, elites are slowed hard, bosses only a little. The ice shatters after."
   },
   "unlockLevel": 80,
+  "cast": 0.8,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -2924,6 +2926,7 @@
    "en": "Place a rune at your feet. When an enemy comes near, it bursts: damage and slowness. Weaker towards the edge."
   },
   "unlockLevel": 40,
+  "cast": 0.4,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -3186,6 +3189,7 @@
    "en": "Orbs gather around you and fly one after another at the target, or ahead with a little spread."
   },
   "unlockLevel": 45,
+  "cast": 0.6,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -6138,6 +6142,7 @@
    "en": "A translucent dome around you: allies inside take less damage while it stands."
   },
   "unlockLevel": 60,
+  "cast": 0.7,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -6400,6 +6405,7 @@
    "en": "Lightning strikes the target and jumps to the nearest enemies in sight, each once, weaker with every jump."
   },
   "unlockLevel": 20,
+  "cast": 0.5,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -10412,6 +10418,7 @@
    "en": "Focus, then hold a beam along your look; it pulses damage and drains mana. You move slowly while channelling."
   },
   "unlockLevel": 60,
+  "cast": 0.5,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -10736,6 +10743,7 @@
    "en": "Your greatest form: a vast seal follows you. Every second allies inside heal and lose a harmful effect, take less damage, and enemies are struck by light."
   },
   "unlockLevel": 100,
+  "cast": 0.8,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -11220,6 +11228,7 @@
    "en": "A golden seal on the aimed ally (or you) raises all their damage for a while."
   },
   "unlockLevel": 40,
+  "cast": 0.5,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -13984,6 +13993,7 @@
    "en": "A wide wall of fire rolls forward: every enemy on its way is hit once and may burn. Walls stop it."
   },
   "unlockLevel": 35,
+  "cast": 0.6,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -14246,6 +14256,7 @@
    "en": "A fire orb that bursts where it hits: the struck enemy takes the full blow, those around less; monsters burn."
   },
   "unlockLevel": 5,
+  "cast": 0.5,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -15902,6 +15913,7 @@
    "en": "A rift pulls enemies to its centre for a few seconds, then bursts. Elites resist, bosses are not moved. Weaker towards the edge."
   },
   "unlockLevel": 50,
+  "cast": 0.7,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -16528,6 +16540,7 @@
    "en": "A golden wave rolls out from you and heals you and every ally it reaches."
   },
   "unlockLevel": 10,
+  "cast": 0.5,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -16972,6 +16985,7 @@
    "en": "An orb of light flies at the locked or aimed enemy; the undead suffer more. High ranks burst on impact."
   },
   "unlockLevel": 5,
+  "cast": 0.3,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -17206,6 +17220,7 @@
    "en": "Light bursts out of you: enemies around are hit and pushed back (bosses stand), allies are healed a little."
   },
   "unlockLevel": 30,
+  "cast": 0.5,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -18520,6 +18535,7 @@
    "en": "A ring of ice around you: damage and slowness; later ordinary monsters freeze for a moment. Weaker towards the edge."
   },
   "unlockLevel": 30,
+  "cast": 0.4,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -18762,6 +18778,7 @@
    "en": "A fast spear of ice: heavy damage to one enemy and slowness. Later it pierces and freezes."
   },
   "unlockLevel": 10,
+  "cast": 0.4,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -19634,6 +19651,7 @@
    "en": "After a short focus a beam of light burns the chosen enemy. Moving away, a stun or losing sight ends it; you are slowed while it lasts."
   },
   "unlockLevel": 45,
+  "cast": 0.5,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -20686,6 +20704,7 @@
    "en": "A thread of light ties you to an ally: part of every heal you receive also heals them."
   },
   "unlockLevel": 25,
+  "cast": 0.4,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -20828,6 +20847,7 @@
    "en": "A stream of light heals the aimed ally (or you) at once."
   },
   "unlockLevel": 1,
+  "cast": 0.4,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -21920,6 +21940,7 @@
    "en": "A small arcane orb flies to the locked or aimed enemy (or straight ahead). Walls stop it."
   },
   "unlockLevel": 1,
+  "cast": 0.3,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -22608,6 +22629,7 @@
    "en": "Mark an area and call meteors one after another; each warned impact burns. Bosses take less."
   },
   "unlockLevel": 70,
+  "cast": 0.7,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -25902,6 +25924,7 @@
    "en": "Removes the strongest harmful effects from the aimed ally (or you). System penalties stay."
   },
   "unlockLevel": 20,
+  "cast": 0.3,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -26550,6 +26573,7 @@
    "en": "A seal above the chosen spot: columns of light fall in pulses, healing allies and striking enemies beneath."
   },
   "unlockLevel": 70,
+  "cast": 0.7,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [
@@ -28166,6 +28190,7 @@
    "en": "A rune seal on the ground: allies inside heal every second, enemies inside take light damage."
   },
   "unlockLevel": 35,
+  "cast": 0.7,
   "passiveSlot": false,
   "uniquePassive": false,
   "levels": [

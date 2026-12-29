@@ -2,7 +2,7 @@
 title: 'Your first gate'
 description: 'How to find a gate you can handle, clear it and use the loot.'
 order: 1
-verified: '0.98.0'
+verified: '0.99.0'
 sourceOnly: true
 related: ['gate/kasaka_lair', 'monster/kasaka', 'item/kasaka_fang', 'guide/gates', 'page/bestiary/reading-attacks']
 synonyms: ['первые врата', 'first dungeon', 'первое подземелье']
@@ -20,6 +20,8 @@ synonyms: ['первые врата', 'first dungeon', 'первое подзе�
 Gates open near hunters on their own. A [Gate Locator](../items/gate-locator) reports the coordinates and shows an arrow. You can open your own gate with a [Gate Key](../items/gate-key).
 
 Rank E gates suit a beginner: [Goblin Burrows](goblin-warren), [Flooded Crypt](flooded-crypt), [Kobold Mine](kobold-mine) or [Old Sewers](old-sewers).
+
+Look at the level of the monsters. With every level they gain health, damage and armor, so a monster ten levels above you is a clearly harder fight. Enemies are also [stronger against a group](../start/multiplayer#how-strong-gate-enemies-are).
 
 From level 5 on gates may have [special conditions](../guide/conditions), such as darkness or no healing. With a gauge you see them before you enter.
 

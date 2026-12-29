@@ -2,10 +2,10 @@
 title: 'Combos and super attacks'
 description: 'How to strike in a series, collect combo points and keep enough energy.'
 order: 1
-verified: '0.98.0'
+verified: '0.99.0'
 sourceOnly: true
 related: ['page/combat/class-moves', 'guide/combat', 'guide/training', 'page/bestiary/reading-attacks', 'page/classes']
-synonyms: ['комбо', 'суперудар', 'ульта', 'энергия', 'выносливость', 'combo', 'super attack', 'ultimate', 'stamina', 'energy']
+synonyms: ['cast time', 'casting', 'spell', 'комбо', 'суперудар', 'ульта', 'энергия', 'выносливость', 'combo', 'super attack', 'ultimate', 'stamina', 'energy']
 ---
 
 ## A series of four blows
@@ -41,6 +41,14 @@ Energy starts to come back 0.75 seconds after you spend it, about 23 a second. A
 
 After a plain dodge or a block energy comes back at half speed for 2 seconds. A perfect dodge does not slow it down.
 
+## Cast time
+
+The Mage and the Healer cast most of their spells for 0.3 to 0.8 seconds: the stronger the spell, the longer it takes. The time is on the page of every [skill](../skills) and in the Skills window.
+
+- While you cast you walk slowly, jump low and cannot strike. A bar under the crosshair shows how much is left.
+- A dodge, a raised shield or a stun breaks the spell off. It then costs no mana and no cooldown.
+- Barriers, Arcane Dash and the class move are instant.
+
 ## Dodge
 
 Press <kbd>C</kbd> in combat mode. You move about 5 blocks in the direction you are walking, or backwards if you stand still. A dodge breaks off any attack of yours, and the next one is ready in a second.
@@ -49,7 +57,7 @@ A **perfect dodge** happens when you press right before the blow. It also makes 
 
 ## Over-the-shoulder camera
 
-<kbd>F6</kbd> turns the camera on and off, <kbd>Z</kbd> changes the shoulder. The crosshair turns red over an enemy you can reach.
+<kbd>F6</kbd> turns the camera on and off, <kbd>Z</kbd> changes the shoulder. It stays on through gates, scenes and restarts until you switch it off. The crosshair turns red over an enemy you can reach.
 
 ## Where to practise
 

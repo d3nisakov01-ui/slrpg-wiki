@@ -10,7 +10,7 @@ summary: "Holds monsters and protects allies. Very tough but deals little damage
 - Provocation makes monsters attack you.
 - Shield Bash interrupts normal monsters.
 - Intercept covers an ally.
-- Living Bastion covers the allies behind you. See [class moves](../combat/class-moves).
+- Living Bastion covers the allies behind you and stuns enemies at its walls. See [class moves](../combat/class-moves).
 
 **Weaknesses**
 

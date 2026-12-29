@@ -2,7 +2,7 @@
 title: 'Rescue and partners'
 description: 'How to lift a fallen hunter and what a partner gives you.'
 order: 4
-verified: '0.98.0'
+verified: '0.99.0'
 sourceOnly: true
 related: ['page/start/multiplayer', 'class/healer', 'page/gates/first-gate', 'page/start/controls', 'page/help/server-settings']
 synonyms: ['напарник', 'напарники', 'спасение', 'поднять товарища', 'упал', 'воскрешение', 'прыжок к напарнику', 'неразлучные', 'partner', 'rescue', 'revive', 'fallen', 'lift', 'resurrection', 'inseparable']

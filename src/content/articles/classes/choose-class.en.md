@@ -2,7 +2,7 @@
 title: 'Which class to choose'
 description: 'A short comparison of the six classes by role, difficulty and range.'
 order: 1
-verified: '0.98.0'
+verified: '0.99.0'
 sourceOnly: true
 related: ['page/classes', 'page/talents', 'page/skills']
 synonyms: ['какой класс выбрать', 'лучший класс', 'best class', 'which class']

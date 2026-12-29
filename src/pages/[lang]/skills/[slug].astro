@@ -5,7 +5,7 @@ import Wiki from '~/layouts/Wiki.astro';
 import { items, skills, type Skill } from '~/lib/data';
 import { cut, ownerName, skillMeta } from '~/lib/entity';
 import { LANGS, num, pick, SKILL_TYPE, type Lang } from '~/lib/i18n';
-import { asset } from '~/lib/site';
+import { asset, url } from '~/lib/site';
 export const getStaticPaths = () => LANGS.flatMap((lang) => skills.map((s) => ({ params: { lang, slug: s.slug }, props: { s } })));
 const lang = Astro.params.lang as Lang; const t = pick(lang); const { s } = Astro.props as { s: Skill };
 const near = skills.filter((x) => x.ownerId === s.ownerId && x !== s).sort((a, b) => Math.abs(a.unlockLevel - s.unlockLevel) - Math.abs(b.unlockLevel - s.unlockLevel)).slice(0, 5);
@@ -18,7 +18,8 @@ const rune = s.owner !== 'system' ? items.find((i) => i.id === 'skill_rune') : u
   {s.levels.length > 0 && <>
     <h2>{t('Числа по уровням навыка', 'Numbers per skill level')}</h2>
     {s.levels.length > 1 && <div class="levels" data-levels hidden><fieldset><legend>{t('Уровень навыка', 'Skill level')}</legend>{s.levels.map((l, i) => <label><input type="radio" name="level" value={l.level} checked={i === 0} /><span>{l.level}</span></label>)}</fieldset></div>}
-    <div data-level-boxes>{s.levels.map((l) => <div class="level-box" data-level={l.level}><h3>{t(`Уровень ${l.level}`, `Level ${l.level}`)}</h3><dl class="facts">{l.mana > 0 && <div><dt>{t('Мана', 'Mana')}</dt><dd>{num(lang, l.mana)}</dd></div>}{l.cooldown > 0 && <div><dt>{t('Перезарядка', 'Cooldown')}</dt><dd>{num(lang, l.cooldown)} {t('с', 's')}</dd></div>}{l.drain > 0 && <div><dt>{t('Расход маны в секунду', 'Mana per second')}</dt><dd>{num(lang, l.drain)}</dd></div>}</dl>{l.details.length > 0 && <ul>{l.details.map((x) => <li>{x[lang]}</li>)}</ul>}</div>)}</div>
+    <div data-level-boxes>{s.levels.map((l) => <div class="level-box" data-level={l.level}><h3>{t(`Уровень ${l.level}`, `Level ${l.level}`)}</h3><dl class="facts">{l.mana > 0 && <div><dt>{t('Мана', 'Mana')}</dt><dd>{num(lang, l.mana)}</dd></div>}{l.cooldown > 0 && <div><dt>{t('Перезарядка', 'Cooldown')}</dt><dd>{num(lang, l.cooldown)} {t('с', 's')}</dd></div>}{s.cast && <div><dt>{t('Чтение', 'Cast time')}</dt><dd>{num(lang, s.cast)} {t('с', 's')}</dd></div>}{l.drain > 0 && <div><dt>{t('Расход маны в секунду', 'Mana per second')}</dt><dd>{num(lang, l.drain)}</dd></div>}</dl>{l.details.length > 0 && <ul>{l.details.map((x) => <li>{x[lang]}</li>)}</ul>}</div>)}</div>
+  {s.cast && <p>{t('Пока вы читаете заклинание, вы идёте медленно и не можете бить. Уклонение, щит или оглушение прервут его, но мана и перезарядка не потратятся.', 'While you cast, you walk slowly and cannot strike. A dodge, a shield or a stun breaks the spell off, but then it costs no mana and no cooldown.')} <a href={url(lang, 'combat/combo-and-super')}>{t('Подробнее', 'More')}</a></p>}
   </>}
   {rune && <p>{t('Уровень навыка повышают за очки навыков, а новые навыки можно выучить и', 'Raise the skill level with skill points; skills can also be learned from a')} <Ref lang={lang} id="item/skill_rune" label={t('руной навыка', 'skill rune')} icon={false} />.</p>}
 </Wiki>

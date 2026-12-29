@@ -2,7 +2,7 @@
 title: 'Какой класс выбрать'
 description: 'Короткое сравнение шести классов по роли, сложности и дистанции.'
 order: 1
-verified: '0.98.0'
+verified: '0.99.0'
 sourceOnly: true
 related: ['page/classes', 'page/talents', 'page/skills']
 synonyms: ['какой класс выбрать', 'лучший класс', 'best class', 'which class']

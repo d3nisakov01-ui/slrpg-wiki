@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "0.99.0",
+  "status": "published",
+  "type": "release",
+  "version": "0.99.0",
+  "publishedAt": "2026-12-29T05:00:00Z",
+  "minecraft": "1.21.1",
+  "loader": "NeoForge",
+  "loaderVersion": "21.1.267",
+  "curseForgeFileUrl": "https://www.curseforge.com/minecraft/mc-mods/solo-leveling-rpg/files/10698274",
+  "cover": null,
+  "relatedWikiIds": [
+    "page/combat/class-moves",
+    "page/combat/combo-and-super",
+    "page/start/multiplayer",
+    "page/bestiary/reading-attacks",
+    "page/help/server-settings"
+  ],
+  "translations": {
+    "ru": {
+      "title": "Каждый удар в цель",
+      "summary": "Удары и снаряды больше не пропадают, монстры стали серьёзными противниками, а бастион Танка превратился в настоящую крепость.",
+      "added": [
+        "**Маг и Целитель читают заклинания** от 0,3 до 0,8 секунды. Уклонение, щит или оглушение прерывают чтение, но мана и перезарядка тогда не тратятся. Барьеры и «Магический рывок» по-прежнему мгновенные.",
+        "**Враги во вратах подстраиваются под группу.** Для двух охотников здоровье, урон и броня монстров и боссов в 1,5 раза выше, для трёх в 2 раза, и каждый следующий добавляет ещё половину."
+      ],
+      "changed": [
+        "**Обычные монстры крепче и быстрее:** здоровье и защита выше в 1,5 раза, скорость в 1,2 раза, отдых между атаками в 1,2 раза короче. Предупреждение перед ударом прежнее.",
+        "**Уровень монстра теперь чувствуется:** с каждым уровнем здоровье, урон и броня растут быстрее, чем раньше.",
+        "**У всех боссов в 1,5 раза больше здоровья**, у боссов кампании в 2,5 раза.",
+        "**Танк, «Живой бастион»:** из земли поднимается каменная крепостная стена. Она отбрасывает врагов и оглушает их на 1,5 секунды, боссов на вдвое меньшее время.",
+        "**Воин, «Пробуждение титана»:** перерыв 75 секунд вместо 30, зато повторённые удары титана сильнее на 20 %."
+      ],
+      "fixed": [
+        "**Стрелы, магия и удары больше не проходят сквозь врага**, когда он бросается, прыгает или заканчивает атаку. Выстрел в упор тоже попадает.",
+        "**Удар сразу после чужого удара засчитывается.** Раньше монстр, которого только что ранил кто-то другой, мог не получить урона.",
+        "**Камера из-за плеча (F6) остаётся включённой**, пока вы сами её не выключите: после врат, сцен, смерти и перезапуска игры."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Перед обновлением** сделайте копию мира. Одна и та же версия нужна серверу и всем игрокам.",
+        "**Владельцам серверов:** рост монстров с уровнем, их защита и скорость и две настройки титана получили новые имена. Если вы меняли старые, задайте значения заново. Новые настройки есть в разделах `monsters` и `casting`."
+      ]
+    },
+    "en": {
+      "title": "Every Blow Counts",
+      "summary": "Blows and shots no longer vanish, monsters are serious opponents, and the Tank's bastion is now a real fortress.",
+      "added": [
+        "**The Mage and the Healer now cast their spells** for 0.3 to 0.8 seconds. A dodge, a shield or a stun breaks the spell off, but then it costs no mana and no cooldown. Barriers and Arcane Dash are still instant.",
+        "**Gate enemies follow the size of your group.** For two hunters health, damage and armor of monsters and bosses are 1.5 times higher, for three 2 times, and each further hunter adds another half."
+      ],
+      "changed": [
+        "**Ordinary monsters are tougher and faster:** 1.5 times the health and defence, 1.2 times the speed, and 1.2 times less rest between attacks. The warning before a blow is the same.",
+        "**You can feel a monster's level:** health, damage and armor grow faster with every level than before.",
+        "**Every boss has 1.5 times the health**, bosses of the campaign 2.5 times.",
+        "**Tank, Living Bastion:** a stone fortress wall rises from the ground. It throws enemies back and stuns them for 1.5 seconds, bosses for half as long.",
+        "**Warrior, Titan's Awakening:** recovers in 75 seconds instead of 30, but the titan's repeated blows are 20% stronger."
+      ],
+      "fixed": [
+        "**Arrows, magic and blows no longer pass through an enemy** that rushes, leaps or finishes an attack. Point-blank shots land too.",
+        "**A blow right after somebody else's now counts.** A monster that had just been hurt by another source could take no damage before.",
+        "**The over-the-shoulder camera (F6) stays on** until you switch it off yourself: through gates, scenes, death and restarts."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Before updating** copy your world. The server and every player need the same version.",
+        "**Server owners:** monster growth per level, their defence and speed, and two titan settings have new names. If you changed the old ones, set your values again. New settings are in the `monsters` and `casting` sections."
+      ]
+    }
+  }
+}
