@@ -2,7 +2,7 @@
 title: 'Class moves'
 description: 'How to use the special combat move of each of the six classes.'
 order: 2
-verified: '0.99.0'
+verified: '1.0.0'
 sourceOnly: true
 related: ['page/combat/combo-and-super', 'page/classes', 'page/skills', 'page/start/controls', 'page/help/server-settings']
 synonyms: ['приём класса', 'приемы', 'титан', 'ярость', 'теневое преследование', 'живой бастион', 'небесный охотник', 'рунический контур', 'власть над временем', 'перемотка', 'class move', 'titan', 'rage', 'shadow pursuit', 'living bastion', 'sky hunter', 'rune contour', 'power over time', 'rewind']
@@ -39,8 +39,9 @@ Move, resize or hide the indicator in the HUD layout: every System window has a 
 
 ![An Assassin closes in on a locked monster and leaves a shadow figure behind](../../../assets/art/move-assassin.webp)
 
-Lock a target and strike while it is no more than 5 blocks beyond your reach. You close in and the blow lands.
+Lock a target and strike while it is no more than 5 blocks beyond your reach. You end up right next to it and facing it, and the blow lands.
 
+- The move keeps up with a moving target. At a huge boss you stop at the edge of its body.
 - The way to the target must be free. If the move does not work, the game tells you why.
 - You are not protected on the way and hit nobody else.
 - When the locked target dies, the lock moves to the next enemy within 12 blocks.
@@ -76,6 +77,7 @@ Raise your shield no more than 0.5 seconds before a blow from the front. A stone
 
 Lock a target, jump and press dodge (<kbd>C</kbd>) in the air. The movement keys choose the direction. Hold attack to shoot up to three arrows.
 
+- The arrows are aimed ahead of the locked target and bend after it a little. Walls stop them.
 - Each arrow deals 65% of a plain shot and is used up as usual.
 - The move does not protect you and gives no combo points.
 - Under a low ceiling the leap is lower, and in a tight place it does not work at all.

@@ -10,5 +10,8 @@ export const SOURCE_NOTE: Record<string, L10n> = {
   'world-ore': { ru: 'Встречается в земле обычного мира.', en: 'Found underground in the Overworld.' },
   'gate-material': { ru: 'Падает с монстров врат, ранг равен рангу врат: останки 8 %, ядро 3 %. Боссы дают материалы всегда.', en: 'Drops from gate monsters at the gate rank: remains 8%, core 3%. Bosses always give materials.' },
   trial: { ru: 'Даётся на 10 уровне и затем каждые 10 уровней. Заберите ключ во вкладке «Класс» окна Системы.', en: 'Earned at level 10 and then every 10 levels. Take it in the Class tab of the System window.' },
+  rune: { ru: 'Выпадает за победу над боссом: 2 % на руну своего класса и 3 % на руну чужого, у каждого участника боя отдельно. Иногда продаётся у Торговой гильдии и на рынке рун.', en: 'Drops for a victory over a boss: 2% for a rune of your class and 3% for one of another, rolled for every fighter. Sometimes sold by the Trade Guild and on the Rune Market.' },
+  'mastery-stone': { ru: 'Делается в окне навыков из 5 осколков рун и малого кристалла маны.', en: 'Made in the Skills window from 5 rune shards and a small mana crystal.' },
+  shard: { ru: 'Остаётся от разобранной руны навыка: от 1 осколка за обычную до 16 за легендарную.', en: 'Left when you break a skill rune: from 1 shard for a common one to 16 for a legendary one.' },
   story: { ru: 'Выдаётся по ходу кампании. Потерянный ключ возвращается через книгу заданий.', en: 'Given during the campaign. A lost key comes back through the quest book.' },
 };

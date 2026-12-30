@@ -2,7 +2,7 @@
 title: 'First awakening'
 description: 'The way from a new world to your first class: what to press and where to go.'
 order: 2
-verified: '0.99.0'
+verified: '1.0.0'
 sourceOnly: true
 related: ['page/gates/first-gate', 'page/classes', 'page/start/controls', 'guide/basics']
 synonyms: ['начало', 'awakening', 'пробуждение', 'новичок', 'beginner']
@@ -49,10 +49,10 @@ The Hunters Association stands west of the world spawn, the Trade Guild stands e
 
 ## Turn on combat mode
 
-Press <kbd>R</kbd> to turn on combat mode. Skills work only in this mode: a red frame appears around the skill bar. Keys <kbd>1</kbd> to <kbd>0</kbd> use the skills in your quick slots. Hold the attack button to strike in a [series](../combat/combo-and-super) and press <kbd>C</kbd> to dodge.
+Press <kbd>R</kbd> to turn on combat mode. Skills work only in this mode: a red frame appears around the skill bar. Keys <kbd>1</kbd> to <kbd>0</kbd> use the skills in your quick slots. At first your class has one skill, the others are learned from boss [runes](../combat/skill-runes). Hold the attack button to strike in a [series](../combat/combo-and-super) and press <kbd>C</kbd> to dodge.
 
 ## Remember the daily quest
 
-The System gives you a quest every in-game day. If you do not finish it, you go to the Penalty Zone full of monsters. A quest given late in the evening is never punished.
+The System gives you a quest every in-game day. If you do not finish it, you go to the [Penalty Zone](../progress/penalty-zone), a desert of giant centipedes. A quest given late in the evening is never punished.
 
 Next, try your [first gate](../gates/first-gate).

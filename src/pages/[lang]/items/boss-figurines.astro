@@ -1,0 +1,24 @@
+---
+import Art from '~/components/Art.astro';
+import Wiki from '~/layouts/Wiki.astro';
+import shelf from '~/assets/art/figurine-shelf.webp';
+import { items, monsterById } from '~/lib/data';
+import { langPaths, percent, pick, type Lang } from '~/lib/i18n';
+import { asset, url } from '~/lib/site';
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang; const t = pick(lang);
+const TIER = [['ordinary', t('Обычные боссы', 'Ordinary bosses')], ['strengthened', t('Усиленные боссы', 'Strengthened bosses')], ['high', t('Высокоранговые боссы', 'High-rank bosses')], ['legendary', t('Легендарные боссы', 'Legendary bosses')], ['story', t('Противники из сюжета', 'Story opponents')]] as const;
+const all = items.flatMap((i) => (i.figurine ? [{ i, f: i.figurine, boss: monsterById(i.figurine.boss)! }] : []));
+const groups = TIER.map(([id, label]) => ({ id, label, rows: all.filter((x) => x.f.tier === id) }));
+if (groups.reduce((n, g) => n + g.rows.length, 0) !== all.length) throw new Error('Есть фигурки неизвестного вида');
+---
+<Wiki lang={lang} path="items/boss-figurines" title={t('Фигурки боссов', 'Boss figurines')} description={t(`Коллекция из ${all.length} фигурок: с какого босса падает каждая и с каким шансом.`, `A collection of ${all.length} figurines: which boss drops each one and how often.`)} group="items" wide toc={[{ id: 'get', label: t('Как получить', 'How to get one') }, { id: 'place', label: t('Как поставить', 'How to place it') }, ...groups.map((g) => ({ id: g.id, label: g.label }))]} keywords="фигурка, коллекция, полка, figurine, collectible, collection, shelf" related={[{ path: 'bosses', label: t('Боссы', 'Bosses') }, { path: 'items', label: t('Каталог предметов', 'Item catalogue') }]}>
+  <p class="lead">{t(`У каждого босса мода есть маленькая фигурка, всего их ${all.length}. Силы они не дают: это украшение дома и коллекция.`, `Every boss of the mod has a small figurine, ${all.length} in all. They give no power: they are for your home and your collection.`)}</p>
+  <Art src={shelf} alt={t('Фигурки боссов стоят в три ряда на полках', 'Boss figurines stand on three rows of shelves')} widths={[480, 800, 1100]} sizes="(max-width: 959px) 94vw, 740px" class="wide-art" />
+  <h2 id="get">{t('Как получить', 'How to get one')}</h2>
+  <p>{t('Фигурка может выпасть с побеждённого босса врат, сюжета или Башни. У каждого, кто наносил урон, получал его или помогал другим, свой шанс.', 'A figurine can drop from a defeated boss of a gate, of the story or of the Tower. Everyone who dealt damage, took it or helped the others has a chance of their own.')}</p>
+  <ul><li>{t('Босс сюжета считается один раз за акт.', 'A story boss counts once per act.')}</li><li>{t('Этаж Башни считается только при первом прохождении.', 'A floor of the Tower counts only the first time you clear it.')}</li><li>{t('С боссов, вызванных командой, ничего не выпадает.', 'Bosses called by a command drop nothing.')}</li></ul>
+  <h2 id="place">{t('Как поставить', 'How to place it')}</h2>
+  <p>{t('Нажмите правой кнопкой по блоку: фигурка повернётся к вам лицом. Ходить она не мешает. Чтобы забрать её, присядьте и нажмите правую кнопку пустой рукой или просто сломайте.', 'Right-click a block: the figurine turns its face to you. It never gets in the way when you walk. To take it back, sneak and right-click it with an empty hand, or simply break it.')}</p>
+  {groups.map((g) => <section><h2 id={g.id}>{g.label}: {percent(lang, g.rows[0]!.f.chance)}</h2><ul class="grid figs">{g.rows.map(({ i, boss }) => <li><a href={url(lang, `items/${i.slug}`)}><img src={asset(i.icon!)} alt="" width="150" height="150" loading="lazy" /><b>{boss.names[lang]}</b>{i.desc && <small>{i.desc[lang]}</small>}</a></li>)}</ul></section>)}
+</Wiki>

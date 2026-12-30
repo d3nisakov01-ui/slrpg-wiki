@@ -21,12 +21,12 @@ type Base = { id: string; slug: string; names: L10n; icon: string | null };
 export type ItemRef = { item: string | null; name: L10n; rank?: string };
 export type Drop = ItemRef & { chance: number | null; min: number; max: number; weightShare?: number; note?: string };
 export type Range = { min: number; max: number };
-export type Skill = Base & { kind: 'skill'; type: string; owner: string; ownerId: string | null; desc: L10n; unlockLevel: number; cast?: number; passiveSlot: boolean; uniquePassive: boolean; levels: { level: number; mana: number; cooldown: number; drain: number; details: L10n[] }[] };
+export type Skill = Base & { kind: 'skill'; type: string; owner: string; ownerId: string | null; desc: L10n; unlockLevel: number; cast?: number; passiveSlot: boolean; uniquePassive: boolean; levels: { level: number; mana: number; cooldown: number; drain: number; details: L10n[] }[]; rune?: { rarity: string; starter: boolean; perks: { level: number; text: L10n }[] } };
 export type HunterClass = Base & { kind: 'class'; desc: L10n; color: string; mana: number; stats: Record<string, number>; skills: string[]; weapons: string[] };
 export type Profession = Base & { kind: 'profession'; desc: L10n; color: string; minGrade: string; skills: string[] };
-export type Recipe = { type: string; pattern?: string[]; ingredients: (ItemRef & { count: number; key?: string })[]; count: number; resultRank?: string };
+export type Recipe = { type: string; pattern?: string[]; ingredients: (ItemRef & { count: number; key?: string })[]; count: number; resultRank?: string; station?: number; seconds?: number };
 export type Source = { type: string; ref: string; name: L10n; chance: number | null; min: number; max: number; price?: number; minRank?: string; rank?: string };
-export type Item = Base & { kind: 'item'; category: string; rarity: string; rank?: string; classId?: string; equipSlot?: string; setName?: L10n; armorType?: string; maxStack: number; durability?: number; sell?: number; trophyValue?: number; desc?: L10n; tooltip: L10n[]; modifiers: { name: L10n; value: string; slot: string }[]; recipes: Recipe[]; usedIn: string[]; sourceNotes: string[]; sources: Source[] };
+export type Item = Base & { kind: 'item'; category: string; rarity: string; rank?: string; classId?: string; equipSlot?: string; setName?: L10n; armorType?: string; maxStack: number; durability?: number; sell?: number; trophyValue?: number; desc?: L10n; tooltip: L10n[]; modifiers: { name: L10n; value: string; slot: string }[]; recipes: Recipe[]; usedIn: string[]; sourceNotes: string[]; sources: Source[]; figurine?: { boss: string; tier: string; chance: number } };
 export type Attack = { id: string; names: L10n; nameFrom: string; hint?: L10n; phase: number; windup: number; recovery: number; cooldown: number | null; damage: number; range: number | null; shapes: string[]; blows: number; chance?: number; effect?: string };
 export type Monster = Base & { kind: 'boss' | 'monster'; image: string | null; archetype: string; attributes: Record<string, number>; size: { width: number; height: number }; phases: { phase: number; health: number | null; line?: L10n }[]; attacks: Attack[]; gates: { gate: string; role: string }[]; landmarks: string[]; towerFloors: number[]; drops: Drop[] };
 export type MonsterRef = { monster: string | null; name: L10n };
@@ -50,14 +50,16 @@ export const chapters = as<Chapter[]>(chaptersJson);
 export const talents = as<TalentTree[]>(talentsJson);
 export const titles = as<{ id: string; names: L10n; desc: L10n; bonus: L10n; color: string }[]>(titlesJson);
 export const landmarks = as<Landmark[]>(landmarksJson);
-/** Глава «Приёмы классов» короче статьи вики combat/class-moves и повторяет её, поэтому своей страницы у главы нет. */
-export const handbook = as<Handbook[]>(handbookJson).filter((h) => h.id !== 'class_moves');
+/** Эти главы короче статей вики на ту же тему и повторяют их, поэтому своих страниц у глав нет. */
+const OWN_PAGE = ['class_moves', 'skill_runes', 'alchemy', 'figurines'];
+export const handbook = as<Handbook[]>(handbookJson).filter((h) => !OWN_PAGE.includes(h.id));
 export const tower = as<{ floor: number; rank: string; mobs: number; level: number; boss: string | null; bossLevel: number | null }[]>(towerJson);
 export const keys = as<{ id: string; names: L10n; key: string; section: string; place: number }[]>(keysJson);
 export const config = as<{ id: string; names: L10n; hint?: L10n; default: string | number | boolean; range?: string; section: string }[]>(configJson);
 
 const index = <T extends { id: string }>(rows: T[]) => { const m = new Map(rows.map((r) => [r.id, r])); return (id: string | null | undefined) => (id ? m.get(id) : undefined); };
 export const itemById = index(items), monsterById = index(monsters), gateById = index(gates), skillById = index(skills), classById = index(classes), professionById = index(professions), landmarkById = index(landmarks), handbookById = index(handbook), chapterById = index(chapters);
+export const RARITY_ORDER = ['common', 'uncommon', 'rare', 'epic', 'legendary'];
 export const RANK_ORDER = ['e', 'd', 'c', 'b', 'a', 's'];
 export const rankColor = (r: string) => ranks.find((x) => x.id === r)?.color ?? '#c6c2cf';
 export const byName = <T extends { names: L10n }>(lang: Lang, rows: T[]) => [...rows].sort((a, b) => a.names[lang].localeCompare(b.names[lang], lang));

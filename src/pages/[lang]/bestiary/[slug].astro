@@ -1,10 +1,11 @@
 ---
 import Badges from '~/components/Badges.astro';
 import Drops from '~/components/Drops.astro';
+import Ref from '~/components/Ref.astro';
 import Note from '~/components/Note.astro';
 import Wiki from '~/layouts/Wiki.astro';
 import { noteFor } from '~/lib/articles';
-import { landmarkById, gateById, monsters, tower, type Monster } from '~/lib/data';
+import { items, landmarkById, gateById, monsters, tower, type Monster } from '~/lib/data';
 import { cut, gateMeta, monsterMeta, monsterRanks } from '~/lib/entity';
 import { ARCHETYPE, ATTRIBUTE, EFFECT, LANGS, num, percent, pick, RANK, SHAPE, type Lang } from '~/lib/i18n';
 import { asset, url } from '~/lib/site';
@@ -23,6 +24,7 @@ const tips = m.attacks.length > 1 ? [
 ].filter((x): x is string => !!x) : [];
 const named = m.attacks.some((a) => a.nameFrom === 'wiki'); const phases = m.phases.filter((p) => p.phase > 1);
 const toc = [{ id: 'facts', label: t('Характеристики', 'Stats') }, ...(m.attacks.length ? [{ id: 'attacks', label: t('Атаки', 'Attacks') }] : []), ...(tips.length || noteFor('monster', m.id, lang) ? [{ id: 'tactics', label: t('Тактика', 'Tactics') }] : []), { id: 'where', label: t('Где встретить', 'Where to find') }, { id: 'drops', label: t('Добыча', 'Drops') }];
+const figurine = items.find((i) => i.figurine?.boss === m.id);
 const same = monsters.filter((x) => x !== m && x.gates.some((g) => m.gates.some((h) => h.gate === g.gate))).slice(0, 6);
 ---
 <Wiki lang={lang} path={`bestiary/${m.slug}`} title={m.names[lang]} description={cut(`${m.names[lang]}: ${monsterMeta(lang, m).toLowerCase()}. ${gates.length ? `${t('Встречается', 'Found in')}: ${gates.map((g) => g.gate.names[lang]).join(', ')}.` : ''} ${m.attacks.length ? `${t('Атаки', 'Attacks')}: ${m.attacks.map((a) => a.names[lang]).join(', ')}.` : ''}`)} group="bestiary" toc={toc} image={m.image ?? undefined} category={boss ? t('Босс', 'Boss') : t('Монстр', 'Monster')} keywords={`${m.names.ru}, ${m.names.en}, ${m.id}`} related={[{ path: 'guide/monsters', label: t('Как читать атаки', 'How to read attacks') }, ...same.map((x) => ({ path: `bestiary/${x.slug}`, label: x.names[lang] }))]}>
@@ -48,5 +50,7 @@ const same = monsters.filter((x) => x !== m && x.gates.some((g) => m.gates.some(
   {floors.length > 0 && <p><a href={url(lang, 'progress/tower')}>{t('Башня', 'The Tower')}</a>: {t('этажи', 'floors')} {floors.join(', ')}</p>}
   <h2 id="drops">{t('Добыча', 'Drops')}</h2>
   {m.drops.length > 0 ? <Drops lang={lang} drops={m.drops} /> : <p>{t('Личной добычи нет.', 'No personal drops.')}</p>}
+  {figurine && <p>{t('Коллекционная фигурка с шансом', 'A collectible figurine with a chance of')} {percent(lang, figurine.figurine!.chance)}: <Ref lang={lang} id={`item/${figurine.id}`} /></p>}
+  {boss && <p>{t('За победу над любым боссом у каждого участника боя есть шанс на', 'A victory over any boss gives everyone who fought a chance for a')} <a href={url(lang, 'combat/skill-runes')}>{t('руну навыка', 'skill rune')}</a>.</p>}
   {gates.length > 0 && (boss ? <p>{t('Как босс врат также роняет 3–5 трофеев, 3–5 кристаллов ранга врат, ядро и останки. Снаряжение около вашего уровня падает всегда.', 'As a gate boss it also drops 3–5 trophies, 3–5 crystals of the gate rank, a core and remains. A piece of gear close to your level always drops.')}</p> : <p>{t('Во вратах любой монстр может уронить кристалл маны ранга врат (25 %), останки (8 %), ядро (3 %) и снаряжение (5 %).', 'In gates any monster can drop a mana crystal of the gate rank (25%), remains (8%), a core (3%) and gear (5%).')}</p>)}
 </Wiki>

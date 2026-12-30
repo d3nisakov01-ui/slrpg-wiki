@@ -1,5 +1,5 @@
 import type { L10n, Lang } from './i18n.ts';
-import { ARCHETYPE, CATEGORY, CHAPTER_CATEGORY, GATE_TYPE, num, pick, RANK, SKILL_TYPE, SLOT } from './i18n.ts';
+import { ARCHETYPE, CATEGORY, CHAPTER_CATEGORY, GATE_TYPE, num, pick, RANK, RUNE, SKILL_TYPE, SLOT } from './i18n.ts';
 import * as d from './data.ts';
 import { articles } from './articles.ts';
 import { guidePath, NAV } from './nav.ts';
@@ -19,7 +19,7 @@ const cut = (s: string, n = 180) => (s.length > n ? s.slice(0, n).replace(/\s+\S
 export const rankText = (lang: Lang, r?: string) => (r ? pick(lang)(`ранг ${RANK[r]}`, `rank ${RANK[r]}`) : '');
 export const itemMeta = (lang: Lang, i: d.Item) => [i.equipSlot && i.category !== 'offhand' ? SLOT[i.equipSlot]![lang] : CATEGORY[i.category]![lang], rankText(lang, i.rank), i.classId ? d.classById(i.classId)!.names[lang] : ''].filter(Boolean).join(', ');
 export const ownerName = (lang: Lang, s: d.Skill) => (s.owner === 'class' ? d.classById(s.ownerId)?.names[lang] : s.owner === 'profession' ? d.professionById(s.ownerId)?.names[lang] : pick(lang)('Система', 'System')) ?? '';
-export const skillMeta = (lang: Lang, s: d.Skill) => [ownerName(lang, s), SKILL_TYPE[s.type]![lang], s.unlockLevel > 0 ? pick(lang)(`с ${s.unlockLevel} уровня`, `from level ${s.unlockLevel}`) : ''].filter(Boolean).join(', ');
+export const skillMeta = (lang: Lang, s: d.Skill) => [ownerName(lang, s), SKILL_TYPE[s.type]![lang], s.rune ? (s.rune.starter ? pick(lang)('первый навык класса', 'the first skill of the class') : pick(lang)(`${RUNE[s.rune.rarity]!.ru.toLowerCase()} руна`, `${RUNE[s.rune.rarity]!.en.toLowerCase()} rune`)) : s.unlockLevel > 0 ? pick(lang)(`с ${s.unlockLevel} уровня`, `from level ${s.unlockLevel}`) : ''].filter(Boolean).join(', ');
 export const gateMeta = (lang: Lang, g: d.Gate) => `${rankText(lang, g.rank)}, ${GATE_TYPE[g.type]![lang].toLowerCase()}, ${pick(lang)('уровни', 'levels')} ${g.levels.min}–${g.levels.max}`.replace(/^./, (c) => c.toUpperCase());
 export const monsterMeta = (lang: Lang, m: d.Monster) => [m.kind === 'boss' ? pick(lang)('Босс', 'Boss') : pick(lang)('Монстр', 'Monster'), ARCHETYPE[m.archetype]?.[lang] ?? ''].filter(Boolean).join(', ');
 /** Минимальный ранг врат, где встречается монстр. */

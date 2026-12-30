@@ -11,9 +11,11 @@ export const date = (lang: Lang, iso: string) => new Intl.DateTimeFormat(lang ==
 
 export const RANK: Record<string, string> = { e: 'E', d: 'D', c: 'C', b: 'B', a: 'A', s: 'S' };
 export const RARITY: Record<string, L10n> = { common: { ru: 'Обычный', en: 'Common' }, uncommon: { ru: 'Необычный', en: 'Uncommon' }, rare: { ru: 'Редкий', en: 'Rare' }, epic: { ru: 'Эпический', en: 'Epic' } };
+/** Редкость руны навыка. */
+export const RUNE: Record<string, L10n> = { common: { ru: 'Обычная', en: 'Common' }, uncommon: { ru: 'Необычная', en: 'Uncommon' }, rare: { ru: 'Редкая', en: 'Rare' }, epic: { ru: 'Эпическая', en: 'Epic' }, legendary: { ru: 'Легендарная', en: 'Legendary' } };
 export const CATEGORY: Record<string, L10n> = {
   weapon: { ru: 'Оружие', en: 'Weapon' }, offhand: { ru: 'Левая рука', en: 'Off-hand' }, armor: { ru: 'Броня', en: 'Armor' }, accessory: { ru: 'Аксессуар', en: 'Accessory' }, consumable: { ru: 'Расходник', en: 'Consumable' }, scroll: { ru: 'Свиток', en: 'Scroll' },
-  gem: { ru: 'Самоцвет или руна', en: 'Gem or rune' }, material: { ru: 'Материал', en: 'Material' }, trophy: { ru: 'Трофей', en: 'Trophy' }, tool: { ru: 'Инструмент', en: 'Tool' }, device: { ru: 'Прибор', en: 'Device' }, key: { ru: 'Ключ', en: 'Key' }, box: { ru: 'Бокс', en: 'Box' }, block: { ru: 'Блок', en: 'Block' },
+  gem: { ru: 'Самоцвет или руна', en: 'Gem or rune' }, material: { ru: 'Материал', en: 'Material' }, trophy: { ru: 'Трофей', en: 'Trophy' }, tool: { ru: 'Инструмент', en: 'Tool' }, device: { ru: 'Прибор', en: 'Device' }, key: { ru: 'Ключ', en: 'Key' }, box: { ru: 'Бокс', en: 'Box' }, block: { ru: 'Блок', en: 'Block' }, figurine: { ru: 'Фигурка', en: 'Figurine' },
 };
 export const SKILL_TYPE: Record<string, L10n> = { active: { ru: 'Активный', en: 'Active' }, passive: { ru: 'Пассивный', en: 'Passive' }, toggle: { ru: 'Переключаемый', en: 'Toggle' } };
 export const SLOT: Record<string, L10n> = { head: { ru: 'Голова', en: 'Head' }, chest: { ru: 'Грудь', en: 'Chest' }, legs: { ru: 'Ноги', en: 'Legs' }, feet: { ru: 'Ступни', en: 'Feet' }, offhand: { ru: 'Левая рука', en: 'Off-hand' }, ring: { ru: 'Кольцо', en: 'Ring' }, necklace: { ru: 'Ожерелье', en: 'Necklace' }, bracelet: { ru: 'Браслет', en: 'Bracelet' }, earring: { ru: 'Серьга', en: 'Earring' } };

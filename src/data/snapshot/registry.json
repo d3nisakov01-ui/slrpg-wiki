@@ -834,6 +834,11 @@
   "ru": "Око бездны",
   "en": "Abyssal Eye"
  },
+ "item/alchemy_station": {
+  "slug": "alchemy-station",
+  "ru": "Алхимическая стойка",
+  "en": "Alchemy Station"
+ },
  "item/ancient_bandage": {
   "slug": "ancient-bandage",
   "ru": "Древний бинт",
@@ -843,6 +848,26 @@
   "slug": "anvil-hammer",
   "ru": "Молот-наковальня (C)",
   "en": "Anvil Hammer (C)"
+ },
+ "item/arcane_resonance_common": {
+  "slug": "arcane-resonance-common",
+  "ru": "Обычное зелье резонанса маны",
+  "en": "Common Potion of Mana Resonance"
+ },
+ "item/arcane_resonance_perfect": {
+  "slug": "arcane-resonance-perfect",
+  "ru": "Совершенное зелье резонанса маны",
+  "en": "Perfect Potion of Mana Resonance"
+ },
+ "item/arcane_resonance_refined": {
+  "slug": "arcane-resonance-refined",
+  "ru": "Очищенное зелье резонанса маны",
+  "en": "Refined Potion of Mana Resonance"
+ },
+ "item/arcane_resonance_superior": {
+  "slug": "arcane-resonance-superior",
+  "ru": "Превосходное зелье резонанса маны",
+  "en": "Superior Potion of Mana Resonance"
  },
  "item/arcane_tonic": {
   "slug": "arcane-tonic",
@@ -1308,6 +1333,26 @@
   "slug": "chieftain-cleaver",
   "ru": "Тесак вождя",
   "en": "Chieftain's Cleaver"
+ },
+ "item/clarity_common": {
+  "slug": "clarity-common",
+  "ru": "Обычное зелье ясности",
+  "en": "Common Potion of Clarity"
+ },
+ "item/clarity_perfect": {
+  "slug": "clarity-perfect",
+  "ru": "Совершенное зелье ясности",
+  "en": "Perfect Potion of Clarity"
+ },
+ "item/clarity_refined": {
+  "slug": "clarity-refined",
+  "ru": "Очищенное зелье ясности",
+  "en": "Refined Potion of Clarity"
+ },
+ "item/clarity_superior": {
+  "slug": "clarity-superior",
+  "ru": "Превосходное зелье ясности",
+  "en": "Superior Potion of Clarity"
  },
  "item/compression_seal": {
   "slug": "compression-seal",
@@ -1924,6 +1969,26 @@
   "ru": "Эльфийский осколок льда",
   "en": "Elven Ice Shard"
  },
+ "item/endurance_elixir_common": {
+  "slug": "endurance-elixir-common",
+  "ru": "Обычный эликсир выносливости",
+  "en": "Common Elixir of Endurance"
+ },
+ "item/endurance_elixir_perfect": {
+  "slug": "endurance-elixir-perfect",
+  "ru": "Совершенный эликсир выносливости",
+  "en": "Perfect Elixir of Endurance"
+ },
+ "item/endurance_elixir_refined": {
+  "slug": "endurance-elixir-refined",
+  "ru": "Очищенный эликсир выносливости",
+  "en": "Refined Elixir of Endurance"
+ },
+ "item/endurance_elixir_superior": {
+  "slug": "endurance-elixir-superior",
+  "ru": "Превосходный эликсир выносливости",
+  "en": "Superior Elixir of Endurance"
+ },
  "item/enhancement_stone": {
   "slug": "enhancement-stone",
   "ru": "Камень заточки",
@@ -1938,6 +2003,251 @@
   "slug": "executioner-greatsword",
   "ru": "Меч палача (E)",
   "en": "Executioner's Greatsword (E)"
+ },
+ "item/figurine_ant_queen": {
+  "slug": "figurine-ant-queen",
+  "ru": "Коллекционная фигурка: Королева муравьёв",
+  "en": "Collectible Figurine: Ant Queen"
+ },
+ "item/figurine_antares": {
+  "slug": "figurine-antares",
+  "ru": "Коллекционная фигурка: Антарес",
+  "en": "Collectible Figurine: Antares"
+ },
+ "item/figurine_arch_lich": {
+  "slug": "figurine-arch-lich",
+  "ru": "Коллекционная фигурка: Архилич",
+  "en": "Collectible Figurine: Arch Lich"
+ },
+ "item/figurine_architect": {
+  "slug": "figurine-architect",
+  "ru": "Коллекционная фигурка: Архитектор",
+  "en": "Collectible Figurine: The Architect"
+ },
+ "item/figurine_baran": {
+  "slug": "figurine-baran",
+  "ru": "Коллекционная фигурка: Баран, Король демонов",
+  "en": "Collectible Figurine: Baran, the Demon King"
+ },
+ "item/figurine_baruka": {
+  "slug": "figurine-baruka",
+  "ru": "Коллекционная фигурка: Барука",
+  "en": "Collectible Figurine: Baruka"
+ },
+ "item/figurine_beru": {
+  "slug": "figurine-beru",
+  "ru": "Коллекционная фигурка: Беру, Король муравьёв",
+  "en": "Collectible Figurine: Beru, the Ant King"
+ },
+ "item/figurine_bog_witch": {
+  "slug": "figurine-bog-witch",
+  "ru": "Коллекционная фигурка: Болотная ведьма",
+  "en": "Collectible Figurine: Bog Witch"
+ },
+ "item/figurine_brood_mother": {
+  "slug": "figurine-brood-mother",
+  "ru": "Коллекционная фигурка: Мать выводка",
+  "en": "Collectible Figurine: Brood Mother"
+ },
+ "item/figurine_cave_crab": {
+  "slug": "figurine-cave-crab",
+  "ru": "Коллекционная фигурка: Пещерный краб",
+  "en": "Collectible Figurine: Cave Crab"
+ },
+ "item/figurine_cerberus": {
+  "slug": "figurine-cerberus",
+  "ru": "Коллекционная фигурка: Цербер",
+  "en": "Collectible Figurine: Cerberus"
+ },
+ "item/figurine_crypt_keeper": {
+  "slug": "figurine-crypt-keeper",
+  "ru": "Коллекционная фигурка: Хранитель склепа",
+  "en": "Collectible Figurine: Crypt Keeper"
+ },
+ "item/figurine_crystal_behemoth": {
+  "slug": "figurine-crystal-behemoth",
+  "ru": "Коллекционная фигурка: Кристальный бегемот",
+  "en": "Collectible Figurine: Crystal Behemoth"
+ },
+ "item/figurine_cursed_pharaoh": {
+  "slug": "figurine-cursed-pharaoh",
+  "ru": "Коллекционная фигурка: Проклятый фараон",
+  "en": "Collectible Figurine: Cursed Pharaoh"
+ },
+ "item/figurine_dark_elf": {
+  "slug": "figurine-dark-elf",
+  "ru": "Коллекционная фигурка: Тёмный эльф-клинок",
+  "en": "Collectible Figurine: Dark Elf Blade"
+ },
+ "item/figurine_dongsoo": {
+  "slug": "figurine-dongsoo",
+  "ru": "Коллекционная фигурка: Хван Донсу",
+  "en": "Collectible Figurine: Hwang Dongsoo"
+ },
+ "item/figurine_dongsuk": {
+  "slug": "figurine-dongsuk",
+  "ru": "Коллекционная фигурка: Хван Донсок",
+  "en": "Collectible Figurine: Hwang Dongsuk"
+ },
+ "item/figurine_frost_colossus": {
+  "slug": "figurine-frost-colossus",
+  "ru": "Коллекционная фигурка: Ледяной колосс",
+  "en": "Collectible Figurine: Frost Colossus"
+ },
+ "item/figurine_fungal_patriarch": {
+  "slug": "figurine-fungal-patriarch",
+  "ru": "Коллекционная фигурка: Грибной патриарх",
+  "en": "Collectible Figurine: Fungal Patriarch"
+ },
+ "item/figurine_gargoyle": {
+  "slug": "figurine-gargoyle",
+  "ru": "Коллекционная фигурка: Горгулья",
+  "en": "Collectible Figurine: Gargoyle"
+ },
+ "item/figurine_gate_giant": {
+  "slug": "figurine-gate-giant",
+  "ru": "Коллекционная фигурка: Гигант у Врат",
+  "en": "Collectible Figurine: Giant at the Gate"
+ },
+ "item/figurine_ghoul": {
+  "slug": "figurine-ghoul",
+  "ru": "Коллекционная фигурка: Гуль",
+  "en": "Collectible Figurine: Ghoul"
+ },
+ "item/figurine_giant_rat": {
+  "slug": "figurine-giant-rat",
+  "ru": "Коллекционная фигурка: Гигантская крыса",
+  "en": "Collectible Figurine: Giant Rat"
+ },
+ "item/figurine_giant_stone_golem": {
+  "slug": "figurine-giant-stone-golem",
+  "ru": "Коллекционная фигурка: Большой каменный голем",
+  "en": "Collectible Figurine: Giant Stone Golem"
+ },
+ "item/figurine_goblin_chieftain": {
+  "slug": "figurine-goblin-chieftain",
+  "ru": "Коллекционная фигурка: Вождь гоблинов",
+  "en": "Collectible Figurine: Goblin Chieftain"
+ },
+ "item/figurine_greed": {
+  "slug": "figurine-greed",
+  "ru": "Коллекционная фигурка: Грид",
+  "en": "Collectible Figurine: Greed"
+ },
+ "item/figurine_igris": {
+  "slug": "figurine-igris",
+  "ru": "Коллекционная фигурка: Игрис Кровавый",
+  "en": "Collectible Figurine: Igris the Blood-Red"
+ },
+ "item/figurine_infernal_lord": {
+  "slug": "figurine-infernal-lord",
+  "ru": "Коллекционная фигурка: Владыка пламени",
+  "en": "Collectible Figurine: Infernal Lord"
+ },
+ "item/figurine_iron": {
+  "slug": "figurine-iron",
+  "ru": "Коллекционная фигурка: Железный рыцарь Айрон",
+  "en": "Collectible Figurine: Iron"
+ },
+ "item/figurine_kasaka": {
+  "slug": "figurine-kasaka",
+  "ru": "Коллекционная фигурка: Касака",
+  "en": "Collectible Figurine: Kasaka"
+ },
+ "item/figurine_kasel": {
+  "slug": "figurine-kasel",
+  "ru": "Коллекционная фигурка: Кайсель",
+  "en": "Collectible Figurine: Kaisel"
+ },
+ "item/figurine_kim_chul": {
+  "slug": "figurine-kim-chul",
+  "ru": "Коллекционная фигурка: Ким Чхоль",
+  "en": "Collectible Figurine: Kim Chul"
+ },
+ "item/figurine_kobold_king": {
+  "slug": "figurine-kobold-king",
+  "ru": "Коллекционная фигурка: Король кобольдов",
+  "en": "Collectible Figurine: Kobold King"
+ },
+ "item/figurine_legia": {
+  "slug": "figurine-legia",
+  "ru": "Коллекционная фигурка: Легия",
+  "en": "Collectible Figurine: Legia"
+ },
+ "item/figurine_metus": {
+  "slug": "figurine-metus",
+  "ru": "Коллекционная фигурка: Метус",
+  "en": "Collectible Figurine: Metus"
+ },
+ "item/figurine_naga_chief": {
+  "slug": "figurine-naga-chief",
+  "ru": "Коллекционная фигурка: Вождь нагов",
+  "en": "Collectible Figurine: Naga Chief"
+ },
+ "item/figurine_orc_warlord": {
+  "slug": "figurine-orc-warlord",
+  "ru": "Коллекционная фигурка: Военачальник орков",
+  "en": "Collectible Figurine: Orc Warlord"
+ },
+ "item/figurine_querehsha": {
+  "slug": "figurine-querehsha",
+  "ru": "Коллекционная фигурка: Квереша",
+  "en": "Collectible Figurine: Querehsha"
+ },
+ "item/figurine_rakan": {
+  "slug": "figurine-rakan",
+  "ru": "Коллекционная фигурка: Ракан",
+  "en": "Collectible Figurine: Rakan"
+ },
+ "item/figurine_sillad": {
+  "slug": "figurine-sillad",
+  "ru": "Коллекционная фигурка: Силлад",
+  "en": "Collectible Figurine: Sillad"
+ },
+ "item/figurine_statue_of_god": {
+  "slug": "figurine-statue-of-god",
+  "ru": "Коллекционная фигурка: Статуя бога",
+  "en": "Collectible Figurine: Statue of God"
+ },
+ "item/figurine_swamp_hydra": {
+  "slug": "figurine-swamp-hydra",
+  "ru": "Коллекционная фигурка: Болотная гидра",
+  "en": "Collectible Figurine: Swamp Hydra"
+ },
+ "item/figurine_taeshik": {
+  "slug": "figurine-taeshik",
+  "ru": "Коллекционная фигурка: Кан Тхэсик",
+  "en": "Collectible Figurine: Kang Taeshik"
+ },
+ "item/figurine_tarnak": {
+  "slug": "figurine-tarnak",
+  "ru": "Коллекционная фигурка: Тарнак",
+  "en": "Collectible Figurine: Tarnak"
+ },
+ "item/figurine_thomas": {
+  "slug": "figurine-thomas",
+  "ru": "Коллекционная фигурка: Томас Андре",
+  "en": "Collectible Figurine: Thomas Andre"
+ },
+ "item/figurine_tusk": {
+  "slug": "figurine-tusk",
+  "ru": "Коллекционная фигурка: Шаман Гроктар",
+  "en": "Collectible Figurine: Groctar the Shaman"
+ },
+ "item/figurine_vulcan": {
+  "slug": "figurine-vulcan",
+  "ru": "Коллекционная фигурка: Вулкан",
+  "en": "Collectible Figurine: Vulcan"
+ },
+ "item/figurine_werewolf": {
+  "slug": "figurine-werewolf",
+  "ru": "Коллекционная фигурка: Оборотень",
+  "en": "Collectible Figurine: Werewolf"
+ },
+ "item/figurine_yogumunt": {
+  "slug": "figurine-yogumunt",
+  "ru": "Коллекционная фигурка: Йогумунт",
+  "en": "Collectible Figurine: Yogumunt"
  },
  "item/flamberge": {
   "slug": "flamberge",
@@ -2294,6 +2604,26 @@
   "ru": "Зелье лечения",
   "en": "Healing Potion"
  },
+ "item/health_elixir_common": {
+  "slug": "health-elixir-common",
+  "ru": "Обычный эликсир жизни",
+  "en": "Common Elixir of Life"
+ },
+ "item/health_elixir_perfect": {
+  "slug": "health-elixir-perfect",
+  "ru": "Совершенный эликсир жизни",
+  "en": "Perfect Elixir of Life"
+ },
+ "item/health_elixir_refined": {
+  "slug": "health-elixir-refined",
+  "ru": "Очищенный эликсир жизни",
+  "en": "Refined Elixir of Life"
+ },
+ "item/health_elixir_superior": {
+  "slug": "health-elixir-superior",
+  "ru": "Превосходный эликсир жизни",
+  "en": "Superior Elixir of Life"
+ },
  "item/heater_shield_a": {
   "slug": "heater-shield-a",
   "ru": "Рыцарский щит (A)",
@@ -2418,6 +2748,26 @@
   "slug": "inscription-table",
   "ru": "Стол начертания",
   "en": "Inscription Table"
+ },
+ "item/iron_skin_common": {
+  "slug": "iron-skin-common",
+  "ru": "Обычное зелье железной кожи",
+  "en": "Common Potion of Iron Skin"
+ },
+ "item/iron_skin_perfect": {
+  "slug": "iron-skin-perfect",
+  "ru": "Совершенное зелье железной кожи",
+  "en": "Perfect Potion of Iron Skin"
+ },
+ "item/iron_skin_refined": {
+  "slug": "iron-skin-refined",
+  "ru": "Очищенное зелье железной кожи",
+  "en": "Refined Potion of Iron Skin"
+ },
+ "item/iron_skin_superior": {
+  "slug": "iron-skin-superior",
+  "ru": "Превосходное зелье железной кожи",
+  "en": "Superior Potion of Iron Skin"
  },
  "item/jackal_fang": {
   "slug": "jackal-fang",
@@ -2564,6 +2914,26 @@
   "ru": "Руда кристаллов маны",
   "en": "Mana Crystal Ore"
  },
+ "item/mana_elixir_common": {
+  "slug": "mana-elixir-common",
+  "ru": "Обычный эликсир маны",
+  "en": "Common Elixir of Mana"
+ },
+ "item/mana_elixir_perfect": {
+  "slug": "mana-elixir-perfect",
+  "ru": "Совершенный эликсир маны",
+  "en": "Perfect Elixir of Mana"
+ },
+ "item/mana_elixir_refined": {
+  "slug": "mana-elixir-refined",
+  "ru": "Очищенный эликсир маны",
+  "en": "Refined Elixir of Mana"
+ },
+ "item/mana_elixir_superior": {
+  "slug": "mana-elixir-superior",
+  "ru": "Превосходный эликсир маны",
+  "en": "Superior Elixir of Mana"
+ },
  "item/mana_potion": {
   "slug": "mana-potion",
   "ru": "Зелье маны",
@@ -2598,6 +2968,11 @@
   "slug": "mason-hammer",
   "ru": "Молот каменщика (E)",
   "en": "Mason's Hammer (E)"
+ },
+ "item/mastery_stone": {
+  "slug": "mastery-stone",
+  "ru": "Камень мастерства",
+  "en": "Mastery Stone"
  },
  "item/mending_rune_common": {
   "slug": "mending-rune-common",
@@ -2864,6 +3239,26 @@
   "ru": "Скипетр фараона",
   "en": "Pharaoh's Scepter"
  },
+ "item/predator_focus_common": {
+  "slug": "predator-focus-common",
+  "ru": "Обычное зелье концентрации",
+  "en": "Common Potion of Focus"
+ },
+ "item/predator_focus_perfect": {
+  "slug": "predator-focus-perfect",
+  "ru": "Совершенное зелье концентрации",
+  "en": "Perfect Potion of Focus"
+ },
+ "item/predator_focus_refined": {
+  "slug": "predator-focus-refined",
+  "ru": "Очищенное зелье концентрации",
+  "en": "Refined Potion of Focus"
+ },
+ "item/predator_focus_superior": {
+  "slug": "predator-focus-superior",
+  "ru": "Превосходное зелье концентрации",
+  "en": "Superior Potion of Focus"
+ },
  "item/prefix_orb": {
   "slug": "prefix-orb",
   "ru": "Сфера префикса",
@@ -2988,6 +3383,11 @@
   "slug": "rune-greatsword",
   "ru": "Рунный двуручный меч (C)",
   "en": "Rune Greatsword (C)"
+ },
+ "item/rune_shard": {
+  "slug": "rune-shard",
+  "ru": "Осколок руны",
+  "en": "Rune Shard"
  },
  "item/s_arcane_boots": {
   "slug": "s-arcane-boots",
@@ -3239,6 +3639,26 @@
   "ru": "Стилет (E)",
   "en": "Stiletto (E)"
  },
+ "item/stoneheart_common": {
+  "slug": "stoneheart-common",
+  "ru": "Обычное зелье несокрушимости",
+  "en": "Common Potion of Stoneheart"
+ },
+ "item/stoneheart_perfect": {
+  "slug": "stoneheart-perfect",
+  "ru": "Совершенное зелье несокрушимости",
+  "en": "Perfect Potion of Stoneheart"
+ },
+ "item/stoneheart_refined": {
+  "slug": "stoneheart-refined",
+  "ru": "Очищенное зелье несокрушимости",
+  "en": "Refined Potion of Stoneheart"
+ },
+ "item/stoneheart_superior": {
+  "slug": "stoneheart-superior",
+  "ru": "Превосходное зелье несокрушимости",
+  "en": "Superior Potion of Stoneheart"
+ },
  "item/storm_hammer": {
   "slug": "storm-hammer",
   "ru": "Грозовой молот (C)",
@@ -3314,6 +3734,26 @@
   "ru": "Башенный щит (S)",
   "en": "Tower Shield (S)"
  },
+ "item/treasure_sight_common": {
+  "slug": "treasure-sight-common",
+  "ru": "Обычное зелье исследователя",
+  "en": "Common Explorer's Potion"
+ },
+ "item/treasure_sight_perfect": {
+  "slug": "treasure-sight-perfect",
+  "ru": "Совершенное зелье исследователя",
+  "en": "Perfect Explorer's Potion"
+ },
+ "item/treasure_sight_refined": {
+  "slug": "treasure-sight-refined",
+  "ru": "Очищенное зелье исследователя",
+  "en": "Refined Explorer's Potion"
+ },
+ "item/treasure_sight_superior": {
+  "slug": "treasure-sight-superior",
+  "ru": "Превосходное зелье исследователя",
+  "en": "Superior Explorer's Potion"
+ },
  "item/trial_key": {
   "slug": "trial-key",
   "ru": "Ключ испытания",
@@ -3329,6 +3769,26 @@
   "ru": "Ядовитая железа",
   "en": "Venom Gland"
  },
+ "item/venom_guard_common": {
+  "slug": "venom-guard-common",
+  "ru": "Обычное зелье противоядия",
+  "en": "Common Antidote"
+ },
+ "item/venom_guard_perfect": {
+  "slug": "venom-guard-perfect",
+  "ru": "Совершенное зелье противоядия",
+  "en": "Perfect Antidote"
+ },
+ "item/venom_guard_refined": {
+  "slug": "venom-guard-refined",
+  "ru": "Очищенное зелье противоядия",
+  "en": "Refined Antidote"
+ },
+ "item/venom_guard_superior": {
+  "slug": "venom-guard-superior",
+  "ru": "Превосходное зелье противоядия",
+  "en": "Superior Antidote"
+ },
  "item/venom_sac": {
   "slug": "venom-sac",
   "ru": "Ядовитая железа",
@@ -3338,6 +3798,26 @@
   "slug": "venomfang",
   "ru": "Ядовитый клык",
   "en": "Venomfang"
+ },
+ "item/vitality_brew_common": {
+  "slug": "vitality-brew-common",
+  "ru": "Обычное зелье жизненных сил",
+  "en": "Common Brew of Vitality"
+ },
+ "item/vitality_brew_perfect": {
+  "slug": "vitality-brew-perfect",
+  "ru": "Совершенное зелье жизненных сил",
+  "en": "Perfect Brew of Vitality"
+ },
+ "item/vitality_brew_refined": {
+  "slug": "vitality-brew-refined",
+  "ru": "Очищенное зелье жизненных сил",
+  "en": "Refined Brew of Vitality"
+ },
+ "item/vitality_brew_superior": {
+  "slug": "vitality-brew-superior",
+  "ru": "Превосходное зелье жизненных сил",
+  "en": "Superior Brew of Vitality"
  },
  "item/void_staff": {
   "slug": "void-staff",
@@ -3393,6 +3873,26 @@
   "slug": "werewolf-pelt",
   "ru": "Шкура оборотня",
   "en": "Werewolf Pelt"
+ },
+ "item/windstep_common": {
+  "slug": "windstep-common",
+  "ru": "Обычное зелье лёгкого шага",
+  "en": "Common Potion of Light Step"
+ },
+ "item/windstep_perfect": {
+  "slug": "windstep-perfect",
+  "ru": "Совершенное зелье лёгкого шага",
+  "en": "Perfect Potion of Light Step"
+ },
+ "item/windstep_refined": {
+  "slug": "windstep-refined",
+  "ru": "Очищенное зелье лёгкого шага",
+  "en": "Refined Potion of Light Step"
+ },
+ "item/windstep_superior": {
+  "slug": "windstep-superior",
+  "ru": "Превосходное зелье лёгкого шага",
+  "en": "Superior Potion of Light Step"
  },
  "item/winged_aegis_a": {
   "slug": "winged-aegis-a",

@@ -2,7 +2,7 @@
 title: 'Армия теней'
 description: 'Как стать некромантом, поднять первую тень и управлять армией.'
 order: 1
-verified: '0.99.0'
+verified: '1.0.0'
 sourceOnly: true
 related: ['profession/necromancer', 'guide/army_guilds', 'page/professions']
 synonyms: ['армия теней', 'некромант', 'shadow army', 'arise', 'восстань']

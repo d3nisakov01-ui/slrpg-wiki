@@ -2,7 +2,7 @@
 title: 'How to level up faster'
 description: 'Where XP comes from and how not to waste it.'
 order: 2
-verified: '0.99.0'
+verified: '1.0.0'
 sourceOnly: true
 related: ['guide/cities', 'guide/progression', 'page/progress/ranks', 'page/gates', 'page/progress/tower']
 synonyms: ['как быстро качаться', 'прокачка', 'leveling', 'xp', 'опыт']
@@ -19,6 +19,10 @@ synonyms: ['как быстро качаться', 'прокачка', 'leveling
 ## How to keep your XP
 
 Death takes 25% of the XP needed for the next level, or 50% in a red gate. Your level never drops. Choose gates with monsters close to your level: every [gate](../gates) page lists it.
+
+## Skills grow separately
+
+Your hunter level does not open class skills. [Runes](../combat/skill-runes) from bosses teach and raise them.
 
 ## Hunter rank
 

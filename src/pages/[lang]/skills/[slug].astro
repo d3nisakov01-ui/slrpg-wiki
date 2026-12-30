@@ -1,25 +1,32 @@
 ---
 import Badges from '~/components/Badges.astro';
-import Ref from '~/components/Ref.astro';
 import Wiki from '~/layouts/Wiki.astro';
-import { items, skills, type Skill } from '~/lib/data';
+import { RARITY_ORDER, skills, type Skill } from '~/lib/data';
 import { cut, ownerName, skillMeta } from '~/lib/entity';
-import { LANGS, num, pick, SKILL_TYPE, type Lang } from '~/lib/i18n';
+import { LANGS, num, pick, RUNE, SKILL_TYPE, type Lang } from '~/lib/i18n';
 import { asset, url } from '~/lib/site';
 export const getStaticPaths = () => LANGS.flatMap((lang) => skills.map((s) => ({ params: { lang, slug: s.slug }, props: { s } })));
 const lang = Astro.params.lang as Lang; const t = pick(lang); const { s } = Astro.props as { s: Skill };
-const near = skills.filter((x) => x.ownerId === s.ownerId && x !== s).sort((a, b) => Math.abs(a.unlockLevel - s.unlockLevel) - Math.abs(b.unlockLevel - s.unlockLevel)).slice(0, 5);
+const place = (x: Skill) => (x.rune ? RARITY_ORDER.indexOf(x.rune.rarity) : x.unlockLevel);
+const near = skills.filter((x) => x.ownerId === s.ownerId && x !== s).sort((a, b) => Math.abs(place(a) - place(s)) - Math.abs(place(b) - place(s))).slice(0, 5);
 const owner = s.owner === 'class' ? `classes/${s.ownerId}` : s.owner === 'profession' ? `professions/${s.ownerId!.replaceAll('_', '-')}` : null;
-const rune = s.owner !== 'system' ? items.find((i) => i.id === 'skill_rune') : undefined;
 ---
 <Wiki lang={lang} path={`skills/${s.slug}`} title={s.names[lang]} description={cut(`${skillMeta(lang, s)}. ${s.desc[lang]}`)} group="combat" crumbs={[{ path: 'skills', label: t('Каталог навыков', 'Skill catalogue') }]} image={s.icon ?? undefined} category={t('Навык', 'Skill')} keywords={`${s.names.ru}, ${s.names.en}, ${s.id}`} related={[...(owner ? [{ path: owner, label: ownerName(lang, s) }] : []), ...near.map((x) => ({ path: `skills/${x.slug}`, label: x.names[lang] }))]}>
-  <header slot="title" class="entity-head">{s.icon && <span class="pic"><img class="pix" src={asset(s.icon)} alt="" width="72" height="72" /></span>}<div><h1>{s.names[lang]}</h1><Badges lang={lang} list={[ownerName(lang, s), SKILL_TYPE[s.type]![lang], s.unlockLevel > 0 && t(`С ${s.unlockLevel} уровня`, `From level ${s.unlockLevel}`), s.passiveSlot && t('Занимает пассивную ячейку', 'Uses a passive slot'), s.uniquePassive && t('Уникальный пассивный', 'Unique passive')]} /></div></header>
+  <header slot="title" class="entity-head">{s.icon && <span class="pic"><img class="pix" src={asset(s.icon)} alt="" width="72" height="72" /></span>}<div><h1>{s.names[lang]}</h1><Badges lang={lang} rarity={s.rune && { id: s.rune.rarity, label: t(`${RUNE[s.rune.rarity]!.ru} руна`, `${RUNE[s.rune.rarity]!.en} rune`) }} list={[ownerName(lang, s), SKILL_TYPE[s.type]![lang], s.rune?.starter && t('Первый навык класса', 'First skill of the class'), s.unlockLevel > 0 && t(`С ${s.unlockLevel} уровня`, `From level ${s.unlockLevel}`), s.passiveSlot && t('Занимает пассивную ячейку', 'Uses a passive slot'), s.uniquePassive && t('Уникальный пассивный', 'Unique passive')]} /></div></header>
   <p class="lead">{s.desc[lang]}</p>
+  {s.rune && <>
+    <h2>{t('Как получить', 'How to get it')}</h2>
+    <p>{s.rune.starter ? t('Этот навык вы знаете сразу после выбора класса. Дальше его повышает руна этого же навыка или камень мастерства, до 50 уровня.', 'You know this skill as soon as you choose the class. After that a rune of this skill or a mastery stone raises it, up to level 50.') : t(`Навык открывает его руна, редкость: ${RUNE[s.rune.rarity]!.ru.toLowerCase()}. Каждая следующая такая руна или камень мастерства повышает навык на уровень, до 50.`, `The skill is learned from its rune, which is ${RUNE[s.rune.rarity]!.en.toLowerCase()}. Each further rune of it or a mastery stone raises the skill by one level, up to 50.`)} <a href={url(lang, 'combat/skill-runes')}>{t('Всё о рунах навыков', 'All about skill runes')}</a></p>
+    <h2>{t('Улучшения', 'Improvements')}</h2>
+    <div class="table"><table><thead><tr><th class="n">{t('Уровень навыка', 'Skill level')}</th><th>{t('Что появляется', 'What it adds')}</th></tr></thead><tbody>{s.rune.perks.map((p) => <tr><td class="n">{p.level}</td><td>{p.text[lang].replace(/^./, (c) => c.toUpperCase())}</td></tr>)}</tbody></table></div>
+    <p>{t('Более позднее улучшение того же вида заменяет прежнее, а не складывается с ним.', 'A later improvement of the same kind replaces the earlier one, they do not add up.')}</p>
+  </>}
   {s.levels.length > 0 && <>
     <h2>{t('Числа по уровням навыка', 'Numbers per skill level')}</h2>
     {s.levels.length > 1 && <div class="levels" data-levels hidden><fieldset><legend>{t('Уровень навыка', 'Skill level')}</legend>{s.levels.map((l, i) => <label><input type="radio" name="level" value={l.level} checked={i === 0} /><span>{l.level}</span></label>)}</fieldset></div>}
     <div data-level-boxes>{s.levels.map((l) => <div class="level-box" data-level={l.level}><h3>{t(`Уровень ${l.level}`, `Level ${l.level}`)}</h3><dl class="facts">{l.mana > 0 && <div><dt>{t('Мана', 'Mana')}</dt><dd>{num(lang, l.mana)}</dd></div>}{l.cooldown > 0 && <div><dt>{t('Перезарядка', 'Cooldown')}</dt><dd>{num(lang, l.cooldown)} {t('с', 's')}</dd></div>}{s.cast && <div><dt>{t('Чтение', 'Cast time')}</dt><dd>{num(lang, s.cast)} {t('с', 's')}</dd></div>}{l.drain > 0 && <div><dt>{t('Расход маны в секунду', 'Mana per second')}</dt><dd>{num(lang, l.drain)}</dd></div>}</dl>{l.details.length > 0 && <ul>{l.details.map((x) => <li>{x[lang]}</li>)}</ul>}</div>)}</div>
+  {s.rune && <p>{t('Между показанными уровнями выше 10 числа растут постепенно.', 'Between the levels shown above 10 the numbers grow gradually.')}</p>}
   {s.cast && <p>{t('Пока вы читаете заклинание, вы идёте медленно и не можете бить. Уклонение, щит или оглушение прервут его, но мана и перезарядка не потратятся.', 'While you cast, you walk slowly and cannot strike. A dodge, a shield or a stun breaks the spell off, but then it costs no mana and no cooldown.')} <a href={url(lang, 'combat/combo-and-super')}>{t('Подробнее', 'More')}</a></p>}
   </>}
-  {rune && <p>{t('Уровень навыка повышают за очки навыков, а новые навыки можно выучить и', 'Raise the skill level with skill points; skills can also be learned from a')} <Ref lang={lang} id="item/skill_rune" label={t('руной навыка', 'skill rune')} icon={false} />.</p>}
+  {!s.rune && s.levels.length > 1 && <p>{t('Этот навык растёт от применения, до 10 уровня. Руны ему не нужны.', 'This skill grows with use, up to level 10. It needs no runes.')}</p>}
 </Wiki>

@@ -5,23 +5,28 @@ import Note from '~/components/Note.astro';
 import Ref from '~/components/Ref.astro';
 import Tile from '~/components/Tile.astro';
 import Wiki from '~/layouts/Wiki.astro';
-import { classes, items, skillById, type HunterClass } from '~/lib/data';
+import { classes, items, RARITY_ORDER, skillById, type HunterClass } from '~/lib/data';
 import { cut, itemMeta } from '~/lib/entity';
-import { LANGS, num, pick, SKILL_TYPE, STAT, type Lang } from '~/lib/i18n';
+import { LANGS, num, pick, RUNE, SKILL_TYPE, STAT, type Lang } from '~/lib/i18n';
+import { noteFor } from '~/lib/articles';
 import { url } from '~/lib/site';
 export const getStaticPaths = () => LANGS.flatMap((lang) => classes.map((c) => ({ params: { lang, slug: c.slug }, props: { c } })));
 const lang = Astro.params.lang as Lang; const t = pick(lang); const { c } = Astro.props as { c: HunterClass };
-const skills = c.skills.map((s) => skillById(s)!).sort((a, b) => a.unlockLevel - b.unlockLevel);
+const skills = c.skills.map((s) => skillById(s)!).sort((a, b) => Number(b.rune?.starter) - Number(a.rune?.starter) || RARITY_ORDER.indexOf(a.rune?.rarity ?? '') - RARITY_ORDER.indexOf(b.rune?.rarity ?? ''));
+// В описании класса из мода перечислены старые уровни открытия навыков, поэтому берётся описание вики.
+const about = (noteFor('class', c.id, lang)?.frontmatter as { summary?: string } | undefined)?.summary ?? c.desc[lang];
+const bonus = c.desc[lang].split('. ')[0]!; if (!bonus.startsWith('+')) throw new Error(`Описание класса ${c.id} начинается не с бонуса`);
 const weapons = items.filter((i) => i.classId === c.id);
 const toc = [{ id: 'play', label: t('Как играть', 'How to play') }, { id: 'stats', label: t('Характеристики', 'Stats') }, { id: 'skills', label: t('Навыки', 'Skills') }, { id: 'weapons', label: t('Оружие', 'Weapons') }];
 ---
-<Wiki lang={lang} path={`classes/${c.slug}`} title={c.names[lang]} description={cut(c.desc[lang])} group="classes" toc={toc} category={t('Класс', 'Class')} keywords={`${c.names.ru}, ${c.names.en}, ${c.id}`} related={[{ path: `talents/${c.slug}`, label: t(`Таланты: ${c.names.ru}`, `Talents: ${c.names.en}`) }, ...classes.filter((x) => x !== c).map((x) => ({ path: `classes/${x.slug}`, label: x.names[lang] }))]}>
-  <div class="class-head"><div><p class="lead">{c.desc[lang]}</p>
+<Wiki lang={lang} path={`classes/${c.slug}`} title={c.names[lang]} description={cut(about)} group="classes" toc={toc} category={t('Класс', 'Class')} keywords={`${c.names.ru}, ${c.names.en}, ${c.id}`} related={[{ path: `talents/${c.slug}`, label: t(`Таланты: ${c.names.ru}`, `Talents: ${c.names.en}`) }, ...classes.filter((x) => x !== c).map((x) => ({ path: `classes/${x.slug}`, label: x.names[lang] }))]}>
+  <div class="class-head"><div><p class="lead">{about}</p>
   <Note lang={lang} kind="class" id={c.id} heading={toc[0]!.label} anchor="play" /></div><Art src={classArt(c.slug)} alt={t(`${c.names.ru}: рисунок охотника этого класса`, `${c.names.en}: artwork of a hunter of this class`)} widths={[360, 560, 800]} sizes="(max-width: 767px) 70vw, 340px" first /></div>
-  <h2 id="stats">{toc[1]!.label}</h2>
+  <h2 id="stats">{toc[1]!.label}</h2><p>{t('Бонус класса', 'Class bonus')}: {bonus}.</p>
   <dl class="facts">{Object.entries(c.stats).map(([k, v]) => <div><dt>{STAT[k]?.[lang] ?? k}</dt><dd>{v}</dd></div>)}<div><dt>{t('Мана в начале', 'Starting mana')}</dt><dd>{c.mana}</dd></div></dl>
   <h2 id="skills">{toc[2]!.label}</h2>
-  <div class="table" tabindex="0" role="region" aria-label={toc[2]!.label}><table><thead><tr><th class="n">{t('Уровень', 'Level')}</th><th>{t('Навык', 'Skill')}</th><th>{t('Вид', 'Type')}</th><th class="n">{t('Мана', 'Mana')}</th><th class="n">{t('Перезарядка', 'Cooldown')}</th></tr></thead><tbody>{skills.map((s) => <tr><td class="n">{s.unlockLevel}</td><td><Ref lang={lang} id={`skill/${s.id}`} /><small>{s.desc[lang]}</small></td><td>{SKILL_TYPE[s.type]![lang]}</td><td class="n">{s.levels[0]?.mana || '—'}</td><td class="n">{s.levels[0]?.cooldown ? `${num(lang, s.levels[0].cooldown)} ${t('с', 's')}` : '—'}</td></tr>)}</tbody></table></div>
+  <p>{t(`Навык «${skills[0]!.names.ru}» вы знаете сразу. Остальные 24 открывают и повышают`, `You know ${skills[0]!.names.en} from the start. The other 24 are learned and raised with`)} <a href={url(lang, 'combat/skill-runes')}>{t('руны навыков', 'skill runes')}</a>.</p>
+  <div class="table" tabindex="0" role="region" aria-label={toc[2]!.label}><table><thead><tr><th>{t('Навык', 'Skill')}</th><th>{t('Руна', 'Rune')}</th><th>{t('Вид', 'Type')}</th><th class="n">{t('Мана', 'Mana')}</th><th class="n">{t('Перезарядка', 'Cooldown')}</th></tr></thead><tbody>{skills.map((s) => <tr><td><Ref lang={lang} id={`skill/${s.id}`} /><small>{s.desc[lang]}</small></td><td>{RUNE[s.rune!.rarity]![lang]}</td><td>{SKILL_TYPE[s.type]![lang]}</td><td class="n">{s.levels[0]?.mana || '—'}</td><td class="n">{s.levels[0]?.cooldown ? `${num(lang, s.levels[0].cooldown)} ${t('с', 's')}` : '—'}</td></tr>)}</tbody></table></div>
   <p>{t('Мана и перезарядка указаны для первого уровня навыка.', 'Mana and cooldown are given for skill level 1.')}</p>
   <h2 id="weapons">{toc[3]!.label}</h2>
   <p>{t('В руках своего класса это оружие даёт +15 % к силе оружия.', 'In the hands of its own class this weapon gives +15% weapon power.')} <a href={url(lang, 'items') + `?category=weapon&class=${c.id}`}>{t('Открыть в каталоге', 'Open in the catalogue')}</a></p>

@@ -6,7 +6,8 @@ summary: "Fast dagger damage, poison and backstabs. Fragile and has to get very 
 
 **Strengths**
 
-- A dash from level 1.
+- Shadow Dash is known from the start.
+- Steps farther with every blow than other classes.
 - More speed and critical chance.
 - False Trail distracts normal monsters.
 - You can hold a dagger in each hand.

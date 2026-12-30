@@ -2,7 +2,7 @@
 title: 'Hunter''s Bag and trophies'
 description: 'Where to keep monster trophies and why to collect them.'
 order: 3
-verified: '0.99.0'
+verified: '1.0.0'
 sourceOnly: true
 related: ['item/hunter_trophy_bag', 'guide/economy', 'chapter/trophy_collector']
 synonyms: ['сумка трофеев', 'loot bag', 'trophy bag', 'трофеи', 'trophies']

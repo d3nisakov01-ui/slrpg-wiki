@@ -2,7 +2,7 @@
 title: 'Single player, LAN and server'
 description: 'How to play alone, with friends on a local network and on a dedicated server.'
 order: 3
-verified: '0.99.0'
+verified: '1.0.0'
 sourceOnly: true
 related: ['page/start/rescue-and-partners', 'page/start/install', 'page/help/server-settings', 'page/help/faq']
 synonyms: ['сервер', 'lan', 'сетевая игра', 'server', 'multiplayer']

@@ -8,8 +8,8 @@ summary: "Bow shooting in series of four. Strong at range, weak up close."
 
 - Strong damage at range.
 - Piercing Arrow hits a line of enemies.
-- Retreat Shot creates distance from level 20.
-- Sky Hunter lets you shoot from above. See [class moves](../combat/class-moves).
+- Retreat Shot creates distance.
+- Sky Hunter lets you shoot from above, and the arrows bend after the target. See [class moves](../combat/class-moves).
 
 **Weaknesses**
 

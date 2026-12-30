@@ -2,7 +2,7 @@
 title: 'Which class to choose'
 description: 'A short comparison of the six classes by role, difficulty and range.'
 order: 1
-verified: '0.99.0'
+verified: '1.0.0'
 sourceOnly: true
 related: ['page/classes', 'page/talents', 'page/skills']
 synonyms: ['какой класс выбрать', 'лучший класс', 'best class', 'which class']
@@ -21,10 +21,10 @@ synonyms: ['какой класс выбрать', 'лучший класс', 'b
 
 ## For a first solo game
 
-The warrior and the mage are the easiest start. The warrior hits hard from level 1 and gets a dash at level 5. The mage attacks from afar and gets a barrier at level 15.
+The warrior and the mage are the easiest start. The warrior knows Power Strike from the start and hits hard. The mage attacks from afar with Magic Missile from level 1.
 
 The tank and the healer shine in a group: the game itself says that the tank deals little damage.
 
 ## Can I learn skills of other classes?
 
-Yes, with [Skill Runes](../items/skill-rune). A skill outside your role costs 50% more mana and has a longer cooldown.
+No. A [rune](../combat/skill-runes) of another class does not work, but it is not spent either. You can sell it to other hunters or break it into shards.

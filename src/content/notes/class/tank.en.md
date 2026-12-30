@@ -17,4 +17,4 @@ summary: "Holds monsters and protects allies. Very tough but deals little damage
 - Little damage, so solo fights take longer.
 - Some skills only help when guild members or your partner are near.
 
-**How to start.** Put points into vitality. Enter the room first, use Defensive Stance and gather monsters with Provocation.
+**How to start.** Put points into vitality. Enter the room first, use Defensive Stance and catch blows with your shield. A rune of Provocation will let you gather monsters.

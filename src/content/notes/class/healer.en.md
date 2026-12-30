@@ -6,8 +6,8 @@ summary: "Heals and shields allies, and holy light hits the undead especially ha
 
 **Strengths**
 
-- Heals yourself and an ally from level 1.
-- Area healing from level 10.
+- Can heal yourself and an ally from the start with Light Blessing.
+- Healing Wave heals every ally around.
 - A barrier and removal of harmful effects.
 - Holy damage is stronger against the undead.
 - Power over Time gives back health lost a moment ago. See [class moves](../combat/class-moves).

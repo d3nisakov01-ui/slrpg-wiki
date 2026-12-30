@@ -55,7 +55,7 @@ class Search {
 function row(prefix: string, i: number, href: string, title: string, meta: string, icon: string | null, other: string) {
   const li = document.createElement('li'); li.role = 'option'; li.id = `${prefix}-o${i}`; li.setAttribute('aria-selected', 'false');
   const a = document.createElement('a'); a.className = 'hit'; a.href = href; a.tabIndex = -1;
-  const pic = document.createElement(icon ? 'img' : 'span'); if (icon) { (pic as HTMLImageElement).src = `${base}/${icon}`; (pic as HTMLImageElement).alt = ''; if (!icon.includes('/monster/')) pic.className = 'pix'; }
+  const pic = document.createElement(icon ? 'img' : 'span'); if (icon) { (pic as HTMLImageElement).src = `${base}/${icon}`; (pic as HTMLImageElement).alt = ''; if (!/\/(monster|figurine)\//.test(icon)) pic.className = 'pix'; }
   const mid = document.createElement('span'), b = document.createElement('b'), s = document.createElement('small'), o = document.createElement('i'); b.textContent = title; s.textContent = meta; o.textContent = other; mid.append(b, s); a.append(pic, mid, o); li.append(a); return li;
 }
 let base = '';
@@ -89,14 +89,14 @@ if (page) {
 // Фильтры каталогов: состояние живёт в адресе страницы.
 for (const form of $$<HTMLFormElement>('[data-filters]')) {
   const list = document.getElementById(form.dataset.filters!)!, rows = [...list.children] as HTMLElement[], count = document.getElementById(`${form.dataset.filters}-count`)!;
-  const RANKS = 'edcbas', RAR = ['common', 'uncommon', 'rare', 'epic']; const start = new Map(rows.map((r, i) => [r, i]));
+  const RANKS = 'edcbas', RAR = ['common', 'uncommon', 'rare', 'epic', 'legendary']; const start = new Map(rows.map((r, i) => [r, i]));
   const field = (n: string) => form.elements.namedItem(n) as HTMLInputElement | HTMLSelectElement | null; const fields = $$<HTMLInputElement | HTMLSelectElement>('input, select', form);
   const read = () => { const p = new URLSearchParams(location.search); for (const f of fields) { const v = p.get(f.name) ?? ''; f.value = v; if (f instanceof HTMLSelectElement && f.selectedIndex < 0) f.selectedIndex = 0; } };
   const apply = (push = true) => {
     const p = new URLSearchParams(), words = (field('name')?.value ?? '').toLowerCase().replaceAll('ё', 'е').split(/\s+/).filter(Boolean); let n = 0;
     for (const f of fields) if (f.value && !(f instanceof HTMLSelectElement && f.name === 'sort' && f.selectedIndex === 0)) p.set(f.name, f.value);
     for (const r of rows) { const ok = words.every((w) => r.dataset.name!.replaceAll('ё', 'е').includes(w)) && fields.every((f) => f.name === 'name' || f.name === 'sort' || !f.value || (r.dataset[f.name] ?? '').split(' ').includes(f.value)); r.hidden = !ok; if (ok) n++; }
-    const sort = field('sort')?.value; const key = (r: HTMLElement) => sort === 'rank' ? RANKS.indexOf(r.dataset.rank ?? '?') : sort === 'rarity' ? RAR.indexOf(r.dataset.rarity!) : sort === 'level' ? Number(r.dataset.level) : 0;
+    const sort = field('sort')?.value; const key = (r: HTMLElement) => sort === 'rank' ? RANKS.indexOf(r.dataset.rank ?? '?') : sort === 'rarity' ? (RAR.indexOf(r.dataset.rarity!) + 10) % 10 : sort === 'level' ? Number(r.dataset.level) : 0;
     if (field('sort')) list.append(...[...rows].sort((a, b) => key(a) - key(b) || start.get(a)! - start.get(b)!));
     count.textContent = n ? form.dataset.tCount!.replace('{n}', String(n)).replace('{all}', String(rows.length)) : form.dataset.tNone!;
     if (push) history.replaceState(null, '', location.pathname + (p.size ? `?${p}` : '') + location.hash);

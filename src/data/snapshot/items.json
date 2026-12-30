@@ -3767,6 +3767,10 @@
   "modifiers": [],
   "recipes": [],
   "usedIn": [
+   "predator_focus_common",
+   "predator_focus_perfect",
+   "predator_focus_refined",
+   "predator_focus_superior",
    "void_staff"
   ],
   "sourceNotes": [],
@@ -3783,6 +3787,104 @@
     "max": 1
    }
   ]
+ },
+ {
+  "kind": "item",
+  "id": "alchemy_station",
+  "slug": "alchemy-station",
+  "names": {
+   "ru": "Алхимическая стойка",
+   "en": "Alchemy Station"
+  },
+  "icon": "game/figurine/alchemy-station.webp",
+  "category": "block",
+  "rarity": "uncommon",
+  "maxStack": 64,
+  "tooltip": [
+   {
+    "ru": "Уровень стойки: 1",
+    "en": "Station level: 1"
+   },
+   {
+    "ru": "Варит зелья из трофеев монстров. При переносе сохраняет уровень.",
+    "en": "Brews potions from monster trophies. Keeps its level when moved."
+   },
+   {
+    "ru": "Воронки с ней не работают",
+    "en": "Hoppers do not work with it"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "shaped",
+    "pattern": [
+     "GBG",
+     "ICI",
+     "PSP"
+    ],
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Бутылочка",
+       "en": "Glass Bottle"
+      },
+      "count": 2,
+      "key": "G"
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Зельеварка",
+       "en": "Brewing Stand"
+      },
+      "count": 1,
+      "key": "B"
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Железный слиток",
+       "en": "Iron Ingot"
+      },
+      "count": 2,
+      "key": "I"
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Кристалл маны или Кристалл ранга E или Кристалл ранга D",
+       "en": "Mana Crystal or E-Rank Crystal or D-Rank Crystal"
+      },
+      "count": 1,
+      "key": "C"
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Любые доски",
+       "en": "Any planks"
+      },
+      "count": 2,
+      "key": "P"
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Гладкий камень",
+       "en": "Smooth Stone"
+      },
+      "count": 1,
+      "key": "S"
+     }
+    ],
+    "count": 1
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
  },
  {
   "kind": "item",
@@ -3952,6 +4054,278 @@
      }
     ],
     "count": 1
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "arcane_resonance_common",
+  "slug": "arcane-resonance-common",
+  "names": {
+   "ru": "Обычное зелье резонанса маны",
+   "en": "Common Potion of Mana Resonance"
+  },
+  "icon": "game/item/arcane-resonance-common.webp",
+  "category": "consumable",
+  "rarity": "common",
+  "maxStack": 16,
+  "sell": 5,
+  "tooltip": [
+   {
+    "ru": "Обычное качество",
+    "en": "Common quality"
+   },
+   {
+    "ru": "Навыки тратят на 8% меньше маны, 90 с",
+    "en": "Skills cost 8% less mana for 90 s"
+   },
+   {
+    "ru": "Семейство: Бой (общее восстановление)",
+    "en": "Family: Combat (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Лазурит",
+       "en": "Lapis Lazuli"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 1,
+    "seconds": 4
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "arcane_resonance_perfect",
+  "slug": "arcane-resonance-perfect",
+  "names": {
+   "ru": "Совершенное зелье резонанса маны",
+   "en": "Perfect Potion of Mana Resonance"
+  },
+  "icon": "game/item/arcane-resonance-perfect.webp",
+  "category": "consumable",
+  "rarity": "epic",
+  "maxStack": 16,
+  "sell": 200,
+  "tooltip": [
+   {
+    "ru": "Совершенное качество",
+    "en": "Perfect quality"
+   },
+   {
+    "ru": "Навыки тратят на 12.8% меньше маны, 135 с",
+    "en": "Skills cost 12.8% less mana for 135 s"
+   },
+   {
+    "ru": "Семейство: Бой (общее восстановление)",
+    "en": "Family: Combat (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Лазурит",
+       "en": "Lapis Lazuli"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Кристалл ранга A или Кристалл ранга S",
+       "en": "A-Rank Crystal or S-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 4,
+    "seconds": 14
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "arcane_resonance_refined",
+  "slug": "arcane-resonance-refined",
+  "names": {
+   "ru": "Очищенное зелье резонанса маны",
+   "en": "Refined Potion of Mana Resonance"
+  },
+  "icon": "game/item/arcane-resonance-refined.webp",
+  "category": "consumable",
+  "rarity": "uncommon",
+  "maxStack": 16,
+  "sell": 7,
+  "tooltip": [
+   {
+    "ru": "Очищенное качество",
+    "en": "Refined quality"
+   },
+   {
+    "ru": "Навыки тратят на 9.6% меньше маны, 104 с",
+    "en": "Skills cost 9.6% less mana for 104 s"
+   },
+   {
+    "ru": "Семейство: Бой (общее восстановление)",
+    "en": "Family: Combat (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Лазурит",
+       "en": "Lapis Lazuli"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Светокаменная пыль",
+       "en": "Glowstone Dust"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 2,
+    "seconds": 6
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "arcane_resonance_superior",
+  "slug": "arcane-resonance-superior",
+  "names": {
+   "ru": "Превосходное зелье резонанса маны",
+   "en": "Superior Potion of Mana Resonance"
+  },
+  "icon": "game/item/arcane-resonance-superior.webp",
+  "category": "consumable",
+  "rarity": "rare",
+  "maxStack": 16,
+  "sell": 50,
+  "tooltip": [
+   {
+    "ru": "Превосходное качество",
+    "en": "Superior quality"
+   },
+   {
+    "ru": "Навыки тратят на 11.2% меньше маны, 117 с",
+    "en": "Skills cost 11.2% less mana for 117 s"
+   },
+   {
+    "ru": "Семейство: Бой (общее восстановление)",
+    "en": "Family: Combat (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": "magic_essence",
+      "name": {
+       "ru": "Магическая эссенция",
+       "en": "Magic Essence"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Лазурит",
+       "en": "Lapis Lazuli"
+      },
+      "count": 1
+     },
+     {
+      "item": "gate_crystal_c",
+      "name": {
+       "ru": "Кристалл ранга C",
+       "en": "C-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 3,
+    "seconds": 9
    }
   ],
   "usedIn": [],
@@ -13988,6 +14362,262 @@
  },
  {
   "kind": "item",
+  "id": "clarity_common",
+  "slug": "clarity-common",
+  "names": {
+   "ru": "Обычное зелье ясности",
+   "en": "Common Potion of Clarity"
+  },
+  "icon": "game/item/clarity-common.webp",
+  "category": "consumable",
+  "rarity": "common",
+  "maxStack": 16,
+  "sell": 5,
+  "tooltip": [
+   {
+    "ru": "Обычное качество",
+    "en": "Common quality"
+   },
+   {
+    "ru": "Снимает обычные вредные эффекты: 1. Наказания и эффекты боссов остаются",
+    "en": "Takes off ordinary harmful effects: 1. Penalties and boss effects stay"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Ведро молока",
+       "en": "Milk Bucket"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Золотая морковь",
+       "en": "Golden Carrot"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 1,
+    "seconds": 4
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "clarity_perfect",
+  "slug": "clarity-perfect",
+  "names": {
+   "ru": "Совершенное зелье ясности",
+   "en": "Perfect Potion of Clarity"
+  },
+  "icon": "game/item/clarity-perfect.webp",
+  "category": "consumable",
+  "rarity": "epic",
+  "maxStack": 16,
+  "sell": 200,
+  "tooltip": [
+   {
+    "ru": "Совершенное качество",
+    "en": "Perfect quality"
+   },
+   {
+    "ru": "Снимает обычные вредные эффекты: 4. Наказания и эффекты боссов остаются",
+    "en": "Takes off ordinary harmful effects: 4. Penalties and boss effects stay"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Ведро молока",
+       "en": "Milk Bucket"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Золотая морковь",
+       "en": "Golden Carrot"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Кристалл ранга A или Кристалл ранга S",
+       "en": "A-Rank Crystal or S-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 4,
+    "seconds": 14
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "clarity_refined",
+  "slug": "clarity-refined",
+  "names": {
+   "ru": "Очищенное зелье ясности",
+   "en": "Refined Potion of Clarity"
+  },
+  "icon": "game/item/clarity-refined.webp",
+  "category": "consumable",
+  "rarity": "uncommon",
+  "maxStack": 16,
+  "sell": 7,
+  "tooltip": [
+   {
+    "ru": "Очищенное качество",
+    "en": "Refined quality"
+   },
+   {
+    "ru": "Снимает обычные вредные эффекты: 2. Наказания и эффекты боссов остаются",
+    "en": "Takes off ordinary harmful effects: 2. Penalties and boss effects stay"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Ведро молока",
+       "en": "Milk Bucket"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Золотая морковь",
+       "en": "Golden Carrot"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Светокаменная пыль",
+       "en": "Glowstone Dust"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 2,
+    "seconds": 6
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "clarity_superior",
+  "slug": "clarity-superior",
+  "names": {
+   "ru": "Превосходное зелье ясности",
+   "en": "Superior Potion of Clarity"
+  },
+  "icon": "game/item/clarity-superior.webp",
+  "category": "consumable",
+  "rarity": "rare",
+  "maxStack": 16,
+  "sell": 50,
+  "tooltip": [
+   {
+    "ru": "Превосходное качество",
+    "en": "Superior quality"
+   },
+   {
+    "ru": "Снимает обычные вредные эффекты: 3. Наказания и эффекты боссов остаются",
+    "en": "Takes off ordinary harmful effects: 3. Penalties and boss effects stay"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Ведро молока",
+       "en": "Milk Bucket"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Золотая морковь",
+       "en": "Golden Carrot"
+      },
+      "count": 1
+     },
+     {
+      "item": "gate_crystal_c",
+      "name": {
+       "ru": "Кристалл ранга C",
+       "en": "C-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 3,
+    "seconds": 9
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
   "id": "compression_seal",
   "slug": "compression-seal",
   "names": {
@@ -14103,7 +14733,12 @@
   ],
   "modifiers": [],
   "recipes": [],
-  "usedIn": [],
+  "usedIn": [
+   "iron_skin_common",
+   "iron_skin_perfect",
+   "iron_skin_refined",
+   "iron_skin_superior"
+  ],
   "sourceNotes": [],
   "sources": [
    {
@@ -24883,6 +25518,262 @@
  },
  {
   "kind": "item",
+  "id": "endurance_elixir_common",
+  "slug": "endurance-elixir-common",
+  "names": {
+   "ru": "Обычный эликсир выносливости",
+   "en": "Common Elixir of Endurance"
+  },
+  "icon": "game/item/endurance-elixir-common.webp",
+  "category": "consumable",
+  "rarity": "common",
+  "maxStack": 16,
+  "sell": 5,
+  "tooltip": [
+   {
+    "ru": "Обычное качество",
+    "en": "Common quality"
+   },
+   {
+    "ru": "Сразу восстанавливает 25% максимальной выносливости",
+    "en": "Restores 25% of max stamina at once"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Крысиный хвост или Кроличья лапка",
+       "en": "Rat Tail or Rabbit's Foot"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Сахар",
+       "en": "Sugar"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 1,
+    "seconds": 4
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "endurance_elixir_perfect",
+  "slug": "endurance-elixir-perfect",
+  "names": {
+   "ru": "Совершенный эликсир выносливости",
+   "en": "Perfect Elixir of Endurance"
+  },
+  "icon": "game/item/endurance-elixir-perfect.webp",
+  "category": "consumable",
+  "rarity": "epic",
+  "maxStack": 16,
+  "sell": 200,
+  "tooltip": [
+   {
+    "ru": "Совершенное качество",
+    "en": "Perfect quality"
+   },
+   {
+    "ru": "Сразу восстанавливает 40% максимальной выносливости",
+    "en": "Restores 40% of max stamina at once"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Крысиный хвост или Кроличья лапка",
+       "en": "Rat Tail or Rabbit's Foot"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Сахар",
+       "en": "Sugar"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Кристалл ранга A или Кристалл ранга S",
+       "en": "A-Rank Crystal or S-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 4,
+    "seconds": 14
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "endurance_elixir_refined",
+  "slug": "endurance-elixir-refined",
+  "names": {
+   "ru": "Очищенный эликсир выносливости",
+   "en": "Refined Elixir of Endurance"
+  },
+  "icon": "game/item/endurance-elixir-refined.webp",
+  "category": "consumable",
+  "rarity": "uncommon",
+  "maxStack": 16,
+  "sell": 7,
+  "tooltip": [
+   {
+    "ru": "Очищенное качество",
+    "en": "Refined quality"
+   },
+   {
+    "ru": "Сразу восстанавливает 30% максимальной выносливости",
+    "en": "Restores 30% of max stamina at once"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Крысиный хвост или Кроличья лапка",
+       "en": "Rat Tail or Rabbit's Foot"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Сахар",
+       "en": "Sugar"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Светокаменная пыль",
+       "en": "Glowstone Dust"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 2,
+    "seconds": 6
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "endurance_elixir_superior",
+  "slug": "endurance-elixir-superior",
+  "names": {
+   "ru": "Превосходный эликсир выносливости",
+   "en": "Superior Elixir of Endurance"
+  },
+  "icon": "game/item/endurance-elixir-superior.webp",
+  "category": "consumable",
+  "rarity": "rare",
+  "maxStack": 16,
+  "sell": 50,
+  "tooltip": [
+   {
+    "ru": "Превосходное качество",
+    "en": "Superior quality"
+   },
+   {
+    "ru": "Сразу восстанавливает 35% максимальной выносливости",
+    "en": "Restores 35% of max stamina at once"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Крысиный хвост или Кроличья лапка",
+       "en": "Rat Tail or Rabbit's Foot"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Сахар",
+       "en": "Sugar"
+      },
+      "count": 1
+     },
+     {
+      "item": "gate_crystal_c",
+      "name": {
+       "ru": "Кристалл ранга C",
+       "en": "C-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 3,
+    "seconds": 9
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
   "id": "enhancement_stone",
   "slug": "enhancement-stone",
   "names": {
@@ -25957,6 +26848,2603 @@
   "usedIn": [],
   "sourceNotes": [],
   "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "figurine_ant_queen",
+  "slug": "figurine-ant-queen",
+  "names": {
+   "ru": "Коллекционная фигурка: Королева муравьёв",
+   "en": "Collectible Figurine: Ant Queen"
+  },
+  "icon": "game/figurine/figurine-ant-queen.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "ant_queen",
+   "tier": "legendary",
+   "chance": 0.01
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Колония стала меньше, а манеры прежние.»",
+   "en": "“The colony is smaller now, the manners are the same.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: легендарная",
+    "en": "Rarity: legendary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 1%",
+    "en": "Chance for a victory over the boss: 1%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "ant_queen",
+    "name": {
+     "ru": "Королева муравьёв",
+     "en": "Ant Queen"
+    },
+    "chance": 0.01,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_antares",
+  "slug": "figurine-antares",
+  "names": {
+   "ru": "Коллекционная фигурка: Антарес",
+   "en": "Collectible Figurine: Antares"
+  },
+  "icon": "game/figurine/figurine-antares.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "antares",
+   "tier": "legendary",
+   "chance": 0.01
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Король драконов сжёг мир. А полка ему понравилась.»",
+   "en": "“The King of Dragons burned the world. The shelf he liked.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: легендарная",
+    "en": "Rarity: legendary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 1%",
+    "en": "Chance for a victory over the boss: 1%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "antares",
+    "name": {
+     "ru": "Антарес",
+     "en": "Antares"
+    },
+    "chance": 0.01,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_arch_lich",
+  "slug": "figurine-arch-lich",
+  "names": {
+   "ru": "Коллекционная фигурка: Архилич",
+   "en": "Collectible Figurine: Arch Lich"
+  },
+  "icon": "game/figurine/figurine-arch-lich.webp",
+  "category": "figurine",
+  "rarity": "rare",
+  "figurine": {
+   "boss": "arch_lich",
+   "tier": "high",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Вечная жизнь оказалась в основном стоянием на месте.»",
+   "en": "“Eternal life turned out to be mostly standing still.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: редкая",
+    "en": "Rarity: rare"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "arch_lich",
+    "name": {
+     "ru": "Архилич",
+     "en": "Arch Lich"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_architect",
+  "slug": "figurine-architect",
+  "names": {
+   "ru": "Коллекционная фигурка: Архитектор",
+   "en": "Collectible Figurine: The Architect"
+  },
+  "icon": "game/figurine/figurine-architect.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "architect",
+   "tier": "story",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Предусмотрел всё, кроме этого.»",
+   "en": "“He planned everything, except this.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: сюжетная",
+    "en": "Rarity: story"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "architect",
+    "name": {
+     "ru": "Архитектор",
+     "en": "The Architect"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_baran",
+  "slug": "figurine-baran",
+  "names": {
+   "ru": "Коллекционная фигурка: Баран, Король демонов",
+   "en": "Collectible Figurine: Baran, the Demon King"
+  },
+  "icon": "game/figurine/figurine-baran.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "baran",
+   "tier": "legendary",
+   "chance": 0.01
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Король демонов согласился побыть маленьким. Один раз.»",
+   "en": "“The Demon King agreed to be small. Just this once.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: легендарная",
+    "en": "Rarity: legendary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 1%",
+    "en": "Chance for a victory over the boss: 1%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "baran",
+    "name": {
+     "ru": "Баран, Король демонов",
+     "en": "Baran, the Demon King"
+    },
+    "chance": 0.01,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_baruka",
+  "slug": "figurine-baruka",
+  "names": {
+   "ru": "Коллекционная фигурка: Барука",
+   "en": "Collectible Figurine: Baruka"
+  },
+  "icon": "game/figurine/figurine-baruka.webp",
+  "category": "figurine",
+  "rarity": "uncommon",
+  "figurine": {
+   "boss": "baruka",
+   "tier": "strengthened",
+   "chance": 0.03
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Снежный эльф сам выбрал самый холодный угол комнаты.»",
+   "en": "“The snow elf chose the coldest corner of the room.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: необычная",
+    "en": "Rarity: uncommon"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 3%",
+    "en": "Chance for a victory over the boss: 3%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "baruka",
+    "name": {
+     "ru": "Барука",
+     "en": "Baruka"
+    },
+    "chance": 0.03,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_beru",
+  "slug": "figurine-beru",
+  "names": {
+   "ru": "Коллекционная фигурка: Беру, Король муравьёв",
+   "en": "Collectible Figurine: Beru, the Ant King"
+  },
+  "icon": "game/figurine/figurine-beru.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "beru",
+   "tier": "legendary",
+   "chance": 0.01
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Склоняется перед своим королём. Король — хозяин полки.»",
+   "en": "“Kneels before his king. The king is whoever owns the shelf.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: легендарная",
+    "en": "Rarity: legendary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 1%",
+    "en": "Chance for a victory over the boss: 1%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "beru",
+    "name": {
+     "ru": "Беру, Король муравьёв",
+     "en": "Beru, the Ant King"
+    },
+    "chance": 0.01,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_bog_witch",
+  "slug": "figurine-bog-witch",
+  "names": {
+   "ru": "Коллекционная фигурка: Болотная ведьма",
+   "en": "Collectible Figurine: Bog Witch"
+  },
+  "icon": "game/figurine/figurine-bog-witch.webp",
+  "category": "figurine",
+  "rarity": "uncommon",
+  "figurine": {
+   "boss": "bog_witch",
+   "tier": "strengthened",
+   "chance": 0.03
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Варево готово. Лучше не спрашивать, из чего.»",
+   "en": "“The brew is ready. Better not ask what is in it.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: необычная",
+    "en": "Rarity: uncommon"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 3%",
+    "en": "Chance for a victory over the boss: 3%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "bog_witch",
+    "name": {
+     "ru": "Болотная ведьма",
+     "en": "Bog Witch"
+    },
+    "chance": 0.03,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_brood_mother",
+  "slug": "figurine-brood-mother",
+  "names": {
+   "ru": "Коллекционная фигурка: Мать выводка",
+   "en": "Collectible Figurine: Brood Mother"
+  },
+  "icon": "game/figurine/figurine-brood-mother.webp",
+  "category": "figurine",
+  "rarity": "common",
+  "figurine": {
+   "boss": "brood_mother",
+   "tier": "ordinary",
+   "chance": 0.05
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Восемь лап, восемь глаз и ни одной дурной мысли.»",
+   "en": "“Eight legs, eight eyes and not one bad thought.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: обычная",
+    "en": "Rarity: ordinary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 5%",
+    "en": "Chance for a victory over the boss: 5%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "brood_mother",
+    "name": {
+     "ru": "Мать выводка",
+     "en": "Brood Mother"
+    },
+    "chance": 0.05,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_cave_crab",
+  "slug": "figurine-cave-crab",
+  "names": {
+   "ru": "Коллекционная фигурка: Пещерный краб",
+   "en": "Collectible Figurine: Cave Crab"
+  },
+  "icon": "game/figurine/figurine-cave-crab.webp",
+  "category": "figurine",
+  "rarity": "common",
+  "figurine": {
+   "boss": "cave_crab",
+   "tier": "ordinary",
+   "chance": 0.05
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Ходит боком, даже когда стоит на месте.»",
+   "en": "“Walks sideways even when it stands still.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: обычная",
+    "en": "Rarity: ordinary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 5%",
+    "en": "Chance for a victory over the boss: 5%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "cave_crab",
+    "name": {
+     "ru": "Пещерный краб",
+     "en": "Cave Crab"
+    },
+    "chance": 0.05,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_cerberus",
+  "slug": "figurine-cerberus",
+  "names": {
+   "ru": "Коллекционная фигурка: Цербер",
+   "en": "Collectible Figurine: Cerberus"
+  },
+  "icon": "game/figurine/figurine-cerberus.webp",
+  "category": "figurine",
+  "rarity": "rare",
+  "figurine": {
+   "boss": "cerberus",
+   "tier": "high",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Три хороших мальчика по цене одного.»",
+   "en": "“Three good boys for the price of one.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: редкая",
+    "en": "Rarity: rare"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "cerberus",
+    "name": {
+     "ru": "Цербер",
+     "en": "Cerberus"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_crypt_keeper",
+  "slug": "figurine-crypt-keeper",
+  "names": {
+   "ru": "Коллекционная фигурка: Хранитель склепа",
+   "en": "Collectible Figurine: Crypt Keeper"
+  },
+  "icon": "game/figurine/figurine-crypt-keeper.webp",
+  "category": "figurine",
+  "rarity": "common",
+  "figurine": {
+   "boss": "crypt_keeper",
+   "tier": "ordinary",
+   "chance": 0.05
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Тысячу лет хранил склеп. С полкой справится.»",
+   "en": "“Kept a crypt for a thousand years. Will manage a shelf.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: обычная",
+    "en": "Rarity: ordinary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 5%",
+    "en": "Chance for a victory over the boss: 5%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "crypt_keeper",
+    "name": {
+     "ru": "Хранитель склепа",
+     "en": "Crypt Keeper"
+    },
+    "chance": 0.05,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_crystal_behemoth",
+  "slug": "figurine-crystal-behemoth",
+  "names": {
+   "ru": "Коллекционная фигурка: Кристальный бегемот",
+   "en": "Collectible Figurine: Crystal Behemoth"
+  },
+  "icon": "game/figurine/figurine-crystal-behemoth.webp",
+  "category": "figurine",
+  "rarity": "uncommon",
+  "figurine": {
+   "boss": "crystal_behemoth",
+   "tier": "strengthened",
+   "chance": 0.03
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Сияет, даже когда никто не смотрит.»",
+   "en": "“Shines even when nobody is looking.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: необычная",
+    "en": "Rarity: uncommon"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 3%",
+    "en": "Chance for a victory over the boss: 3%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "crystal_behemoth",
+    "name": {
+     "ru": "Кристальный бегемот",
+     "en": "Crystal Behemoth"
+    },
+    "chance": 0.03,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_cursed_pharaoh",
+  "slug": "figurine-cursed-pharaoh",
+  "names": {
+   "ru": "Коллекционная фигурка: Проклятый фараон",
+   "en": "Collectible Figurine: Cursed Pharaoh"
+  },
+  "icon": "game/figurine/figurine-cursed-pharaoh.webp",
+  "category": "figurine",
+  "rarity": "uncommon",
+  "figurine": {
+   "boss": "cursed_pharaoh",
+   "tier": "strengthened",
+   "chance": 0.03
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Проклятие теперь действует только на тех, кто не стирает с него пыль.»",
+   "en": "“The curse now works only on those who do not dust him.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: необычная",
+    "en": "Rarity: uncommon"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 3%",
+    "en": "Chance for a victory over the boss: 3%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "cursed_pharaoh",
+    "name": {
+     "ru": "Проклятый фараон",
+     "en": "Cursed Pharaoh"
+    },
+    "chance": 0.03,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_dark_elf",
+  "slug": "figurine-dark-elf",
+  "names": {
+   "ru": "Коллекционная фигурка: Тёмный эльф-клинок",
+   "en": "Collectible Figurine: Dark Elf Blade"
+  },
+  "icon": "game/figurine/figurine-dark-elf.webp",
+  "category": "figurine",
+  "rarity": "rare",
+  "figurine": {
+   "boss": "dark_elf",
+   "tier": "high",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Такая тихая, что о фигурке легко забыть.»",
+   "en": "“So quiet that you forget you own her figurine.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: редкая",
+    "en": "Rarity: rare"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "dark_elf",
+    "name": {
+     "ru": "Тёмный эльф-клинок",
+     "en": "Dark Elf Blade"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_dongsoo",
+  "slug": "figurine-dongsoo",
+  "names": {
+   "ru": "Коллекционная фигурка: Хван Донсу",
+   "en": "Collectible Figurine: Hwang Dongsoo"
+  },
+  "icon": "game/figurine/figurine-dongsoo.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "dongsoo",
+   "tier": "story",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Прилетел из самой Америки, чтобы стать сувениром.»",
+   "en": "“Came all the way from America to be a souvenir.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: сюжетная",
+    "en": "Rarity: story"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "dongsoo",
+    "name": {
+     "ru": "Хван Донсу",
+     "en": "Hwang Dongsoo"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_dongsuk",
+  "slug": "figurine-dongsuk",
+  "names": {
+   "ru": "Коллекционная фигурка: Хван Донсок",
+   "en": "Collectible Figurine: Hwang Dongsuk"
+  },
+  "icon": "game/figurine/figurine-dongsuk.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "dongsuk",
+   "tier": "story",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Всё ещё обещает поделить поровну. Не верьте.»",
+   "en": "“Still promises an equal share. Do not believe him.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: сюжетная",
+    "en": "Rarity: story"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "dongsuk",
+    "name": {
+     "ru": "Хван Донсок",
+     "en": "Hwang Dongsuk"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_frost_colossus",
+  "slug": "figurine-frost-colossus",
+  "names": {
+   "ru": "Коллекционная фигурка: Ледяной колосс",
+   "en": "Collectible Figurine: Frost Colossus"
+  },
+  "icon": "game/figurine/figurine-frost-colossus.webp",
+  "category": "figurine",
+  "rarity": "uncommon",
+  "figurine": {
+   "boss": "frost_colossus",
+   "tier": "strengthened",
+   "chance": 0.03
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Не растает. Его уже много раз спрашивали.»",
+   "en": "“Will not melt. It has been asked many times.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: необычная",
+    "en": "Rarity: uncommon"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 3%",
+    "en": "Chance for a victory over the boss: 3%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "frost_colossus",
+    "name": {
+     "ru": "Ледяной колосс",
+     "en": "Frost Colossus"
+    },
+    "chance": 0.03,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_fungal_patriarch",
+  "slug": "figurine-fungal-patriarch",
+  "names": {
+   "ru": "Коллекционная фигурка: Грибной патриарх",
+   "en": "Collectible Figurine: Fungal Patriarch"
+  },
+  "icon": "game/figurine/figurine-fungal-patriarch.webp",
+  "category": "figurine",
+  "rarity": "common",
+  "figurine": {
+   "boss": "fungal_patriarch",
+   "tier": "ordinary",
+   "chance": 0.05
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Не поливать. В прошлый раз он вырос сам.»",
+   "en": "“Do not water. It grew by itself the last time.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: обычная",
+    "en": "Rarity: ordinary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 5%",
+    "en": "Chance for a victory over the boss: 5%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "fungal_patriarch",
+    "name": {
+     "ru": "Грибной патриарх",
+     "en": "Fungal Patriarch"
+    },
+    "chance": 0.05,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_gargoyle",
+  "slug": "figurine-gargoyle",
+  "names": {
+   "ru": "Коллекционная фигурка: Горгулья",
+   "en": "Collectible Figurine: Gargoyle"
+  },
+  "icon": "game/figurine/figurine-gargoyle.webp",
+  "category": "figurine",
+  "rarity": "uncommon",
+  "figurine": {
+   "boss": "gargoyle",
+   "tier": "strengthened",
+   "chance": 0.03
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Не двигалась с тех пор, как её поставили. Почти наверняка.»",
+   "en": "“Has not moved since you put it here. You are almost sure.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: необычная",
+    "en": "Rarity: uncommon"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 3%",
+    "en": "Chance for a victory over the boss: 3%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "gargoyle",
+    "name": {
+     "ru": "Горгулья",
+     "en": "Gargoyle"
+    },
+    "chance": 0.03,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_gate_giant",
+  "slug": "figurine-gate-giant",
+  "names": {
+   "ru": "Коллекционная фигурка: Гигант у Врат",
+   "en": "Collectible Figurine: Giant at the Gate"
+  },
+  "icon": "game/figurine/figurine-gate-giant.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "gate_giant",
+   "tier": "legendary",
+   "chance": 0.01
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Единственный гигант, который проходит в дверь.»",
+   "en": "“The only giant that fits through the door.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: легендарная",
+    "en": "Rarity: legendary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 1%",
+    "en": "Chance for a victory over the boss: 1%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "gate_giant",
+    "name": {
+     "ru": "Гигант у Врат",
+     "en": "Giant at the Gate"
+    },
+    "chance": 0.01,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_ghoul",
+  "slug": "figurine-ghoul",
+  "names": {
+   "ru": "Коллекционная фигурка: Гуль",
+   "en": "Collectible Figurine: Ghoul"
+  },
+  "icon": "game/figurine/figurine-ghoul.webp",
+  "category": "figurine",
+  "rarity": "common",
+  "figurine": {
+   "boss": "ghoul",
+   "tier": "ordinary",
+   "chance": 0.05
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Голоден только до внимания. Наверное.»",
+   "en": "“Hungry for attention only. Probably.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: обычная",
+    "en": "Rarity: ordinary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 5%",
+    "en": "Chance for a victory over the boss: 5%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "ghoul",
+    "name": {
+     "ru": "Гуль",
+     "en": "Ghoul"
+    },
+    "chance": 0.05,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_giant_rat",
+  "slug": "figurine-giant-rat",
+  "names": {
+   "ru": "Коллекционная фигурка: Гигантская крыса",
+   "en": "Collectible Figurine: Giant Rat"
+  },
+  "icon": "game/figurine/figurine-giant-rat.webp",
+  "category": "figurine",
+  "rarity": "common",
+  "figurine": {
+   "boss": "giant_rat",
+   "tier": "ordinary",
+   "chance": 0.05
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Всё ещё охраняет сыр. Никто не решается сказать, что сыр глиняный.»",
+   "en": "“It still guards the cheese. Nobody dares to say the cheese is clay.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: обычная",
+    "en": "Rarity: ordinary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 5%",
+    "en": "Chance for a victory over the boss: 5%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "giant_rat",
+    "name": {
+     "ru": "Гигантская крыса",
+     "en": "Giant Rat"
+    },
+    "chance": 0.05,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_giant_stone_golem",
+  "slug": "figurine-giant-stone-golem",
+  "names": {
+   "ru": "Коллекционная фигурка: Большой каменный голем",
+   "en": "Collectible Figurine: Giant Stone Golem"
+  },
+  "icon": "game/figurine/figurine-giant-stone-golem.webp",
+  "category": "figurine",
+  "rarity": "uncommon",
+  "figurine": {
+   "boss": "giant_stone_golem",
+   "tier": "strengthened",
+   "chance": 0.03
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Весит меньше настоящего. Полка благодарна.»",
+   "en": "“It weighs less than the real one. The shelf is grateful.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: необычная",
+    "en": "Rarity: uncommon"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 3%",
+    "en": "Chance for a victory over the boss: 3%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "giant_stone_golem",
+    "name": {
+     "ru": "Большой каменный голем",
+     "en": "Giant Stone Golem"
+    },
+    "chance": 0.03,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_goblin_chieftain",
+  "slug": "figurine-goblin-chieftain",
+  "names": {
+   "ru": "Коллекционная фигурка: Вождь гоблинов",
+   "en": "Collectible Figurine: Goblin Chieftain"
+  },
+  "icon": "game/figurine/figurine-goblin-chieftain.webp",
+  "category": "figurine",
+  "rarity": "common",
+  "figurine": {
+   "boss": "goblin_chieftain",
+   "tier": "ordinary",
+   "chance": 0.05
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Утром пересчитал своё войско. Войско — это он.»",
+   "en": "“He counted his army this morning. It is him.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: обычная",
+    "en": "Rarity: ordinary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 5%",
+    "en": "Chance for a victory over the boss: 5%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "goblin_chieftain",
+    "name": {
+     "ru": "Вождь гоблинов",
+     "en": "Goblin Chieftain"
+    },
+    "chance": 0.05,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_greed",
+  "slug": "figurine-greed",
+  "names": {
+   "ru": "Коллекционная фигурка: Грид",
+   "en": "Collectible Figurine: Greed"
+  },
+  "icon": "game/figurine/figurine-greed.webp",
+  "category": "figurine",
+  "rarity": "rare",
+  "figurine": {
+   "boss": "greed",
+   "tier": "high",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Хочет всю полку себе.»",
+   "en": "“Wants the whole shelf to himself.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: редкая",
+    "en": "Rarity: rare"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "greed",
+    "name": {
+     "ru": "Грид",
+     "en": "Greed"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_igris",
+  "slug": "figurine-igris",
+  "names": {
+   "ru": "Коллекционная фигурка: Игрис Кровавый",
+   "en": "Collectible Figurine: Igris the Blood-Red"
+  },
+  "icon": "game/figurine/figurine-igris.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "igris",
+   "tier": "legendary",
+   "chance": 0.01
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Даже величайший рыцарь может поместиться на твоей полке.»",
+   "en": "“Even the greatest knight can fit on your shelf.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: легендарная",
+    "en": "Rarity: legendary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 1%",
+    "en": "Chance for a victory over the boss: 1%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "igris",
+    "name": {
+     "ru": "Игрис Кровавый",
+     "en": "Igris the Blood-Red"
+    },
+    "chance": 0.01,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_infernal_lord",
+  "slug": "figurine-infernal-lord",
+  "names": {
+   "ru": "Коллекционная фигурка: Владыка пламени",
+   "en": "Collectible Figurine: Infernal Lord"
+  },
+  "icon": "game/figurine/figurine-infernal-lord.webp",
+  "category": "figurine",
+  "rarity": "rare",
+  "figurine": {
+   "boss": "infernal_lord",
+   "tier": "high",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Лава на подставке нарисованная. Мы проверили дважды.»",
+   "en": "“The lava on the pedestal is painted. We checked twice.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: редкая",
+    "en": "Rarity: rare"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "infernal_lord",
+    "name": {
+     "ru": "Владыка пламени",
+     "en": "Infernal Lord"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_iron",
+  "slug": "figurine-iron",
+  "names": {
+   "ru": "Коллекционная фигурка: Железный рыцарь Айрон",
+   "en": "Collectible Figurine: Iron"
+  },
+  "icon": "game/figurine/figurine-iron.webp",
+  "category": "figurine",
+  "rarity": "uncommon",
+  "figurine": {
+   "boss": "iron",
+   "tier": "strengthened",
+   "chance": 0.03
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Доспех тяжелее рыцаря, а смех громче их обоих.»",
+   "en": "“The armor is heavier than the knight. The laugh is louder than both.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: необычная",
+    "en": "Rarity: uncommon"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 3%",
+    "en": "Chance for a victory over the boss: 3%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "iron",
+    "name": {
+     "ru": "Железный рыцарь Айрон",
+     "en": "Iron"
+    },
+    "chance": 0.03,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_kasaka",
+  "slug": "figurine-kasaka",
+  "names": {
+   "ru": "Коллекционная фигурка: Касака",
+   "en": "Collectible Figurine: Kasaka"
+  },
+  "icon": "game/figurine/figurine-kasaka.webp",
+  "category": "figurine",
+  "rarity": "common",
+  "figurine": {
+   "boss": "kasaka",
+   "tier": "ordinary",
+   "chance": 0.05
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Яд давно высох, а обиженный взгляд остался.»",
+   "en": "“The venom has dried up, the offended look has not.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: обычная",
+    "en": "Rarity: ordinary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 5%",
+    "en": "Chance for a victory over the boss: 5%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "kasaka",
+    "name": {
+     "ru": "Касака",
+     "en": "Kasaka"
+    },
+    "chance": 0.05,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_kasel",
+  "slug": "figurine-kasel",
+  "names": {
+   "ru": "Коллекционная фигурка: Кайсель",
+   "en": "Collectible Figurine: Kaisel"
+  },
+  "icon": "game/figurine/figurine-kasel.webp",
+  "category": "figurine",
+  "rarity": "rare",
+  "figurine": {
+   "boss": "kasel",
+   "tier": "high",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Маленькие крылья, большие планы.»",
+   "en": "“Small wings, great plans.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: редкая",
+    "en": "Rarity: rare"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "kasel",
+    "name": {
+     "ru": "Кайсель",
+     "en": "Kaisel"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_kim_chul",
+  "slug": "figurine-kim-chul",
+  "names": {
+   "ru": "Коллекционная фигурка: Ким Чхоль",
+   "en": "Collectible Figurine: Kim Chul"
+  },
+  "icon": "game/figurine/figurine-kim-chul.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "kim_chul",
+   "tier": "story",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Щит размером с дверь, гордость размером с дом.»",
+   "en": "“A shield the size of a door and pride the size of a house.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: сюжетная",
+    "en": "Rarity: story"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "kim_chul",
+    "name": {
+     "ru": "Ким Чхоль",
+     "en": "Kim Chul"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_kobold_king",
+  "slug": "figurine-kobold-king",
+  "names": {
+   "ru": "Коллекционная фигурка: Король кобольдов",
+   "en": "Collectible Figurine: Kobold King"
+  },
+  "icon": "game/figurine/figurine-kobold-king.webp",
+  "category": "figurine",
+  "rarity": "common",
+  "figurine": {
+   "boss": "kobold_king",
+   "tier": "ordinary",
+   "chance": 0.05
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Корона настоящая. Королевство — вот эта подставка.»",
+   "en": "“The crown is real. The kingdom is this pedestal.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: обычная",
+    "en": "Rarity: ordinary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 5%",
+    "en": "Chance for a victory over the boss: 5%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "kobold_king",
+    "name": {
+     "ru": "Король кобольдов",
+     "en": "Kobold King"
+    },
+    "chance": 0.05,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_legia",
+  "slug": "figurine-legia",
+  "names": {
+   "ru": "Коллекционная фигурка: Легия",
+   "en": "Collectible Figurine: Legia"
+  },
+  "icon": "game/figurine/figurine-legia.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "legia",
+   "tier": "legendary",
+   "chance": 0.01
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Король гигантов без цепей, но всё ещё не в духе.»",
+   "en": "“The King of Giants without his chains, and still in a bad mood.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: легендарная",
+    "en": "Rarity: legendary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 1%",
+    "en": "Chance for a victory over the boss: 1%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "legia",
+    "name": {
+     "ru": "Легия",
+     "en": "Legia"
+    },
+    "chance": 0.01,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_metus",
+  "slug": "figurine-metus",
+  "names": {
+   "ru": "Коллекционная фигурка: Метус",
+   "en": "Collectible Figurine: Metus"
+  },
+  "icon": "game/figurine/figurine-metus.webp",
+  "category": "figurine",
+  "rarity": "rare",
+  "figurine": {
+   "boss": "metus",
+   "tier": "high",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Сам страх. В карманном размере.»",
+   "en": "“Fear itself. In a size that fits a pocket.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: редкая",
+    "en": "Rarity: rare"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "metus",
+    "name": {
+     "ru": "Метус",
+     "en": "Metus"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_naga_chief",
+  "slug": "figurine-naga-chief",
+  "names": {
+   "ru": "Коллекционная фигурка: Вождь нагов",
+   "en": "Collectible Figurine: Naga Chief"
+  },
+  "icon": "game/figurine/figurine-naga-chief.webp",
+  "category": "figurine",
+  "rarity": "rare",
+  "figurine": {
+   "boss": "naga_chief",
+   "tier": "high",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Во вратах он не помещается в кадр. Здесь — поместился.»",
+   "en": "“In the gate he does not fit into the picture. Here he does.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: редкая",
+    "en": "Rarity: rare"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "naga_chief",
+    "name": {
+     "ru": "Вождь нагов",
+     "en": "Naga Chief"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_orc_warlord",
+  "slug": "figurine-orc-warlord",
+  "names": {
+   "ru": "Коллекционная фигурка: Военачальник орков",
+   "en": "Collectible Figurine: Orc Warlord"
+  },
+  "icon": "game/figurine/figurine-orc-warlord.webp",
+  "category": "figurine",
+  "rarity": "uncommon",
+  "figurine": {
+   "boss": "orc_warlord",
+   "tier": "strengthened",
+   "chance": 0.03
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Объявил войну пыли.»",
+   "en": "“He has declared war on the dust.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: необычная",
+    "en": "Rarity: uncommon"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 3%",
+    "en": "Chance for a victory over the boss: 3%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "orc_warlord",
+    "name": {
+     "ru": "Военачальник орков",
+     "en": "Orc Warlord"
+    },
+    "chance": 0.03,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_querehsha",
+  "slug": "figurine-querehsha",
+  "names": {
+   "ru": "Коллекционная фигурка: Квереша",
+   "en": "Collectible Figurine: Querehsha"
+  },
+  "icon": "game/figurine/figurine-querehsha.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "querehsha",
+   "tier": "legendary",
+   "chance": 0.01
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Королева насекомых просит не называть её милой.»",
+   "en": "“The Queen of Insects asks not to be called cute.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: легендарная",
+    "en": "Rarity: legendary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 1%",
+    "en": "Chance for a victory over the boss: 1%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "querehsha",
+    "name": {
+     "ru": "Квереша",
+     "en": "Querehsha"
+    },
+    "chance": 0.01,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_rakan",
+  "slug": "figurine-rakan",
+  "names": {
+   "ru": "Коллекционная фигурка: Ракан",
+   "en": "Collectible Figurine: Rakan"
+  },
+  "icon": "game/figurine/figurine-rakan.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "rakan",
+   "tier": "legendary",
+   "chance": 0.01
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Король зверей. Он не мурчит, это был ветер.»",
+   "en": "“The King of Beasts. He does not purr, that was the wind.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: легендарная",
+    "en": "Rarity: legendary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 1%",
+    "en": "Chance for a victory over the boss: 1%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "rakan",
+    "name": {
+     "ru": "Ракан",
+     "en": "Rakan"
+    },
+    "chance": 0.01,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_sillad",
+  "slug": "figurine-sillad",
+  "names": {
+   "ru": "Коллекционная фигурка: Силлад",
+   "en": "Collectible Figurine: Sillad"
+  },
+  "icon": "game/figurine/figurine-sillad.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "sillad",
+   "tier": "legendary",
+   "chance": 0.01
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Монарх льда. Напиток рядом с ним не нагревается.»",
+   "en": "“The Monarch of Frost. A drink beside him stays cold.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: легендарная",
+    "en": "Rarity: legendary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 1%",
+    "en": "Chance for a victory over the boss: 1%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "sillad",
+    "name": {
+     "ru": "Силлад",
+     "en": "Sillad"
+    },
+    "chance": 0.01,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_statue_of_god",
+  "slug": "figurine-statue-of-god",
+  "names": {
+   "ru": "Коллекционная фигурка: Статуя бога",
+   "en": "Collectible Figurine: Statue of God"
+  },
+  "icon": "game/figurine/figurine-statue-of-god.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "statue_of_god",
+   "tier": "legendary",
+   "chance": 0.01
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Она улыбается. Вчера не улыбалась.»",
+   "en": "“It smiles. It did not smile yesterday.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: легендарная",
+    "en": "Rarity: legendary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 1%",
+    "en": "Chance for a victory over the boss: 1%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "statue_of_god",
+    "name": {
+     "ru": "Статуя бога",
+     "en": "Statue of God"
+    },
+    "chance": 0.01,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_swamp_hydra",
+  "slug": "figurine-swamp-hydra",
+  "names": {
+   "ru": "Коллекционная фигурка: Болотная гидра",
+   "en": "Collectible Figurine: Swamp Hydra"
+  },
+  "icon": "game/figurine/figurine-swamp-hydra.webp",
+  "category": "figurine",
+  "rarity": "uncommon",
+  "figurine": {
+   "boss": "swamp_hydra",
+   "tier": "strengthened",
+   "chance": 0.03
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Головы до сих пор спорят, кто лучше смотрится спереди.»",
+   "en": "“The heads still argue who looks best from the front.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: необычная",
+    "en": "Rarity: uncommon"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 3%",
+    "en": "Chance for a victory over the boss: 3%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "swamp_hydra",
+    "name": {
+     "ru": "Болотная гидра",
+     "en": "Swamp Hydra"
+    },
+    "chance": 0.03,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_taeshik",
+  "slug": "figurine-taeshik",
+  "names": {
+   "ru": "Коллекционная фигурка: Кан Тхэсик",
+   "en": "Collectible Figurine: Kang Taeshik"
+  },
+  "icon": "game/figurine/figurine-taeshik.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "taeshik",
+   "tier": "story",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Лучше поставить его там, где он на виду.»",
+   "en": "“Better to put him where you can see him.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: сюжетная",
+    "en": "Rarity: story"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "taeshik",
+    "name": {
+     "ru": "Кан Тхэсик",
+     "en": "Kang Taeshik"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_tarnak",
+  "slug": "figurine-tarnak",
+  "names": {
+   "ru": "Коллекционная фигурка: Тарнак",
+   "en": "Collectible Figurine: Tarnak"
+  },
+  "icon": "game/figurine/figurine-tarnak.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "tarnak",
+   "tier": "legendary",
+   "chance": 0.01
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Монарх стального тела. Тело из крашеной глины, не говорите ему.»",
+   "en": "“The Monarch of the Iron Body. The body is painted clay, do not tell him.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: легендарная",
+    "en": "Rarity: legendary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 1%",
+    "en": "Chance for a victory over the boss: 1%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "tarnak",
+    "name": {
+     "ru": "Тарнак",
+     "en": "Tarnak"
+    },
+    "chance": 0.01,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_thomas",
+  "slug": "figurine-thomas",
+  "names": {
+   "ru": "Коллекционная фигурка: Томас Андре",
+   "en": "Collectible Figurine: Thomas Andre"
+  },
+  "icon": "game/figurine/figurine-thomas.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "thomas",
+   "tier": "story",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Очки купил сам. За ущерб полке тоже заплатит.»",
+   "en": "“Paid for the glasses himself. The damage to the shelf too.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: сюжетная",
+    "en": "Rarity: story"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "thomas",
+    "name": {
+     "ru": "Томас Андре",
+     "en": "Thomas Andre"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_tusk",
+  "slug": "figurine-tusk",
+  "names": {
+   "ru": "Коллекционная фигурка: Шаман Гроктар",
+   "en": "Collectible Figurine: Groctar the Shaman"
+  },
+  "icon": "game/figurine/figurine-tusk.webp",
+  "category": "figurine",
+  "rarity": "uncommon",
+  "figurine": {
+   "boss": "tusk",
+   "tier": "strengthened",
+   "chance": 0.03
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Знает сотню проклятий и один хороший танец.»",
+   "en": "“Knows a hundred curses and one good dance.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: необычная",
+    "en": "Rarity: uncommon"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 3%",
+    "en": "Chance for a victory over the boss: 3%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "tusk",
+    "name": {
+     "ru": "Шаман Гроктар",
+     "en": "Groctar the Shaman"
+    },
+    "chance": 0.03,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_vulcan",
+  "slug": "figurine-vulcan",
+  "names": {
+   "ru": "Коллекционная фигурка: Вулкан",
+   "en": "Collectible Figurine: Vulcan"
+  },
+  "icon": "game/figurine/figurine-vulcan.webp",
+  "category": "figurine",
+  "rarity": "rare",
+  "figurine": {
+   "boss": "vulcan",
+   "tier": "high",
+   "chance": 0.02
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Тёплый на ощупь. По крайней мере, так кажется.»",
+   "en": "“Warm to the touch. So it seems, at least.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: редкая",
+    "en": "Rarity: rare"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 2%",
+    "en": "Chance for a victory over the boss: 2%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "vulcan",
+    "name": {
+     "ru": "Вулкан",
+     "en": "Vulcan"
+    },
+    "chance": 0.02,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_werewolf",
+  "slug": "figurine-werewolf",
+  "names": {
+   "ru": "Коллекционная фигурка: Оборотень",
+   "en": "Collectible Figurine: Werewolf"
+  },
+  "icon": "game/figurine/figurine-werewolf.webp",
+  "category": "figurine",
+  "rarity": "uncommon",
+  "figurine": {
+   "boss": "werewolf",
+   "tier": "strengthened",
+   "chance": 0.03
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Безобиден до полнолуния. Сверьтесь с календарём.»",
+   "en": "“Harmless until the full moon. Check the calendar.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: необычная",
+    "en": "Rarity: uncommon"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 3%",
+    "en": "Chance for a victory over the boss: 3%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "werewolf",
+    "name": {
+     "ru": "Оборотень",
+     "en": "Werewolf"
+    },
+    "chance": 0.03,
+    "min": 1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "kind": "item",
+  "id": "figurine_yogumunt",
+  "slug": "figurine-yogumunt",
+  "names": {
+   "ru": "Коллекционная фигурка: Йогумунт",
+   "en": "Collectible Figurine: Yogumunt"
+  },
+  "icon": "game/figurine/figurine-yogumunt.webp",
+  "category": "figurine",
+  "rarity": "epic",
+  "figurine": {
+   "boss": "yogumunt",
+   "tier": "legendary",
+   "chance": 0.01
+  },
+  "maxStack": 16,
+  "desc": {
+   "ru": "«Открыл собственный портал и вышел на вашей полке.»",
+   "en": "“Made his own portal and came out on your shelf.”"
+  },
+  "tooltip": [
+   {
+    "ru": "Редкость: легендарная",
+    "en": "Rarity: legendary"
+   },
+   {
+    "ru": "Шанс за победу над боссом: 1%",
+    "en": "Chance for a victory over the boss: 1%"
+   },
+   {
+    "ru": "Поставьте на полку. Снять: присесть и взять пустой рукой.",
+    "en": "Put it on a shelf. Sneak and take it with an empty hand."
+   }
+  ],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": [
+   {
+    "type": "monster",
+    "ref": "yogumunt",
+    "name": {
+     "ru": "Йогумунт",
+     "en": "Yogumunt"
+    },
+    "chance": 0.01,
+    "min": 1,
+    "max": 1
+   }
+  ]
  },
  {
   "kind": "item",
@@ -27869,7 +31357,12 @@
   ],
   "modifiers": [],
   "recipes": [],
-  "usedIn": [],
+  "usedIn": [
+   "stoneheart_common",
+   "stoneheart_perfect",
+   "stoneheart_refined",
+   "stoneheart_superior"
+  ],
   "sourceNotes": [],
   "sources": [
    {
@@ -27977,11 +31470,23 @@
   "modifiers": [],
   "recipes": [],
   "usedIn": [
+   "arcane_resonance_perfect",
    "blessed_scroll",
    "buckler_a",
+   "clarity_perfect",
+   "endurance_elixir_perfect",
    "grimoire_a",
+   "health_elixir_perfect",
    "hunter_totem_a",
-   "repair_kit_mythic"
+   "iron_skin_perfect",
+   "mana_elixir_perfect",
+   "predator_focus_perfect",
+   "repair_kit_mythic",
+   "stoneheart_perfect",
+   "treasure_sight_perfect",
+   "venom_guard_perfect",
+   "vitality_brew_perfect",
+   "windstep_perfect"
   ],
   "sourceNotes": [],
   "sources": [
@@ -28431,10 +31936,22 @@
   "modifiers": [],
   "recipes": [],
   "usedIn": [
+   "arcane_resonance_superior",
    "buckler_c",
+   "clarity_superior",
+   "endurance_elixir_superior",
    "grimoire_c",
+   "health_elixir_superior",
    "hunter_totem_c",
-   "magic_essence"
+   "iron_skin_superior",
+   "magic_essence",
+   "mana_elixir_superior",
+   "predator_focus_superior",
+   "stoneheart_superior",
+   "treasure_sight_superior",
+   "venom_guard_superior",
+   "vitality_brew_superior",
+   "windstep_superior"
   ],
   "sourceNotes": [],
   "sources": [
@@ -28796,6 +32313,17 @@
     "name": {
      "ru": "Руда врат ранга C",
      "en": "C-Rank Gate Ore"
+    },
+    "chance": 1,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "quest",
+    "ref": "craftsman",
+    "name": {
+     "ru": "Мастер на все руки",
+     "en": "Jack of All Trades"
     },
     "chance": 1,
     "min": 1,
@@ -29228,6 +32756,17 @@
     "chance": 1,
     "min": 1,
     "max": 1
+   },
+   {
+    "type": "quest",
+    "ref": "craftsman",
+    "name": {
+     "ru": "Мастер на все руки",
+     "en": "Jack of All Trades"
+    },
+    "chance": 1,
+    "min": 2,
+    "max": 2
    }
   ]
  },
@@ -29498,7 +33037,19 @@
   "modifiers": [],
   "recipes": [],
   "usedIn": [
-   "abyss_crystal"
+   "abyss_crystal",
+   "arcane_resonance_perfect",
+   "clarity_perfect",
+   "endurance_elixir_perfect",
+   "health_elixir_perfect",
+   "iron_skin_perfect",
+   "mana_elixir_perfect",
+   "predator_focus_perfect",
+   "stoneheart_perfect",
+   "treasure_sight_perfect",
+   "venom_guard_perfect",
+   "vitality_brew_perfect",
+   "windstep_perfect"
   ],
   "sourceNotes": [],
   "sources": [
@@ -34722,7 +38273,11 @@
   "recipes": [],
   "usedIn": [
    "raven_dagger",
-   "seraph_scepter"
+   "seraph_scepter",
+   "windstep_common",
+   "windstep_perfect",
+   "windstep_refined",
+   "windstep_superior"
   ],
   "sourceNotes": [],
   "sources": [
@@ -35828,6 +39383,262 @@
     "max": 3
    }
   ]
+ },
+ {
+  "kind": "item",
+  "id": "health_elixir_common",
+  "slug": "health-elixir-common",
+  "names": {
+   "ru": "Обычный эликсир жизни",
+   "en": "Common Elixir of Life"
+  },
+  "icon": "game/item/health-elixir-common.webp",
+  "category": "consumable",
+  "rarity": "common",
+  "maxStack": 16,
+  "sell": 5,
+  "tooltip": [
+   {
+    "ru": "Обычное качество",
+    "en": "Common quality"
+   },
+   {
+    "ru": "Сразу восстанавливает 20% максимального здоровья",
+    "en": "Restores 20% of max health at once"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Кровяной мешок пиявки или Шляпка грибника",
+       "en": "Leech Blood Sac or Myconid Cap"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Сгусток слизи",
+       "en": "Slimeball"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 1,
+    "seconds": 4
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "health_elixir_perfect",
+  "slug": "health-elixir-perfect",
+  "names": {
+   "ru": "Совершенный эликсир жизни",
+   "en": "Perfect Elixir of Life"
+  },
+  "icon": "game/item/health-elixir-perfect.webp",
+  "category": "consumable",
+  "rarity": "epic",
+  "maxStack": 16,
+  "sell": 200,
+  "tooltip": [
+   {
+    "ru": "Совершенное качество",
+    "en": "Perfect quality"
+   },
+   {
+    "ru": "Сразу восстанавливает 32.0% максимального здоровья",
+    "en": "Restores 32.0% of max health at once"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Кровяной мешок пиявки или Шляпка грибника",
+       "en": "Leech Blood Sac or Myconid Cap"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Сгусток слизи",
+       "en": "Slimeball"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Кристалл ранга A или Кристалл ранга S",
+       "en": "A-Rank Crystal or S-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 4,
+    "seconds": 14
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "health_elixir_refined",
+  "slug": "health-elixir-refined",
+  "names": {
+   "ru": "Очищенный эликсир жизни",
+   "en": "Refined Elixir of Life"
+  },
+  "icon": "game/item/health-elixir-refined.webp",
+  "category": "consumable",
+  "rarity": "uncommon",
+  "maxStack": 16,
+  "sell": 7,
+  "tooltip": [
+   {
+    "ru": "Очищенное качество",
+    "en": "Refined quality"
+   },
+   {
+    "ru": "Сразу восстанавливает 24% максимального здоровья",
+    "en": "Restores 24% of max health at once"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Кровяной мешок пиявки или Шляпка грибника",
+       "en": "Leech Blood Sac or Myconid Cap"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Сгусток слизи",
+       "en": "Slimeball"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Светокаменная пыль",
+       "en": "Glowstone Dust"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 2,
+    "seconds": 6
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "health_elixir_superior",
+  "slug": "health-elixir-superior",
+  "names": {
+   "ru": "Превосходный эликсир жизни",
+   "en": "Superior Elixir of Life"
+  },
+  "icon": "game/item/health-elixir-superior.webp",
+  "category": "consumable",
+  "rarity": "rare",
+  "maxStack": 16,
+  "sell": 50,
+  "tooltip": [
+   {
+    "ru": "Превосходное качество",
+    "en": "Superior quality"
+   },
+   {
+    "ru": "Сразу восстанавливает 28.0% максимального здоровья",
+    "en": "Restores 28.0% of max health at once"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Кровяной мешок пиявки или Шляпка грибника",
+       "en": "Leech Blood Sac or Myconid Cap"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Сгусток слизи",
+       "en": "Slimeball"
+      },
+      "count": 1
+     },
+     {
+      "item": "gate_crystal_c",
+      "name": {
+       "ru": "Кристалл ранга C",
+       "en": "C-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 3,
+    "seconds": 9
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
  },
  {
   "kind": "item",
@@ -38283,6 +42094,278 @@
  },
  {
   "kind": "item",
+  "id": "iron_skin_common",
+  "slug": "iron-skin-common",
+  "names": {
+   "ru": "Обычное зелье железной кожи",
+   "en": "Common Potion of Iron Skin"
+  },
+  "icon": "game/item/iron-skin-common.webp",
+  "category": "consumable",
+  "rarity": "common",
+  "maxStack": 16,
+  "sell": 5,
+  "tooltip": [
+   {
+    "ru": "Обычное качество",
+    "en": "Common quality"
+   },
+   {
+    "ru": "-8% урона от врагов на 90 с",
+    "en": "-8% damage from enemies for 90 s"
+   },
+   {
+    "ru": "Семейство: Защита (общее восстановление)",
+    "en": "Family: Defense (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Панцирь краба или Чешуя огненного змея",
+       "en": "Crab Shell or Flame Serpent Scale"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Уголь",
+       "en": "Coal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 1,
+    "seconds": 4
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "iron_skin_perfect",
+  "slug": "iron-skin-perfect",
+  "names": {
+   "ru": "Совершенное зелье железной кожи",
+   "en": "Perfect Potion of Iron Skin"
+  },
+  "icon": "game/item/iron-skin-perfect.webp",
+  "category": "consumable",
+  "rarity": "epic",
+  "maxStack": 16,
+  "sell": 200,
+  "tooltip": [
+   {
+    "ru": "Совершенное качество",
+    "en": "Perfect quality"
+   },
+   {
+    "ru": "-12.8% урона от врагов на 135 с",
+    "en": "-12.8% damage from enemies for 135 s"
+   },
+   {
+    "ru": "Семейство: Защита (общее восстановление)",
+    "en": "Family: Defense (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Панцирь краба или Чешуя огненного змея",
+       "en": "Crab Shell or Flame Serpent Scale"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Уголь",
+       "en": "Coal"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Кристалл ранга A или Кристалл ранга S",
+       "en": "A-Rank Crystal or S-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 4,
+    "seconds": 14
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "iron_skin_refined",
+  "slug": "iron-skin-refined",
+  "names": {
+   "ru": "Очищенное зелье железной кожи",
+   "en": "Refined Potion of Iron Skin"
+  },
+  "icon": "game/item/iron-skin-refined.webp",
+  "category": "consumable",
+  "rarity": "uncommon",
+  "maxStack": 16,
+  "sell": 7,
+  "tooltip": [
+   {
+    "ru": "Очищенное качество",
+    "en": "Refined quality"
+   },
+   {
+    "ru": "-9.6% урона от врагов на 104 с",
+    "en": "-9.6% damage from enemies for 104 s"
+   },
+   {
+    "ru": "Семейство: Защита (общее восстановление)",
+    "en": "Family: Defense (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Панцирь краба или Чешуя огненного змея",
+       "en": "Crab Shell or Flame Serpent Scale"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Уголь",
+       "en": "Coal"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Светокаменная пыль",
+       "en": "Glowstone Dust"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 2,
+    "seconds": 6
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "iron_skin_superior",
+  "slug": "iron-skin-superior",
+  "names": {
+   "ru": "Превосходное зелье железной кожи",
+   "en": "Superior Potion of Iron Skin"
+  },
+  "icon": "game/item/iron-skin-superior.webp",
+  "category": "consumable",
+  "rarity": "rare",
+  "maxStack": 16,
+  "sell": 50,
+  "tooltip": [
+   {
+    "ru": "Превосходное качество",
+    "en": "Superior quality"
+   },
+   {
+    "ru": "-11.2% урона от врагов на 117 с",
+    "en": "-11.2% damage from enemies for 117 s"
+   },
+   {
+    "ru": "Семейство: Защита (общее восстановление)",
+    "en": "Family: Defense (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Панцирь краба или Чешуя огненного змея",
+       "en": "Crab Shell or Flame Serpent Scale"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Уголь",
+       "en": "Coal"
+      },
+      "count": 1
+     },
+     {
+      "item": "gate_crystal_c",
+      "name": {
+       "ru": "Кристалл ранга C",
+       "en": "C-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 3,
+    "seconds": 9
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
   "id": "jackal_fang",
   "slug": "jackal-fang",
   "names": {
@@ -39099,7 +43182,12 @@
   ],
   "modifiers": [],
   "recipes": [],
-  "usedIn": [],
+  "usedIn": [
+   "health_elixir_common",
+   "health_elixir_perfect",
+   "health_elixir_refined",
+   "health_elixir_superior"
+  ],
   "sourceNotes": [],
   "sources": [
    {
@@ -42311,6 +46399,10 @@
    }
   ],
   "usedIn": [
+   "arcane_resonance_common",
+   "arcane_resonance_perfect",
+   "arcane_resonance_refined",
+   "arcane_resonance_superior",
    "blessed_scroll",
    "compression_seal",
    "gem_amethyst",
@@ -43771,6 +47863,10 @@
    "awakening_scroll",
    "grimoire_c",
    "inscription_table",
+   "mana_elixir_common",
+   "mana_elixir_perfect",
+   "mana_elixir_refined",
+   "mana_elixir_superior",
    "repair_kit_epic",
    "tool_workbench"
   ],
@@ -43929,6 +48025,17 @@
     "chance": 1,
     "min": 1,
     "max": 2
+   },
+   {
+    "type": "quest",
+    "ref": "craftsman",
+    "name": {
+     "ru": "Мастер на все руки",
+     "en": "Jack of All Trades"
+    },
+    "chance": 1,
+    "min": 4,
+    "max": 4
    }
   ]
  },
@@ -43953,6 +48060,262 @@
   "sourceNotes": [
    "world-ore"
   ],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "mana_elixir_common",
+  "slug": "mana-elixir-common",
+  "names": {
+   "ru": "Обычный эликсир маны",
+   "en": "Common Elixir of Mana"
+  },
+  "icon": "game/item/mana-elixir-common.webp",
+  "category": "consumable",
+  "rarity": "common",
+  "maxStack": 16,
+  "sell": 5,
+  "tooltip": [
+   {
+    "ru": "Обычное качество",
+    "en": "Common quality"
+   },
+   {
+    "ru": "Сразу восстанавливает 25% максимальной маны",
+    "en": "Restores 25% of max mana at once"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": "mana_crystal",
+      "name": {
+       "ru": "Кристалл маны",
+       "en": "Mana Crystal"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Осколок аметиста",
+       "en": "Amethyst Shard"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 1,
+    "seconds": 4
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "mana_elixir_perfect",
+  "slug": "mana-elixir-perfect",
+  "names": {
+   "ru": "Совершенный эликсир маны",
+   "en": "Perfect Elixir of Mana"
+  },
+  "icon": "game/item/mana-elixir-perfect.webp",
+  "category": "consumable",
+  "rarity": "epic",
+  "maxStack": 16,
+  "sell": 200,
+  "tooltip": [
+   {
+    "ru": "Совершенное качество",
+    "en": "Perfect quality"
+   },
+   {
+    "ru": "Сразу восстанавливает 40% максимальной маны",
+    "en": "Restores 40% of max mana at once"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": "mana_crystal",
+      "name": {
+       "ru": "Кристалл маны",
+       "en": "Mana Crystal"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Осколок аметиста",
+       "en": "Amethyst Shard"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Кристалл ранга A или Кристалл ранга S",
+       "en": "A-Rank Crystal or S-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 4,
+    "seconds": 14
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "mana_elixir_refined",
+  "slug": "mana-elixir-refined",
+  "names": {
+   "ru": "Очищенный эликсир маны",
+   "en": "Refined Elixir of Mana"
+  },
+  "icon": "game/item/mana-elixir-refined.webp",
+  "category": "consumable",
+  "rarity": "uncommon",
+  "maxStack": 16,
+  "sell": 7,
+  "tooltip": [
+   {
+    "ru": "Очищенное качество",
+    "en": "Refined quality"
+   },
+   {
+    "ru": "Сразу восстанавливает 30% максимальной маны",
+    "en": "Restores 30% of max mana at once"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": "mana_crystal",
+      "name": {
+       "ru": "Кристалл маны",
+       "en": "Mana Crystal"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Осколок аметиста",
+       "en": "Amethyst Shard"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Светокаменная пыль",
+       "en": "Glowstone Dust"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 2,
+    "seconds": 6
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "mana_elixir_superior",
+  "slug": "mana-elixir-superior",
+  "names": {
+   "ru": "Превосходный эликсир маны",
+   "en": "Superior Elixir of Mana"
+  },
+  "icon": "game/item/mana-elixir-superior.webp",
+  "category": "consumable",
+  "rarity": "rare",
+  "maxStack": 16,
+  "sell": 50,
+  "tooltip": [
+   {
+    "ru": "Превосходное качество",
+    "en": "Superior quality"
+   },
+   {
+    "ru": "Сразу восстанавливает 35% максимальной маны",
+    "en": "Restores 35% of max mana at once"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": "mana_crystal",
+      "name": {
+       "ru": "Кристалл маны",
+       "en": "Mana Crystal"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Осколок аметиста",
+       "en": "Amethyst Shard"
+      },
+      "count": 1
+     },
+     {
+      "item": "gate_crystal_c",
+      "name": {
+       "ru": "Кристалл ранга C",
+       "en": "C-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 3,
+    "seconds": 9
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
   "sources": []
  },
  {
@@ -45072,6 +49435,31 @@
   ],
   "usedIn": [],
   "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "mastery_stone",
+  "slug": "mastery-stone",
+  "names": {
+   "ru": "Камень мастерства",
+   "en": "Mastery Stone"
+  },
+  "icon": "game/item/mastery-stone.webp",
+  "category": "material",
+  "rarity": "epic",
+  "maxStack": 64,
+  "desc": {
+   "ru": "Повышает один изученный навык вашего класса на уровень, до 50. Делается из осколков рун в окне навыков.",
+   "en": "Raises one learned skill of your class by one level, up to 50. Made of rune shards in the Skills window."
+  },
+  "tooltip": [],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [
+   "mastery-stone"
+  ],
   "sources": []
  },
  {
@@ -47572,7 +51960,11 @@
   "modifiers": [],
   "recipes": [],
   "usedIn": [
-   "gnarled_staff"
+   "gnarled_staff",
+   "health_elixir_common",
+   "health_elixir_perfect",
+   "health_elixir_refined",
+   "health_elixir_superior"
   ],
   "sourceNotes": [],
   "sources": [
@@ -47828,7 +52220,12 @@
   ],
   "modifiers": [],
   "recipes": [],
-  "usedIn": [],
+  "usedIn": [
+   "vitality_brew_common",
+   "vitality_brew_perfect",
+   "vitality_brew_refined",
+   "vitality_brew_superior"
+  ],
   "sourceNotes": [],
   "sources": [
    {
@@ -49426,6 +53823,278 @@
  },
  {
   "kind": "item",
+  "id": "predator_focus_common",
+  "slug": "predator-focus-common",
+  "names": {
+   "ru": "Обычное зелье концентрации",
+   "en": "Common Potion of Focus"
+  },
+  "icon": "game/item/predator-focus-common.webp",
+  "category": "consumable",
+  "rarity": "common",
+  "maxStack": 16,
+  "sell": 5,
+  "tooltip": [
+   {
+    "ru": "Обычное качество",
+    "en": "Common quality"
+   },
+   {
+    "ru": "+5 п.п. шанса критического удара на 90 с",
+    "en": "+5 points of critical chance for 90 s"
+   },
+   {
+    "ru": "Семейство: Бой (общее восстановление)",
+    "en": "Family: Combat (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Око бездны или Паучий глаз",
+       "en": "Abyssal Eye or Spider Eye"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Золотая морковь",
+       "en": "Golden Carrot"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 1,
+    "seconds": 4
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "predator_focus_perfect",
+  "slug": "predator-focus-perfect",
+  "names": {
+   "ru": "Совершенное зелье концентрации",
+   "en": "Perfect Potion of Focus"
+  },
+  "icon": "game/item/predator-focus-perfect.webp",
+  "category": "consumable",
+  "rarity": "epic",
+  "maxStack": 16,
+  "sell": 200,
+  "tooltip": [
+   {
+    "ru": "Совершенное качество",
+    "en": "Perfect quality"
+   },
+   {
+    "ru": "+8.0 п.п. шанса критического удара на 135 с",
+    "en": "+8.0 points of critical chance for 135 s"
+   },
+   {
+    "ru": "Семейство: Бой (общее восстановление)",
+    "en": "Family: Combat (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Око бездны или Паучий глаз",
+       "en": "Abyssal Eye or Spider Eye"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Золотая морковь",
+       "en": "Golden Carrot"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Кристалл ранга A или Кристалл ранга S",
+       "en": "A-Rank Crystal or S-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 4,
+    "seconds": 14
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "predator_focus_refined",
+  "slug": "predator-focus-refined",
+  "names": {
+   "ru": "Очищенное зелье концентрации",
+   "en": "Refined Potion of Focus"
+  },
+  "icon": "game/item/predator-focus-refined.webp",
+  "category": "consumable",
+  "rarity": "uncommon",
+  "maxStack": 16,
+  "sell": 7,
+  "tooltip": [
+   {
+    "ru": "Очищенное качество",
+    "en": "Refined quality"
+   },
+   {
+    "ru": "+6 п.п. шанса критического удара на 104 с",
+    "en": "+6 points of critical chance for 104 s"
+   },
+   {
+    "ru": "Семейство: Бой (общее восстановление)",
+    "en": "Family: Combat (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Око бездны или Паучий глаз",
+       "en": "Abyssal Eye or Spider Eye"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Золотая морковь",
+       "en": "Golden Carrot"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Светокаменная пыль",
+       "en": "Glowstone Dust"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 2,
+    "seconds": 6
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "predator_focus_superior",
+  "slug": "predator-focus-superior",
+  "names": {
+   "ru": "Превосходное зелье концентрации",
+   "en": "Superior Potion of Focus"
+  },
+  "icon": "game/item/predator-focus-superior.webp",
+  "category": "consumable",
+  "rarity": "rare",
+  "maxStack": 16,
+  "sell": 50,
+  "tooltip": [
+   {
+    "ru": "Превосходное качество",
+    "en": "Superior quality"
+   },
+   {
+    "ru": "+7.0 п.п. шанса критического удара на 117 с",
+    "en": "+7.0 points of critical chance for 117 s"
+   },
+   {
+    "ru": "Семейство: Бой (общее восстановление)",
+    "en": "Family: Combat (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Око бездны или Паучий глаз",
+       "en": "Abyssal Eye or Spider Eye"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Золотая морковь",
+       "en": "Golden Carrot"
+      },
+      "count": 1
+     },
+     {
+      "item": "gate_crystal_c",
+      "name": {
+       "ru": "Кристалл ранга C",
+       "en": "C-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 3,
+    "seconds": 9
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
   "id": "prefix_orb",
   "slug": "prefix-orb",
   "names": {
@@ -49737,6 +54406,10 @@
   "modifiers": [],
   "recipes": [],
   "usedIn": [
+   "endurance_elixir_common",
+   "endurance_elixir_perfect",
+   "endurance_elixir_refined",
+   "endurance_elixir_superior",
    "stiletto"
   ],
   "sourceNotes": [],
@@ -51919,6 +56592,307 @@
   "usedIn": [],
   "sourceNotes": [],
   "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "rune_shard",
+  "slug": "rune-shard",
+  "names": {
+   "ru": "Осколок руны",
+   "en": "Rune Shard"
+  },
+  "icon": "game/item/rune-shard.webp",
+  "category": "material",
+  "rarity": "uncommon",
+  "maxStack": 64,
+  "desc": {
+   "ru": "Остаётся от разобранной руны навыка. Несколько осколков и малый кристалл маны дают камень мастерства.",
+   "en": "What is left of a broken skill rune. Several shards and a small mana crystal make a mastery stone."
+  },
+  "tooltip": [],
+  "modifiers": [],
+  "recipes": [],
+  "usedIn": [],
+  "sourceNotes": [
+   "shard"
+  ],
+  "sources": [
+   {
+    "type": "box",
+    "ref": "loot_box_legendary",
+    "name": {
+     "ru": "Бокс: Легендарный",
+     "en": "Legendary Box"
+    },
+    "chance": 0.0633,
+    "min": 2,
+    "max": 2
+   },
+   {
+    "type": "box",
+    "ref": "loot_box_epic",
+    "name": {
+     "ru": "Бокс: Эпический",
+     "en": "Epic Box"
+    },
+    "chance": 0.0404,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "box",
+    "ref": "loot_box_rare",
+    "name": {
+     "ru": "Бокс: Редкий",
+     "en": "Rare Box"
+    },
+    "chance": 0.0182,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "abandoned_library",
+    "name": {
+     "ru": "Заброшенная библиотека",
+     "en": "Abandoned Library"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "grand/ancient_temple/boss",
+    "name": {
+     "ru": "Древний храм",
+     "en": "Ancient Temple"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "grand/ancient_temple/miniboss",
+    "name": {
+     "ru": "Древний храм",
+     "en": "Ancient Temple"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "grand/ant_nest/boss",
+    "name": {
+     "ru": "Муравейник",
+     "en": "Ant Nest"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "grand/ant_nest/miniboss",
+    "name": {
+     "ru": "Муравейник",
+     "en": "Ant Nest"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "grand/frost_palace/boss",
+    "name": {
+     "ru": "Дворец вечного льда",
+     "en": "Palace of Eternal Ice"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "grand/frost_palace/miniboss",
+    "name": {
+     "ru": "Дворец вечного льда",
+     "en": "Palace of Eternal Ice"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "grand/laboratory/boss",
+    "name": {
+     "ru": "Заброшенная лаборатория",
+     "en": "Abandoned Laboratory"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "grand/laboratory/miniboss",
+    "name": {
+     "ru": "Заброшенная лаборатория",
+     "en": "Abandoned Laboratory"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "grand/sunken_city/boss",
+    "name": {
+     "ru": "Затонувший город",
+     "en": "Sunken City"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "grand/sunken_city/miniboss",
+    "name": {
+     "ru": "Затонувший город",
+     "en": "Sunken City"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "grand/undead_citadel/boss",
+    "name": {
+     "ru": "Цитадель нежити",
+     "en": "Undead Citadel"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "grand/undead_citadel/miniboss",
+    "name": {
+     "ru": "Цитадель нежити",
+     "en": "Undead Citadel"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "landmark/ancient_sanctuary_cache",
+    "name": {
+     "ru": "Древнее святилище",
+     "en": "Ancient Sanctuary"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "landmark/ancient_treasury_cache",
+    "name": {
+     "ru": "Сокровищница древней цивилизации",
+     "en": "Treasury of an Ancient Civilisation"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "landmark/guild_mine_cache",
+    "name": {
+     "ru": "Заброшенная шахта гильдии",
+     "en": "Abandoned Guild Mine"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "landmark/hunter_castle_cache",
+    "name": {
+     "ru": "Заброшенный замок охотников",
+     "en": "Abandoned Hunters' Castle"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "landmark/military_outpost_cache",
+    "name": {
+     "ru": "Заброшенный военный форпост",
+     "en": "Abandoned Military Outpost"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "landmark/necropolis_cache",
+    "name": {
+     "ru": "Древний некрополь",
+     "en": "Ancient Necropolis"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "landmark/ruined_mage_tower_cache",
+    "name": {
+     "ru": "Разрушенная башня магов",
+     "en": "Ruined Mage Tower"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "landmark/underground_laboratory_cache",
+    "name": {
+     "ru": "Подземная лаборатория",
+     "en": "Underground Laboratory"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   },
+   {
+    "type": "chest",
+    "ref": "statue_garden",
+    "name": {
+     "ru": "Сад статуй",
+     "en": "Garden of Statues"
+    },
+    "chance": null,
+    "min": 1,
+    "max": 1
+   }
+  ]
  },
  {
   "kind": "item",
@@ -55842,7 +60816,12 @@
   ],
   "modifiers": [],
   "recipes": [],
-  "usedIn": [],
+  "usedIn": [
+   "venom_guard_common",
+   "venom_guard_perfect",
+   "venom_guard_refined",
+   "venom_guard_superior"
+  ],
   "sourceNotes": [],
   "sources": [
    {
@@ -55891,7 +60870,11 @@
   "modifiers": [],
   "recipes": [],
   "usedIn": [
-   "rune_greatsword"
+   "rune_greatsword",
+   "stoneheart_common",
+   "stoneheart_perfect",
+   "stoneheart_refined",
+   "stoneheart_superior"
   ],
   "sourceNotes": [],
   "sources": [
@@ -56185,7 +61168,12 @@
   ],
   "modifiers": [],
   "recipes": [],
-  "usedIn": [],
+  "usedIn": [
+   "iron_skin_common",
+   "iron_skin_perfect",
+   "iron_skin_refined",
+   "iron_skin_superior"
+  ],
   "sourceNotes": [],
   "sources": [
    {
@@ -56374,296 +61362,22 @@
   "rarity": "epic",
   "maxStack": 16,
   "desc": {
-   "ru": "Учит навыку, даже чужого класса или профессии (дороже в использовании). Известный навык получает уровень. Редкий дроп во вратах.",
-   "en": "Teaches a skill, even of another class or profession (at a higher cost). A known skill gains a level. Rare drop in gates."
+   "ru": "Учит навыку вашего класса или повышает его на уровень, до 50. У каждого участника боя с боссом шанс 5% на руну: 2% своего класса и 3% чужого.",
+   "en": "Teaches a skill of your class or raises it by one level, up to 50. Every hunter who fought a boss has 5% for a rune: 2% of the own class, 3% of another."
   },
   "tooltip": [
    {
-    "ru": "Вне своей роли: +50% к мане и перезарядке",
-    "en": "Outside its role: +50% mana cost and cooldown"
+    "ru": "Эта руна пуста.",
+    "en": "This rune is blank."
    }
   ],
   "modifiers": [],
   "recipes": [],
   "usedIn": [],
-  "sourceNotes": [],
-  "sources": [
-   {
-    "type": "box",
-    "ref": "loot_box_legendary",
-    "name": {
-     "ru": "Бокс: Легендарный",
-     "en": "Legendary Box"
-    },
-    "chance": 0.0633,
-    "min": 2,
-    "max": 2
-   },
-   {
-    "type": "box",
-    "ref": "loot_box_epic",
-    "name": {
-     "ru": "Бокс: Эпический",
-     "en": "Epic Box"
-    },
-    "chance": 0.0404,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "box",
-    "ref": "loot_box_rare",
-    "name": {
-     "ru": "Бокс: Редкий",
-     "en": "Rare Box"
-    },
-    "chance": 0.0182,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "abandoned_library",
-    "name": {
-     "ru": "Заброшенная библиотека",
-     "en": "Abandoned Library"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "grand/ancient_temple/boss",
-    "name": {
-     "ru": "Древний храм",
-     "en": "Ancient Temple"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "grand/ancient_temple/miniboss",
-    "name": {
-     "ru": "Древний храм",
-     "en": "Ancient Temple"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "grand/ant_nest/boss",
-    "name": {
-     "ru": "Муравейник",
-     "en": "Ant Nest"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "grand/ant_nest/miniboss",
-    "name": {
-     "ru": "Муравейник",
-     "en": "Ant Nest"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "grand/frost_palace/boss",
-    "name": {
-     "ru": "Дворец вечного льда",
-     "en": "Palace of Eternal Ice"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "grand/frost_palace/miniboss",
-    "name": {
-     "ru": "Дворец вечного льда",
-     "en": "Palace of Eternal Ice"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "grand/laboratory/boss",
-    "name": {
-     "ru": "Заброшенная лаборатория",
-     "en": "Abandoned Laboratory"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "grand/laboratory/miniboss",
-    "name": {
-     "ru": "Заброшенная лаборатория",
-     "en": "Abandoned Laboratory"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "grand/sunken_city/boss",
-    "name": {
-     "ru": "Затонувший город",
-     "en": "Sunken City"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "grand/sunken_city/miniboss",
-    "name": {
-     "ru": "Затонувший город",
-     "en": "Sunken City"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "grand/undead_citadel/boss",
-    "name": {
-     "ru": "Цитадель нежити",
-     "en": "Undead Citadel"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "grand/undead_citadel/miniboss",
-    "name": {
-     "ru": "Цитадель нежити",
-     "en": "Undead Citadel"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "landmark/ancient_sanctuary_cache",
-    "name": {
-     "ru": "Древнее святилище",
-     "en": "Ancient Sanctuary"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "landmark/ancient_treasury_cache",
-    "name": {
-     "ru": "Сокровищница древней цивилизации",
-     "en": "Treasury of an Ancient Civilisation"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "landmark/guild_mine_cache",
-    "name": {
-     "ru": "Заброшенная шахта гильдии",
-     "en": "Abandoned Guild Mine"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "landmark/hunter_castle_cache",
-    "name": {
-     "ru": "Заброшенный замок охотников",
-     "en": "Abandoned Hunters' Castle"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "landmark/military_outpost_cache",
-    "name": {
-     "ru": "Заброшенный военный форпост",
-     "en": "Abandoned Military Outpost"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "landmark/necropolis_cache",
-    "name": {
-     "ru": "Древний некрополь",
-     "en": "Ancient Necropolis"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "landmark/ruined_mage_tower_cache",
-    "name": {
-     "ru": "Разрушенная башня магов",
-     "en": "Ruined Mage Tower"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "landmark/underground_laboratory_cache",
-    "name": {
-     "ru": "Подземная лаборатория",
-     "en": "Underground Laboratory"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   },
-   {
-    "type": "chest",
-    "ref": "statue_garden",
-    "name": {
-     "ru": "Сад статуй",
-     "en": "Garden of Statues"
-    },
-    "chance": null,
-    "min": 1,
-    "max": 1
-   }
-  ]
+  "sourceNotes": [
+   "rune"
+  ],
+  "sources": []
  },
  {
   "kind": "item",
@@ -57176,7 +61890,11 @@
    "gem_topaz",
    "prefix_orb",
    "repair_kit_legendary",
-   "suffix_orb"
+   "suffix_orb",
+   "treasure_sight_common",
+   "treasure_sight_perfect",
+   "treasure_sight_refined",
+   "treasure_sight_superior"
   ],
   "sourceNotes": [],
   "sources": [
@@ -57510,6 +62228,278 @@
      }
     ],
     "count": 1
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "stoneheart_common",
+  "slug": "stoneheart-common",
+  "names": {
+   "ru": "Обычное зелье несокрушимости",
+   "en": "Common Potion of Stoneheart"
+  },
+  "icon": "game/item/stoneheart-common.webp",
+  "category": "consumable",
+  "rarity": "common",
+  "maxStack": 16,
+  "sell": 5,
+  "tooltip": [
+   {
+    "ru": "Обычное качество",
+    "en": "Common quality"
+   },
+   {
+    "ru": "+15 п.п. сопротивления отбрасыванию на 60 с",
+    "en": "+15 points of knockback resistance for 60 s"
+   },
+   {
+    "ru": "Семейство: Защита (общее восстановление)",
+    "en": "Family: Defense (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Сердце горгульи или Ядро стража",
+       "en": "Gargoyle Heartstone or Sentinel Core"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Обсидиан",
+       "en": "Obsidian"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 1,
+    "seconds": 4
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "stoneheart_perfect",
+  "slug": "stoneheart-perfect",
+  "names": {
+   "ru": "Совершенное зелье несокрушимости",
+   "en": "Perfect Potion of Stoneheart"
+  },
+  "icon": "game/item/stoneheart-perfect.webp",
+  "category": "consumable",
+  "rarity": "epic",
+  "maxStack": 16,
+  "sell": 200,
+  "tooltip": [
+   {
+    "ru": "Совершенное качество",
+    "en": "Perfect quality"
+   },
+   {
+    "ru": "+24 п.п. сопротивления отбрасыванию на 90 с",
+    "en": "+24 points of knockback resistance for 90 s"
+   },
+   {
+    "ru": "Семейство: Защита (общее восстановление)",
+    "en": "Family: Defense (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Сердце горгульи или Ядро стража",
+       "en": "Gargoyle Heartstone or Sentinel Core"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Обсидиан",
+       "en": "Obsidian"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Кристалл ранга A или Кристалл ранга S",
+       "en": "A-Rank Crystal or S-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 4,
+    "seconds": 14
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "stoneheart_refined",
+  "slug": "stoneheart-refined",
+  "names": {
+   "ru": "Очищенное зелье несокрушимости",
+   "en": "Refined Potion of Stoneheart"
+  },
+  "icon": "game/item/stoneheart-refined.webp",
+  "category": "consumable",
+  "rarity": "uncommon",
+  "maxStack": 16,
+  "sell": 7,
+  "tooltip": [
+   {
+    "ru": "Очищенное качество",
+    "en": "Refined quality"
+   },
+   {
+    "ru": "+18 п.п. сопротивления отбрасыванию на 69 с",
+    "en": "+18 points of knockback resistance for 69 s"
+   },
+   {
+    "ru": "Семейство: Защита (общее восстановление)",
+    "en": "Family: Defense (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Сердце горгульи или Ядро стража",
+       "en": "Gargoyle Heartstone or Sentinel Core"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Обсидиан",
+       "en": "Obsidian"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Светокаменная пыль",
+       "en": "Glowstone Dust"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 2,
+    "seconds": 6
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "stoneheart_superior",
+  "slug": "stoneheart-superior",
+  "names": {
+   "ru": "Превосходное зелье несокрушимости",
+   "en": "Superior Potion of Stoneheart"
+  },
+  "icon": "game/item/stoneheart-superior.webp",
+  "category": "consumable",
+  "rarity": "rare",
+  "maxStack": 16,
+  "sell": 50,
+  "tooltip": [
+   {
+    "ru": "Превосходное качество",
+    "en": "Superior quality"
+   },
+   {
+    "ru": "+21 п.п. сопротивления отбрасыванию на 78 с",
+    "en": "+21 points of knockback resistance for 78 s"
+   },
+   {
+    "ru": "Семейство: Защита (общее восстановление)",
+    "en": "Family: Defense (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Сердце горгульи или Ядро стража",
+       "en": "Gargoyle Heartstone or Sentinel Core"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Обсидиан",
+       "en": "Obsidian"
+      },
+      "count": 1
+     },
+     {
+      "item": "gate_crystal_c",
+      "name": {
+       "ru": "Кристалл ранга C",
+       "en": "C-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 3,
+    "seconds": 9
    }
   ],
   "usedIn": [],
@@ -58159,7 +63149,12 @@
   ],
   "modifiers": [],
   "recipes": [],
-  "usedIn": [],
+  "usedIn": [
+   "venom_guard_common",
+   "venom_guard_perfect",
+   "venom_guard_refined",
+   "venom_guard_superior"
+  ],
   "sourceNotes": [],
   "sources": [
    {
@@ -58189,13 +63184,13 @@
   "maxStack": 8,
   "sell": 1600,
   "desc": {
-   "ru": "Повышает один из ваших навыков. Редко выпадает с боссов.",
-   "en": "Raises one of your skills. Rare boss drop."
+   "ru": "Даёт два осколка рун. Редко выпадает с боссов.",
+   "en": "Gives two rune shards. Rare boss drop."
   },
   "tooltip": [
    {
-    "ru": "+1 уровень случайному изученному навыку",
-    "en": "+1 level to a random learned skill"
+    "ru": "Рассыпается на 2 осколка рун",
+    "en": "Crumbles into 2 rune shards"
    }
   ],
   "modifiers": [],
@@ -58772,6 +63767,278 @@
  },
  {
   "kind": "item",
+  "id": "treasure_sight_common",
+  "slug": "treasure-sight-common",
+  "names": {
+   "ru": "Обычное зелье исследователя",
+   "en": "Common Explorer's Potion"
+  },
+  "icon": "game/item/treasure-sight-common.webp",
+  "category": "consumable",
+  "rarity": "common",
+  "maxStack": 16,
+  "sell": 5,
+  "tooltip": [
+   {
+    "ru": "Обычное качество",
+    "en": "Common quality"
+   },
+   {
+    "ru": "Подсвечивает сундуки в комнате врат, где вы стоите, 45 с",
+    "en": "Lights up the chests of the gate room you are in, 45 s"
+   },
+   {
+    "ru": "Семейство: Помощь (общее восстановление)",
+    "en": "Family: Utility (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Звёздная пыль или Светокаменная пыль",
+       "en": "Star Dust or Glowstone Dust"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Компас",
+       "en": "Compass"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 1,
+    "seconds": 4
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "treasure_sight_perfect",
+  "slug": "treasure-sight-perfect",
+  "names": {
+   "ru": "Совершенное зелье исследователя",
+   "en": "Perfect Explorer's Potion"
+  },
+  "icon": "game/item/treasure-sight-perfect.webp",
+  "category": "consumable",
+  "rarity": "epic",
+  "maxStack": 16,
+  "sell": 200,
+  "tooltip": [
+   {
+    "ru": "Совершенное качество",
+    "en": "Perfect quality"
+   },
+   {
+    "ru": "Подсвечивает сундуки в комнате врат, где вы стоите, 68 с",
+    "en": "Lights up the chests of the gate room you are in, 68 s"
+   },
+   {
+    "ru": "Семейство: Помощь (общее восстановление)",
+    "en": "Family: Utility (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Звёздная пыль или Светокаменная пыль",
+       "en": "Star Dust or Glowstone Dust"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Компас",
+       "en": "Compass"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Кристалл ранга A или Кристалл ранга S",
+       "en": "A-Rank Crystal or S-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 4,
+    "seconds": 14
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "treasure_sight_refined",
+  "slug": "treasure-sight-refined",
+  "names": {
+   "ru": "Очищенное зелье исследователя",
+   "en": "Refined Explorer's Potion"
+  },
+  "icon": "game/item/treasure-sight-refined.webp",
+  "category": "consumable",
+  "rarity": "uncommon",
+  "maxStack": 16,
+  "sell": 7,
+  "tooltip": [
+   {
+    "ru": "Очищенное качество",
+    "en": "Refined quality"
+   },
+   {
+    "ru": "Подсвечивает сундуки в комнате врат, где вы стоите, 52 с",
+    "en": "Lights up the chests of the gate room you are in, 52 s"
+   },
+   {
+    "ru": "Семейство: Помощь (общее восстановление)",
+    "en": "Family: Utility (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Звёздная пыль или Светокаменная пыль",
+       "en": "Star Dust or Glowstone Dust"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Компас",
+       "en": "Compass"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Светокаменная пыль",
+       "en": "Glowstone Dust"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 2,
+    "seconds": 6
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "treasure_sight_superior",
+  "slug": "treasure-sight-superior",
+  "names": {
+   "ru": "Превосходное зелье исследователя",
+   "en": "Superior Explorer's Potion"
+  },
+  "icon": "game/item/treasure-sight-superior.webp",
+  "category": "consumable",
+  "rarity": "rare",
+  "maxStack": 16,
+  "sell": 50,
+  "tooltip": [
+   {
+    "ru": "Превосходное качество",
+    "en": "Superior quality"
+   },
+   {
+    "ru": "Подсвечивает сундуки в комнате врат, где вы стоите, 59 с",
+    "en": "Lights up the chests of the gate room you are in, 59 s"
+   },
+   {
+    "ru": "Семейство: Помощь (общее восстановление)",
+    "en": "Family: Utility (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Звёздная пыль или Светокаменная пыль",
+       "en": "Star Dust or Glowstone Dust"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Компас",
+       "en": "Compass"
+      },
+      "count": 1
+     },
+     {
+      "item": "gate_crystal_c",
+      "name": {
+       "ru": "Кристалл ранга C",
+       "en": "C-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 3,
+    "seconds": 9
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
   "id": "trial_key",
   "slug": "trial-key",
   "names": {
@@ -58861,7 +64128,11 @@
   "modifiers": [],
   "recipes": [],
   "usedIn": [
-   "serpent_dagger"
+   "serpent_dagger",
+   "venom_guard_common",
+   "venom_guard_perfect",
+   "venom_guard_refined",
+   "venom_guard_superior"
   ],
   "sourceNotes": [],
   "sources": [
@@ -58946,6 +64217,278 @@
  },
  {
   "kind": "item",
+  "id": "venom_guard_common",
+  "slug": "venom-guard-common",
+  "names": {
+   "ru": "Обычное зелье противоядия",
+   "en": "Common Antidote"
+  },
+  "icon": "game/item/venom-guard-common.webp",
+  "category": "consumable",
+  "rarity": "common",
+  "maxStack": 16,
+  "sell": 5,
+  "tooltip": [
+   {
+    "ru": "Обычное качество",
+    "en": "Common quality"
+   },
+   {
+    "ru": "Снимает яд и уменьшает урон от яда на 20%, 60 с",
+    "en": "Cures poison and takes 20% off poison damage for 60 s"
+   },
+   {
+    "ru": "Семейство: Защита (общее восстановление)",
+    "en": "Family: Defense (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Ядовитая железа или Ядовитая железа или Железа жабы или Кристальное жало",
+       "en": "Venom Sac or Venom Gland or Toad Gland or Crystal Stinger"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Бутылочка мёда",
+       "en": "Honey Bottle"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 1,
+    "seconds": 4
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "venom_guard_perfect",
+  "slug": "venom-guard-perfect",
+  "names": {
+   "ru": "Совершенное зелье противоядия",
+   "en": "Perfect Antidote"
+  },
+  "icon": "game/item/venom-guard-perfect.webp",
+  "category": "consumable",
+  "rarity": "epic",
+  "maxStack": 16,
+  "sell": 200,
+  "tooltip": [
+   {
+    "ru": "Совершенное качество",
+    "en": "Perfect quality"
+   },
+   {
+    "ru": "Снимает яд и уменьшает урон от яда на 32.0%, 90 с",
+    "en": "Cures poison and takes 32.0% off poison damage for 90 s"
+   },
+   {
+    "ru": "Семейство: Защита (общее восстановление)",
+    "en": "Family: Defense (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Ядовитая железа или Ядовитая железа или Железа жабы или Кристальное жало",
+       "en": "Venom Sac or Venom Gland or Toad Gland or Crystal Stinger"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Бутылочка мёда",
+       "en": "Honey Bottle"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Кристалл ранга A или Кристалл ранга S",
+       "en": "A-Rank Crystal or S-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 4,
+    "seconds": 14
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "venom_guard_refined",
+  "slug": "venom-guard-refined",
+  "names": {
+   "ru": "Очищенное зелье противоядия",
+   "en": "Refined Antidote"
+  },
+  "icon": "game/item/venom-guard-refined.webp",
+  "category": "consumable",
+  "rarity": "uncommon",
+  "maxStack": 16,
+  "sell": 7,
+  "tooltip": [
+   {
+    "ru": "Очищенное качество",
+    "en": "Refined quality"
+   },
+   {
+    "ru": "Снимает яд и уменьшает урон от яда на 24%, 69 с",
+    "en": "Cures poison and takes 24% off poison damage for 69 s"
+   },
+   {
+    "ru": "Семейство: Защита (общее восстановление)",
+    "en": "Family: Defense (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Ядовитая железа или Ядовитая железа или Железа жабы или Кристальное жало",
+       "en": "Venom Sac or Venom Gland or Toad Gland or Crystal Stinger"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Бутылочка мёда",
+       "en": "Honey Bottle"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Светокаменная пыль",
+       "en": "Glowstone Dust"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 2,
+    "seconds": 6
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "venom_guard_superior",
+  "slug": "venom-guard-superior",
+  "names": {
+   "ru": "Превосходное зелье противоядия",
+   "en": "Superior Antidote"
+  },
+  "icon": "game/item/venom-guard-superior.webp",
+  "category": "consumable",
+  "rarity": "rare",
+  "maxStack": 16,
+  "sell": 50,
+  "tooltip": [
+   {
+    "ru": "Превосходное качество",
+    "en": "Superior quality"
+   },
+   {
+    "ru": "Снимает яд и уменьшает урон от яда на 28.0%, 78 с",
+    "en": "Cures poison and takes 28.0% off poison damage for 78 s"
+   },
+   {
+    "ru": "Семейство: Защита (общее восстановление)",
+    "en": "Family: Defense (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Ядовитая железа или Ядовитая железа или Железа жабы или Кристальное жало",
+       "en": "Venom Sac or Venom Gland or Toad Gland or Crystal Stinger"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Бутылочка мёда",
+       "en": "Honey Bottle"
+      },
+      "count": 1
+     },
+     {
+      "item": "gate_crystal_c",
+      "name": {
+       "ru": "Кристалл ранга C",
+       "en": "C-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 3,
+    "seconds": 9
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
   "id": "venom_sac",
   "slug": "venom-sac",
   "names": {
@@ -58986,7 +64529,11 @@
    "d_swift_chestplate",
    "d_swift_helmet",
    "d_swift_leggings",
-   "greater_mana_potion"
+   "greater_mana_potion",
+   "venom_guard_common",
+   "venom_guard_perfect",
+   "venom_guard_refined",
+   "venom_guard_superior"
   ],
   "sourceNotes": [],
   "sources": [
@@ -59108,6 +64655,278 @@
     "max": 1
    }
   ]
+ },
+ {
+  "kind": "item",
+  "id": "vitality_brew_common",
+  "slug": "vitality-brew-common",
+  "names": {
+   "ru": "Обычное зелье жизненных сил",
+   "en": "Common Brew of Vitality"
+  },
+  "icon": "game/item/vitality-brew-common.webp",
+  "category": "consumable",
+  "rarity": "common",
+  "maxStack": 16,
+  "sell": 5,
+  "tooltip": [
+   {
+    "ru": "Обычное качество",
+    "en": "Common quality"
+   },
+   {
+    "ru": "Восстанавливает 15% максимального здоровья за 12 с",
+    "en": "Restores 15% of max health over 12 s"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Сердце-шляпка патриарха или Золотое яблоко",
+       "en": "Heartcap of the Patriarch or Golden Apple"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Бутылочка мёда",
+       "en": "Honey Bottle"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 1,
+    "seconds": 4
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "vitality_brew_perfect",
+  "slug": "vitality-brew-perfect",
+  "names": {
+   "ru": "Совершенное зелье жизненных сил",
+   "en": "Perfect Brew of Vitality"
+  },
+  "icon": "game/item/vitality-brew-perfect.webp",
+  "category": "consumable",
+  "rarity": "epic",
+  "maxStack": 16,
+  "sell": 200,
+  "tooltip": [
+   {
+    "ru": "Совершенное качество",
+    "en": "Perfect quality"
+   },
+   {
+    "ru": "Восстанавливает 24% максимального здоровья за 12 с",
+    "en": "Restores 24% of max health over 12 s"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Сердце-шляпка патриарха или Золотое яблоко",
+       "en": "Heartcap of the Patriarch or Golden Apple"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Бутылочка мёда",
+       "en": "Honey Bottle"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Кристалл ранга A или Кристалл ранга S",
+       "en": "A-Rank Crystal or S-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 4,
+    "seconds": 14
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "vitality_brew_refined",
+  "slug": "vitality-brew-refined",
+  "names": {
+   "ru": "Очищенное зелье жизненных сил",
+   "en": "Refined Brew of Vitality"
+  },
+  "icon": "game/item/vitality-brew-refined.webp",
+  "category": "consumable",
+  "rarity": "uncommon",
+  "maxStack": 16,
+  "sell": 7,
+  "tooltip": [
+   {
+    "ru": "Очищенное качество",
+    "en": "Refined quality"
+   },
+   {
+    "ru": "Восстанавливает 18% максимального здоровья за 12 с",
+    "en": "Restores 18% of max health over 12 s"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Сердце-шляпка патриарха или Золотое яблоко",
+       "en": "Heartcap of the Patriarch or Golden Apple"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Бутылочка мёда",
+       "en": "Honey Bottle"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Светокаменная пыль",
+       "en": "Glowstone Dust"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 2,
+    "seconds": 6
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "vitality_brew_superior",
+  "slug": "vitality-brew-superior",
+  "names": {
+   "ru": "Превосходное зелье жизненных сил",
+   "en": "Superior Brew of Vitality"
+  },
+  "icon": "game/item/vitality-brew-superior.webp",
+  "category": "consumable",
+  "rarity": "rare",
+  "maxStack": 16,
+  "sell": 50,
+  "tooltip": [
+   {
+    "ru": "Превосходное качество",
+    "en": "Superior quality"
+   },
+   {
+    "ru": "Восстанавливает 21% максимального здоровья за 12 с",
+    "en": "Restores 21% of max health over 12 s"
+   },
+   {
+    "ru": "Семейство: Восстановление (общее восстановление)",
+    "en": "Family: Recovery (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": null,
+      "name": {
+       "ru": "Сердце-шляпка патриарха или Золотое яблоко",
+       "en": "Heartcap of the Patriarch or Golden Apple"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Бутылочка мёда",
+       "en": "Honey Bottle"
+      },
+      "count": 1
+     },
+     {
+      "item": "gate_crystal_c",
+      "name": {
+       "ru": "Кристалл ранга C",
+       "en": "C-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 3,
+    "seconds": 9
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
  },
  {
   "kind": "item",
@@ -60801,6 +66620,278 @@
     "max": 1
    }
   ]
+ },
+ {
+  "kind": "item",
+  "id": "windstep_common",
+  "slug": "windstep-common",
+  "names": {
+   "ru": "Обычное зелье лёгкого шага",
+   "en": "Common Potion of Light Step"
+  },
+  "icon": "game/item/windstep-common.webp",
+  "category": "consumable",
+  "rarity": "common",
+  "maxStack": 16,
+  "sell": 5,
+  "tooltip": [
+   {
+    "ru": "Обычное качество",
+    "en": "Common quality"
+   },
+   {
+    "ru": "+8% скорости бега на 90 с. Уклонения и рывки не меняются",
+    "en": "+8% running speed for 90 s. Rolls and dashes stay the same"
+   },
+   {
+    "ru": "Семейство: Помощь (общее восстановление)",
+    "en": "Family: Utility (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": "harpy_feather",
+      "name": {
+       "ru": "Перо ледяной гарпии",
+       "en": "Frost Harpy Feather"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Сахар",
+       "en": "Sugar"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 1,
+    "seconds": 4
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "windstep_perfect",
+  "slug": "windstep-perfect",
+  "names": {
+   "ru": "Совершенное зелье лёгкого шага",
+   "en": "Perfect Potion of Light Step"
+  },
+  "icon": "game/item/windstep-perfect.webp",
+  "category": "consumable",
+  "rarity": "epic",
+  "maxStack": 16,
+  "sell": 200,
+  "tooltip": [
+   {
+    "ru": "Совершенное качество",
+    "en": "Perfect quality"
+   },
+   {
+    "ru": "+12.8% скорости бега на 135 с. Уклонения и рывки не меняются",
+    "en": "+12.8% running speed for 135 s. Rolls and dashes stay the same"
+   },
+   {
+    "ru": "Семейство: Помощь (общее восстановление)",
+    "en": "Family: Utility (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": "harpy_feather",
+      "name": {
+       "ru": "Перо ледяной гарпии",
+       "en": "Frost Harpy Feather"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Сахар",
+       "en": "Sugar"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Кристалл ранга A или Кристалл ранга S",
+       "en": "A-Rank Crystal or S-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 4,
+    "seconds": 14
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "windstep_refined",
+  "slug": "windstep-refined",
+  "names": {
+   "ru": "Очищенное зелье лёгкого шага",
+   "en": "Refined Potion of Light Step"
+  },
+  "icon": "game/item/windstep-refined.webp",
+  "category": "consumable",
+  "rarity": "uncommon",
+  "maxStack": 16,
+  "sell": 7,
+  "tooltip": [
+   {
+    "ru": "Очищенное качество",
+    "en": "Refined quality"
+   },
+   {
+    "ru": "+9.6% скорости бега на 104 с. Уклонения и рывки не меняются",
+    "en": "+9.6% running speed for 104 s. Rolls and dashes stay the same"
+   },
+   {
+    "ru": "Семейство: Помощь (общее восстановление)",
+    "en": "Family: Utility (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": "harpy_feather",
+      "name": {
+       "ru": "Перо ледяной гарпии",
+       "en": "Frost Harpy Feather"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Сахар",
+       "en": "Sugar"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Светокаменная пыль",
+       "en": "Glowstone Dust"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 2,
+    "seconds": 6
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
+ },
+ {
+  "kind": "item",
+  "id": "windstep_superior",
+  "slug": "windstep-superior",
+  "names": {
+   "ru": "Превосходное зелье лёгкого шага",
+   "en": "Superior Potion of Light Step"
+  },
+  "icon": "game/item/windstep-superior.webp",
+  "category": "consumable",
+  "rarity": "rare",
+  "maxStack": 16,
+  "sell": 50,
+  "tooltip": [
+   {
+    "ru": "Превосходное качество",
+    "en": "Superior quality"
+   },
+   {
+    "ru": "+11.2% скорости бега на 117 с. Уклонения и рывки не меняются",
+    "en": "+11.2% running speed for 117 s. Rolls and dashes stay the same"
+   },
+   {
+    "ru": "Семейство: Помощь (общее восстановление)",
+    "en": "Family: Utility (shared cooldown)"
+   },
+   {
+    "ru": "Заменяет другое длительное зелье своего семейства",
+    "en": "Replaces another lasting potion of its family"
+   }
+  ],
+  "modifiers": [],
+  "recipes": [
+   {
+    "type": "alchemy",
+    "ingredients": [
+     {
+      "item": "harpy_feather",
+      "name": {
+       "ru": "Перо ледяной гарпии",
+       "en": "Frost Harpy Feather"
+      },
+      "count": 1
+     },
+     {
+      "item": null,
+      "name": {
+       "ru": "Сахар",
+       "en": "Sugar"
+      },
+      "count": 1
+     },
+     {
+      "item": "gate_crystal_c",
+      "name": {
+       "ru": "Кристалл ранга C",
+       "en": "C-Rank Crystal"
+      },
+      "count": 1
+     }
+    ],
+    "count": 1,
+    "station": 3,
+    "seconds": 9
+   }
+  ],
+  "usedIn": [],
+  "sourceNotes": [],
+  "sources": []
  },
  {
   "kind": "item",

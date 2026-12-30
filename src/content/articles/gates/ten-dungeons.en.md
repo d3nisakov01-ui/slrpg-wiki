@@ -2,7 +2,7 @@
 title: 'Ten new dungeons'
 description: 'The gates added in version 0.97.0, who guards them and how to fight the new bosses.'
 order: 3
-verified: '0.99.0'
+verified: '1.0.0'
 sourceOnly: true
 related: ['page/gates', 'page/gates/first-gate', 'page/gates/hidden-treasuries', 'page/bestiary/reading-attacks', 'page/help/server-settings']
 synonyms: ['новые врата', 'новые подземелья', 'крысиный король', 'матушка осока', 'королева зеркал', 'сундук в комнате', 'new gates', 'new dungeons', 'rat king', 'mother sedge', 'queen of mirrors', 'room chest']

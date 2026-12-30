@@ -2,7 +2,7 @@
 title: 'How to dodge attacks'
 description: 'What the marks on the floor mean and when to press dodge.'
 order: 1
-verified: '0.99.0'
+verified: '1.0.0'
 sourceOnly: true
 related: ['guide/monsters', 'page/combat/combo-and-super', 'guide/training', 'page/bosses']
 synonyms: ['уклонение', 'перекат', 'dodge', 'roll', 'telegraph']

@@ -2,7 +2,7 @@
 title: 'Where to get gear'
 description: 'Sources of weapons, armor and jewelry and how to keep them in shape.'
 order: 1
-verified: '0.99.0'
+verified: '1.0.0'
 sourceOnly: true
 related: ['page/gates/hidden-treasuries', 'guide/gear', 'guide/equipment', 'guide/forge', 'page/items']
 synonyms: ['где взять снаряжение', 'how to get gear', 'броня', 'шмот']

@@ -1,5 +1,82 @@
 [
  {
+  "id": "alchemy.combat",
+  "names": {
+   "ru": "Перерыв: бой",
+   "en": "Cooldown: combat"
+  },
+  "default": 45,
+  "range": "0 ~ 3600",
+  "section": "alchemy"
+ },
+ {
+  "id": "alchemy.cooldown",
+  "names": {
+   "ru": "Перерыв между любыми алхимическими зельями",
+   "en": "Cooldown of any alchemical potion"
+  },
+  "default": 3,
+  "range": "0 ~ 600",
+  "section": "alchemy"
+ },
+ {
+  "id": "alchemy.defense",
+  "names": {
+   "ru": "Перерыв: защита",
+   "en": "Cooldown: defense"
+  },
+  "default": 45,
+  "range": "0 ~ 3600",
+  "section": "alchemy"
+ },
+ {
+  "id": "alchemy.recovery",
+  "names": {
+   "ru": "Перерыв: восстановление",
+   "en": "Cooldown: recovery"
+  },
+  "default": 30,
+  "range": "0 ~ 3600",
+  "section": "alchemy"
+ },
+ {
+  "id": "alchemy.upgradeToLevel2",
+  "names": {
+   "ru": "Цена II уровня стойки",
+   "en": "Price of station level II"
+  },
+  "default": "[minecraft:iron_ingot 4, #slrpg:alchemy/medium_crystal 2, minecraft:gold_ingot 1]",
+  "section": "alchemy"
+ },
+ {
+  "id": "alchemy.upgradeToLevel3",
+  "names": {
+   "ru": "Цена III уровня стойки",
+   "en": "Price of station level III"
+  },
+  "default": "[minecraft:gold_ingot 4, #slrpg:alchemy/large_crystal 2, minecraft:blaze_rod 2]",
+  "section": "alchemy"
+ },
+ {
+  "id": "alchemy.upgradeToLevel4",
+  "names": {
+   "ru": "Цена IV уровня стойки",
+   "en": "Price of station level IV"
+  },
+  "default": "[minecraft:diamond 1, minecraft:gold_ingot 4, #slrpg:alchemy/high_crystal 2]",
+  "section": "alchemy"
+ },
+ {
+  "id": "alchemy.utility",
+  "names": {
+   "ru": "Перерыв: помощь",
+   "en": "Cooldown: utility"
+  },
+  "default": 30,
+  "range": "0 ~ 3600",
+  "section": "alchemy"
+ },
+ {
   "id": "archer.aimSlowdown",
   "names": {
    "ru": "Замедление в прицельной стойке",
@@ -218,6 +295,16 @@
   "section": "assassin"
  },
  {
+  "id": "assassin.shadowPursuit.gap",
+  "names": {
+   "ru": "Зазор до цели в конце",
+   "en": "Gap to the target at the end"
+  },
+  "default": 0.2,
+  "range": "0.1 ~ 1.0",
+  "section": "assassin"
+ },
+ {
   "id": "assassin.shadowPursuit.nextTarget",
   "names": {
    "ru": "Захватывать следующего врага после смерти цели",
@@ -254,6 +341,42 @@
   "default": 40,
   "range": "0 ~ 1200",
   "section": "assassin"
+ },
+ {
+  "id": "attackSteps.assassin",
+  "names": {
+   "ru": "Ассасин: удары 1–4, блоки",
+   "en": "Assassin: blows 1-4, blocks"
+  },
+  "default": "[0.35, 0.3, 0.4, 0.65]",
+  "section": "attackSteps"
+ },
+ {
+  "id": "attackSteps.enabled",
+  "names": {
+   "ru": "Шагать вперёд при ударах",
+   "en": "Step forward with blows"
+  },
+  "default": true,
+  "section": "attackSteps"
+ },
+ {
+  "id": "attackSteps.tank",
+  "names": {
+   "ru": "Танк: удары 1–4, блоки",
+   "en": "Tank: blows 1-4, blocks"
+  },
+  "default": "[0.15, 0.15, 0.2, 0.35]",
+  "section": "attackSteps"
+ },
+ {
+  "id": "attackSteps.warrior",
+  "names": {
+   "ru": "Воин: удары 1–4, блоки",
+   "en": "Warrior: blows 1-4, blocks"
+  },
+  "default": "[0.25, 0.3, 0.35, 0.55]",
+  "section": "attackSteps"
  },
  {
   "id": "campaign.prologue",
@@ -536,6 +659,56 @@
   "default": 6000,
   "range": "500 ~ 40000",
   "section": "dungeons"
+ },
+ {
+  "id": "figurines.high",
+  "names": {
+   "ru": "Шанс: высокоранговые боссы",
+   "en": "Chance: high-rank bosses"
+  },
+  "default": 0.02,
+  "range": "0.0 ~ 1.0",
+  "section": "figurines"
+ },
+ {
+  "id": "figurines.legendary",
+  "names": {
+   "ru": "Шанс: легендарные боссы",
+   "en": "Chance: legendary bosses"
+  },
+  "default": 0.01,
+  "range": "0.0 ~ 1.0",
+  "section": "figurines"
+ },
+ {
+  "id": "figurines.ordinary",
+  "names": {
+   "ru": "Шанс: обычные боссы",
+   "en": "Chance: ordinary bosses"
+  },
+  "default": 0.05,
+  "range": "0.0 ~ 1.0",
+  "section": "figurines"
+ },
+ {
+  "id": "figurines.story",
+  "names": {
+   "ru": "Шанс: сюжетные противники",
+   "en": "Chance: opponents of the story"
+  },
+  "default": 0.02,
+  "range": "0.0 ~ 1.0",
+  "section": "figurines"
+ },
+ {
+  "id": "figurines.strengthened",
+  "names": {
+   "ru": "Шанс: усиленные боссы",
+   "en": "Chance: strengthened bosses"
+  },
+  "default": 0.03,
+  "range": "0.0 ~ 1.0",
+  "section": "figurines"
  },
  {
   "id": "gates.dungeonBreaks",
@@ -1412,6 +1585,26 @@
   "section": "quests"
  },
  {
+  "id": "quests.penaltyCentipedes",
+  "names": {
+   "ru": "Наказание: многоножек одновременно",
+   "en": "Penalty: centipedes at once"
+  },
+  "default": 5,
+  "range": "1 ~ 12",
+  "section": "quests"
+ },
+ {
+  "id": "quests.penaltyRewardedKills",
+  "names": {
+   "ru": "Наказание: убийств с наградой",
+   "en": "Penalty: kills that pay"
+  },
+  "default": 12,
+  "range": "0 ~ 200",
+  "section": "quests"
+ },
+ {
   "id": "quests.penaltyZoneSeconds",
   "names": {
    "ru": "quests.penaltyZoneSeconds",
@@ -1499,6 +1692,246 @@
   "default": 3,
   "range": "1 ~ 100",
   "section": "shadows"
+ },
+ {
+  "id": "skillRunes.commonPrice",
+  "names": {
+   "ru": "Цена обычной руны",
+   "en": "Price of a common rune"
+  },
+  "default": 10000,
+  "range": "1 ~ 10000000",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.commonShards",
+  "names": {
+   "ru": "Осколков за обычную руну",
+   "en": "Shards for a common rune"
+  },
+  "default": 1,
+  "range": "1 ~ 1000",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.commonWeight",
+  "names": {
+   "ru": "Вес обычной руны",
+   "en": "Weight of common runes"
+  },
+  "default": 45,
+  "range": "0.0 ~ 1000.0",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.epicPrice",
+  "names": {
+   "ru": "Цена эпической руны",
+   "en": "Price of an epic rune"
+  },
+  "default": 75000,
+  "range": "1 ~ 10000000",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.epicShards",
+  "names": {
+   "ru": "Осколков за эпическую руну",
+   "en": "Shards for an epic rune"
+  },
+  "default": 8,
+  "range": "1 ~ 1000",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.epicWeight",
+  "names": {
+   "ru": "Вес эпической руны",
+   "en": "Weight of epic runes"
+  },
+  "default": 8,
+  "range": "0.0 ~ 1000.0",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.legendaryPrice",
+  "names": {
+   "ru": "Цена легендарной руны",
+   "en": "Price of a legendary rune"
+  },
+  "default": 200000,
+  "range": "1 ~ 10000000",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.legendaryShards",
+  "names": {
+   "ru": "Осколков за легендарную руну",
+   "en": "Shards for a legendary rune"
+  },
+  "default": 16,
+  "range": "1 ~ 1000",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.legendaryWeight",
+  "names": {
+   "ru": "Вес легендарной руны",
+   "en": "Weight of legendary runes"
+  },
+  "default": 2,
+  "range": "0.0 ~ 1000.0",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.levelFiftyStrength",
+  "names": {
+   "ru": "Сила на 50 уровне относительно 10",
+   "en": "Strength at level 50 against level 10"
+  },
+  "default": 4,
+  "range": "1.0 ~ 10.0",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.marketDays",
+  "names": {
+   "ru": "Дней держится лот",
+   "en": "Days an offer stays"
+  },
+  "default": 7,
+  "range": "1 ~ 60",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.marketFee",
+  "names": {
+   "ru": "Комиссия рынка рун",
+   "en": "Fee of the rune market"
+  },
+  "default": 0.05,
+  "range": "0.0 ~ 0.5",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.marketLots",
+  "names": {
+   "ru": "Лотов у одного охотника",
+   "en": "Offers per hunter"
+  },
+  "default": 10,
+  "range": "1 ~ 100",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.merchantChance",
+  "names": {
+   "ru": "Шанс рун у гильдии в день",
+   "en": "Daily chance of runes at the guild"
+  },
+  "default": 0.1,
+  "range": "0.0 ~ 1.0",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.otherClassChance",
+  "names": {
+   "ru": "Шанс с босса: чужие классы",
+   "en": "Boss chance: other classes"
+  },
+  "default": 0.03,
+  "range": "0.0 ~ 1.0",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.ownClassChance",
+  "names": {
+   "ru": "Шанс с босса: свой класс",
+   "en": "Boss chance: own class"
+  },
+  "default": 0.02,
+  "range": "0.0 ~ 1.0",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.rarePrice",
+  "names": {
+   "ru": "Цена редкой руны",
+   "en": "Price of a rare rune"
+  },
+  "default": 40000,
+  "range": "1 ~ 10000000",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.rareShards",
+  "names": {
+   "ru": "Осколков за редкую руну",
+   "en": "Shards for a rare rune"
+  },
+  "default": 4,
+  "range": "1 ~ 1000",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.rareWeight",
+  "names": {
+   "ru": "Вес редкой руны",
+   "en": "Weight of rare runes"
+  },
+  "default": 15,
+  "range": "0.0 ~ 1000.0",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.sellShare",
+  "names": {
+   "ru": "Доля цены при продаже торговцу",
+   "en": "Share paid by traders"
+  },
+  "default": 0.4,
+  "range": "0.0 ~ 0.48",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.stoneShards",
+  "names": {
+   "ru": "Осколков на камень мастерства",
+   "en": "Shards for a mastery stone"
+  },
+  "default": 5,
+  "range": "1 ~ 1000",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.uncommonPrice",
+  "names": {
+   "ru": "Цена необычной руны",
+   "en": "Price of an uncommon rune"
+  },
+  "default": 25000,
+  "range": "1 ~ 10000000",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.uncommonShards",
+  "names": {
+   "ru": "Осколков за необычную руну",
+   "en": "Shards for an uncommon rune"
+  },
+  "default": 2,
+  "range": "1 ~ 1000",
+  "section": "skillRunes"
+ },
+ {
+  "id": "skillRunes.uncommonWeight",
+  "names": {
+   "ru": "Вес необычной руны",
+   "en": "Weight of uncommon runes"
+  },
+  "default": 30,
+  "range": "0.0 ~ 1000.0",
+  "section": "skillRunes"
  },
  {
   "id": "tank.aggroPriorityMultiplier",

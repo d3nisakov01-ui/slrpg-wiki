@@ -2,7 +2,7 @@
 title: 'Frequently asked questions'
 description: 'Answers to the questions players ask most.'
 order: 1
-verified: '0.99.0'
+verified: '1.0.0'
 sourceOnly: true
 related: ['page/help/performance', 'page/help/known-issues', 'page/help/report', 'page/start/install']
 synonyms: ['вопросы', 'проблемы', 'questions', 'problems']
@@ -23,6 +23,10 @@ No. You need NeoForge for Minecraft Java Edition 1.21.1.
 ## Why do my skills not work?
 
 Turn on combat mode with <kbd>R</kbd>. Skills do not work outside it. Also check that the skill is in a quick slot and that you have enough mana.
+
+## Why don't new skills open with my level?
+
+Since version 1.0.0 class skills come from [runes](../combat/skill-runes) that drop from bosses. Skills you learned earlier are still yours.
 
 ## Why does my dodge not work?
 
@@ -46,7 +50,7 @@ You need a [Gate Gauge](../items/gate-gauge) in a device slot.
 
 ## I missed the daily quest and ended up in a desert
 
-That is the Penalty Zone. Survive until the timer ends and you will be sent back. Leaving the game does not help.
+That is the [Penalty Zone](../progress/penalty-zone). Survive for 4 minutes and you will be sent back. Leaving the game, dying and portals do not help.
 
 ## Can I reset my stats?
 

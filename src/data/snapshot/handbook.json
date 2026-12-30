@@ -1,5 +1,160 @@
 [
  {
+  "id": "alchemy",
+  "names": {
+   "ru": "Алхимия",
+   "en": "Alchemy"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "alchemy_station",
+     "health_elixir_perfect",
+     "mana_elixir_perfect",
+     "endurance_elixir_perfect",
+     "iron_skin_perfect",
+     "predator_focus_perfect",
+     "arcane_resonance_perfect",
+     "windstep_perfect"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Алхимическая стойка",
+     "en": "The Alchemy Station"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Варит двенадцать зелий из трофеев монстров. Создаётся из варочной стойки, двух бутылочек, двух железных слитков, малого кристалла маны, досок и гладкого камня. Варить может каждый, профессия не нужна. При переносе стойка сохраняет уровень. Воронки с ней не работают.",
+     "en": "Brews twelve potions from monster trophies. Craft it from a brewing stand, two bottles, two iron ingots, a small mana crystal, planks and smooth stone. Anyone can brew, no profession is needed. The station keeps its level when you move it. Hoppers do not work with it."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Качество",
+     "en": "Quality"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Качество вы выбираете сами, случайности нет: обычное, очищенное, превосходное или совершенное. Каждому нужна стойка I-IV уровня и более ценные ингредиенты. Рецепт и цену следующего уровня показывает окно стойки.",
+     "en": "You choose the quality yourself, nothing is left to chance: common, refined, superior or perfect. Each needs a station of level I to IV and richer ingredients. The window shows the recipe and the price of the next level."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Как пить",
+     "en": "Drinking"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "После любого алхимического зелья следующее можно выпить через 3 секунды, а у каждого семейства (восстановление, бой, защита, помощь) есть ещё и своя, более долгая перезарядка. Из длительных зелий одного семейства действует только одно.",
+     "en": "After any alchemical potion there are 3 seconds before the next one, and every family (recovery, combat, defense, utility) has a longer recharge of its own. Of the lasting potions of one family only one works at a time."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Зелья (от обычного до совершенного)",
+     "en": "The potions (common to perfect)"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Эликсир жизни: сразу восстанавливает 20-32% максимального здоровья.",
+     "en": "Elixir of Life: restores 20-32% of max health at once."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Эликсир маны: сразу восстанавливает 25-40% максимальной маны.",
+     "en": "Elixir of Mana: restores 25-40% of max mana at once."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Эликсир выносливости: сразу восстанавливает 25-40% максимальной выносливости.",
+     "en": "Elixir of Endurance: restores 25-40% of max stamina at once."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Зелье железной кожи: -8-13% урона от врагов на 90-135 с.",
+     "en": "Potion of Iron Skin: -8-13% damage from enemies for 90-135 s."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Зелье концентрации: +5-8 п.п. шанса критического удара на 90-135 с.",
+     "en": "Potion of Focus: +5-8 points of critical chance for 90-135 s."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Зелье резонанса маны: навыки тратят на 8-13% меньше маны, 90-135 с.",
+     "en": "Potion of Mana Resonance: skills cost 8-13% less mana for 90-135 s."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Зелье лёгкого шага: +8-13% скорости бега на 90-135 с. Уклонения и рывки не меняются.",
+     "en": "Potion of Light Step: +8-13% running speed for 90-135 s. Rolls and dashes stay the same."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Зелье ясности: снимает обычные вредные эффекты: 1-4. Наказания и эффекты боссов остаются.",
+     "en": "Potion of Clarity: takes off ordinary harmful effects: 1-4. Penalties and boss effects stay."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Зелье противоядия: снимает яд и уменьшает урон от яда на 20-32%, 60-90 с.",
+     "en": "Antidote: cures poison and takes 20-32% off poison damage for 60-90 s."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Зелье несокрушимости: +15-24 п.п. сопротивления отбрасыванию на 60-90 с.",
+     "en": "Potion of Stoneheart: +15-24 points of knockback resistance for 60-90 s."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Зелье исследователя: подсвечивает сундуки в комнате врат, где вы стоите, 45-68 с.",
+     "en": "Explorer's Potion: lights up the chests of the gate room you are in, 45-68 s."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Зелье жизненных сил: восстанавливает 15-24% максимального здоровья за 12 с.",
+     "en": "Brew of Vitality: restores 15-24% of max health over 12 s."
+    }
+   }
+  ]
+ },
+ {
   "id": "army_guilds",
   "names": {
    "ru": "Тени и гильдии",
@@ -354,8 +509,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Захватите цель (V) и ударьте, когда она не дальше 5 блоков за пределом досягаемости: вы окажетесь рядом, и удар попадёт. Стоит 30 энергии, срабатывает раз в 2 секунды. Стены и ямы мешают, а сам бросок ни от чего не защищает.",
-     "en": "Lock a target (V) and attack when it is up to 5 blocks out of your reach: you dash up to it and the blow lands. Costs 30 energy, works once in 2 seconds. Walls and pits block the way, and the dash protects from nothing."
+     "ru": "Захватите цель (V) и ударьте, когда она не дальше 5 блоков за пределом досягаемости: вы окажетесь вплотную, лицом к ней, и ударите. За движущейся целью бросок поспевает, а у огромного босса заканчивается у края его тела. Стоит 30 энергии, срабатывает раз в 2 секунды. Стены и ямы мешают, а сам бросок ни от чего не защищает.",
+     "en": "Lock a target (V) and attack when it is up to 5 blocks out of your reach: you dash up to it, face it and strike at arm's length. A target that moves is followed, and next to a huge boss you stop at the edge of its body. Costs 30 energy, works once in 2 seconds. Walls and pits block the way, and the dash protects from nothing."
     }
    },
    {
@@ -396,8 +551,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Захватите цель (V), прыгните и нажмите уклонение в воздухе: сальто, крылья из света и до трёх выстрелов с высоты. Стоит 35 энергии, стрелы тратятся как обычно, защиты в воздухе нет. Срабатывает раз в 10 секунд.",
-     "en": "Lock a target (V), jump and press the dodge key in the air: a somersault, wings of light and up to three shots from above. Costs 35 energy, arrows are spent as usual, and there is no protection in the air. Works once in 10 seconds."
+     "ru": "Захватите цель (V), прыгните и нажмите уклонение в воздухе: сальто, крылья из света и до трёх выстрелов с высоты. Стрелы этого приёма летят с упреждением и немного доворачивают за целью, но стены их останавливают. Стоит 35 энергии, стрелы тратятся как обычно, защиты в воздухе нет. Срабатывает раз в 10 секунд.",
+     "en": "Lock a target (V), jump and press the dodge key in the air: a somersault, wings of light and up to three shots from above. The arrows of this move are aimed ahead of a running target and bend after it a little; walls still stop them. Costs 35 energy, arrows are spent as usual, and there is no protection in the air. Works once in 10 seconds."
     }
    },
    {
@@ -474,6 +629,20 @@
     "text": {
      "ru": "Каждое оружие бьёт серией из четырёх ударов, четвёртый сильный. Нажмите для одного удара или удерживайте кнопку атаки, и серия пойдёт сама: заряжать больше ничего не нужно. Ещё мгновение после удара серию можно продолжить. Четыре метки под прицелом показывают, какой удар следующий.",
      "en": "Every weapon strikes a series of four blows; the fourth is strong. Click for one blow, or hold the attack key and the series goes on by itself: nothing is charged any more. For a moment after a blow the series can be continued. Under the crosshair four marks show which blow comes."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Шаг вместе с ударом",
+     "en": "A step with every blow"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Ассасин, Воин и Танк с каждым ударом продвигаются вперёд: Ассасин быстро и далеко, Воин весомо, Танк совсем немного. Дальше всего ведёт последний удар серии. Если цель захвачена, шаг идёт к ней и заканчивается прямо перед ней, иначе туда, куда вы смотрите. В воздухе, сквозь стены и сквозь врагов шага нет.",
+     "en": "The Assassin, the Warrior and the Tank step forward as they strike: the Assassin quickly and far, the Warrior with weight, the Tank a little. The last blow of the series carries farthest. With a locked target you step towards it and stop right in front of it; without one, the way you face. There is no step in the air, through walls or through enemies."
     }
    },
    {
@@ -584,8 +753,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Каждый навык показывает точные цифры в окне навыков. Физические навыки добавляют долю силы атаки (оружие, сила, свойства, Мощь); магические добавляют интеллект и умножаются на силу навыков; физические получают половину бонуса силы навыков. Оружие своего класса даёт +15%. Каждый уровень навыка добавляет 6%. Удары навыков могут быть критическими (шанс и урон крита от восприятия) и не ждут окна неуязвимости цели.",
-     "en": "Every skill shows its exact numbers in the Skills window. Physical skills add a share of your attack damage (weapon, Strength, affixes, Might); magic skills add Intelligence and are multiplied by skill power; physical skills get half of the skill power bonus. A weapon of your own class adds 15%. Each skill level adds 6%. Skill hits can crit (crit chance and crit damage from Perception) and are not slowed down by the target's hit cooldown."
+     "ru": "Каждый навык показывает точные цифры в окне навыков. Физические навыки добавляют долю силы атаки (оружие, сила, свойства, Мощь); магические добавляют интеллект и умножаются на силу навыков; физические получают половину бонуса силы навыков. Оружие своего класса даёт +15%. Удары навыков могут быть критическими (шанс и урон крита от восприятия) и не ждут окна неуязвимости цели.",
+     "en": "Every skill shows its exact numbers in the Skills window. Physical skills add a share of your attack damage (weapon, Strength, affixes, Might); magic skills add Intelligence and are multiplied by skill power; physical skills get half of the skill power bonus. A weapon of your own class adds 15%. Skill hits can crit (crit chance and crit damage from Perception) and are not slowed down by the target's hit cooldown."
     }
    },
    {
@@ -827,8 +996,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Если день закончился, а задание не выполнено, Система отправит вас в Зону наказания - огороженную пустыню, полную монстров. Продержитесь до конца таймера, чтобы вернуться. Смерть или выход из игры не помогут - вас вернут обратно.",
-     "en": "If the day ends and the quest is unfinished, the System sends you to the Penalty Zone: a walled desert full of monsters. Survive until the timer runs out to be returned. Dying or logging out does not help - you will be pulled back in."
+     "ru": "Если день закончился, а задание не выполнено, Система отправит вас в Зону наказания - бескрайнюю пустыню, где живут только гигантские многоножки. Продержитесь до конца таймера, чтобы вернуться. Борозда на песке показывает, где вырвется следующая. Время идёт, только пока вы там и живы: смерть и выход из игры его не сокращают, а порталы наружу не ведут. Награду дают только первые многоножки за одно наказание. В песчаную бурю видно хуже.",
+     "en": "If the day ends and the quest is unfinished, the System sends you to the Penalty Zone: an endless desert where only giant centipedes live. Survive until the timer runs out to be returned. A furrow in the sand shows where the next one will burst out. The time runs only while you are there and alive: dying or logging out does not shorten it, and no portal leads out. Only the first centipedes of a sentence give a reward. In a sandstorm you see less far."
     }
    },
    {
@@ -1942,8 +2111,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Гигантские многоножки не живут нигде, кроме зоны наказания Системы - пустынной арены за невыполненное ежедневное задание.",
-     "en": "Giant centipedes live nowhere but the System's penalty zone: the desert arena for a missed daily quest."
+     "ru": "Гигантские многоножки не живут нигде, кроме зоны наказания Системы - бескрайней пустыни для тех, кто не выполнил ежедневное задание.",
+     "en": "Giant centipedes live nowhere but the System's penalty zone: an endless desert for those who missed a daily quest."
     }
    },
    {
@@ -1996,8 +2165,22 @@
    {
     "type": "text",
     "text": {
-     "ru": "Монстры врат роняют кристаллы маны ранга врат, иногда останки и редко ядра монстров. Боссы всегда роняют несколько.",
-     "en": "Gate monsters drop mana crystals of the gate's rank, sometimes monster remains and rarely monster cores. Bosses always drop several."
+     "ru": "Монстры врат роняют кристаллы маны ранга врат, иногда останки и редко ядра монстров. Боссы всегда роняют несколько. Многие трофеи идут и на зелья (глава «Алхимия»).",
+     "en": "Gate monsters drop mana crystals of the gate's rank, sometimes monster remains and rarely monster cores. Bosses always drop several. Many trophies also go into potions (chapter Alchemy)."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Редкие находки с боссов",
+     "en": "Rare finds from bosses"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Босс может оставить руну навыка и свою фигурку. У каждого, кто сражался, свой бросок; шансы указаны в главах «Руны навыков» и «Фигурки боссов».",
+     "en": "A boss can leave a skill rune and its own figurine. Everyone who fought has a throw of their own; the chapters Skill Runes and Boss Figurines give the chances."
     }
    },
    {
@@ -2026,6 +2209,13 @@
     "text": {
      "ru": "Скупщик платит золотом за кристаллы, ядра и останки. Один стоит к востоку от точки появления, другие разбросаны по миру. Высокие ранги стоят намного дороже.",
      "en": "The buyer pays gold for crystals, cores and remains. One stands east of spawn, more are scattered over the world. Higher ranks are worth far more."
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Во вкладке «Руны» у любого торговца можно продать руны навыков, изредка купить их и открыть рынок рун, где охотники продают руны друг другу.",
+     "en": "The Runes tab of any trader buys skill runes, now and then sells them, and opens the Rune Market, where hunters offer runes to each other."
     }
    },
    {
@@ -2151,6 +2341,210 @@
      "ru": "Каждый класс начинает со своих характеристик и маны (у мага 50 маны, у убийцы 25). Одно очко Живучести даёт 1,5 здоровья, одно очко Силы — половину единицы урона.",
      "en": "Each class starts with its own stats and mana (a mage has 50 mana, an assassin 25). One point of Vitality gives 1.5 health, one point of Strength half a point of damage."
     }
+   }
+  ]
+ },
+ {
+  "id": "figurines",
+  "names": {
+   "ru": "Фигурки боссов",
+   "en": "Boss Figurines"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "figurine_igris",
+     "figurine_beru",
+     "figurine_kasaka",
+     "figurine_naga_chief"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Босс на вашей полке",
+     "en": "A boss on your shelf"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "У каждого босса мода есть маленькая фигурка, всего их 49. Силы они не дают: это украшение дома и коллекция.",
+     "en": "Every boss of the mod has a small figurine, 49 in all. They give no power: they are for your home and your collection."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Как получить",
+     "en": "How to get one"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Фигурка может выпасть с побеждённого босса врат, сюжета или Башни. У каждого, кто действительно сражался - наносил урон, получал его или помогал другим, - свой собственный шанс. Босс сюжета считается один раз за акт, этаж Башни только при первом прохождении. С боссов, вызванных командой, ничего не выпадает.",
+     "en": "A figurine can drop from a defeated boss of a gate, of the story or of the Tower. Everyone who really fought it - dealt damage, took it or helped the others - has a chance of their own. A story boss counts once per act, a floor of the Tower only the first time you clear it. Bosses called by a command give nothing."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Как поставить",
+     "en": "How to place it"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Нажмите ПКМ по блоку: фигурка повернётся к вам лицом. Ходить она не мешает. Чтобы забрать её, присядьте и нажмите ПКМ пустой рукой или просто сломайте.",
+     "en": "Right-click a block: the figurine turns its face to you. It never gets in the way when you walk. To take it back, sneak and right-click it with an empty hand, or simply break it."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Обычные боссы: 5%",
+     "en": "Ordinary bosses: 5%"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Гигантская крыса, Вождь гоблинов, Король кобольдов, Пещерный краб, Гуль, Касака, Мать выводка, Грибной патриарх, Хранитель склепа.",
+     "en": "Giant Rat, Goblin Chieftain, Kobold King, Cave Crab, Ghoul, Kasaka, Brood Mother, Fungal Patriarch, Crypt Keeper."
+    }
+   },
+   {
+    "type": "items",
+    "refs": [
+     "figurine_giant_rat",
+     "figurine_goblin_chieftain",
+     "figurine_kobold_king",
+     "figurine_cave_crab",
+     "figurine_ghoul",
+     "figurine_kasaka",
+     "figurine_brood_mother",
+     "figurine_fungal_patriarch",
+     "figurine_crypt_keeper"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Усиленные боссы: 3%",
+     "en": "Strengthened bosses: 3%"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Оборотень, Большой каменный голем, Военачальник орков, Болотная гидра, Барука, Кристальный бегемот, Ледяной колосс, Горгулья, Железный рыцарь Айрон, Проклятый фараон, Шаман Гроктар, Болотная ведьма.",
+     "en": "Werewolf, Giant Stone Golem, Orc Warlord, Swamp Hydra, Baruka, Crystal Behemoth, Frost Colossus, Gargoyle, Iron, Cursed Pharaoh, Groctar the Shaman, Bog Witch."
+    }
+   },
+   {
+    "type": "items",
+    "refs": [
+     "figurine_werewolf",
+     "figurine_giant_stone_golem",
+     "figurine_orc_warlord",
+     "figurine_swamp_hydra",
+     "figurine_baruka",
+     "figurine_crystal_behemoth",
+     "figurine_frost_colossus",
+     "figurine_gargoyle",
+     "figurine_iron",
+     "figurine_cursed_pharaoh",
+     "figurine_tusk",
+     "figurine_bog_witch"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Высокоранговые боссы: 2%",
+     "en": "High-rank bosses: 2%"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Вулкан, Метус, Тёмный эльф-клинок, Вождь нагов, Владыка пламени, Цербер, Кайсель, Архилич, Грид.",
+     "en": "Vulcan, Metus, Dark Elf Blade, Naga Chief, Infernal Lord, Cerberus, Kaisel, Arch Lich, Greed."
+    }
+   },
+   {
+    "type": "items",
+    "refs": [
+     "figurine_vulcan",
+     "figurine_metus",
+     "figurine_dark_elf",
+     "figurine_naga_chief",
+     "figurine_infernal_lord",
+     "figurine_cerberus",
+     "figurine_kasel",
+     "figurine_arch_lich",
+     "figurine_greed"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Легендарные боссы: 1%",
+     "en": "Legendary bosses: 1%"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Игрис Кровавый, Статуя бога, Королева муравьёв, Беру, Король муравьёв, Баран, Король демонов, Гигант у Врат, Йогумунт, Тарнак, Квереша, Ракан, Силлад, Легия, Антарес.",
+     "en": "Igris the Blood-Red, Statue of God, Ant Queen, Beru, the Ant King, Baran, the Demon King, Giant at the Gate, Yogumunt, Tarnak, Querehsha, Rakan, Sillad, Legia, Antares."
+    }
+   },
+   {
+    "type": "items",
+    "refs": [
+     "figurine_igris",
+     "figurine_statue_of_god",
+     "figurine_ant_queen",
+     "figurine_beru",
+     "figurine_baran",
+     "figurine_gate_giant",
+     "figurine_yogumunt",
+     "figurine_tarnak",
+     "figurine_querehsha",
+     "figurine_rakan",
+     "figurine_sillad",
+     "figurine_legia",
+     "figurine_antares"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Противники из сюжета: 2%",
+     "en": "Story opponents: 2%"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Хван Донсок, Кан Тхэсик, Ким Чхоль, Хван Донсу, Томас Андре, Архитектор.",
+     "en": "Hwang Dongsuk, Kang Taeshik, Kim Chul, Hwang Dongsoo, Thomas Andre, The Architect."
+    }
+   },
+   {
+    "type": "items",
+    "refs": [
+     "figurine_dongsuk",
+     "figurine_taeshik",
+     "figurine_kim_chul",
+     "figurine_dongsoo",
+     "figurine_thomas",
+     "figurine_architect"
+    ]
    }
   ]
  },
@@ -3153,8 +3547,8 @@
    {
     "type": "text",
     "text": {
-     "ru": "Навыки открываются с уровнем, классом и профессией. Использование навыка повышает его уровень (до 10). Ставьте активные навыки в десять быстрых слотов любого из трёх наборов; колесо показывает активный набор. Окно навыков фильтрует их: ваши, общие, одного класса или профессии, все.",
-     "en": "Skills unlock with level, class and profession. Using a skill levels it up (up to 10). Put active skills on the ten quick slots of any of the three sets; the wheel shows the active set. The Skills window filters skills: yours, general, one class or profession, all."
+     "ru": "Навыки класса изучают и повышают руны, о них глава «Руны навыков». Общие навыки и навыки профессий открываются с уровнем и профессией и растут от применения (до 10). Ставьте активные навыки в десять быстрых слотов любого из трёх наборов; колесо показывает активный набор. Окно навыков фильтрует их: ваши, общие, одного класса или профессии, все.",
+     "en": "Class skills are learned and raised with skill runes, see the chapter Skill Runes. General and profession skills open with level and profession and grow with use (up to 10). Put active skills on the ten quick slots of any of the three sets; the wheel shows the active set. The Skills window filters skills: yours, general, one class or profession, all."
     }
    }
   ]
@@ -3243,6 +3637,108 @@
     "text": {
      "ru": "Сюжет, ежедневные и еженедельные задания, исследование, охота, ремёсла и быт, гильдия, испытания, достижения и дополнительные истории.",
      "en": "Story, daily and weekly quests, exploration, hunting, crafts and life, guild, trials, achievements and side stories."
+    }
+   }
+  ]
+ },
+ {
+  "id": "skill_runes",
+  "names": {
+   "ru": "Руны навыков",
+   "en": "Skill Runes"
+  },
+  "blocks": [
+   {
+    "type": "items",
+    "refs": [
+     "skill_rune",
+     "rune_shard",
+     "mastery_stone",
+     "tome_of_mastery"
+    ]
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Как растут навыки класса",
+     "en": "How class skills grow"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Навыки класса больше не открываются с уровнем и не растут от применения. Новый охотник знает один навык и приём класса, остальные навыки изучаются рунами. Каждая следующая руна того же навыка повышает его на один уровень, до 50.",
+     "en": "Class skills no longer open with your level and no longer grow with use. A new hunter of a class knows one skill and the class move; every other skill is learned from its rune. Each further rune of the same skill raises it by one level, up to 50."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Как применить руну",
+     "en": "How to use a rune"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Возьмите руну в руку и нажмите правую кнопку мыши или нажмите кнопку в окне навыков. Руна заранее показывает, что изменится. Руна чужого класса или навыка 50 уровня не тратится. Общие навыки и навыки профессий работают как раньше.",
+     "en": "Hold the rune and press the right mouse button, or press the button in the Skills window. The rune shows beforehand what will change. A rune of another class or of a skill at level 50 is not spent. General and profession skills work as before."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Откуда берутся руны",
+     "en": "Where runes come from"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Каждый участник боя с боссом бросает кубик один раз: 2% на руну своего класса и 3% на руну чужого. Последний удар не важен, лечение и защита тоже считаются. Редкости: обычная 45%, необычная 30%, редкая 15%, эпическая 8%, легендарная 2%. В Гильдии торговцев от одной до трёх рун бывает примерно в один день из десяти.",
+     "en": "Every hunter who took part in a fight with a boss throws once: 2% for a rune of their own class, 3% for a rune of another class. The last blow does not matter, healing and protecting count. Rarities: common 45%, uncommon 30%, rare 15%, epic 8%, legendary 2%. The Trade Guild has one to three runes on about one day in ten."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Сила и улучшения",
+     "en": "Strength and additions"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "До 10 уровня навык растёт как прежде, а на 50 уровне его урон, лечение и щиты в четыре раза больше, чем на 10. На уровнях 5, 10, 20, 30, 40 и 50 он получает ещё и новое свойство: щит, энергию, более быструю перезарядку и так далее. Все шесть перечислены в окне навыков. Новое свойство того же вида заменяет прежнее.",
+     "en": "Up to level 10 a skill grows as it did before; at level 50 its damage, healing and shields are four times those of level 10. At levels 5, 10, 20, 30, 40 and 50 it also gains something new: a shield, stamina, a shorter recharge and so on. The Skills window lists all six. A later addition of the same kind replaces the earlier one."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Осколки и камни мастерства",
+     "en": "Shards and mastery stones"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Окно навыков, «Руны», «Осколки»: разберите ненужные руны. Обычная даёт 1 осколок, необычная 2, редкая 4, эпическая 8, легендарная 16. Пять осколков и малый кристалл маны дают камень мастерства: +1 уровень любому изученному навыку вашего класса. Новый навык камнем не открыть.",
+     "en": "Skills window, Runes, Shards: break runes you do not need. A common rune gives 1 shard, uncommon 2, rare 4, epic 8, legendary 16. Five shards and a small mana crystal make a mastery stone: +1 level to any learned skill of your class. A stone cannot teach a new skill."
+    }
+   },
+   {
+    "type": "heading",
+    "text": {
+     "ru": "Продажа и рынок рун",
+     "en": "Selling and the rune market"
+    }
+   },
+   {
+    "type": "text",
+    "text": {
+     "ru": "Торговец платит 40% цены руны в пределах обычного дневного лимита. На рынке рун у торговца можно продавать руны другим охотникам по своей цене: до 10 лотов, каждый на 7 настоящих дней, рынок берёт 5%. Золото и непроданные руны ждут вас там, даже если вас не было.",
+     "en": "A trader pays 40% of a rune's price, within the usual daily limit. On the Rune Market at a trader you sell runes to other hunters at your own price: up to 10 offers, 7 real days each, the market keeps 5%. Gold and unsold runes wait for you there, even if you were away."
     }
    }
   ]

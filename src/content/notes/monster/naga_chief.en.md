@@ -1,0 +1,1 @@
+In version 1.0.0 the Naga Chief became 4 times bigger, about 13.6 blocks tall, and his lairs are roomier. His blows reach farther: the fishing fork strikes 19 blocks away, the side fin and the tail almost 12. Wind-up, damage and breaks are the same, so you have to move farther in the same time.

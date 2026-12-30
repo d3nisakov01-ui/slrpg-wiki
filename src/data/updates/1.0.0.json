@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "1.0.0",
+  "status": "published",
+  "type": "release",
+  "version": "1.0.0",
+  "publishedAt": "2026-12-30T15:00:00Z",
+  "minecraft": "1.21.1",
+  "loader": "NeoForge",
+  "loaderVersion": "21.1.267",
+  "curseForgeFileUrl": "https://www.curseforge.com/minecraft/mc-mods/solo-leveling-rpg/files/10742508",
+  "cover": null,
+  "relatedWikiIds": [
+    "page/combat/skill-runes",
+    "page/items/alchemy",
+    "page/items/boss-figurines",
+    "page/progress/penalty-zone",
+    "page/combat/combo-and-super",
+    "page/combat/class-moves",
+    "page/help/server-settings"
+  ],
+  "translations": {
+    "ru": {
+      "title": "Руны навыков, алхимия и Пустыня наказания",
+      "summary": "Навыки теперь добывают рунами с боссов и растят до 50 уровня, из трофеев варят зелья, а боссов можно поставить на полку.",
+      "added": [
+        "**Руны навыков.** Навыки класса открывают и повышают руны, до 50 уровня. За победу над боссом у каждого участника боя 2 % на руну своего класса и 3 % на руну чужого. Уже изученные навыки останутся у вас.",
+        "**Алхимия.** На алхимической стойке варятся 12 новых зелий в четырёх качествах. Нужны трофеи монстров и кристаллы врат, профессия не нужна.",
+        "**49 фигурок боссов**, по одной на каждого босса мода. Шанс от 1 до 5 %, свой у каждого, кто сражался. Силы они не дают, это коллекция.",
+        "**Шесть улучшений у каждого из 150 навыков классов:** щит, энергия, более короткая перезарядка и другие свойства на уровнях 5, 10, 20, 30, 40 и 50.",
+        "**Осколки и рынок рун.** Лишние руны можно разобрать и сделать камень мастерства, который повышает любой изученный навык класса, или продать другим охотникам."
+      ],
+      "changed": [
+        "**Зона наказания стала бескрайней пустыней** с песчаными бурями и гигантскими многоножками трёх размеров. Время идёт, только пока вы там и живы. Награду дают первые 12 многоножек.",
+        "**Ассасин, Воин и Танк шагают вперёд с каждым ударом.** С захваченной целью шаг идёт к ней и заканчивается прямо перед ней.",
+        "**Ассасин, «Теневое преследование»:** вы оказываетесь вплотную к цели и лицом к ней, даже если она движется или это огромный босс.",
+        "**Лучник, «Небесный охотник»:** стрелы летят с упреждением и немного доворачивают за захваченной целью.",
+        "**Вождь нагов в 4 раза больше.** Его удары достают дальше, а логова стали просторнее.",
+        "**Окно навыков:** появились поиск, фильтры и коллекция рун."
+      ],
+      "fixed": [
+        "**Создание гильдии:** если название не подошло, введённый текст остаётся в поле."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Перед обновлением** сделайте копию мира. Одна и та же версия нужна серверу и всем игрокам.",
+        "**Владельцам серверов:** новые настройки есть в разделах `skillRunes`, `alchemy`, `figurines`, `attackSteps` и рядом с настройками наказания в `quests`."
+      ]
+    },
+    "en": {
+      "title": "Skill Runes, Alchemy and the Penalty Desert",
+      "summary": "Skills are now won as runes from bosses and grow up to level 50, trophies become potions, and bosses can stand on your shelf.",
+      "added": [
+        "**Skill runes.** Runes teach class skills and raise them to level 50. Everyone who fought a boss has 2% for a rune of their class and 3% for one of another. Skills you already know stay yours.",
+        "**Alchemy.** The Alchemy Station brews 12 new potions in four qualities. You need monster trophies and gate crystals, but no profession.",
+        "**49 boss figurines**, one for every boss of the mod. The chance is 1 to 5%, separate for everyone who fought. They give no power, they are a collection.",
+        "**Six improvements for each of the 150 class skills:** a shield, stamina, a shorter cooldown and other properties at levels 5, 10, 20, 30, 40 and 50.",
+        "**Shards and the Rune Market.** Break spare runes and make a mastery stone, which raises any learned class skill, or sell them to other hunters."
+      ],
+      "changed": [
+        "**The Penalty Zone is now an endless desert** with sandstorms and giant centipedes of three sizes. The time runs only while you are there and alive. The first 12 centipedes give a reward.",
+        "**The Assassin, the Warrior and the Tank step forward with every blow.** With a locked target the step goes towards it and ends right in front of it.",
+        "**Assassin, Shadow Pursuit:** you end up right next to the target and facing it, even if it moves or is a huge boss.",
+        "**Archer, Sky Hunter:** the arrows are aimed ahead of the locked target and bend after it a little.",
+        "**The Naga Chief is 4 times bigger.** His blows reach farther and his lairs are roomier.",
+        "**The Skills window** now has a search, filters and a rune collection."
+      ],
+      "fixed": [
+        "**Creating a guild:** if a name is refused, what you typed stays in the field."
+      ],
+      "knownIssues": [],
+      "upgradeNotes": [
+        "**Before you update,** back up your world. The server and every player need the same version.",
+        "**Server owners:** new settings are in the sections `skillRunes`, `alchemy`, `figurines`, `attackSteps` and next to the penalty settings in `quests`."
+      ]
+    }
+  }
+}

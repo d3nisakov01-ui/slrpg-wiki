@@ -2219,8 +2219,8 @@
      "en": "Practice"
     },
     "desc": {
-     "ru": "Навыки растут только от использования.",
-     "en": "Skills grow only with use."
+     "ru": "Чем чаще применяешь навык, тем лучше знаешь, когда он нужен.",
+     "en": "The more you use a skill, the better you know when to use it."
     },
     "goals": [
      {
@@ -8981,8 +8981,8 @@
      "en": "Skill Master I"
     },
     "desc": {
-     "ru": "Навыки крепнут от применения.",
-     "en": "Skills grow stronger with use."
+     "ru": "Применяйте навыки в бою. Навыки класса повышают руны, остальные крепнут от применения.",
+     "en": "Use your skills in battle. Class skills rise by runes, all others grow with use."
     },
     "goals": [
      {
@@ -9016,8 +9016,8 @@
      "en": "Skill Master II"
     },
     "desc": {
-     "ru": "Навыки крепнут от применения.",
-     "en": "Skills grow stronger with use."
+     "ru": "Применяйте навыки в бою. Навыки класса повышают руны, остальные крепнут от применения.",
+     "en": "Use your skills in battle. Class skills rise by runes, all others grow with use."
     },
     "goals": [
      {
@@ -9129,8 +9129,8 @@
      "en": "Skill Master III"
     },
     "desc": {
-     "ru": "Навыки крепнут от применения.",
-     "en": "Skills grow stronger with use."
+     "ru": "Применяйте навыки в бою. Навыки класса повышают руны, остальные крепнут от применения.",
+     "en": "Use your skills in battle. Class skills rise by runes, all others grow with use."
     },
     "goals": [
      {
@@ -9164,8 +9164,8 @@
      "en": "Skill Master IV"
     },
     "desc": {
-     "ru": "Навыки крепнут от применения.",
-     "en": "Skills grow stronger with use."
+     "ru": "Применяйте навыки в бою. Навыки класса повышают руны, остальные крепнут от применения.",
+     "en": "Use your skills in battle. Class skills rise by runes, all others grow with use."
     },
     "goals": [
      {
@@ -14145,6 +14145,42 @@
     ]
    },
    {
+    "id": "book/alchemy_station",
+    "names": {
+     "ru": "Больше чем варочная стойка",
+     "en": "More Than a Stand"
+    },
+    "desc": {
+     "ru": "Трофеи монстров годятся не только для рынка. Алхимик варит из них зелья.",
+     "en": "Monster trophies are not only for the market. An alchemist makes potions out of them."
+    },
+    "goals": [
+     {
+      "ru": "Создать алхимическую стойку",
+      "en": "Craft an Alchemy Station"
+     }
+    ],
+    "hint": {
+     "ru": "Варочная стойка, две стеклянные колбы, два слитка железа, малый кристалл маны, гладкий камень и доски.",
+     "en": "Brewing stand, two glass bottles, two iron ingots, a small mana crystal, smooth stone and planks."
+    },
+    "rewards": [
+     {
+      "text": {
+       "ru": "Кристалл маны × 4",
+       "en": "Mana Crystal × 4"
+      },
+      "item": "mana_crystal"
+     }
+    ],
+    "requires": [
+     {
+      "ru": "Алхимик",
+      "en": "Alchemist"
+     }
+    ]
+   },
+   {
     "id": "book/netherite",
     "names": {
      "ru": "Древние обломки",
@@ -14269,6 +14305,42 @@
      {
       "ru": "Логика",
       "en": "Logic"
+     }
+    ]
+   },
+   {
+    "id": "book/alchemy_first_brew",
+    "names": {
+     "ru": "Первое зелье",
+     "en": "First Brew"
+    },
+    "desc": {
+     "ru": "Выберите рецепт, положите ингредиенты и подождите несколько секунд.",
+     "en": "Choose a recipe, put in the ingredients and wait a few seconds."
+    },
+    "goals": [
+     {
+      "ru": "Сварить зелье и забрать его",
+      "en": "Brew a potion and take it out"
+     }
+    ],
+    "hint": {
+     "ru": "Бутылка воды, трофей и катализатор. Кнопка «Положить» сама разложит их по слотам.",
+     "en": "A bottle of water, a trophy and a catalyst. The Add items button lays them out for you."
+    },
+    "rewards": [
+     {
+      "text": {
+       "ru": "Кристалл ранга D × 2",
+       "en": "D-Rank Crystal × 2"
+      },
+      "item": "gate_crystal_d"
+     }
+    ],
+    "requires": [
+     {
+      "ru": "Больше чем варочная стойка",
+      "en": "More Than a Stand"
      }
     ]
    },
@@ -14417,6 +14489,42 @@
      {
       "ru": "В яблочко",
       "en": "Bullseye"
+     }
+    ]
+   },
+   {
+    "id": "book/alchemy_refined",
+    "names": {
+     "ru": "Тонкая работа",
+     "en": "Finer Work"
+    },
+    "desc": {
+     "ru": "Чем лучше стойка, тем сильнее и дольше действуют зелья.",
+     "en": "A better station makes better potions: stronger and longer."
+    },
+    "goals": [
+     {
+      "ru": "Улучшить стойку до уровня II",
+      "en": "Upgrade the station to level II"
+     }
+    ],
+    "hint": {
+     "ru": "Кнопка улучшения справа вверху в окне стойки. Наведите на неё, чтобы увидеть цену.",
+     "en": "The upgrade button is in the upper right corner of the station's window; point at it to see the price."
+    },
+    "rewards": [
+     {
+      "text": {
+       "ru": "Кристалл ранга C",
+       "en": "C-Rank Crystal"
+      },
+      "item": "gate_crystal_c"
+     }
+    ],
+    "requires": [
+     {
+      "ru": "Первое зелье",
+      "en": "First Brew"
      }
     ]
    },
@@ -25743,8 +25851,8 @@
      "en": "Weapon Drills I"
     },
     "desc": {
-     "ru": "Навыки крепнут от применения.",
-     "en": "Skills grow stronger with use."
+     "ru": "Применяйте навыки в бою. Навыки класса повышают руны, остальные крепнут от применения.",
+     "en": "Use your skills in battle. Class skills rise by runes, all others grow with use."
     },
     "goals": [
      {
@@ -25778,8 +25886,8 @@
      "en": "Weapon Drills II"
     },
     "desc": {
-     "ru": "Навыки крепнут от применения.",
-     "en": "Skills grow stronger with use."
+     "ru": "Применяйте навыки в бою. Навыки класса повышают руны, остальные крепнут от применения.",
+     "en": "Use your skills in battle. Class skills rise by runes, all others grow with use."
     },
     "goals": [
      {
@@ -33960,8 +34068,8 @@
      "en": "Practice I"
     },
     "desc": {
-     "ru": "Навыки крепнут от применения.",
-     "en": "Skills grow stronger with use."
+     "ru": "Применяйте навыки в бою. Навыки класса повышают руны, остальные крепнут от применения.",
+     "en": "Use your skills in battle. Class skills rise by runes, all others grow with use."
     },
     "goals": [
      {
@@ -34001,8 +34109,8 @@
      "en": "Practice II"
     },
     "desc": {
-     "ru": "Навыки крепнут от применения.",
-     "en": "Skills grow stronger with use."
+     "ru": "Применяйте навыки в бою. Навыки класса повышают руны, остальные крепнут от применения.",
+     "en": "Use your skills in battle. Class skills rise by runes, all others grow with use."
     },
     "goals": [
      {
@@ -34112,8 +34220,8 @@
      "en": "Practice III"
     },
     "desc": {
-     "ru": "Навыки крепнут от применения.",
-     "en": "Skills grow stronger with use."
+     "ru": "Применяйте навыки в бою. Навыки класса повышают руны, остальные крепнут от применения.",
+     "en": "Use your skills in battle. Class skills rise by runes, all others grow with use."
     },
     "goals": [
      {
@@ -35899,8 +36007,8 @@
      "en": "Second Nature I"
     },
     "desc": {
-     "ru": "Навыки крепнут от применения.",
-     "en": "Skills grow stronger with use."
+     "ru": "Применяйте навыки в бою. Навыки класса повышают руны, остальные крепнут от применения.",
+     "en": "Use your skills in battle. Class skills rise by runes, all others grow with use."
     },
     "goals": [
      {
@@ -36010,8 +36118,8 @@
      "en": "Second Nature II"
     },
     "desc": {
-     "ru": "Навыки крепнут от применения.",
-     "en": "Skills grow stronger with use."
+     "ru": "Применяйте навыки в бою. Навыки класса повышают руны, остальные крепнут от применения.",
+     "en": "Use your skills in battle. Class skills rise by runes, all others grow with use."
     },
     "goals": [
      {
